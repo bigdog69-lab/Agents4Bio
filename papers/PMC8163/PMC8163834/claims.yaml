@@ -1,0 +1,290 @@
+schema_version: '0.4'
+paper_id: PMC8163834
+claims:
+- claim_id: PMC8163834.c01
+  subject:
+    kind: measured_outcome
+    label: oxygen consumption rate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated high-burden mutant fibroblasts
+  direction: decrease
+  context_id: fib
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: We found that untransfected cells
+    sentence_sha256: 299b17e9299222d0e4ce7971a1d6b955d36ecc5ea5c33bff6a665a7916e7546a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type fibroblasts
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: The wild-type comparator was derived from lung and the mutant cells were embryonic fibroblasts.
+- claim_id: PMC8163834.c02
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: 'null'
+  context_id: mass
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 1a-f
+    short_anchor: Mice weights did not differ
+    sentence_sha256: 0e0e15eca1123b9e17f728c0fb63ae5a1d1c0fb85685366654ede3f679f6c8f9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant controls
+    time:
+      label: all measured follow-up points
+- claim_id: PMC8163834.c03
+  subject:
+    kind: protein
+    label: Pcna
+    id: ENSMUSG00000027342
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: 'null'
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figures 2d and 3d
+    short_anchor: We observed no differences between
+    sentence_sha256: 10198d411feddd9db2a2a0277551963ef662143efcb245b78a666a91e92cffe5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant controls
+    time:
+      label: both early time points
+- claim_id: PMC8163834.c04
+  subject:
+    kind: measured_outcome
+    label: uncleaved caspase-3 abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: 'null'
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figures 2d and 3d
+    short_anchor: We observed similar levels of
+    sentence_sha256: 8c15563bb15f0dfb8510b1a8307f5a5b1081d834372a96220694ebb488cd7787
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant controls
+    time:
+      label: both early time points
+- claim_id: PMC8163834.c05
+  subject:
+    kind: measured_outcome
+    label: hepatic morphology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: 'null'
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4
+    short_anchor: Furthermore, hematoxylin and eosin staining
+    sentence_sha256: 238713cc5402a185ecc473bcb31a61b815a8ae3ce430820abe0d2570f9a72465
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: both control cohorts
+- claim_id: PMC8163834.c06
+  subject:
+    kind: measured_outcome
+    label: mitochondrial alanine tRNA relative to 28S RNA
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: increase
+  context_id: young
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: Results showed an increased amount
+    sentence_sha256: 433c372fd58faa660fbf3bdf0b9c07e269c0a548c79e8d9336ea412846ab2115
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0157
+- claim_id: PMC8163834.c07
+  subject:
+    kind: measured_outcome
+    label: mitochondrial alanine tRNA relative to 28S RNA
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: increase
+  context_id: young
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: b Quantification of mt-tRNAAla (from
+    sentence_sha256: f36babdb93fc75945026430a42ad8d0686de88dc69b569b754060bbf7390c880
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0398
+- claim_id: PMC8163834.c08
+  subject:
+    kind: measured_outcome
+    label: mitochondrial alanine tRNA relative to mitochondrial valine tRNA
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: increase
+  context_id: young
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    short_anchor: By qPCR, we found that
+    sentence_sha256: bf33bbed0ba5fd6e8146fe5303fc81d7c190b9fb2d5deadba53db2f767925b58
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0124
+- claim_id: PMC8163834.c09
+  subject:
+    kind: measured_outcome
+    label: mitochondrial alanine tRNA relative to mitochondrial valine tRNA
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutant mice
+  direction: increase
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: Adult animals injected with AAV9-mitoARCUS
+    sentence_sha256: 1601c70cab626d3401980a396f26e3aea2bac4ef08f8de751daa7ff739db4607
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.044
+- claim_id: PMC8163834.c10
+  subject:
+    kind: measured_outcome
+    label: mitochondrial alanine tRNA relative to mitochondrial valine tRNA
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant controls
+  direction: decrease
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: RNA samples from AAV9-mitoARCUS-treated animals
+    sentence_sha256: 619825a6a1ac804b4d8c53c46f36271eeb2c108b34dbb21d4f91f52ed6820c6e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0236

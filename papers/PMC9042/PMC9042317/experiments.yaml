@@ -1,0 +1,290 @@
+schema_version: '0.4'
+paper_id: PMC9042317
+models: []
+contexts:
+- context_id: sc
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  cell_type:
+  - kind: cell_type
+    label: GABAergic neuron
+    id: CL:0000617
+  - kind: cell_type
+    label: Glutamatergic neuron
+    id: CL:0000679
+  - kind: cell_type
+    label: Oligodendrocyte
+    id: CL:0000128
+  - kind: cell_type
+    label: Astrocyte
+    id: CL:0000127
+  - kind: cell_type
+    label: Neural progenitor cell
+    id: CL:0011020
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Days 80 to 83
+- context_id: neur
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Maturing neurons
+- context_id: both
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Cortical and striatal spheroids
+- context_id: phe
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Patient and control spheroids
+- context_id: later
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Striatal neurons in connected spheroids
+experiments:
+- experiment_id: sc
+  locator: Figure 1D-E
+  assay: EFO:0008913
+  context_id: sc
+  design: cross_sectional
+  reported_n: 25,772 cells across three lines
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE149931
+  datasets:
+  - dataset_id: GSE149931
+    repository: GEO
+    use: deposited
+    described_as: Developing human striatal spheroids
+    source_kind: repository
+    locatable: true
+- experiment_id: ref
+  locator: Figure 1G
+  assay: EFO:0008913
+  context_id: sc
+  design: in_silico_reanalysis
+  reported_n: Three lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: atlas
+    locatable: false
+    described_as: BrainSpan reference profiles for the developing human brain
+- experiment_id: imm
+  locator: Figure 2A-C
+  assay: EFO:0022944
+  context_id: neur
+  design: cross_sectional
+  reported_n: Eight differentiations across three lines for the day 85 marker count
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: imm2
+  locator: Supplementary Figure 6G-H
+  assay: EFO:0022944
+  context_id: neur
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: den
+  locator: Figure 2D-G
+  assay: OBI:0003855
+  context_id: neur
+  design: cross_sectional
+  reported_n: 40 earlier and 38 later neurons
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: den2
+  locator: Supplementary Figure 6M
+  assay: OBI:0003855
+  context_id: both
+  design: cross_sectional
+  reported_n: 26 cortical and 27 striatal neurons
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cal
+  locator: Figure 2H
+  assay: OBI:0003855
+  context_id: neur
+  design: cross_sectional
+  reported_n: 39 cells in the displayed field
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cot
+  locator: Supplementary Figure 7G-H
+  assay: OBI:0000893
+  context_id: neur
+  design: cross_sectional
+  reported_n: Four, three and six spheroids across the day 15, 93 and 170 groups
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mem
+  locator: Figure 2I-L
+  assay: OBI:0002177
+  context_id: neur
+  design: cross_sectional
+  reported_n: Seventeen earlier and thirteen later neurons
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ex
+  locator: Figure 4L-N
+  assay: OBI:0002177
+  context_id: both
+  design: cross_sectional
+  reported_n: 17 isolated and 25 connected striatal neurons across three lines
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: syn
+  locator: Supplementary Figure 9M
+  assay: OBI:0002177
+  context_id: both
+  design: cross_sectional
+  reported_n: 17 isolated and ten connected neurons
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sp
+  locator: Supplementary Figure 9N
+  assay: OBI:0003855
+  context_id: both
+  design: cross_sectional
+  reported_n: Nine isolated and 27 connected neurons
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: size
+  locator: Figure 5C
+  assay: OBI:0003854
+  context_id: phe
+  design: cross_sectional
+  reported_n: Forty control and 25 affected cortical spheroids plus 94 control and 51 affected striatal spheroids
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: case
+  locator: Figure 5D
+  assay: EFO:0022944
+  context_id: phe
+  design: cross_sectional
+  reported_n: Three affected lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: dev
+  locator: Supplementary Figure 10E
+  assay: OBI:0000893
+  context_id: phe
+  design: cross_sectional
+  reported_n: Nine spheroids across three affected lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ac
+  locator: Figure 5G
+  assay: OBI:0003855
+  context_id: later
+  design: cross_sectional
+  reported_n: 142 control and 164 affected cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ic
+  locator: Figure 5J
+  assay: OBI:0003855
+  context_id: neur
+  design: cross_sectional
+  reported_n: 91 control and 143 affected cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: as
+  locator: Figure 5L
+  assay: OBI:0003855
+  context_id: later
+  design: cross_sectional
+  reported_n: 127 control and 173 affected cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: is
+  locator: Figure 5M
+  assay: OBI:0003855
+  context_id: neur
+  design: cross_sectional
+  reported_n: 86 control and 168 affected cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

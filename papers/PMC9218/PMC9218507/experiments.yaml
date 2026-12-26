@@ -1,0 +1,160 @@
+schema_version: '0.4'
+paper_id: PMC9218507
+models: []
+contexts:
+- context_id: epithelium
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory epithelium
+    id: UBERON:0001997
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: bulb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: sensory
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: vomeronasal organ
+    id: UBERON:0002255
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: anterior
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: anterior olfactory nucleus
+    id: UBERON:0002266
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: whole
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+experiments:
+- experiment_id: e01
+  locator: Figure 1B
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: epithelium
+  reported_n: 3 mice per group for cell counts
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1D
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: epithelium
+  reported_n: 9 controls and 8 with epithelial injury
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1H
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: bulb
+  reported_n: 5 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supplementary Figure 2B
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: sensory
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Figure 3
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: bulb
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2E
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: whole
+  reported_n: 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3B
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: whole
+  reported_n: 12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4E
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: whole
+  reported_n: 5 controls and 8 with reduced AC3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5G
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: whole
+  reported_n: 15 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3C
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: anterior
+  reported_n: 14 per group for male odor, 11 per group for other odors
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure 4A
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: epithelium
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4F
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: anterior
+  reported_n: 17 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,220 @@
+schema_version: '0.4'
+paper_id: PMC7581441
+claims:
+- claim_id: PMC7581441.c01
+  subject:
+    kind: measured_outcome
+    label: Normal karyotype throughout sampled metaphases
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  direction: present
+  context_id: ip
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ky
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: C, Karyotypes were normal (46, XY) in all 20 metaphase cells analyzed for each 11 out of total 13 clones examined.
+  significance: not_tested
+  reported_stats:
+    numerator: 11
+    denominator: 13
+  notes: The count refers to clones with normal findings in every examined cell.
+- claim_id: PMC7581441.c02
+  subject:
+    kind: protein
+    label: CD44
+    id: ENSG00000026508
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Mesenchymal stem cell
+    id: CL:0000134
+  direction: present
+  context_id: ms
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ms
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: not_tested
+  reported_stats:
+    percent: 99.908
+    read_from_figure: true
+  notes: Positive fraction in the representative histogram.
+- claim_id: PMC7581441.c03
+  subject:
+    kind: protein
+    label: NT5E
+    id: ENSG00000135318
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Mesenchymal stem cell
+    id: CL:0000134
+  direction: present
+  context_id: ms
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ms
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: not_tested
+  reported_stats:
+    percent: 97.223
+    read_from_figure: true
+  notes: Positive fraction in the representative histogram.
+- claim_id: PMC7581441.c04
+  subject:
+    kind: protein
+    label: ENG
+    id: ENSG00000106991
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Mesenchymal stem cell
+    id: CL:0000134
+  direction: present
+  context_id: ms
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ms
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: not_tested
+  reported_stats:
+    percent: 70.895
+    read_from_figure: true
+  notes: Positive fraction in the representative histogram.
+- claim_id: PMC7581441.c05
+  subject:
+    kind: measured_outcome
+    label: Alcian blue positivity
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Chondrocyte
+    id: CL:0000138
+  direction: present
+  context_id: ch
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - c
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    quote: 27 After 1 week of differentiation in the chondrogenic medium, the micromasses were stained positive by Alcian blue (Figure 5A).
+  significance: not_tested
+- claim_id: PMC7581441.c06
+  subject:
+    kind: measured_outcome
+    label: Ectodermal differentiation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Histological lineage assessment
+  direction: present
+  context_id: ip
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lay
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: Representative image of a teratoma (A) and H&E staining showed three germ layers (mesoderm, endoderm and ectoderm) were formed
+      in a teratoma (B).
+  significance: not_tested
+  notes: Presence of a germ layer in tissue derived from pluripotent cells.
+- claim_id: PMC7581441.c07
+  subject:
+    kind: measured_outcome
+    label: Endodermal differentiation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Histological lineage assessment
+  direction: present
+  context_id: ip
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lay
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: Representative image of a teratoma (A) and H&E staining showed three germ layers (mesoderm, endoderm and ectoderm) were formed
+      in a teratoma (B).
+  significance: not_tested
+  notes: Presence of a germ layer in tissue derived from pluripotent cells.
+- claim_id: PMC7581441.c08
+  subject:
+    kind: measured_outcome
+    label: Mesodermal differentiation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Histological lineage assessment
+  direction: present
+  context_id: ip
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lay
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: Representative image of a teratoma (A) and H&E staining showed three germ layers (mesoderm, endoderm and ectoderm) were formed
+      in a teratoma (B).
+  significance: not_tested
+  notes: Presence of a germ layer in tissue derived from pluripotent cells.
+- claim_id: PMC7581441.c09
+  subject:
+    kind: measured_outcome
+    label: Confluent field of spread polygonal cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Chondrocyte
+    id: CL:0000138
+  direction: present
+  context_id: ch
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - base
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+  significance: not_tested
+  notes: Baseline morphology in the zero-hour image only.

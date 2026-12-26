@@ -1,0 +1,477 @@
+schema_version: '0.4'
+paper_id: PMC8841566
+claims:
+- claim_id: PMC8841566.c01
+  subject:
+    kind: measured_outcome
+    label: synapse-associated EAAT2 fluorescence
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: striatum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4E
+    sentence_sha256: 425cae36e1d9f63189d78c6432af5048cf801c10193c9a86ca6676f9debc9fca
+    short_anchor: mHTT-related decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0094
+  notes: Nested measurements. Panel E annotates the direct genotype comparison.
+- claim_id: PMC8841566.c02
+  subject:
+    kind: measured_outcome
+    label: astrocytic glutamate uptake signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: striatum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 7c45e7b8742997efef3946127238d854de02cfa8b3c7c50e402f164d8711cc51
+    short_anchor: differences between WT and HET
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Individual astrocytes nested within animals. The first pair of bars gives the genotype contrast.
+- claim_id: PMC8841566.c03
+  subject:
+    kind: measured_outcome
+    label: synaptic glutamate transient spread
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: increase
+  context_id: striatum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Table 2
+    figure_or_table: Figure 6B
+    sentence_sha256: a41cb37c083a5c0b91b29fc619dd33c240eb391741513551d19627e7af2e586e
+    short_anchor: Glu transient spread
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Pooled synapse observations include earlier measurements. Pairwise direction and significance from the genotype bracket only.
+- claim_id: PMC8841566.c04
+  subject:
+    kind: measured_outcome
+    label: glutamate transient decay time constant
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: increase
+  context_id: striatum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Table 2
+    figure_or_table: Figure 6E
+    sentence_sha256: 5a7c15da5e49f55db8ef8aaca0b9d0edbb6832793896b0c37791b32e21a197cf
+    short_anchor: TauD (ms)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Pooled synapse observations include earlier measurements. Pairwise direction and significance from the genotype bracket only.
+- claim_id: PMC8841566.c05
+  subject:
+    kind: measured_outcome
+    label: peak glutamate transient amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: striatum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Table 2
+    figure_or_table: Figure 6D
+    sentence_sha256: b1a6bcc888ffe32ae18ef869822c195f92d96e31a6b1289168550defd1ac4435
+    short_anchor: amp (DF/F%)
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.4751
+  notes: Nested omnibus test across all three groups. No pairwise estimate assigned.
+- claim_id: PMC8841566.c06
+  subject:
+    kind: measured_outcome
+    label: glutamate decay longer than 15 ms
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: present
+  context_id: striatum
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6F
+    sentence_sha256: dfa384ff49bbbd21ffd211ece479423008b97d9ac1c291d3d980738709f6449a
+    short_anchor: absence of TauD values
+  significance: not_tested
+  notes: Present in a subset of heterozygote synapses and absent from wild-type synapses.
+- claim_id: PMC8841566.c07
+  subject:
+    kind: measured_outcome
+    label: total distance traveled
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    sentence_sha256: 9ac5a9991d39b229c604c8e7b174ffc49fc692abae1d7e59a602c649f50f52e3
+    short_anchor: total distance traveled
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Direct wild type versus heterozygote comparison in the first two bars.
+- claim_id: PMC8841566.c08
+  subject:
+    kind: measured_outcome
+    label: movement starts from rest
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: c8f0bb32c9061598553684032b13dacea13335eca8d83f0c52032e0f087b36d0
+    short_anchor: starts from rest
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Direct wild type versus heterozygote comparison in the first two bars.
+- claim_id: PMC8841566.c09
+  subject:
+    kind: measured_outcome
+    label: maximal to mean resting radius ratio
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7G
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Direct wild type versus heterozygote comparison in the first two bars.
+- claim_id: PMC8841566.c10
+  subject:
+    kind: measured_outcome
+    label: mean running speed
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7H
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Direct wild type versus heterozygote comparison in the first two bars.
+- claim_id: PMC8841566.c11
+  subject:
+    kind: measured_outcome
+    label: mean movement speed during rest
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7I
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Direct wild type versus heterozygote comparison in the first two bars.
+- claim_id: PMC8841566.c12
+  subject:
+    kind: measured_outcome
+    label: fraction of time in open field center
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7J
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Direct wild type versus heterozygote comparison in the first two bars.
+- claim_id: PMC8841566.c13
+  subject:
+    kind: measured_outcome
+    label: fraction of time at rest
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7K
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Omnibus test marked nonsignificant. No separate pairwise test shown.
+- claim_id: PMC8841566.c14
+  subject:
+    kind: measured_outcome
+    label: step-over latency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 97ff26728c2c29daaf413d1b2ee303c99bf800e2eac961ba2d075a4ebb0bc211
+    short_anchor: almost exclusively found in HET
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Figure and table group counts differ. Direction taken from Figure 7F.
+- claim_id: PMC8841566.c15
+  subject:
+    kind: measured_outcome
+    label: movement starts from rest
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: step-over latency
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    sentence_sha256: 7c1c6b7a7bc9ade5a53ce063e11312c587694791810f5178a297478173cf135c
+    short_anchor: inversely correlated
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0053
+  notes: Pearson r = −0.3925. Pooled correlation across groups.
+- claim_id: PMC8841566.c16
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Q175 huntingtin expansion
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7L
+    sentence_sha256: 2f3bb55e3842a6bf84aa6cfb928a6f7ebd33fdd0db495954943999cc2a7d8de0
+    short_anchor: reduction in the body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Genotype bracket in panel L. Counts in Table 2 apply to weight at sacrifice.

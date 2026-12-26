@@ -1,0 +1,618 @@
+schema_version: '0.4'
+paper_id: PMC8341986
+claims:
+- claim_id: PMC8341986.c01
+  subject:
+    kind: measured_outcome
+    label: nine expression subclusters
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: excitatory neuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 8b6b5c02a3c5bb922c27cb0dd98b5bf10181b3954279bcaa26337825b4f8e5d9
+    short_anchor: 9 and 10 subclusters
+  significance: not_tested
+- claim_id: PMC8341986.c02
+  subject:
+    kind: measured_outcome
+    label: ten expression subclusters
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: inhibitory neuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 8b6b5c02a3c5bb922c27cb0dd98b5bf10181b3954279bcaa26337825b4f8e5d9
+    short_anchor: 9 and 10 subclusters
+  significance: not_tested
+- claim_id: PMC8341986.c03
+  subject:
+    kind: measured_outcome
+    label: Calb1 and Reln expression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: interneuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 167bd92aec7bbb9207072f061deab0756d2f4a425303f7f7c51a50f1d7ced63f
+    short_anchor: subclusters In-5 and In-10
+  significance: not_tested
+  notes: Calb1 marked In-5 and Reln marked In-10.
+- claim_id: PMC8341986.c04
+  subject:
+    kind: measured_outcome
+    label: projection to lateral posterior thalamic nucleus
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: optic layer projection neuron of the superior colliculus
+  direction: present
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: f0d45c1b32af369efbfecf38be9346930b44c4198b7a59aacb6155b61047ee4a
+    short_anchor: predominantly localized
+  significance: not_tested
+  notes: Cell bodies predominated in the optic layer.
+- claim_id: PMC8341986.c05
+  subject:
+    kind: measured_outcome
+    label: projection to zona incerta
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: glutamatergic neuron
+    id: CL:0000679
+  direction: present
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: f8a248ab3109d4b77bc6c26b486cf405e2eeb53d56340e7639b62749a981f29f
+    short_anchor: these neurons are distributed
+  significance: not_tested
+  notes: Cell bodies in intermediate gray, intermediate white and deep gray layers.
+- claim_id: PMC8341986.c06
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: intermediate gray projection neuron of the superior colliculus
+  direction: 'null'
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1B
+    sentence_sha256: a12ab56ae536d24e6eda93ced3b4dd72e03270ec10a2c3cf144c4c5d02f9a522
+    short_anchor: did not show significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: neurons projecting to lateral posterior thalamic nucleus
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Zona incerta projection group versus lateral posterior thalamic projection group. No significant difference.
+- claim_id: PMC8341986.c07
+  subject:
+    kind: measured_outcome
+    label: firing threshold
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: intermediate gray projection neuron of the superior colliculus
+  direction: 'null'
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1C
+    sentence_sha256: a12ab56ae536d24e6eda93ced3b4dd72e03270ec10a2c3cf144c4c5d02f9a522
+    short_anchor: did not show significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: neurons projecting to lateral posterior thalamic nucleus
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Zona incerta projection group versus lateral posterior thalamic projection group. No significant difference.
+- claim_id: PMC8341986.c08
+  subject:
+    kind: measured_outcome
+    label: spike count during depolarization
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: intermediate gray projection neuron of the superior colliculus
+  direction: 'null'
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1E
+    sentence_sha256: 71c55cb8cba0356bdd37e17b9b636cf7f5d3b3db54c83c7b6fec6f63e2dd55eb
+    short_anchor: number of action potentials
+  comparison:
+    type: two_group
+    comparator:
+      label: neurons projecting to lateral posterior thalamic nucleus
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Zona incerta projection group versus lateral posterior thalamic projection group. No significant difference.
+- claim_id: PMC8341986.c09
+  subject:
+    kind: measured_outcome
+    label: separate expression clusters by projection
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: glutamatergic neuron
+    id: CL:0000679
+  direction: present
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    sentence_sha256: b95c13414390d3e55fce88277ab656c00b9885def28ad3b3795236e4ba417815
+    short_anchor: were clustered separately
+  significance: not_tested
+  notes: Both groups expressed vesicular glutamate transporter markers.
+- claim_id: PMC8341986.c10
+  subject:
+    kind: measured_outcome
+    label: Cbln2, Grm8, Zfp385b and Dgkh abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: optic layer projection neuron of the superior colliculus
+  direction: increase
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: c63bc31cf016ceb1b58313659e5cff6dfadc33ca6733bc5a496fd695d74a67c2
+    short_anchor: highly expressed Pitx2
+  comparison:
+    type: two_group
+    comparator:
+      label: intermediate gray group projecting to zona incerta
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8341986.c11
+  subject:
+    kind: measured_outcome
+    label: Pitx2, Vwc2, Gsg1l and Clstn2 abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: intermediate gray projection neuron of the superior colliculus
+  direction: increase
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: c63bc31cf016ceb1b58313659e5cff6dfadc33ca6733bc5a496fd695d74a67c2
+    short_anchor: highly expressed Pitx2
+  comparison:
+    type: two_group
+    comparator:
+      label: optic layer group projecting to posterior thalamus
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8341986.c12
+  subject:
+    kind: measured_outcome
+    label: transcriptome similarity to Ex-6
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: optic layer projection neuron of the superior colliculus
+  direction: present
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    sentence_sha256: 0b8c81d9441c709eaf84f524ba35f9d4b1a7ea631c995bced26f43513409955c
+    short_anchor: Ex-6 and Ex-4 subsets
+  significance: not_tested
+  notes: Lateral posterior thalamic projection group.
+- claim_id: PMC8341986.c13
+  subject:
+    kind: measured_outcome
+    label: transcriptome similarity to Ex-4
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: intermediate gray projection neuron of the superior colliculus
+  direction: present
+  context_id: projection
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    sentence_sha256: 0b8c81d9441c709eaf84f524ba35f9d4b1a7ea631c995bced26f43513409955c
+    short_anchor: Ex-6 and Ex-4 subsets
+  significance: not_tested
+  notes: Zona incerta projection group.
+- claim_id: PMC8341986.c14
+  subject:
+    kind: measured_outcome
+    label: Cbln2 expression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: optic layer excitatory neuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    sentence_sha256: 10e4f9833c1a9f4026c51c9f9f861849a730a009a8cb2187d60655a96d40ca2a
+    short_anchor: expressed in both
+  significance: not_tested
+  notes: Both Ex-3 and Ex-6.
+- claim_id: PMC8341986.c15
+  subject:
+    kind: measured_outcome
+    label: Dgkh expression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: optic layer excitatory neuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    sentence_sha256: 10e4f9833c1a9f4026c51c9f9f861849a730a009a8cb2187d60655a96d40ca2a
+    short_anchor: expressed in both
+  significance: not_tested
+  notes: High expression restricted to Ex-6.
+- claim_id: PMC8341986.c16
+  subject:
+    kind: measured_outcome
+    label: Pitx2 expression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: intermediate gray excitatory neuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    sentence_sha256: 89cb0e9790c194a707290eb3b9a488cb2b77d9d97343906807c9ae55d2886c66
+    short_anchor: exclusively expressed in Ex-4
+  significance: not_tested
+  notes: Restricted to Ex-4 among the compared subsets.
+- claim_id: PMC8341986.c17
+  subject:
+    kind: measured_outcome
+    label: Vwc2 expression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: intermediate gray excitatory neuron
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    sentence_sha256: 89cb0e9790c194a707290eb3b9a488cb2b77d9d97343906807c9ae55d2886c66
+    short_anchor: exclusively expressed in Ex-4
+  significance: not_tested
+  notes: Present in both subsets.
+- claim_id: PMC8341986.c18
+  subject:
+    kind: measured_outcome
+    label: dorsal visual receptive field predominance
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cbln2-positive superior colliculus neuron
+  direction: present
+  context_id: sense
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4 supplement 1A
+    sentence_sha256: 07d93294af5443b3611c831a3124e3b14d8ac0780dd0bd6a3ed69fcb469f6a11
+    short_anchor: predominantly in the dorsal quadrants
+  significance: not_tested
+- claim_id: PMC8341986.c19
+  subject:
+    kind: measured_outcome
+    label: Cbln2-positive neuron visual response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: temporal-to-nasal movement
+  direction: increase
+  context_id: sense
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: a18352d9fd83c9c39f05212321c4e9f5471ab2ac10d6dac1772fe0b22680857e
+    short_anchor: temporal-to-nasal direction
+  comparison:
+    type: two_group
+    comparator:
+      label: other directions
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8341986.c20
+  subject:
+    kind: measured_outcome
+    label: Cbln2-positive neuron visual response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: slower visual motion
+  direction: increase
+  context_id: sense
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    sentence_sha256: a56224eeeec7904db83be3285bbf8b1782bf0c07daaa54cdadcd156621ccb0a4
+    short_anchor: moving at lower velocity
+  comparison:
+    type: two_group
+    comparator:
+      label: faster motion
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8341986.c21
+  subject:
+    kind: measured_outcome
+    label: Cbln2-positive neuron visual response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: smaller moving objects
+  direction: increase
+  context_id: sense
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: a56224eeeec7904db83be3285bbf8b1782bf0c07daaa54cdadcd156621ccb0a4
+    short_anchor: moving at lower velocity
+  comparison:
+    type: two_group
+    comparator:
+      label: larger moving objects
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8341986.c22
+  subject:
+    kind: measured_outcome
+    label: Cbln2-positive neuron activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: vibrissal sensory input
+  direction: 'null'
+  context_id: sense
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4 supplement 1B
+    sentence_sha256: 719477a79d53fa0c242241f7d702d6465de41f3645034b030b85b5d6a0634fc4
+    short_anchor: did not respond
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8341986.c23
+  subject:
+    kind: measured_outcome
+    label: Pitx2-positive neuron tactile response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: contralateral vibrissal input
+  direction: increase
+  context_id: sense
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    sentence_sha256: d621dd1c6c0a6b8e8e3afaa2fac12b8e8bf9cfeb88d256946c3eaf382ae2c8da
+    short_anchor: vibrissal region contralateral
+  comparison:
+    type: two_group
+    comparator:
+      label: ipsilateral vibrissal input
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC8341986.c24
+  subject:
+    kind: measured_outcome
+    label: Pitx2-positive neuron activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: visual motion
+  direction: 'null'
+  context_id: sense
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4 supplement 1C
+    sentence_sha256: a6bdd7f93063c08f516bd3e5b4ab7c64a072113a4150d01f49f3c434ed01aa86
+    short_anchor: moving visual stimuli
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Also observed in supplementary panels D and E.

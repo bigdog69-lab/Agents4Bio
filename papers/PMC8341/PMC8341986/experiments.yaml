@@ -1,0 +1,91 @@
+schema_version: '0.4'
+paper_id: PMC8341986
+models: []
+contexts:
+- context_id: atlas
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: superior colliculus
+    id: UBERON:0001945
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: mouse superior colliculus
+- context_id: projection
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: superior colliculus
+    id: UBERON:0001945
+  cell_type:
+  - kind: cell_type
+    label: glutamatergic neuron
+    id: CL:0000679
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: mouse superior colliculus projection populations
+- context_id: sense
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: superior colliculus
+    id: UBERON:0001945
+  cell_type:
+  - kind: cell_type
+    label: glutamatergic neuron
+    id: CL:0000679
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse sensory responses
+experiments:
+- experiment_id: e01
+  locator: Figure 1A
+  assay: EFO:0008913
+  design: cross_sectional
+  context_id: atlas
+  reported_n: 14892 profiles in two replicates
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE162404
+- experiment_id: e02
+  locator: Figure 2E
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: projection
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2 supplement 1
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: projection
+  reported_n: 24 lateral posterior thalamic and 20 zona incerta projecting cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2H
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: projection
+  reported_n: 60 cells, 21 optic layer and 39 intermediate gray
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE162404
+- experiment_id: e05
+  locator: Figure 4H
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: sense
+  reported_n: 5 mice in each main figure panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

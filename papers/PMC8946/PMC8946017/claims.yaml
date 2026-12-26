@@ -1,0 +1,239 @@
+schema_version: '0.4'
+paper_id: PMC8946017
+claims:
+- claim_id: PMC8946017.c01
+  subject:
+    kind: measured_outcome
+    label: monomorphic ventricular ectopy
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: infarcted graft recipients during or immediately after stimulation
+  direction: present
+  context_id: pump
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The four mice carrying large
+    sentence_sha256: 3933d87eaa8037f2976adeea584617186630ca2d31424fed4580e23671efa0db
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Single or repeated ectopic complexes.
+- claim_id: PMC8946017.c02
+  subject:
+    kind: measured_outcome
+    label: predominantly transient arrhythmia
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: recipients with ectopy
+  direction: present
+  context_id: pump
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The arrhythmic effect and decline
+    sentence_sha256: dbd232be2fdac56a5de2da52484b45b748daf3d43844067e8039d42fd128d3dd
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    transient_cases: 3
+    longer_cases: 1
+    longest_duration_minutes: 2
+- claim_id: PMC8946017.c03
+  subject:
+    kind: measured_outcome
+    label: recurrent ectopy with four-to-one pattern
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: longer arrhythmic episode
+  direction: present
+  context_id: pump
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In one mouse carrying a
+    sentence_sha256: c8eb3788d5934f26c63dedf4a085490efcfe6f9c3e76e0d416edbc3fa9e43415
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8946017.c04
+  subject:
+    kind: measured_outcome
+    label: peak left ventricular systolic pressure
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: premature ventricular complexes
+  direction: decrease
+  context_id: pump
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B-C
+    short_anchor: During PVCs, maximal systolic ventricular
+    sentence_sha256: a8179bbdbe5f3046e5c6ab89b6890b14f590f26ee955a899ddd808738e56f7dd
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding sinus beats
+  reported_stats:
+    drop_mmHg_greater_than: 20
+  notes: Within-event direction during ectopy. The plotted group contrasts use separate tests.
+- claim_id: PMC8946017.c05
+  subject:
+    kind: measured_outcome
+    label: left ventricular volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: premature ventricular complexes
+  direction: increase
+  context_id: pump
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: During PVCs, maximal systolic ventricular
+    sentence_sha256: a8179bbdbe5f3046e5c6ab89b6890b14f590f26ee955a899ddd808738e56f7dd
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding sinus beats
+- claim_id: PMC8946017.c06
+  subject:
+    kind: measured_outcome
+    label: peak left ventricular systolic pressure
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cycle immediately after ectopy
+  direction: increase
+  context_id: pump
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In the subsequent cardiac cycle,
+    sentence_sha256: 86d2a8af91bde2e7bfd2f9a6a7f07418dbbcb4e3b7a265990cb9e9cfb5de8982
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-event baseline
+  reported_stats:
+    rise_mmHg: 5
+  notes: Description of the illustrated recovery beat.
+- claim_id: PMC8946017.c07
+  subject:
+    kind: measured_outcome
+    label: peak left ventricular systolic pressure
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: return to sinus rhythm
+  direction: 'null'
+  context_id: pump
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: However, none of the four
+    sentence_sha256: 7c9bb59d8c23b009d07ec7ea10adecdfe053539330b4aac1301b7f5976b5e562
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-event baseline
+  notes: No significant residual shift reported.
+- claim_id: PMC8946017.c08
+  subject:
+    kind: measured_outcome
+    label: left ventricular volume
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: return to sinus rhythm
+  direction: 'null'
+  context_id: pump
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: However, none of the four
+    sentence_sha256: 7c9bb59d8c23b009d07ec7ea10adecdfe053539330b4aac1301b7f5976b5e562
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-event baseline
+  notes: No significant residual shift reported.
+- claim_id: PMC8946017.c09
+  subject:
+    kind: measured_outcome
+    label: connexin 43 alignment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: donor cardiomyocytes
+  direction: decrease
+  context_id: vent
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Our data indicated engrafted hiPSC-CCND2OE/ChR2OECM
+    sentence_sha256: 8482f6c841a63e40ef319c63dd8d8fab9f4e09aa928b2857ac3919464f3a3c2c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: remote host myocardium
+  notes: Qualitative comparison across human and mouse myocardium.

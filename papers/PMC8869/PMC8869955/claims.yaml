@@ -1,0 +1,370 @@
+schema_version: '0.4'
+paper_id: PMC8869955
+claims:
+- claim_id: PMC8869955.c01
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte differentiation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high connexin 43 group
+  direction: 'null'
+  context_id: eb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: Furthermore, immunostaining against the muscle-specific
+    sentence_sha256: 96789dd648f0ad4c192ddcf8d7a83a8b9aaaee9323b3a6999c821c835a9e9b76
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+  notes: Qualitative cardiac alpha-actinin patterns.
+- claim_id: PMC8869955.c02
+  subject:
+    kind: measured_outcome
+    label: apoptotic area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high connexin 43 group
+  direction: 'null'
+  context_id: eb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: Apoptotic areas were preferentially detected,
+    sentence_sha256: 786b379f66aea422585ed3f0145d5a1cf470aeadd1dfbecf9261cd245cb4e88b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+- claim_id: PMC8869955.c03
+  subject:
+    kind: measured_outcome
+    label: apoptotic cells
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: embryoid body centers in both groups
+  direction: present
+  context_id: eb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: Apoptotic areas were preferentially detected,
+    sentence_sha256: 786b379f66aea422585ed3f0145d5a1cf470aeadd1dfbecf9261cd245cb4e88b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8869955.c04
+  subject:
+    kind: measured_outcome
+    label: spontaneous contraction onset
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high connexin 43 group
+  direction: 'null'
+  context_id: eb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Videos S8 and S9
+    short_anchor: This was supported by the
+    sentence_sha256: c98bd64b228a41b29c462ccdbd979b8f5da08a3def8522c40fae8411966581c0
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+  reported_stats:
+    earliest_day: 10
+    latest_day: 12
+- claim_id: PMC8869955.c05
+  subject:
+    kind: measured_outcome
+    label: spontaneous beating frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high connexin 43 group
+  direction: increase
+  context_id: beats
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7a
+    short_anchor: Our measurements revealed that the
+    sentence_sha256: f28eeb8487b9418e46e87435f40fcc4ac5d010dfad9428c5932590df2fe0ffc7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+  reported_stats:
+    bpm: 75.9
+    reference_bpm: 60.3
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8869955.c06
+  subject:
+    kind: measured_outcome
+    label: beating frequency variability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high connexin 43 group
+  direction: decrease
+  context_id: beats
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7a
+    short_anchor: In addition, we also found
+    sentence_sha256: 8d8ef7a0020293942b5f79fb15ddded64d22acdf7d771864615db4b946e0206b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+  reported_stats:
+    sd_bpm: 1.9
+    reference_sd_bpm: 5.3
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Within-cluster variation over five minutes.
+- claim_id: PMC8869955.c07
+  subject:
+    kind: rna
+    label: Gjc1
+    id: ENSMUSG00000034520
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: undifferentiated cultures
+  direction: present
+  context_id: stem
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: RT qPCR analysis of Cre+
+    sentence_sha256: 363539a4f82aaf575d03314a4decc24a7db89b1394ab5f8c0a4b816f973896eb
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cx45 transcript in both groups.
+- claim_id: PMC8869955.c08
+  subject:
+    kind: rna
+    label: Gjc1
+    id: ENSMUSG00000034520
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: embryoid body derivatives
+  direction: present
+  context_id: eb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: RT qPCR analysis of Cre+
+    sentence_sha256: 363539a4f82aaf575d03314a4decc24a7db89b1394ab5f8c0a4b816f973896eb
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cx45 transcript in both groups.
+- claim_id: PMC8869955.c09
+  subject:
+    kind: rna
+    label: Gjd3
+    id: ENSMUSG00000047197
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: undifferentiated cultures
+  direction: absent
+  context_id: stem
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: RT qPCR analysis of Cre+
+    sentence_sha256: 363539a4f82aaf575d03314a4decc24a7db89b1394ab5f8c0a4b816f973896eb
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cx30.2 transcript in both groups.
+- claim_id: PMC8869955.c10
+  subject:
+    kind: rna
+    label: Gjd3
+    id: ENSMUSG00000047197
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: embryoid body derivatives
+  direction: absent
+  context_id: eb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: RT qPCR analysis of Cre+
+    sentence_sha256: 363539a4f82aaf575d03314a4decc24a7db89b1394ab5f8c0a4b816f973896eb
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cx30.2 transcript in both groups.
+- claim_id: PMC8869955.c11
+  subject:
+    kind: rna
+    label: Gja5
+    id: ENSMUSG00000057123
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: undifferentiated cultures
+  direction: absent
+  context_id: stem
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: RT qPCR analysis of Cre+
+    sentence_sha256: 363539a4f82aaf575d03314a4decc24a7db89b1394ab5f8c0a4b816f973896eb
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cx40 transcript in both groups.
+- claim_id: PMC8869955.c12
+  subject:
+    kind: rna
+    label: Gja5
+    id: ENSMUSG00000057123
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: embryoid body derivatives
+  direction: absent
+  context_id: eb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: RT qPCR analysis of Cre+
+    sentence_sha256: 363539a4f82aaf575d03314a4decc24a7db89b1394ab5f8c0a4b816f973896eb
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cx40 transcript in both groups.
+- claim_id: PMC8869955.c13
+  subject:
+    kind: rna
+    label: Gjc1
+    id: ENSMUSG00000034520
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high connexin 43 group
+  direction: 'null'
+  context_id: eb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5a
+    short_anchor: Besides the expected upregulation of
+    sentence_sha256: d07af6a335918b312f091fa201aea3f3d6fb1cd3c29f58532bd0bb98f52c547e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+  notes: The authors describe no prominent difference.
+- claim_id: PMC8869955.c14
+  subject:
+    kind: measured_outcome
+    label: spontaneous contractions
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: neonatal cardiomyocyte clusters
+  direction: present
+  context_id: neo
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Videos S12 and S13
+    short_anchor: Cell clusters were observed to
+    sentence_sha256: bf9f4f1fe33c570b63cb78ebbd112267a88e8ce06a9874583ce344b7cda81947
+  significance: not_tested
+  claim_type: qualitative_result
