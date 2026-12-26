@@ -1,0 +1,162 @@
+schema_version: '0.4'
+paper_id: PMC6278715
+claims:
+- claim_id: PMC6278715.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: CFTR study group CF-p1
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: stimulated iodide efflux
+  direction: increase
+  context_id: cf
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - early
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Results showed that cells treated
+    sentence_sha256: 726f9efbec8caa107207c620aafa588c42b037eab5eccd9776a55db21541a7d0
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated IB3 trace
+  notes: Transient efflux peak absent from the untreated trace. The early group is described as day three in the legend.
+- claim_id: PMC6278715.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: CFTR study group CF-p12
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: stimulated iodide efflux
+  direction: increase
+  context_id: cf
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - late
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Results showed that cells treated
+    sentence_sha256: 726f9efbec8caa107207c620aafa588c42b037eab5eccd9776a55db21541a7d0
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated IB3 trace
+  notes: An efflux peak is still visible at passage 12. No test comparing the two passage groups is inferred.
+- claim_id: PMC6278715.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: stimulation of the passage 12 control culture
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: detectable iodide efflux peak
+  direction: 'null'
+  context_id: cf
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - control
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Results showed that cells treated
+    sentence_sha256: 726f9efbec8caa107207c620aafa588c42b037eab5eccd9776a55db21541a7d0
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: prestimulation baseline of CFC-p12
+  notes: The negative trace is descriptive and does not establish complete absence of channels.
+- claim_id: PMC6278715.c04
+  subject:
+    kind: rna
+    label: CFTR
+    id: ENSG00000001626
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: CFTR study cultures at passage 6
+  direction: present
+  context_id: cf
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Results indicated that, after passaging
+    sentence_sha256: e8cc4f258270f90bc746ed719c9da18a95da86a3cec2e1a614e5eac0510ea160
+  significance: not_tested
+  notes: Residual expression in this sample. Tests between technical groups are outside the entry.
+- claim_id: PMC6278715.c05
+  subject:
+    kind: rna
+    label: CFTR
+    id: ENSG00000001626
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: CFTR study cultures at passage 12
+  direction: present
+  context_id: cf
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Results indicated that, after passaging
+    sentence_sha256: e8cc4f258270f90bc746ed719c9da18a95da86a3cec2e1a614e5eac0510ea160
+  significance: not_tested
+  notes: Residual expression in this sample. Tests between technical groups are outside the entry.
+- claim_id: PMC6278715.c06
+  subject:
+    kind: protein
+    label: CFTR
+    id: ENSG00000001626
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: CFTR study cultures at passage 6
+  direction: present
+  context_id: cf
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - protein
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Results indicated that, after passaging
+    sentence_sha256: e8cc4f258270f90bc746ed719c9da18a95da86a3cec2e1a614e5eac0510ea160
+  significance: not_tested
+  notes: A faint band persists at passage 6. The blot does not show a passage 12 protein lane.

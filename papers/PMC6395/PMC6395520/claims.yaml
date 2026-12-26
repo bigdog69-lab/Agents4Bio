@@ -1,0 +1,117 @@
+schema_version: '0.4'
+paper_id: PMC6395520
+claims:
+- claim_id: PMC6395520.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated mdx group shown in row two
+  predicate: increases
+  object:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  direction: increase
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: Immunofluorescence staining revealed clear restoration
+    sentence_sha256: 5851449a7eece1ac8150b60d54ed447a89589f54537a9b321ce0663ea97fcf1d
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx muscle in row one
+  notes: Partial restoration of dystrophin staining.
+- claim_id: PMC6395520.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated mdx group shown in row two
+  predicate: increases
+  object:
+    kind: protein
+    label: Nos1
+    id: ENSMUSG00000029361
+  direction: increase
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: Partial restoration of nNOS localization
+    sentence_sha256: 03e02b4e9cf04c3a4454f5c7245c0afe6fb932455e49c93c6a9ffbdadb440413
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx muscle in row one
+  notes: The panel demonstrates partial recovery of sarcolemmal localization. It does not establish enzyme activity.
+- claim_id: PMC6395520.c03
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: treated muscle samples
+  direction: present
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - muscleblot
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S12b
+    short_anchor: Western blots of the treated
+    sentence_sha256: 51977c5f0287f2e95c06462343625cb9218cef75decaace996732be6b3565929
+  significance: not_reported
+  reported_stats:
+    restoration_percent_low: 1
+    restoration_percent_high: 2.5
+  notes: Range of protein restoration as reported in the main text. No functional recovery or comparison across platforms inferred.
+- claim_id: PMC6395520.c04
+  subject:
+    kind: protein
+    label: Otc
+    id: ENSMUSG00000031173
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: treated liver samples
+  direction: present
+  context_id: liver
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - liverblot
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13e
+    short_anchor: Western blots of the treated
+    sentence_sha256: 3377e6a6979d1ff56669503e641c65f72844f7b76738a7089cff9f2fa8a6b06c
+  significance: not_reported
+  reported_stats:
+    restoration_percent_low: 2.5
+    restoration_percent_high: 5
+  notes: Range of protein restoration as reported in the main text. No functional recovery or comparison across platforms inferred.

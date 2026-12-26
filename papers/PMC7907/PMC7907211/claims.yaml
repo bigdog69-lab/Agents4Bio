@@ -1,0 +1,229 @@
+schema_version: '0.4'
+paper_id: PMC7907211
+claims:
+- claim_id: PMC7907211.c01
+  subject:
+    kind: measured_outcome
+    label: serum PCSK9 concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: decrease
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: We found that serum PCSK9
+    sentence_sha256: 8a71f14946ab5718349a65bf41c629369efa5e829316b327ac3a5c27fb1a1140
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+    time:
+      label: 24 weeks
+  reported_stats:
+    reduction_percent: 80
+    approximate: true
+  notes: Reported approximate percentage. The trajectory approaches the lower end of the plot.
+- claim_id: PMC7907211.c02
+  subject:
+    kind: measured_outcome
+    label: total cholesterol measurement
+    id: EFO:0004574
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: decrease
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: (B) Time course of serum
+    sentence_sha256: dac034dc9041caa592a5f61dda346a118cb72b274c4d3e4c9e33bbbae88f76cb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+    time:
+      label: week 1
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Both groups lie below the untreated group. The plot gives a common comparison marker.
+- claim_id: PMC7907211.c03
+  subject:
+    kind: measured_outcome
+    label: total cholesterol measurement
+    id: EFO:0004574
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: decrease
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: (B) Time course of serum
+    sentence_sha256: dac034dc9041caa592a5f61dda346a118cb72b274c4d3e4c9e33bbbae88f76cb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+    time:
+      label: week 8
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Both groups lie below the untreated group. The plot gives a common comparison marker.
+- claim_id: PMC7907211.c04
+  subject:
+    kind: measured_outcome
+    label: total cholesterol measurement
+    id: EFO:0004574
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: decrease
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: We found that serum PCSK9
+    sentence_sha256: 8a71f14946ab5718349a65bf41c629369efa5e829316b327ac3a5c27fb1a1140
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+    time:
+      label: week 24
+  reported_stats:
+    reduction_percent: 35
+    approximate: true
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Both groups lie below the untreated group. The plot gives a common comparison marker.
+- claim_id: PMC7907211.c05
+  subject:
+    kind: measured_outcome
+    label: hepatic inflammatory aggregates
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: 'null'
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: In the hematoxylin and eosin
+    sentence_sha256: bcb5e48ed9dc5a66977a54f788e3eda58b9c253a05d70017a351e0fb6e0e62ea
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+  notes: No visible lymphocyte or macrophage aggregates.
+- claim_id: PMC7907211.c06
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: 'null'
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: The results showed that compared
+    sentence_sha256: 937116f36bf0e7e7462cf2af79d7bf20a243c9111ce89384206a09296a86883f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+    time:
+      label: through week 24
+- claim_id: PMC7907211.c07
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: both treated cohorts
+  direction: 'null'
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: The results showed that compared
+    sentence_sha256: 937116f36bf0e7e7462cf2af79d7bf20a243c9111ce89384206a09296a86883f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild types
+    time:
+      label: through week 24

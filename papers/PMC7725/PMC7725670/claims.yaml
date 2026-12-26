@@ -1,0 +1,549 @@
+schema_version: '0.4'
+paper_id: PMC7725670
+claims:
+- claim_id: PMC7725670.c01
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: 'null'
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: There was no great difference
+    sentence_sha256: a3baafd7c18e05dd87ad34be3ced9f8b5a539f9889a312ab35efb35ea97954da
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: baseline
+- claim_id: PMC7725670.c02
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: There was no great difference
+    sentence_sha256: a3baafd7c18e05dd87ad34be3ced9f8b5a539f9889a312ab35efb35ea97954da
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC7725670.c03
+  subject:
+    kind: measured_outcome
+    label: quadriceps weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: Treatment with AAV-sgMstn2 and RAAV-sgMstn2
+    sentence_sha256: 41f5f8cc2741b47542dd8b7f81e6cbdb0e9c87eed7242fe8f6613fd7f432d895
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC7725670.c04
+  subject:
+    kind: measured_outcome
+    label: adductor weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: Treatment with AAV-sgMstn2 and RAAV-sgMstn2
+    sentence_sha256: 41f5f8cc2741b47542dd8b7f81e6cbdb0e9c87eed7242fe8f6613fd7f432d895
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC7725670.c05
+  subject:
+    kind: measured_outcome
+    label: myofiber density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: The total number of muscle
+    sentence_sha256: b4701271c42caa2f59f147d3e9653a4df7bae0eef4a2dfd606a31dfb03330317
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  notes: Both groups increased. Panel shows different significance levels, so no common exact threshold taken from the
+    prose.
+- claim_id: PMC7725670.c06
+  subject:
+    kind: measured_outcome
+    label: mean myofiber area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: The average area of muscle
+    sentence_sha256: 1f9cb5f97ae3c454b1128d32d1a1640986bfe397031c4b2b6e71a614591db581
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7725670.c07
+  subject:
+    kind: measured_outcome
+    label: Pax7-positive satellite cells per area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5a–b
+    short_anchor: By immunostaining for Pax7, a
+    sentence_sha256: 04a614a0cd4c1f4b96c37b2a3388c270a121fc03a08b3cbd88911e32ff324972
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    reported_fold: 3
+  notes: Approximate summary in text for both groups.
+- claim_id: PMC7725670.c08
+  subject:
+    kind: measured_outcome
+    label: Smad2 mRNA abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: decrease
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: The analysis of AAV-sgMstn2 and
+    sentence_sha256: 780d810185893216ead8007ded87e296859160ffa01f4a3f4ed7da08e31bfdd8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC7725670.c09
+  subject:
+    kind: measured_outcome
+    label: p21 mRNA abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: decrease
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: The analysis of AAV-sgMstn2 and
+    sentence_sha256: 780d810185893216ead8007ded87e296859160ffa01f4a3f4ed7da08e31bfdd8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC7725670.c10
+  subject:
+    kind: measured_outcome
+    label: CDK2 mRNA abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: CDK2 levels, by contrast, were
+    sentence_sha256: ff1c601b9d4ccc68579499f1887297de1ed45e6859ae7ab7b6bf42eb1f977d51
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+- claim_id: PMC7725670.c11
+  subject:
+    kind: measured_outcome
+    label: Akt mRNA abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: The AAV-sgMstn2 and RAAV-sgMstn2-treated groups
+    sentence_sha256: d349ee33bca54ec12de1636eff6eb55bd32af464e047b325248d62602e518093
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC7725670.c12
+  subject:
+    kind: measured_outcome
+    label: mTOR mRNA abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: The AAV-sgMstn2 and RAAV-sgMstn2-treated groups
+    sentence_sha256: fd4e4ad564cca584bae45647a11cc87b9e876e102aae5362410bc52aafb7f8fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+- claim_id: PMC7725670.c13
+  subject:
+    kind: measured_outcome
+    label: FoxO1 mRNA abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: decrease
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: Furthermore, it was shown that
+    sentence_sha256: 660c04bca8139c38d2fd57d8263b50f63092cea0a66f2ee7d5c8841c5382d79b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC7725670.c14
+  subject:
+    kind: measured_outcome
+    label: MyoD protein abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: MyoD and MyoG were increased
+    sentence_sha256: 715c332e01d705d60abb64699e007abced2ba12ded15ddd1fb3dd04175ddcfd0
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+- claim_id: PMC7725670.c15
+  subject:
+    kind: measured_outcome
+    label: myogenin protein abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    short_anchor: MyoD and MyoG were increased
+    sentence_sha256: 715c332e01d705d60abb64699e007abced2ba12ded15ddd1fb3dd04175ddcfd0
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+- claim_id: PMC7725670.c16
+  subject:
+    kind: measured_outcome
+    label: Pax7 protein abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    short_anchor: The Pax7 protein expression level
+    sentence_sha256: c40cbdd7ae862aa20c6a63abc14b08671be4c74251a4dcec1881d3edf1f9135b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  notes: The plot does not mark both groups as significant.
+- claim_id: PMC7725670.c17
+  subject:
+    kind: measured_outcome
+    label: MuRF1 protein abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: decrease
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: MuRF1 and MAFbx levels were
+    sentence_sha256: eea0ae0a22b26eaf3da16b97e97e7d74908fcc5711244756899defeaa38ba7ac
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+- claim_id: PMC7725670.c18
+  subject:
+    kind: measured_outcome
+    label: MAFbx protein abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: both myostatin-deficient groups
+  direction: decrease
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5i
+    short_anchor: MuRF1 and MAFbx levels were
+    sentence_sha256: eea0ae0a22b26eaf3da16b97e97e7d74908fcc5711244756899defeaa38ba7ac
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: aged controls
+    time:
+      label: 8 weeks
+  notes: The plot does not mark both groups as significant.

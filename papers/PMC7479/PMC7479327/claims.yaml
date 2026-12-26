@@ -1,0 +1,197 @@
+schema_version: '0.4'
+paper_id: PMC7479327
+claims:
+- claim_id: PMC7479327.c01
+  subject:
+    kind: measured_outcome
+    label: retinal reattachment by day 8
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: monitored eyes
+  direction: present
+  context_id: r
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: The vacuoles gradually diminished, and
+    sentence_sha256: c49e886efd5758e88f8ce5c493506ebd63e8b2d8bbc9defd11dad1d97c4cc126
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7479327.c02
+  subject:
+    kind: measured_outcome
+    label: CNGB3 colocalization with cone opsins
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: outer segments of control cones
+  direction: present
+  context_id: control
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: As expected, CNGB3 colocalized well
+    sentence_sha256: 564c419cc5007a8cf5a393ff9b05e63692f34ae7a78ed49b2d4ac9ab9e04042e
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7479327.c03
+  subject:
+    kind: measured_outcome
+    label: focal leakage
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: injured retinal regions
+  direction: present
+  context_id: r
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: FFA exhibited obvious leakage at
+    sentence_sha256: 2e5f5fcd3745838231da5bb395e9942fcb5d8ef6a6ddbc0b3f5e3e5203a5bd6c
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7479327.c04
+  subject:
+    kind: measured_outcome
+    label: focal structural damage
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: peripheral lesions
+  direction: present
+  context_id: r
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: FFA exhibited obvious leakage at
+    sentence_sha256: 2e5f5fcd3745838231da5bb395e9942fcb5d8ef6a6ddbc0b3f5e3e5203a5bd6c
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The authors distinguished focal injury from the central response abnormality.
+- claim_id: PMC7479327.c05
+  subject:
+    kind: measured_outcome
+    label: normal full-field electroretinogram
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: eyes with partial cone CNGB3 loss
+  direction: present
+  context_id: r
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5
+    short_anchor: The results of the ffERG
+    sentence_sha256: 659c918c9abb6af2d6a6303e34dd08750662194013302fc3975e7d1f36d629fa
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Overall function was described as preserved.
+- claim_id: PMC7479327.c06
+  subject:
+    kind: measured_outcome
+    label: central P1 response density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: eyes with partial cone CNGB3 loss
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Although mfERG showed reduced amplitude
+    sentence_sha256: 585add7b6333e153b9dfe6f820ad2a5d8ac975f7313f7d4053958be3244e890a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired control eyes
+    time:
+      label: day 90
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: First ring. The figure marks two stars. A single t statistic in the legend is not assigned to a specific ring.
+- claim_id: PMC7479327.c07
+  subject:
+    kind: measured_outcome
+    label: P1 response density across rings two to five
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: eyes with partial cone CNGB3 loss
+  direction: 'null'
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: (C) Statistics of the P1
+    sentence_sha256: fe41b426dfd56ae74c734baeaa9b94f61ca8bc7876bbca0647f082c5a5a5a398
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired control eyes
+    time:
+      label: day 90
+  reported_stats:
+    read_from_figure: true
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC7479327.c06
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4C
+    short_anchor: The p value was calculated
+    sentence_sha256: 6ac4f9190c94fcc05aead578b1b60a4d4b87561a559c0f0d19175926cc83fec9
+  - locator:
+      section: Results
+      figure_or_table: Figure 4C
+    read_from_figure: true
+    quote: The central ring carries two stars, while rings two through five are marked nonsignificant. The single reported
+      t statistic is not tied to a ring.

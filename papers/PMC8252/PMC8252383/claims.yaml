@@ -1,0 +1,892 @@
+schema_version: '0.4'
+paper_id: PMC8252383
+claims:
+- claim_id: PMC8252383.c01
+  subject:
+    kind: measured_outcome
+    label: deaths by second day of life
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated Mmut-null littermates
+  direction: present
+  context_id: ko
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Untreated pups (n = 7)
+    sentence_sha256: d8ea2c816739c2828a0fcc202487848786040d6eb7ae9af1edd4d8902f50252d
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 7
+    denominator: 7
+- claim_id: PMC8252383.c02
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Mmut-null mice
+  direction: increase
+  context_id: ko
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Treated Mmut−/− mice displayed a
+    sentence_sha256: afb9db2be62dc39cd127dea381417051d9cd7626f22231e471aab8fd4078ec67
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Mmut-null littermates
+  reported_stats:
+    mean_days: 255
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC8252383.c03
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Mmut-null mice
+  direction: 'null'
+  context_id: kop
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: 1C) nor weights were improved
+    sentence_sha256: 16d9434bf2a1b11b0fdb973b02b8f4e83782575736464b08756ebff19ee48afe
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: historical Mmut-null survivors
+  notes: No apparent improvement relative to rare survivors in prior work.
+- claim_id: PMC8252383.c04
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Mmut-null mice
+  direction: 'null'
+  context_id: ko
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supporting Figure S1A
+    short_anchor: 1C) nor weights were improved
+    sentence_sha256: 16d9434bf2a1b11b0fdb973b02b8f4e83782575736464b08756ebff19ee48afe
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: historical Mmut-null survivors
+- claim_id: PMC8252383.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Mmut-null mice
+  direction: decrease
+  context_id: ko
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supporting Figure S1A
+    short_anchor: Whereas treated Mmut−/− mice were
+    sentence_sha256: 9fc72a21a1da589dc6f0e89af4bf5b162be36a3407f7d193571afd7fd881d5b2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected carrier littermates
+- claim_id: PMC8252383.c06
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated pilot MCK MMA group
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Treated MCK MMA mice displayed
+    sentence_sha256: 9c6066e37a72d4717f138c870f96abf7e4ec5d979b5a9d3b7e8cd2a0bad5189c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: 1 month
+  reported_stats:
+    p_at_most: 0.04
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC8252383.c07
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated pilot MCK MMA group
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Treated MCK MMA mice displayed
+    sentence_sha256: 9c6066e37a72d4717f138c870f96abf7e4ec5d979b5a9d3b7e8cd2a0bad5189c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: 2 months
+  reported_stats:
+    p_at_most: 0.04
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC8252383.c08
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated pilot MCK MMA group
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Treated MCK MMA mice displayed
+    sentence_sha256: 9c6066e37a72d4717f138c870f96abf7e4ec5d979b5a9d3b7e8cd2a0bad5189c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: 12 months or older
+  reported_stats:
+    p_at_most: 0.04
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC8252383.c09
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated pilot MCK MMA group
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Interestingly, plasma methylmalonic acid levels
+    sentence_sha256: a5022e2a6be47e5a7d3197a0970eeb918e5a078695c31b61089e0050170e9d22
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same group at one month
+    time:
+      label: later follow-up
+  notes: Descriptive trend.
+- claim_id: PMC8252383.c10
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated pilot MCK MMA group
+  direction: 'null'
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supporting Figure S1B
+    short_anchor: Although treated MCK MMA mice
+    sentence_sha256: a246fd1e96c33edcc84a0fbc1ba004a4a9ccbd2268d04ca5c9ca39ef63491262
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+- claim_id: PMC8252383.c11
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: larger treated MCK MMA cohort
+  direction: increase
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: The larger cohort of MCK
+    sentence_sha256: 367b92a93c3cdf82f492bf4857e9e837d7fe0617c95774cc0eae97226bc67492
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Planned terminal examinations were censored.
+- claim_id: PMC8252383.c12
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 1
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Reported omnibus ANOVA for this time point. Both available treated means were below untreated.
+- claim_id: PMC8252383.c13
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 2
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Reported omnibus ANOVA for this time point. Both available treated means were below untreated.
+- claim_id: PMC8252383.c14
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 3
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Only the larger treated group contributed at this time.
+- claim_id: PMC8252383.c15
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 4
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Reported omnibus ANOVA for this time point. Both available treated means were below untreated.
+- claim_id: PMC8252383.c16
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 5
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Reported omnibus ANOVA for this time point. Both available treated means were below untreated.
+- claim_id: PMC8252383.c17
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 8
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Reported omnibus ANOVA for this time point. Both available treated means were below untreated.
+- claim_id: PMC8252383.c18
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Plasma methylmalonic acid levels
+    sentence_sha256: b0dac3fc3a430a7bffa5e93fe61e510712efdb13483ab4d2bd0e55385f466385
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 10
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.03
+  notes: Reported omnibus ANOVA for this time point. Both available treated means were below untreated.
+- claim_id: PMC8252383.c19
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: larger treated MCK MMA cohort
+  direction: increase
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: A significant weight improvement was
+    sentence_sha256: c8933aa33a826ca7ac486ecad345b7be6f0703c62f0f2b585d62abfb2708616d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 3
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8252383.c20
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: larger treated MCK MMA cohort
+  direction: increase
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: A significant weight improvement was
+    sentence_sha256: c8933aa33a826ca7ac486ecad345b7be6f0703c62f0f2b585d62abfb2708616d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 4
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8252383.c21
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: larger treated MCK MMA cohort
+  direction: increase
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: A significant weight improvement was
+    sentence_sha256: c8933aa33a826ca7ac486ecad345b7be6f0703c62f0f2b585d62abfb2708616d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 5
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8252383.c22
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: larger treated MCK MMA cohort
+  direction: increase
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: A significant weight improvement was
+    sentence_sha256: c8933aa33a826ca7ac486ecad345b7be6f0703c62f0f2b585d62abfb2708616d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: month 6
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8252383.c23
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: However, treated MCK MMA mice
+    sentence_sha256: 6dedcfe09fd9cd347c254ba7afcfddbcab1b1c041b58988ca53b21911a9f53b8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: through ten months
+- claim_id: PMC8252383.c24
+  subject:
+    kind: measured_outcome
+    label: whole-body propionate oxidation
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated MCK MMA group
+  direction: present
+  context_id: mck
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Untreated MCK MMA mice oxidized
+    sentence_sha256: 9f3bd891ec7b1b4aed0c20ce41bd9e7bb6a85766dc3ca204e4205cafcd7ca9ca
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    min_percent: 3.9
+    max_percent: 6.4
+- claim_id: PMC8252383.c25
+  subject:
+    kind: measured_outcome
+    label: whole-body propionate oxidation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: increase
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: (F) Propionic oxidation improves in
+    sentence_sha256: fb8fcfa0e95e44416130c749ca74405dac34917f485e30c51c56423b688f2fd9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: 6 months onward
+- claim_id: PMC8252383.c26
+  subject:
+    kind: measured_outcome
+    label: whole-body propionate oxidation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mck
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: (F) Propionic oxidation improves in
+    sentence_sha256: fb8fcfa0e95e44416130c749ca74405dac34917f485e30c51c56423b688f2fd9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: 6 months onward
+- claim_id: PMC8252383.c27
+  subject:
+    kind: measured_outcome
+    label: plasma FGF21 concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: MCK MMA longitudinal cohort
+  direction: decrease
+  context_id: mckp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: Recent studies have identified plasma
+    sentence_sha256: b635383674dfe63293e1e0b91f93b1c1b5f58c3f061caa75210ee3a5eab36790
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated MCK MMA group
+    time:
+      label: from month one
+  reported_stats:
+    fold_reduction: 22
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: P bound from caption, stricter than the prose.
+- claim_id: PMC8252383.c28
+  subject:
+    kind: measured_outcome
+    label: hepatocellular carcinoma cases
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: combined treated animals
+  direction: present
+  context_id: l
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: No signs of HCC detected
+    sentence_sha256: 6350b92cad0e78b79f2ca81731a34df69760f48e0af8003774f11e1d93ebd622
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 0
+    denominator: 56
+  notes: Neither gross nor microscopic lesions outside expected MMA changes were noted.
+- claim_id: PMC8252383.c29
+  subject:
+    kind: measured_outcome
+    label: Afp expression
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice aged 18–26 months
+  direction: 'null'
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supporting Figure S2D
+    short_anchor: Additionally, a subset of livers
+    sentence_sha256: 63298070f025acfc1a376b392c64bc4f83be14dfd4742085ad34e15b7ff1c32c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated controls

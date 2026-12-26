@@ -1,0 +1,162 @@
+schema_version: '0.4'
+paper_id: PMC5379209
+claims:
+- claim_id: PMC5379209.c01
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: decitabine
+      id: CHEBI:50131
+  predicate: increases
+  object:
+    kind: rna
+    label: SNCA
+    id: ENSG00000145335
+  direction: increase
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - tx3a
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    short_anchor: SNCA transcript level from sister
+    sentence_sha256: 08ad87c3f654b936520b4e88d2d6b0275f526cdfefd6380930f9833b02dbb019
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control lane in the same panel
+  notes: Qualitative RT-PCR band change. The bar height, error bars and statistical annotation apply to the reporter signal only.
+- claim_id: PMC5379209.c02
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: dopamine
+      id: CHEBI:18243
+  predicate: increases
+  object:
+    kind: rna
+    label: SNCA
+    id: ENSG00000145335
+  direction: increase
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - tx3c
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: Increase in the NanoLuc activity
+    sentence_sha256: e322da73e02bc9e8887344598cde318db45d7583b5e2f6425d8fb5b1bfb40f90
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control lane in the same panel
+  notes: Qualitative RT-PCR band change. The bar height, error bars and statistical annotation apply to the reporter signal only.
+- claim_id: PMC5379209.c03
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: sodium butyrate
+      id: CHEBI:64103
+  predicate: increases
+  object:
+    kind: rna
+    label: SNCA
+    id: ENSG00000145335
+  direction: increase
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - tx3d
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: This dose-dependent increase in the
+    sentence_sha256: 8a53de58bd3e59594e04e3b0599492fd45102d755aea7409bc99e375473a5e84
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control lane in the same panel
+  notes: Qualitative RT-PCR band change. The bar height, error bars and statistical annotation apply to the reporter signal only.
+- claim_id: PMC5379209.c04
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: decitabine
+      id: CHEBI:50131
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: mean methylation of the SNCA first intron CpG island
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - methyl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Ten clones from each sample
+    sentence_sha256: fab537d0c2f7555db1fef6860e55067273736c6e8443f3d822f084cef31a3a16
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    reduction_percent: 31.7
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  notes: Clones are nested within samples. Their distribution is heterogeneous, including two near-zero values in the exposed group.
+- claim_id: PMC5379209.c05
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: dopamine
+      id: CHEBI:18243
+  predicate: increases
+  object:
+    kind: protein
+    label: SNCA
+    id: ENSG00000145335
+  direction: increase
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - prot
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure S4c
+    short_anchor: The comparable increasing trend of
+    sentence_sha256: 402b0d6f02d054f7b0bc334fc88abd18e46a3dc1ae6f2ce8428db295a2ff5b4a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated cells
+  notes: Author-described trend in the untagged lower band, with lane variability. No statistical test or effect size inferred.

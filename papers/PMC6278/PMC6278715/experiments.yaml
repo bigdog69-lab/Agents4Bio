@@ -1,0 +1,98 @@
+schema_version: '0.4'
+paper_id: PMC6278715
+models: []
+contexts:
+- context_id: cf
+  taxon: NCBITaxon:9606
+  model_system: human_cell_line
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: IB3-1
+    id: CVCL_0338
+  anatomy: []
+  age_or_stage: not specified
+  sex: not_reported
+  strain_or_population: cystic fibrosis airway cell line
+experiments:
+- experiment_id: early
+  locator: Figure 6C
+  assay: UNRESOLVED:iodide efflux assay
+  context_id: cf
+  design: controlled_laboratory_experiment
+  reported_n: one displayed trace per group, independent count not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: CFTR study group CF-p1
+    delivery:
+      mode: in_culture
+- experiment_id: late
+  locator: Figure 6C
+  assay: UNRESOLVED:iodide efflux assay
+  context_id: cf
+  design: controlled_laboratory_experiment
+  reported_n: one displayed trace per group, independent count not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: CFTR study group CF-p12
+    delivery:
+      mode: in_culture
+- experiment_id: control
+  locator: Figure 6C
+  assay: UNRESOLVED:iodide efflux assay
+  context_id: cf
+  design: controlled_laboratory_experiment
+  reported_n: one control trace, independent count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: stimulation of the passage 12 control culture
+    delivery:
+      mode: in_culture
+- experiment_id: p6
+  locator: Figure 6B
+  assay: OBI:0000911
+  context_id: cf
+  design: cross_sectional
+  reported_n: 3 reported for the late measurements
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: p12
+  locator: Figure 6B
+  assay: OBI:0000911
+  context_id: cf
+  design: cross_sectional
+  reported_n: 3 reported for the late measurements
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: protein
+  locator: Figure 6B
+  assay: OBI:0000854
+  context_id: cf
+  design: cross_sectional
+  reported_n: 3 reported for the late measurements, with a representative blot
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

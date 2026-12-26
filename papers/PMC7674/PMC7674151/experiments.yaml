@@ -1,0 +1,274 @@
+schema_version: '0.4'
+paper_id: PMC7674151
+models:
+- model_id: ko
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Des
+      id: ENSMUSG00000026208
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: desminopathy
+      id: MONDO:0011076
+    short_anchor: As a model for the
+    sentence_sha256: 46e622997cb6d96b5e4b32dbd5d9977efea623f5fd979cca94aa343c595c6017
+- model_id: ki
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Des
+      id: ENSMUSG00000026208
+    detail: homozygous R349P
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: desminopathy
+      id: MONDO:0011076
+    short_anchor: A major drawback of our
+    sentence_sha256: f8900b49f17501e61cfc0ce30da9517ead900c9f2141b8c317c0efd716a0b2bc
+contexts:
+- context_id: ko
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 2 months at baseline
+  model_id: ko
+- context_id: koh
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 15 months of follow-up
+  model_id: ko
+- context_id: ki
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 2 months at baseline
+  model_id: ki
+- context_id: kih
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 15 months of follow-up
+  model_id: ki
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 2 months at baseline
+experiments:
+- experiment_id: e01
+  locator: Figure 1a
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1a
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1a
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ki
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1a
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ki
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1a
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3c
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: koh
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3e′
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kih
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3e″
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kih
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 5 versus 7 at endpoint
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 5 versus 6 at endpoint
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 5a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ki
+  reported_n: 5 treated, 3 untreated and 7 wild type at endpoint
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 5 versus 7 at endpoint
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 4a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 5 versus 6 at endpoint
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 5a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: ki
+  reported_n: 5 treated, 3 untreated and 7 wild type at endpoint
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4b
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: koh
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4b
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: koh
+  reported_n: 5 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 5b
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: kih
+  reported_n: 4 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
