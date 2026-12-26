@@ -1,0 +1,610 @@
+schema_version: '0.4'
+paper_id: PMC3112257
+claims:
+- claim_id: PMC3112257.c01
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: cf5b6995a4d7a880e744d40b0c3e9b1bb6b3005dc6f086b1bc685ade7df64ff3
+    short_anchor: moderate enrichment
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 1.0e-05
+      relation: below
+- claim_id: PMC3112257.c02
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Becker muscular dystrophy
+    id: MONDO:0010311
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: cf5b6995a4d7a880e744d40b0c3e9b1bb6b3005dc6f086b1bc685ade7df64ff3
+    short_anchor: moderate enrichment
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0075
+- claim_id: PMC3112257.c03
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: cf5b6995a4d7a880e744d40b0c3e9b1bb6b3005dc6f086b1bc685ade7df64ff3
+    short_anchor: moderate enrichment
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0106
+- claim_id: PMC3112257.c04
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Becker muscular dystrophy
+    id: MONDO:0010311
+  direction: 'null'
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: cf5b6995a4d7a880e744d40b0c3e9b1bb6b3005dc6f086b1bc685ade7df64ff3
+    short_anchor: moderate enrichment
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.057
+  notes: Numerically higher in Becker disease, with P = 0.057.
+- claim_id: PMC3112257.c05
+  subject:
+    kind: measured_outcome
+    label: serum miR-133 abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: cf5b6995a4d7a880e744d40b0c3e9b1bb6b3005dc6f086b1bc685ade7df64ff3
+    short_anchor: moderate enrichment
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0069
+- claim_id: PMC3112257.c06
+  subject:
+    kind: measured_outcome
+    label: serum miR-133 abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Becker muscular dystrophy
+    id: MONDO:0010311
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: cf5b6995a4d7a880e744d40b0c3e9b1bb6b3005dc6f086b1bc685ade7df64ff3
+    short_anchor: moderate enrichment
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0398
+- claim_id: PMC3112257.c07
+  subject:
+    kind: measured_outcome
+    label: serum miR-223 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: muscular dystrophy groups
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: 4c8477d7ee914c2c8b14ffb2d70838edcc4728fff7b9830aa1edd3695bdafc08
+    short_anchor: no significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant differences were reported across the three groups.
+- claim_id: PMC3112257.c08
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: North Star Ambulatory Assessment score
+  direction: decrease
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: b2efd4070e3ead6e853aa4a0018a8f0339c4ce51ac0ded986b4f4ac943d2cf66
+    short_anchor: inverse correlation
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.017
+  notes: Spearman coefficient of -0.81.
+- claim_id: PMC3112257.c09
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  direction: increase
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.039
+  notes: Spearman coefficient of 0.68.
+- claim_id: PMC3112257.c10
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: North Star Ambulatory Assessment score
+  direction: decrease
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: b2efd4070e3ead6e853aa4a0018a8f0339c4ce51ac0ded986b4f4ac943d2cf66
+    short_anchor: inverse correlation
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.019
+  notes: Spearman coefficient of -0.8.
+- claim_id: PMC3112257.c11
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  direction: increase
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.03
+  notes: Spearman coefficient of 0.72.
+- claim_id: PMC3112257.c12
+  subject:
+    kind: measured_outcome
+    label: serum miR-133 abundance
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: North Star Ambulatory Assessment score
+  direction: decrease
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: b2efd4070e3ead6e853aa4a0018a8f0339c4ce51ac0ded986b4f4ac943d2cf66
+    short_anchor: inverse correlation
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.02
+  notes: Spearman coefficient of -0.79.
+- claim_id: PMC3112257.c13
+  subject:
+    kind: measured_outcome
+    label: serum miR-133 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  direction: increase
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.025
+  notes: Spearman coefficient of 0.75.
+- claim_id: PMC3112257.c14
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: North Star Ambulatory Assessment score
+  direction: 'null'
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 5f9dbb8c3b53c9abe6e509616d329fafce9db8a80ab105ee406fb9f8a9db70b4
+    short_anchor: unrelated to the severity
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.535
+  notes: Spearman coefficient of -0.23.
+- claim_id: PMC3112257.c15
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  direction: 'null'
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.81
+  notes: Spearman coefficient of 0.08.
+- claim_id: PMC3112257.c16
+  subject:
+    kind: measured_outcome
+    label: North Star Ambulatory Assessment score
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  direction: decrease
+  context_id: scores
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.019
+  notes: Spearman coefficient of −0.83.
+- claim_id: PMC3112257.c17
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated mdx mice
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 59b434ae6a9affcd8067499d204008b03d8271174e6929ea43bed60b888ba47f
+    short_anchor: enriched in mdx
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.001
+  notes: Figure value of 22.5 times wild type.
+- claim_id: PMC3112257.c18
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mdx mice
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 3ebb4539465e640e019bd6ee6aa0da89a707da1a8aed6a1e3bbb6ce8c6859e66
+    short_anchor: almost WT levels
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The panel gives a probability only for untreated mdx versus wild type.
+- claim_id: PMC3112257.c19
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated mdx mice
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 59b434ae6a9affcd8067499d204008b03d8271174e6929ea43bed60b888ba47f
+    short_anchor: enriched in mdx
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.011
+  notes: Figure value of 37.8 times wild type.
+- claim_id: PMC3112257.c20
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mdx mice
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 3ebb4539465e640e019bd6ee6aa0da89a707da1a8aed6a1e3bbb6ce8c6859e66
+    short_anchor: almost WT levels
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The panel gives a probability only for untreated mdx versus wild type.
+- claim_id: PMC3112257.c21
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: untreated mdx mice
+  direction: 'null'
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: fae770681addfd953671f12fc8317ded42fc7dc2f847214b222ece75b7e0b851
+    short_anchor: without relevant statistical significance
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.396
+  notes: The numerical increase was nonsignificant.

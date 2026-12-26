@@ -1,0 +1,580 @@
+schema_version: '0.4'
+paper_id: PMC13091547
+claims:
+- claim_id: PMC13091547.c01
+  subject:
+    kind: measured_outcome
+    label: cytoplasmic iRFP670 RNA count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low NXF1 cells
+  direction: decrease
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Using TSSOT to monitor iRFP670
+    sentence_sha256: b28b248ce4b552e667f4fb77e26f6db632a2d0fc9e3582acd993329281fa4273
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cells
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: RNA localization inferred only for this tracked transcript.
+- claim_id: PMC13091547.c02
+  subject:
+    kind: measured_outcome
+    label: cytoplasmic mCherry RNA count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low NXF1 cells
+  direction: decrease
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Using the mCherry mRNA reporter
+    sentence_sha256: ab8e81fc517a32f6ccd7ced041a1c436a2fd48b4cc19b60afb91f57fc635b8c8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cells
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: RNA localization inferred only for this tracked transcript.
+- claim_id: PMC13091547.c03
+  subject:
+    kind: measured_outcome
+    label: whole-cell iRFP670 protein signal
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low NXF1 cells
+  direction: 'null'
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Our quantitative results indicated that
+    sentence_sha256: c2652f4a7e9f07e45cfee958bb08fc307ff5514de4055b64416a378d37adec23
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cells
+  notes: The authors describe largely stable abundance. One NXF1 subgroup has a lower plotted mean and a significant
+    P value.
+- claim_id: PMC13091547.c04
+  subject:
+    kind: measured_outcome
+    label: cytoplasmic iRFP670 RNA count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low ALYREF cells
+  direction: decrease
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Using TSSOT to monitor iRFP670
+    sentence_sha256: b28b248ce4b552e667f4fb77e26f6db632a2d0fc9e3582acd993329281fa4273
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cells
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: RNA localization inferred only for this tracked transcript.
+- claim_id: PMC13091547.c05
+  subject:
+    kind: measured_outcome
+    label: cytoplasmic mCherry RNA count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low ALYREF cells
+  direction: decrease
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Using the mCherry mRNA reporter
+    sentence_sha256: ab8e81fc517a32f6ccd7ced041a1c436a2fd48b4cc19b60afb91f57fc635b8c8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cells
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: RNA localization inferred only for this tracked transcript.
+- claim_id: PMC13091547.c06
+  subject:
+    kind: measured_outcome
+    label: whole-cell iRFP670 protein signal
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low ALYREF cells
+  direction: 'null'
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Our quantitative results indicated that
+    sentence_sha256: c2652f4a7e9f07e45cfee958bb08fc307ff5514de4055b64416a378d37adec23
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cells
+  notes: Qualitative summary in Results.
+- claim_id: PMC13091547.c07
+  subject:
+    kind: measured_outcome
+    label: visible stress granules
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: cells under oxidative stress
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S12B-D
+    short_anchor: We observed that SGs of
+    sentence_sha256: 082115c1d21d8fd716a156ebb86cdfcdbb38e99b8b3fe2bc7d1592db0a9ae0d5
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 100
+- claim_id: PMC13091547.c08
+  subject:
+    kind: measured_outcome
+    label: tracked RNA occupancy
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: granules below 0.05 cubic micrometers
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: Only ∼8% of small SGs
+    sentence_sha256: aaaf2bed7a2d37df6622d17356962d747b3395b3bad523ca79c53c58fc644eb3
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 8
+    maximum_reported_molecules: 1
+    approximate: true
+- claim_id: PMC13091547.c09
+  subject:
+    kind: measured_outcome
+    label: tracked RNA occupancy
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: granules above 2 cubic micrometers
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: For SGs larger than 2.0
+    sentence_sha256: 1c06cca4e5972af2510a0bd3c92431460c3bb8ec3b205493ce8d14c2e0c3fa41
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 100
+    maximum_reported_molecules: 70
+    approximate: true
+  notes: Results state a maximum near 70. The graph includes points above this value.
+- claim_id: PMC13091547.c10
+  subject:
+    kind: measured_outcome
+    label: fraction containing tracked RNA
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: larger granules
+  direction: increase
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: With increasing SG size, both
+    sentence_sha256: 09cfeeaf6872d806e153cd6e0539f9db78df0543a0f2f0c9ccbe129bea2f84b1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: smaller granules
+- claim_id: PMC13091547.c11
+  subject:
+    kind: measured_outcome
+    label: granule volume
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: tracked RNA count
+  direction: increase
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: Correlation analysis indicated a positive
+    sentence_sha256: 7f909e4c8316f04bb86a61fee4b61a2a8f431e92c39123d525420781967288d3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: continuous
+  reported_stats:
+    pearson_r: 0.88
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC13091547.c12
+  subject:
+    kind: measured_outcome
+    label: granule area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: later stress response
+  direction: increase
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    short_anchor: Over time, these structures enlarged
+    sentence_sha256: 31eb813547a797ed7cbd4fa0b4731395388816e51b460c18d007b64ed0f26435
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: initial granule formation
+- claim_id: PMC13091547.c13
+  subject:
+    kind: measured_outcome
+    label: tracked RNA molecules per granule
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: later stress response
+  direction: increase
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    short_anchor: RNA molecules were incorporated into
+    sentence_sha256: ac293edf6df48af01f667e22e8e93f0bc15f0b84ea570ada2d7de22e6ec09156
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: initial granule formation
+- claim_id: PMC13091547.c14
+  subject:
+    kind: measured_outcome
+    label: granule fusion
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: stress granule dynamics
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: Over time, these structures enlarged
+    sentence_sha256: 31eb813547a797ed7cbd4fa0b4731395388816e51b460c18d007b64ed0f26435
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13091547.c15
+  subject:
+    kind: measured_outcome
+    label: granule fission
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: stress granule dynamics
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: n = 40 SGs.(E) Time-lapse
+    sentence_sha256: eac20ed0ec56a268a575341b50f6ca46cbc5abe151c23d337f8f1344eec60e42
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13091547.c16
+  subject:
+    kind: measured_outcome
+    label: RNA entry
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: stress granule dynamics
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: We also observed bidirectional RNA
+    sentence_sha256: 7347ac1f55ef17b7740822c812112c175b0234d35fcbbdf65eab7b905a427749
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13091547.c17
+  subject:
+    kind: measured_outcome
+    label: RNA exit
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: stress granule dynamics
+  direction: present
+  context_id: hela
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: We also observed bidirectional RNA
+    sentence_sha256: 7347ac1f55ef17b7740822c812112c175b0234d35fcbbdf65eab7b905a427749
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13091547.c18
+  subject:
+    kind: measured_outcome
+    label: tracked RNA speed
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: granule interior
+  direction: decrease
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    short_anchor: The analysis showed that the
+    sentence_sha256: f098500e3d5c3733178d5eafbd313365a7a3fa494eb1a4282947880415538c5b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: RNA outside of granules
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC13091547.c19
+  subject:
+    kind: measured_outcome
+    label: tracked RNA speed
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: granule edge
+  direction: decrease
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    short_anchor: The analysis showed that the
+    sentence_sha256: f098500e3d5c3733178d5eafbd313365a7a3fa494eb1a4282947880415538c5b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: RNA outside of granules
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC13091547.c20
+  subject:
+    kind: measured_outcome
+    label: tracked RNA speed
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: granule interior
+  direction: 'null'
+  context_id: hela
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    short_anchor: The analysis showed that the
+    sentence_sha256: f098500e3d5c3733178d5eafbd313365a7a3fa494eb1a4282947880415538c5b
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: RNA edge of granules
+  reported_stats:
+    read_from_figure: true
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13091547.c03
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 6B
+    short_anchor: Our quantitative results indicated that
+    sentence_sha256: c2652f4a7e9f07e45cfee958bb08fc307ff5514de4055b64416a378d37adec23
+  - locator:
+      section: Results
+      figure_or_table: Figure 6B
+    read_from_figure: true
+    quote: The second NXF1 subgroup has a lower plotted protein signal than control with P = 0.0005.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13091547.c09
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 7C-D
+    short_anchor: For SGs larger than 2.0
+    sentence_sha256: 1c06cca4e5972af2510a0bd3c92431460c3bb8ec3b205493ce8d14c2e0c3fa41
+  - locator:
+      section: Results
+      figure_or_table: Figure 7C-D
+    read_from_figure: true
+    quote: Figure 7D shows multiple points above 100 in the largest volume category.

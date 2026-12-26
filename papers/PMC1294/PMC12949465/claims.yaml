@@ -1,0 +1,278 @@
+schema_version: '0.4'
+paper_id: PMC12949465
+claims:
+- claim_id: PMC12949465.c01
+  subject:
+    kind: measured_outcome
+    label: clinical variant detection
+    measures:
+      kind: gene
+      label: TGFBI
+      id: ENSG00000120708
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: familial dystrophy cohort
+  direction: present
+  context_id: cohort
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: We identified the R124C variants
+    sentence_sha256: 1891447940eb11c89f2f7aacee9162b3e174f445456a4485a3be87b3c3665664
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 92
+    families_diagnosed: 22
+- claim_id: PMC12949465.c02
+  subject:
+    kind: measured_outcome
+    label: R124C occurrence
+    measures:
+      kind: gene
+      label: TGFBI
+      id: ENSG00000120708
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: lattice corneal dystrophy
+    id: MONDO:0004686
+  direction: present
+  context_id: cohort
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: We identified the R124C variants
+    sentence_sha256: 1891447940eb11c89f2f7aacee9162b3e174f445456a4485a3be87b3c3665664
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    variant_families: 10
+  notes: Families are counted once. The combined numerator in the legend differs from the sum of the subtype counts.
+- claim_id: PMC12949465.c03
+  subject:
+    kind: measured_outcome
+    label: R555W occurrence
+    measures:
+      kind: gene
+      label: TGFBI
+      id: ENSG00000120708
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: corneal granular dystrophy
+    id: MONDO:0001490
+  direction: present
+  context_id: cohort
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: We identified the R124C variants
+    sentence_sha256: 1891447940eb11c89f2f7aacee9162b3e174f445456a4485a3be87b3c3665664
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    variant_families: 4
+  notes: Families are counted once. The combined numerator in the legend differs from the sum of the subtype counts.
+- claim_id: PMC12949465.c04
+  subject:
+    kind: measured_outcome
+    label: TGFBI colocalization with lysosomal LAMP2
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: R124C epithelium
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A-B
+    short_anchor: In HCE cells, the p.R124C
+    sentence_sha256: 850830d5ba5f1cf2c46577e078985c2ff6968dc65e75413408d57e1fb6babec8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type epithelium
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12949465.c05
+  subject:
+    kind: measured_outcome
+    label: TGFBI colocalization with lysosomal LAMP2
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: R555W epithelium
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 3A-B
+    short_anchor: In HCE cells, the p.R124C
+    sentence_sha256: 850830d5ba5f1cf2c46577e078985c2ff6968dc65e75413408d57e1fb6babec8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type epithelium
+- claim_id: PMC12949465.c06
+  subject:
+    kind: measured_outcome
+    label: TGFBI colocalization with lysosomal LAMP2
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: first corrected R124C cohort
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Consistent with our result, mislocalization
+    sentence_sha256: 8f38f97997faa46888efd42abf59e1af2367c1fc1bc0b3fdba18c73a7d6fdc37
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R124C epithelium
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Corrected cohorts numbered in plot order. Comparison addresses localization only.
+- claim_id: PMC12949465.c07
+  subject:
+    kind: measured_outcome
+    label: TGFBI colocalization with lysosomal LAMP2
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: first corrected R124C cohort
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: (B) Quantification of TGFBI and
+    sentence_sha256: 01b1e71e86f1eab5c53076e99431c5a2d3d6b9a26383a117d1525a8f0eed398b
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type epithelium
+  notes: Corrected cohorts numbered in plot order. Comparison addresses localization only.
+- claim_id: PMC12949465.c08
+  subject:
+    kind: measured_outcome
+    label: TGFBI colocalization with lysosomal LAMP2
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: second corrected R124C cohort
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Consistent with our result, mislocalization
+    sentence_sha256: 8f38f97997faa46888efd42abf59e1af2367c1fc1bc0b3fdba18c73a7d6fdc37
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R124C epithelium
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  notes: Corrected cohorts numbered in plot order. Comparison addresses localization only.
+- claim_id: PMC12949465.c09
+  subject:
+    kind: measured_outcome
+    label: TGFBI colocalization with lysosomal LAMP2
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: second corrected R124C cohort
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: (B) Quantification of TGFBI and
+    sentence_sha256: 01b1e71e86f1eab5c53076e99431c5a2d3d6b9a26383a117d1525a8f0eed398b
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type epithelium
+  notes: Corrected cohorts numbered in plot order. Comparison addresses localization only.
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12949465.c02
+  - PMC12949465.c03
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 1
+    short_anchor: We identified the R124C variants
+    sentence_sha256: 1891447940eb11c89f2f7aacee9162b3e174f445456a4485a3be87b3c3665664
+  - locator:
+      section: Figure legend
+      figure_or_table: Figure 1
+    short_anchor: Together, these two common mutations
+    sentence_sha256: 1424e52bde2e22610b51c966f276b60a8eed7175b96a2946fecd6cb267e1145f

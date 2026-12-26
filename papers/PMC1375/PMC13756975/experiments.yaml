@@ -1,0 +1,307 @@
+schema_version: '0.4'
+paper_id: PMC13756975
+models: []
+contexts:
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type:
+  - kind: cell_type
+    label: Blood vessel endothelial cell
+    id: CL:0000071
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: l
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type:
+  - kind: cell_type
+    label: Lymphatic endothelial cell
+    id: CL:0002138
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: node
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+- context_id: follow
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+- context_id: lumA
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Luminal A
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: lumB
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Luminal B
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: her
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: HER2 positive
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: all
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: All triple negative
+  disease_state:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+- context_id: low
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Triple negative grades 1 and 2
+  disease_state:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+- context_id: high
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Triple negative grade 3
+  disease_state:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+experiments:
+- experiment_id: b
+  locator: Figure 1C-L
+  assay: EFO:0008913
+  context_id: b
+  design: meta_analysis
+  reported_n: Approximately 44,000 total endothelial cells across six studies. Two studies include normal tissue.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Primary breast tumor and peritumoral endothelium in six datasets from GEO and ArrayExpress
+    use: reused
+    source_kind: repository
+    locatable: false
+- experiment_id: l
+  locator: Figure 1C-L
+  assay: EFO:0008913
+  context_id: l
+  design: meta_analysis
+  reported_n: Approximately 44,000 total endothelial cells across six studies. Two studies include normal tissue.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Primary breast tumor and peritumoral endothelium in six datasets from GEO and ArrayExpress
+    use: reused
+    source_kind: repository
+    locatable: false
+- experiment_id: hist
+  locator: Figure 2A-L
+  assay: OBI:0600020
+  context_id: node
+  design: retrospective_cohort
+  reported_n: Eight node-positive and eight node-negative patients
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: stain
+  locator: Figure 2M-O
+  assay: EFO:0022944
+  context_id: node
+  design: retrospective_cohort
+  reported_n: Eight node-positive and eight node-negative patients
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: follow
+  locator: Figure 2P-Q
+  assay: UNRESOLVED:clinical follow-up
+  context_id: follow
+  design: retrospective_cohort
+  reported_n: Eight node-positive and eight node-negative patients
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lumA
+  locator: Supplementary Figure 2B-E
+  assay: UNRESOLVED:Kaplan-Meier survival assessment
+  context_id: lumA
+  design: in_silico_reanalysis
+  reported_n: 973
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC breast cancer cohort via cBioPortal
+    repository: cBioPortal
+    use: reused
+    source_kind: web_tool
+    locatable: false
+- experiment_id: lumB
+  locator: Supplementary Figure 2B-E
+  assay: UNRESOLVED:Kaplan-Meier survival assessment
+  context_id: lumB
+  design: in_silico_reanalysis
+  reported_n: 47
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC breast cancer cohort via cBioPortal
+    repository: cBioPortal
+    use: reused
+    source_kind: web_tool
+    locatable: false
+- experiment_id: her
+  locator: Supplementary Figure 2B-E
+  assay: UNRESOLVED:Kaplan-Meier survival assessment
+  context_id: her
+  design: in_silico_reanalysis
+  reported_n: 134
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC breast cancer cohort via cBioPortal
+    repository: cBioPortal
+    use: reused
+    source_kind: web_tool
+    locatable: false
+- experiment_id: all
+  locator: Figure 2R
+  assay: UNRESOLVED:Kaplan-Meier survival assessment
+  context_id: all
+  design: in_silico_reanalysis
+  reported_n: 320
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC breast cancer cohort via cBioPortal
+    repository: cBioPortal
+    use: reused
+    source_kind: web_tool
+    locatable: false
+- experiment_id: low
+  locator: Figure 2S
+  assay: UNRESOLVED:Kaplan-Meier survival assessment
+  context_id: low
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC breast cancer cohort via cBioPortal
+    repository: cBioPortal
+    use: reused
+    source_kind: web_tool
+    locatable: false
+- experiment_id: high
+  locator: Figure 2S
+  assay: UNRESOLVED:Kaplan-Meier survival assessment
+  context_id: high
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC breast cancer cohort via cBioPortal
+    repository: cBioPortal
+    use: reused
+    source_kind: web_tool
+    locatable: false

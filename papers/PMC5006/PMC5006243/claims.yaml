@@ -1,0 +1,531 @@
+schema_version: '0.4'
+paper_id: PMC5006243
+claims:
+- claim_id: PMC5006243.c01
+  subject:
+    kind: measured_outcome
+    label: Normal appearance of urine
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: present
+  context_id: animal
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - watch
+  rests_on: text
+  locator:
+    section: Results
+    quote: Normal urine and fecal appearances were found during treatment in all the groups.
+  significance: not_tested
+- claim_id: PMC5006243.c02
+  subject:
+    kind: measured_outcome
+    label: Normal appearance of feces
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: present
+  context_id: animal
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - watch
+  rests_on: text
+  locator:
+    section: Results
+    quote: Normal urine and fecal appearances were found during treatment in all the groups.
+  significance: not_tested
+- claim_id: PMC5006243.c03
+  subject:
+    kind: measured_outcome
+    label: Ascites-related mobility restriction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: decrease
+  context_id: animal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - watch
+  rests_on: text
+  locator:
+    section: Results
+    quote: Near the end of treatment, the nude mice were unable to move freely because of malignancy-related ascites especially in control
+      group but not in FLP/PEDF-treated one.
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: End of follow-up. Authors attributed restricted movement in controls to disease.
+- claim_id: PMC5006243.c04
+  subject:
+    kind: measured_outcome
+    label: Total body mass
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: animal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mass
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9A
+    quote: FLP/PEDF caused no weight change during treatment.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: Group trajectories over the observation period. No P value printed for this comparison.
+- claim_id: PMC5006243.c05
+  subject:
+    kind: measured_outcome
+    label: Histological evidence of toxic injury
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: organ0
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - organ0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: HE staining presented no significantly toxic pathological changes in the heart, liver, spleen, lung and kidney derived from FLP/PEDF-treated
+      mice as shown in Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: Descriptive assessment of heart sections. No quantitative lesion score in this panel.
+- claim_id: PMC5006243.c06
+  subject:
+    kind: measured_outcome
+    label: Histological evidence of toxic injury
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: organ1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - organ1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: HE staining presented no significantly toxic pathological changes in the heart, liver, spleen, lung and kidney derived from FLP/PEDF-treated
+      mice as shown in Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: Descriptive assessment of liver sections. No quantitative lesion score in this panel.
+- claim_id: PMC5006243.c07
+  subject:
+    kind: measured_outcome
+    label: Histological evidence of toxic injury
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: organ2
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - organ2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: HE staining presented no significantly toxic pathological changes in the heart, liver, spleen, lung and kidney derived from FLP/PEDF-treated
+      mice as shown in Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: Descriptive assessment of spleen sections. No quantitative lesion score in this panel.
+- claim_id: PMC5006243.c08
+  subject:
+    kind: measured_outcome
+    label: Histological evidence of toxic injury
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: organ3
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - organ3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: HE staining presented no significantly toxic pathological changes in the heart, liver, spleen, lung and kidney derived from FLP/PEDF-treated
+      mice as shown in Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: Descriptive assessment of lung sections. No quantitative lesion score in this panel.
+- claim_id: PMC5006243.c09
+  subject:
+    kind: measured_outcome
+    label: Histological evidence of toxic injury
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: organ4
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - organ4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: HE staining presented no significantly toxic pathological changes in the heart, liver, spleen, lung and kidney derived from FLP/PEDF-treated
+      mice as shown in Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumor-bearing controls
+  notes: Descriptive assessment of kidney sections. No quantitative lesion score in this panel.
+- claim_id: PMC5006243.c10
+  subject:
+    kind: measured_outcome
+    label: ALT activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c11
+  subject:
+    kind: measured_outcome
+    label: AST activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c12
+  subject:
+    kind: measured_outcome
+    label: Total protein concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c13
+  subject:
+    kind: measured_outcome
+    label: Blood urea nitrogen
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c14
+  subject:
+    kind: measured_outcome
+    label: Alkaline phosphatase activity
+    id: GO:0004035
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c15
+  subject:
+    kind: measured_outcome
+    label: Total cholesterol concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c16
+  subject:
+    kind: measured_outcome
+    label: Albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c17
+  subject:
+    kind: measured_outcome
+    label: Triglyceride concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c18
+  subject:
+    kind: measured_outcome
+    label: Creatinine concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+- claim_id: PMC5006243.c19
+  subject:
+    kind: measured_outcome
+    label: Creatine kinase activity
+    id: GO:0004111
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PEDF study group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Moreover, all the biochemical indexes illustrated that the vital organs' functions of FLP/PEDF-treated mice were present at the
+      similar levels according to the data of normal mice (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference mice
+  notes: Authors characterize the panel collectively as similar to reference levels. Means vary and individual tests are not shown. This
+    is not evidence of equivalence.
+discrepancies:
+- discrepancy_id: PMC5006243.d01
+  kind: within_paper
+  statements:
+  - quote: (C) Representative H&E images (×200) of vital organs including heart, liver, spleen, lung and kidney.
+    locator:
+      section: Results
+      figure_or_table: Figure 9B
+  - quote: Organ sections appear under B and serum outcomes under C in the graphic. The caption reverses the two panels.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 9B
+  claim_ids:
+  - PMC5006243.c05
+  - PMC5006243.c06
+  - PMC5006243.c07
+  - PMC5006243.c08
+  - PMC5006243.c09
