@@ -1,0 +1,2888 @@
+schema_version: '0.4'
+paper_id: PMC13394819
+claims:
+- claim_id: PMC13394819.c001
+  subject:
+    kind: measured_outcome
+    label: Inability to sit independently at baseline
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - baseline
+  reported_stats:
+    numerator: 49
+    denominator: 64
+  locator:
+    section: Results
+    figure_or_table: Table 1
+  rests_on: figure
+  notes: Functional status at the start of follow-up.
+  significance: not_tested
+- claim_id: PMC13394819.c002
+  subject:
+    kind: phenotype
+    label: Age at OA initiation
+    id: EFO:0000246
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Prior therapy category before OA
+  direction: not_stated
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - baseline
+  reported_stats:
+    chi_squared: 46.87
+    df: 2
+    p_value:
+      value: 0.001
+      relation: below
+    monotherapy_mean_years: 0.33
+    bridge_mean_years: 0.72
+    switch_mean_years: 2.92
+  locator:
+    section: Results
+    quote: Age at OA initiation differed significantly across pre‐treatment groups, χ 2(2) = 46.87, p < 0.001. Patients who received OA as monotherapy (n = 27) received OA at a mean age of 0.33 years (SD = 0.23, Median = 0.27, IQR = 0.15-0.46). Bridge therapy patients (n = 9) received OA at 0.72 years (SD = 0.42, Median = 0.47, IQR = 0.41-0.96), while patients who switched to OA (n = 28) were significantly older at 2.92 years (SD = 1.16, Median = 3.05, IQR = 2.14-3.87).
+  rests_on: text
+  comparison:
+    type: multi_level
+  notes: The age difference confounds associations with treatment history.
+  significance: significant
+- claim_id: PMC13394819.c003
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Prior therapy category before OA
+  direction: not_stated
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - baseline
+  reported_stats:
+    chi_squared: 24.2
+    df: 2
+    p_value:
+      value: 0.001
+      relation: below
+    monotherapy_mean: 30.6
+    bridge_mean: 40.3
+    switch_mean: 47.8
+  locator:
+    section: Results
+    quote: Baseline CHOP‐INTEND scores differed significantly across pre‐treatment groups, χ 2(2) = 24.2, p < 0.001. Patients who received OA as monotherapy (n = 27) had a mean baseline score of 30.6 (SD = 14.1, Median = 34.0, IQR = 17.5-41). Bridge therapy patients (n = 9) had intermediate scores of 40.3 (SD = 11.8, Median = 42, IQR = 32-49), while patients who switched to OA (n = 28) had the highest baseline motor function at 47.8 (SD = 6.07, Median = 47.5, IQR = 45-52).
+  rests_on: text
+  comparison:
+    type: multi_level
+  significance: significant
+- claim_id: PMC13394819.c004
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: differs_between
+  object:
+    kind: other
+    label: Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: increase
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - baseline
+  reported_stats:
+    p_adjust:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    quote: Post hoc pairwise comparisons using Wilcoxon rank‐sum tests with Bonferroni correction revealed that patients who switched to OA had significantly higher baseline CHOP‐INTEND scores than patients who received OA as monotherapy (p < 0.001).
+  rests_on: text
+  comparison:
+    type: two_group
+    comparator:
+      label: OA monotherapy
+  notes: Bonferroni-corrected Wilcoxon rank-sum comparison.
+  significance: significant
+- claim_id: PMC13394819.c005
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - baseline
+  reported_stats:
+    p_adjust: 0.18
+  locator:
+    section: Results
+    quote: Post hoc pairwise comparisons using Wilcoxon rank‐sum tests with Bonferroni correction revealed that patients who switched to OA had significantly higher baseline CHOP‐INTEND scores than patients who received OA as monotherapy (p < 0.001). Bridge therapy patients did not differ significantly from either patients who received OA as monotherapy (p = 0.18) or patients who switched to OA (p = 0.20).
+  rests_on: text
+  comparison:
+    type: two_group
+    comparator:
+      label: OA monotherapy
+  notes: Bonferroni-corrected Wilcoxon rank-sum comparison.
+  significance: not_significant
+- claim_id: PMC13394819.c006
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - baseline
+  reported_stats:
+    p_adjust: 0.2
+  locator:
+    section: Results
+    quote: Post hoc pairwise comparisons using Wilcoxon rank‐sum tests with Bonferroni correction revealed that patients who switched to OA had significantly higher baseline CHOP‐INTEND scores than patients who received OA as monotherapy (p < 0.001). Bridge therapy patients did not differ significantly from either patients who received OA as monotherapy (p = 0.18) or patients who switched to OA (p = 0.20).
+  rests_on: text
+  comparison:
+    type: two_group
+    comparator:
+      label: Switch to OA
+  notes: Bonferroni-corrected Wilcoxon rank-sum comparison.
+  significance: not_significant
+- claim_id: PMC13394819.c007
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time since OA initiation
+  direction: increase
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: 20.4
+    ci:
+      low: 16.06
+      high: 24.74
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    figure_or_table: Figure 1 and Table 2
+    quote: 'In the pre‐treatment model (Model 1), patients demonstrated significant improvement over time (β = 20.40 points/year, 95% CI: 16.06-24.74, p < 0.001).'
+  rests_on: both
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+    - label: Prior therapy category before OA
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Pretreatment model. The time coefficient is conditional on the model reference values. Interactions allow individual trajectories to differ.
+  significance: significant
+- claim_id: PMC13394819.c008
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  direction: increase
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: 0.83
+    ci:
+      low: 0.72
+      high: 0.95
+    p_value:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  rests_on: figure
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: SMN2 copy number
+    - label: Prior therapy category before OA
+  notes: Pretreatment model. Main coefficient at the reference time.
+  significance: significant
+- claim_id: PMC13394819.c009
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: CHOP-INTEND rate of improvement
+  direction: decrease
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: -0.29
+    ci:
+      low: -0.42
+      high: -0.17
+    p_value:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Both models demonstrated a significant ceiling effect (Time × Baseline CHOP: β ≈ −0.29, p < 0.001), indicating that patients with higher baseline scores improved more slowly.'
+  rests_on: both
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: SMN2 copy number
+    - label: Prior therapy category before OA
+  notes: Pretreatment model. A higher initial motor score was associated with slower subsequent gains.
+  significance: significant
+- claim_id: PMC13394819.c010
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Three SMN2 copies
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: 2.97
+    ci:
+      low: -0.09
+      high: 6.04
+    p_value: 0.057
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SMN2 copy number was associated with better outcomes, reaching significance in the age model (β = 3.24, p = 0.024) and showing a trend in the pre‐treatment model (β = 2.97, p = 0.057).
+  rests_on: both
+  comparison:
+    type: two_group
+    comparator:
+      label: Two SMN2 copies
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: Prior therapy category before OA
+  notes: Pretreatment model. This coefficient describes motor score, not a difference in slope.
+  significance: not_significant
+- claim_id: PMC13394819.c011
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Time since OA initiation
+  direction: increase
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - age
+  reported_stats:
+    beta: 20.67
+    ci:
+      low: 16.61
+      high: 24.73
+    p_value:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  rests_on: figure
+  comparison:
+    type: time_course
+    adjusted_for:
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+    - label: Age at OA initiation
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Age model. The time coefficient is conditional on the model reference values. Interactions allow individual trajectories to differ.
+  significance: significant
+- claim_id: PMC13394819.c012
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  direction: increase
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - age
+  reported_stats:
+    beta: 0.84
+    ci:
+      low: 0.74
+      high: 0.94
+    p_value:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  rests_on: figure
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: SMN2 copy number
+    - label: Age at OA initiation
+  notes: Age model. Main coefficient at the reference time.
+  significance: significant
+- claim_id: PMC13394819.c013
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: CHOP-INTEND rate of improvement
+  direction: decrease
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - age
+  reported_stats:
+    beta: -0.29
+    ci:
+      low: -0.4
+      high: -0.18
+    p_value:
+      value: 0.001
+      relation: below
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Both models demonstrated a significant ceiling effect (Time × Baseline CHOP: β ≈ −0.29, p < 0.001), indicating that patients with higher baseline scores improved more slowly.'
+  rests_on: both
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: SMN2 copy number
+    - label: Age at OA initiation
+  notes: Age model. A higher initial motor score was associated with slower subsequent gains.
+  significance: significant
+- claim_id: PMC13394819.c014
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  predicate: differs_between
+  object:
+    kind: other
+    label: Three SMN2 copies
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: increase
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - age
+  reported_stats:
+    beta: 3.24
+    ci:
+      low: 0.43
+      high: 6.05
+    p_value: 0.024
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: SMN2 copy number was associated with better outcomes, reaching significance in the age model (β = 3.24, p = 0.024) and showing a trend in the pre‐treatment model (β = 2.97, p = 0.057).
+  rests_on: both
+  comparison:
+    type: two_group
+    comparator:
+      label: Two SMN2 copies
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: Age at OA initiation
+  notes: Age model. This coefficient describes motor score, not a difference in slope.
+  significance: significant
+- claim_id: PMC13394819.c015
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: 1.18
+    ci:
+      low: -2.44
+      high: 4.8
+    p_value: 0.523
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  rests_on: figure
+  comparison:
+    type: two_group
+    comparator:
+      label: OA monotherapy
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+  notes: Main coefficient at the reference time. The table and Methods give different cutoffs for treatment history.
+  significance: not_significant
+- claim_id: PMC13394819.c016
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND rate of improvement
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: -1
+    ci:
+      low: -5.21
+      high: 3.21
+      level: 95
+    p_value: 0.64
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'Patients receiving bridge therapy demonstrated similar improvement rates to patients who received OA as monotherapy (Time × Bridge: β = −1.00, 95% CI: −5.21 to 3.21, p = 0.640).'
+  rests_on: both
+  comparison:
+    type: two_group
+    comparator:
+      label: OA monotherapy
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+  notes: Interaction with time. Strong confounding between age and previous therapy limits interpretation.
+  significance: not_significant
+- claim_id: PMC13394819.c017
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: -0.2
+    ci:
+      low: -3.43
+      high: 3.04
+    p_value: 0.904
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  rests_on: figure
+  comparison:
+    type: two_group
+    comparator:
+      label: OA monotherapy
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+  notes: Main coefficient at the reference time. The table and Methods give different cutoffs for treatment history.
+  significance: not_significant
+- claim_id: PMC13394819.c018
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND rate of improvement
+  predicate: differs_between
+  object:
+    kind: other
+    label: Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: decrease
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - history
+  reported_stats:
+    beta: -3.76
+    ci:
+      low: -7.3
+      high: -0.22
+      level: 95
+    p_value: 0.038
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'After adjusting for baseline CHOP‐INTEND scores and SMN2 copy number, patients who switched to OA showed significantly slower improvement compared to patients who received OA as monotherapy (Time × Long‐term interaction: β = −3.76, 95% CI: −7.30 to −0.22, p = 0.038).'
+  rests_on: both
+  comparison:
+    type: two_group
+    comparator:
+      label: OA monotherapy
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+  notes: Interaction with time. Strong confounding between age and previous therapy limits interpretation.
+  significance: significant
+- claim_id: PMC13394819.c019
+  subject:
+    kind: phenotype
+    label: Age at OA initiation
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: CHOP-INTEND motor score
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - age
+  reported_stats:
+    beta: -0.18
+    ci:
+      low: -1.09
+      high: 0.73
+    p_value: 0.702
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'The age model (Model 2) revealed that older age at OA initiation was associated with significantly slower improvement (Time × Age: β = −1.48 points/year per month of age, 95% CI: −2.46 to −0.50, p = 0.002), though the main effect of age at baseline was not significant (β = −0.18, p = 0.702).'
+  rests_on: both
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+  notes: Main age coefficient at the reference time.
+  significance: not_significant
+- claim_id: PMC13394819.c020
+  subject:
+    kind: phenotype
+    label: Age at OA initiation
+    id: EFO:0000246
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: CHOP-INTEND rate of improvement
+  direction: decrease
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - age
+  reported_stats:
+    beta: -1.48
+    ci:
+      low: -2.46
+      high: -0.5
+      level: 95
+    p_value: 0.002
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: 'The age model (Model 2) revealed that older age at OA initiation was associated with significantly slower improvement (Time × Age: β = −1.48 points/year per month of age, 95% CI: −2.46 to −0.50, p = 0.002), though the main effect of age at baseline was not significant (β = −0.18, p = 0.702).'
+  rests_on: both
+  comparison:
+    type: continuous
+    adjusted_for:
+    - label: Time since OA initiation
+    - label: Baseline CHOP-INTEND score
+    - label: SMN2 copy number
+  notes: The Results give points per year per month of age. The age and treatment history models were fitted separately.
+  significance: significant
+- claim_id: PMC13394819.c021
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 40
+    denominator: 49
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Forty out of 49 non‐sitter at OA initiation achieved sitting position (80%), while 5 achieved independent walking (10%).
+  rests_on: both
+  notes: Results and the subgroup counts give 40 ever sitting. One child subsequently lost sitting. The abstract gives a different count.
+  significance: not_tested
+- claim_id: PMC13394819.c022
+  subject:
+    kind: measured_outcome
+    label: Never attained sitting over two years
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 9
+    denominator: 49
+  locator:
+    section: Discussion
+    figure_or_table: Table 3
+    quote: Notably, < 20% (9/49) of the patients who were unable to sit at treatment initiation did not achieve the ability to sit within the 2 years of observation.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c023
+  subject:
+    kind: measured_outcome
+    label: Loss of independent sitting after acquisition during follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 1
+    denominator: 49
+  locator:
+    section: Results
+    quote: One out of 49 non‐sitters at OA initiation achieved sitting position but lost it soon after due to motor function decline.
+  rests_on: text
+  notes: Denominator includes all baseline non-sitters.
+  significance: not_tested
+- claim_id: PMC13394819.c024
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 5
+    denominator: 49
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Forty out of 49 non‐sitter at OA initiation achieved sitting position (80%), while 5 achieved independent walking (10%).
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c025
+  subject:
+    kind: measured_outcome
+    label: Loss of independent sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 1
+    denominator: 15
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Fifteen patients were already sitters at OA initiation; of these, 1 lost sitting position for severe scoliosis and 1 achieved walking.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c026
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 1
+    denominator: 15
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Fifteen patients were already sitters at OA initiation; of these, 1 lost sitting position for severe scoliosis and 1 achieved walking.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c027
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 22
+    denominator: 27
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Of the 27 monotherapy patients, 5 never achieved sitting position (all treated before 6 months of age), while 22 achieved sitting after OA initiation.
+  rests_on: both
+  notes: Counts are used because the printed monotherapy percentage differs from the fraction.
+  significance: not_tested
+- claim_id: PMC13394819.c028
+  subject:
+    kind: measured_outcome
+    label: Acquisition of standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 6
+    denominator: 27
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c029
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 5
+    denominator: 27
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c030
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 7
+    denominator: 7
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Of the 9 who bridged to OA, 2 achieved sitting before OA initiation, while 7 achieved sitting after OA initiation.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c031
+  subject:
+    kind: measured_outcome
+    label: Acquisition of standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 2
+    denominator: 7
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c032
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 0
+    denominator: 7
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c033
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 11
+    denominator: 15
+  locator:
+    section: Results
+    figure_or_table: Table 3
+    quote: Of the 28 who switched to OA, 13 achieved sitting before OA initiation, while 11 achieved sitting after OA initiation.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c034
+  subject:
+    kind: measured_outcome
+    label: Acquisition of standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 1
+    denominator: 15
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c035
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children unable to sit at baseline, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 0
+    denominator: 15
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c036
+  subject:
+    kind: measured_outcome
+    label: Acquisition of standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 0
+    denominator: 2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c037
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 0
+    denominator: 2
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c038
+  subject:
+    kind: measured_outcome
+    label: Acquisition of standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 2
+    denominator: 13
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c039
+  subject:
+    kind: measured_outcome
+    label: Acquisition of independent walking
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 1
+    denominator: 13
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c040
+  subject:
+    kind: measured_outcome
+    label: Loss of independent sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children sitting at baseline, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 1
+    denominator: 13
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c041
+  subject:
+    kind: measured_outcome
+    label: Proportion acquiring independent sitting
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Prior therapy category before OA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    p_value: 0.45
+  locator:
+    section: Results
+    quote: The proportion of individuals achieving sitting did not differ significantly across treatment groups (p = 0.45), as their time to sitting achievement (p = 0.48).
+  rests_on: text
+  comparison:
+    type: multi_level
+  notes: Omnibus comparison across the three treatment histories.
+  significance: not_significant
+- claim_id: PMC13394819.c042
+  subject:
+    kind: measured_outcome
+    label: Time to independent sitting
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Prior therapy category before OA
+  direction: 'null'
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    p_value: 0.48
+  locator:
+    section: Results
+    quote: The proportion of individuals achieving sitting did not differ significantly across treatment groups (p = 0.45), as their time to sitting achievement (p = 0.48).
+  rests_on: text
+  comparison:
+    type: multi_level
+  notes: Omnibus comparison across the three treatment histories. The Results refer to time to sitting while Methods describe age at sitting.
+  significance: not_significant
+- claim_id: PMC13394819.c043
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters who began OA before six months of age
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 10
+    denominator: 20
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 20 were treated before 6 months of age (10 achieved sitting within the physiological window of 6-12 months), 11 were treated between 6 and 12 months of age (1 achieved sitting within the physiological window), and 9 were treated after the age of 12 months (none achieved sitting within the physiological window).
+  rests_on: both
+  notes: Among children who eventually acquired sitting. The denominator excludes children who never sat.
+  significance: not_tested
+- claim_id: PMC13394819.c044
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters who began OA between six and twelve months of age
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 11
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 20 were treated before 6 months of age (10 achieved sitting within the physiological window of 6-12 months), 11 were treated between 6 and 12 months of age (1 achieved sitting within the physiological window), and 9 were treated after the age of 12 months (none achieved sitting within the physiological window).
+  rests_on: both
+  notes: Among children who eventually acquired sitting. The denominator excludes children who never sat.
+  significance: not_tested
+- claim_id: PMC13394819.c045
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters who began OA after twelve months of age
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 0
+    denominator: 9
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 20 were treated before 6 months of age (10 achieved sitting within the physiological window of 6-12 months), 11 were treated between 6 and 12 months of age (1 achieved sitting within the physiological window), and 9 were treated after the age of 12 months (none achieved sitting within the physiological window).
+  rests_on: both
+  notes: Among children who eventually acquired sitting. The denominator excludes children who never sat.
+  significance: not_tested
+- claim_id: PMC13394819.c046
+  subject:
+    kind: measured_outcome
+    label: Walking in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Baseline non-sitters who acquired independent walking
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - milestones
+  reported_stats:
+    numerator: 4
+    denominator: 5
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Among the 5 patients who achieved walking, all were treated before 6 months of age (4 achieved walking within the physiological window of 12-18 months).
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c047
+  subject:
+    kind: measured_outcome
+    label: First sitting more than 18 months after OA initiation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: All new sitters
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 5
+    denominator: 40
+  locator:
+    section: Results
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 16 (40%) achieved it within 6 months after OA initiation, 13 (32.5%) within 12 months, 6 (15%) within 18 months and 5 beyond 18 months (12.5%).
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC13394819.c048
+  subject:
+    kind: measured_outcome
+    label: First sitting more than 18 months after OA initiation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the monotherapy group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 3
+    denominator: 22
+  locator:
+    section: Results
+    quote: Of the 22 who achieved sitting after OA initiation, 10 (45.5%) achieved it within 6 months after OA initiation, 4 (18.2%) within 12 months, 5 (22.7%) within 18 months and 3 (13.6%) beyond 18 months.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC13394819.c049
+  subject:
+    kind: measured_outcome
+    label: First sitting more than 18 months after OA initiation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the bridge group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 7
+  locator:
+    section: Results
+    quote: Of the 7 patients who achieved sitting after OA initiation, 1 (14.3%) achieved it within 6 months after OA initiation, 5 (71.4%) within 12 months and 1 (14.3%) beyond 18 months.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC13394819.c050
+  subject:
+    kind: measured_outcome
+    label: First sitting more than 18 months after OA initiation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the switch group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 11
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 5 (45.4%) achieved it within 6 months after OA initiation, 4 (36.4%) within 12 months, 1 (9.1%) within 18 months, and 1 (9.1%) beyond 18 months.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC13394819.c051
+  subject:
+    kind: measured_outcome
+    label: Baseline noninvasive ventilation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Sitting never acquired, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 4
+    denominator: 5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c052
+  subject:
+    kind: measured_outcome
+    label: Two SMN2 copies
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Sitting never acquired, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 5
+    denominator: 5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c053
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND of 40 to 64
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Sitting never acquired, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 0
+    denominator: 5
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c054
+  subject:
+    kind: measured_outcome
+    label: Baseline noninvasive ventilation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Delayed sitting, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 6
+    denominator: 10
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c055
+  subject:
+    kind: measured_outcome
+    label: Two SMN2 copies
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Delayed sitting, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 10
+    denominator: 10
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c056
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND of 40 to 64
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Delayed sitting, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 1
+    denominator: 10
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c057
+  subject:
+    kind: measured_outcome
+    label: Baseline noninvasive ventilation
+  predicate: occurs_in
+  object:
+    kind: other
+    label: On-time sitting, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 2
+    denominator: 9
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c058
+  subject:
+    kind: measured_outcome
+    label: Two SMN2 copies
+  predicate: occurs_in
+  object:
+    kind: other
+    label: On-time sitting, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 5
+    denominator: 9
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c059
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND of 40 to 64
+  predicate: occurs_in
+  object:
+    kind: other
+    label: On-time sitting, OA before six months (Table 4)
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - strata
+  reported_stats:
+    numerator: 7
+    denominator: 9
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  rests_on: figure
+  notes: Descriptive stratum only. No hypothesis test was performed. This table does not enumerate the full cohort.
+  significance: not_tested
+- claim_id: PMC13394819.c060
+  subject:
+    kind: measured_outcome
+    label: Transition to oral feeding
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially tube-fed children
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 2
+    denominator: 10
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Ten patients had already a tube inserted at OA initiation; of these, 2 switched to oral feeding over follow‐up.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c061
+  subject:
+    kind: measured_outcome
+    label: New feeding tube
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially orally fed children
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 3
+    denominator: 54
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Of the 54 already oral fed at OA initiation, 3 had a tube inserted over follow‐up (2 during the 1st year and 1 during the 2nd year of follow‐up).
+  rests_on: both
+  notes: Two transitions in year one and one in year two.
+  significance: not_tested
+- claim_id: PMC13394819.c062
+  subject:
+    kind: measured_outcome
+    label: Weaned off ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially receiving ventilatory support
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 3
+    denominator: 43
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Forty‐three patients already required ventilatory support at baseline, of these, none required a tracheostomy and 3 were weaned off ventilation over follow‐up.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13394819.c063
+  subject:
+    kind: measured_outcome
+    label: New ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially breathing without support
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 8
+    denominator: 21
+  locator:
+    section: Results
+    figure_or_table: Table 5
+    quote: Of the 21 who did not require respiratory support at OA initiation, 8 required ventilatory support over follow‐up (5 during the 1st year and 3 during the 2nd year of follow‐up).
+  rests_on: both
+  notes: Five transitions in year one and three in year two.
+  significance: not_tested
+- claim_id: PMC13394819.c064
+  subject:
+    kind: measured_outcome
+    label: New tracheostomy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 0
+    denominator: 64
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: No events in any of the three registry groups.
+  significance: not_tested
+- claim_id: PMC13394819.c065
+  subject:
+    kind: measured_outcome
+    label: New gastrostomy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially orally fed children, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 2
+    denominator: 24
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c066
+  subject:
+    kind: measured_outcome
+    label: Transition to oral feeding
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially tube-fed children, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 2
+    denominator: 3
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c067
+  subject:
+    kind: measured_outcome
+    label: New ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially breathing without support, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 7
+    denominator: 16
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c068
+  subject:
+    kind: measured_outcome
+    label: Weaned off ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially receiving ventilatory support, OA monotherapy
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 1
+    denominator: 11
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c069
+  subject:
+    kind: measured_outcome
+    label: New gastrostomy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially orally fed children, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 0
+    denominator: 9
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c070
+  subject:
+    kind: measured_outcome
+    label: New ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially breathing without support, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 0
+    denominator: 3
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c071
+  subject:
+    kind: measured_outcome
+    label: Weaned off ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially receiving ventilatory support, Bridge to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 1
+    denominator: 6
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c072
+  subject:
+    kind: measured_outcome
+    label: New gastrostomy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially orally fed children, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 1
+    denominator: 21
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c073
+  subject:
+    kind: measured_outcome
+    label: Transition to oral feeding
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Initially tube-fed children, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feeding
+  reported_stats:
+    numerator: 0
+    denominator: 7
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c074
+  subject:
+    kind: measured_outcome
+    label: New ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially breathing without support, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 1
+    denominator: 2
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c075
+  subject:
+    kind: measured_outcome
+    label: Weaned off ventilatory support
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children initially receiving ventilatory support, Switch to OA
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 1
+    denominator: 26
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  significance: not_tested
+- claim_id: PMC13394819.c076
+  subject:
+    kind: measured_outcome
+    label: Adverse event detected by second-year surveillance
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - safety
+  reported_stats:
+    numerator: 0
+    denominator: 64
+  locator:
+    section: Results
+    quote: We conducted systematic safety surveillance throughout the second year following OA administration. This analysis identified no adverse events.
+  rests_on: text
+  notes: Surveillance during the second year only. First-year events were reported separately.
+  significance: not_tested
+- claim_id: PMC13394819.c077
+  subject:
+    kind: measured_outcome
+    label: First sitting within six months of OA
+  predicate: occurs_in
+  object:
+    kind: other
+    label: All new sitters
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 16
+    denominator: 40
+  locator:
+    section: Results
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 16 (40%) achieved it within 6 months after OA initiation, 13 (32.5%) within 12 months, 6 (15%) within 18 months and 5 beyond 18 months (12.5%).
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c078
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 12-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: All new sitters
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 13
+    denominator: 40
+  locator:
+    section: Results
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 16 (40%) achieved it within 6 months after OA initiation, 13 (32.5%) within 12 months, 6 (15%) within 18 months and 5 beyond 18 months (12.5%).
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c079
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 18-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: All new sitters
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 6
+    denominator: 40
+  locator:
+    section: Results
+    quote: Of the 40 non‐sitter at OA initiation who later achieved sitting position, 16 (40%) achieved it within 6 months after OA initiation, 13 (32.5%) within 12 months, 6 (15%) within 18 months and 5 beyond 18 months (12.5%).
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c080
+  subject:
+    kind: measured_outcome
+    label: First sitting within six months of OA
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the monotherapy group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 10
+    denominator: 22
+  locator:
+    section: Results
+    quote: Of the 22 who achieved sitting after OA initiation, 10 (45.5%) achieved it within 6 months after OA initiation, 4 (18.2%) within 12 months, 5 (22.7%) within 18 months and 3 (13.6%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c081
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 12-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the monotherapy group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 4
+    denominator: 22
+  locator:
+    section: Results
+    quote: Of the 22 who achieved sitting after OA initiation, 10 (45.5%) achieved it within 6 months after OA initiation, 4 (18.2%) within 12 months, 5 (22.7%) within 18 months and 3 (13.6%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c082
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 18-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the monotherapy group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 5
+    denominator: 22
+  locator:
+    section: Results
+    quote: Of the 22 who achieved sitting after OA initiation, 10 (45.5%) achieved it within 6 months after OA initiation, 4 (18.2%) within 12 months, 5 (22.7%) within 18 months and 3 (13.6%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c083
+  subject:
+    kind: measured_outcome
+    label: First sitting within six months of OA
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the bridge group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 7
+  locator:
+    section: Results
+    quote: Of the 7 patients who achieved sitting after OA initiation, 1 (14.3%) achieved it within 6 months after OA initiation, 5 (71.4%) within 12 months and 1 (14.3%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c084
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 12-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the bridge group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 5
+    denominator: 7
+  locator:
+    section: Results
+    quote: Of the 7 patients who achieved sitting after OA initiation, 1 (14.3%) achieved it within 6 months after OA initiation, 5 (71.4%) within 12 months and 1 (14.3%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c085
+  subject:
+    kind: measured_outcome
+    label: First sitting within six months of OA
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the switch group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 5
+    denominator: 11
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 5 (45.4%) achieved it within 6 months after OA initiation, 4 (36.4%) within 12 months, 1 (9.1%) within 18 months, and 1 (9.1%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c086
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 12-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the switch group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 4
+    denominator: 11
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 5 (45.4%) achieved it within 6 months after OA initiation, 4 (36.4%) within 12 months, 1 (9.1%) within 18 months, and 1 (9.1%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c087
+  subject:
+    kind: measured_outcome
+    label: First sitting in the reported 18-month category
+  predicate: occurs_in
+  object:
+    kind: other
+    label: New sitters in the switch group
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 11
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 5 (45.4%) achieved it within 6 months after OA initiation, 4 (36.4%) within 12 months, 1 (9.1%) within 18 months, and 1 (9.1%) beyond 18 months.
+  rests_on: text
+  notes: The authors list separate intervals. Counts are shown as reported, without adding earlier observations.
+  significance: not_tested
+- claim_id: PMC13394819.c088
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Monotherapy group, new sitters starting OA before six months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 8
+    denominator: 15
+  locator:
+    section: Results
+    quote: Of the 22 who achieved sitting after OA initiation, 15 were treated before 6 months of age (8 achieved sitting within the physiological window of 6-12 months) and 7 were treated between 6 and 12 months of age (1 achieved sitting within the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c089
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Monotherapy group, new sitters starting OA at six to twelve months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 7
+  locator:
+    section: Results
+    quote: Of the 22 who achieved sitting after OA initiation, 15 were treated before 6 months of age (8 achieved sitting within the physiological window of 6-12 months) and 7 were treated between 6 and 12 months of age (1 achieved sitting within the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c090
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Bridge group, new sitters starting OA before six months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 4
+  locator:
+    section: Results
+    quote: Of the 7 patients who achieved sitting after OA initiation, 4 were treated before 6 months of age (1 achieved sitting within the physiological window of 6-12 months) and 3 were treated between 6 and 12 months of age (0 achieved sitting within the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c091
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Bridge group, new sitters starting OA at six to twelve months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 0
+    denominator: 3
+  locator:
+    section: Results
+    quote: Of the 7 patients who achieved sitting after OA initiation, 4 were treated before 6 months of age (1 achieved sitting within the physiological window of 6-12 months) and 3 were treated between 6 and 12 months of age (0 achieved sitting within the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c092
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch group, new sitters starting OA before six months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 1
+    denominator: 1
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 1 was treated before 6 months of age (achieved sitting within the physiological window of 6-12 months), 1 was treated between 6 and 12 months of age (did not achieve sitting within the physiological window), and 9 were treated after 12 months of age (therefore all achieved sitting outside the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c093
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch group, new sitters starting OA at six to twelve months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 0
+    denominator: 1
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 1 was treated before 6 months of age (achieved sitting within the physiological window of 6-12 months), 1 was treated between 6 and 12 months of age (did not achieve sitting within the physiological window), and 9 were treated after 12 months of age (therefore all achieved sitting outside the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c094
+  subject:
+    kind: measured_outcome
+    label: Sitting in the age-typical window
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch group, new sitters starting OA after twelve months
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - timing
+  reported_stats:
+    numerator: 0
+    denominator: 9
+  locator:
+    section: Results
+    quote: Of the 11 patients who achieved sitting after OA initiation, 1 was treated before 6 months of age (achieved sitting within the physiological window of 6-12 months), 1 was treated between 6 and 12 months of age (did not achieve sitting within the physiological window), and 9 were treated after 12 months of age (therefore all achieved sitting outside the physiological window).
+  rests_on: text
+  notes: Age at OA initiation. Denominator restricted to children who later achieved sitting.
+  significance: not_tested
+- claim_id: PMC13394819.c095
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, over eight hours daily
+  predicate: occurs_in
+  object:
+    kind: other
+    label: OA monotherapy, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 3
+    reported_percentage: 16
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c096
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, six to eight hours daily
+  predicate: occurs_in
+  object:
+    kind: other
+    label: OA monotherapy, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 9
+    reported_percentage: 47
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c097
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, five hours daily or less
+  predicate: occurs_in
+  object:
+    kind: other
+    label: OA monotherapy, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 4
+    reported_percentage: 21
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c098
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, as needed
+  predicate: occurs_in
+  object:
+    kind: other
+    label: OA monotherapy, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 3
+    reported_percentage: 16
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c099
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, over eight hours daily
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Bridge to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 2
+    reported_percentage: 40
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c100
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, six to eight hours daily
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Bridge to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 1
+    reported_percentage: 20
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c101
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, five hours daily or less
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Bridge to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 2
+    reported_percentage: 40
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c102
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, as needed
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Bridge to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 0
+    reported_percentage: 0
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c103
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, over eight hours daily
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 9
+    reported_percentage: 36
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c104
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, six to eight hours daily
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 12
+    reported_percentage: 48
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c105
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, five hours daily or less
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 4
+    reported_percentage: 16
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c106
+  subject:
+    kind: measured_outcome
+    label: Ventilation at 24 months, as needed
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Switch to OA, ventilatory duration subset
+    description: Clinical subgroup of the Italian registry cohort with type I SMA
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    patient_count: 0
+    reported_percentage: 0
+  locator:
+    section: Results
+    figure_or_table: Table 5
+  rests_on: figure
+  notes: The table reports counts and percentages without explicitly giving the denominators for these rows.
+  significance: not_tested
+- claim_id: PMC13394819.c107
+  subject:
+    kind: measured_outcome
+    label: Both gastrostomy and noninvasive ventilation during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: itasmac
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - breathing
+  reported_stats:
+    numerator: 2
+    denominator: 64
+  locator:
+    section: Discussion
+    quote: When other aspects were considered, of the infants who had no obvious respiratory or bulbar impairment at the time of treatment, < 5% (3/64) required a gastrostomy (2 during the 1st year and 1 during the 2nd year of follow‐up) and 12% required non‐invasive ventilation (8/64) (5 during the 1st year and 3 during the 2nd year of follow‐up); of these, only 2 individuals needed both gastrostomy and non‐invasive ventilation.
+  rests_on: text
+  significance: not_tested
+discrepancies:
+- discrepancy_id: PMC13394819.d01
+  kind: within_paper
+  statements:
+  - quote: 'After adjusting for baseline CHOP‐INTEND scores and SMN2 copy number, patients who switched to OA showed significantly slower improvement compared to patients who received OA as monotherapy (Time × Long‐term interaction: β = −3.76, 95% CI: −7.30 to −0.22, p = 0.038).'
+    locator:
+      section: Results
+      figure_or_table: Table 2
+  - quote: The observed slower improvement in patients who switched to OA (β = −4.15, p = 0.021) represents an effect beyond their higher starting scores and cannot be attributed solely to ceiling constraints.
+    locator:
+      section: Discussion
+  claim_ids:
+  - PMC13394819.c018
+- discrepancy_id: PMC13394819.d02
+  kind: within_paper
+  statements:
+  - quote: 'The cohort included patients with varying pretreatment histories, categorized into three groups: monotherapy (OA only), bridge therapy (transition to OA within 3 months of starting nusinersen or risdiplam), or switch therapy (transition to OA after more than 3 months of nusinersen or risdiplam treatment) [29].'
+    locator:
+      section: Methods
+  - quote: Bridge (< 2 months) vs. Monotherapy 1.18 −2.44 to 4.80 0.523 Long‐term (≥ 2 months) vs. Monotherapy −0.20 −3.43 to 3.04 0.904
+    locator:
+      section: Results
+      figure_or_table: Table 2
+  claim_ids:
+  - PMC13394819.c015
+  - PMC13394819.c016
+  - PMC13394819.c017
+  - PMC13394819.c018
+- discrepancy_id: PMC13394819.d03
+  kind: within_paper
+  statements:
+  - quote: Of 49 non‐sitters at baseline, 39 (80%) achieved sitting and 5 (10%) achieved walking.
+    locator:
+      section: Abstract
+  - quote: Forty out of 49 non‐sitter at OA initiation achieved sitting position (80%), while 5 achieved independent walking (10%).
+    locator:
+      section: Results
+      figure_or_table: Table 3
+  claim_ids:
+  - PMC13394819.c021
