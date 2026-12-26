@@ -1,0 +1,145 @@
+schema_version: '0.4'
+paper_id: PMC8087404
+models:
+- model_id: md
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: exon 51 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 8ea77228c1c89db718ddfb6ab556f1af911bb01af3c40eb875067894588363bb
+- model_id: hd
+  taxon: NCBITaxon:9606
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: DMD
+      id: ENSG00000198947
+    detail: exon 51 deletion
+  delivery:
+    mode: in_culture
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: Starting with an iPSC line
+    sentence_sha256: 416789c96362d674e6f1c2b8eec103e8e5a9e0f7a3bc5012b1231199dd918cfa
+contexts:
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: juvenile
+  model_id: md
+- context_id: heart
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: cardiac muscle cell
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: day 30 of differentiation
+  model_id: hd
+  strain_or_population: iPSC-derived cardiomyocytes
+experiments:
+- experiment_id: e01
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5G
+  assay: UNRESOLVED:calcium transient analysis
+  design: cross_sectional
+  context_id: heart
+  reported_n: 216 cells across three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5G
+  assay: UNRESOLVED:calcium transient analysis
+  design: cross_sectional
+  context_id: heart
+  reported_n: 216 cells across three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 5G
+  assay: UNRESOLVED:calcium transient analysis
+  design: cross_sectional
+  context_id: heart
+  reported_n: 216 cells across three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 5G
+  assay: UNRESOLVED:calcium transient analysis
+  design: cross_sectional
+  context_id: heart
+  reported_n: 216 cells across three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5G
+  assay: UNRESOLVED:calcium transient analysis
+  design: cross_sectional
+  context_id: heart
+  reported_n: 216 cells across three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited

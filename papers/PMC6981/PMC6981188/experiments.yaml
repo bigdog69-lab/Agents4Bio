@@ -1,0 +1,219 @@
+schema_version: '0.4'
+paper_id: PMC6981188
+models:
+- model_id: rd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Pde6c
+      id: ENSMUSG00000024992
+    detail: homozygous cpfl1
+  - action: mutation
+    entity:
+      kind: gene
+      label: Gnat1
+      id: ENSMUSG00000034837
+    detail: homozygous IRD2
+  delivery:
+    mode: germline
+  models_disease: []
+- model_id: rod
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Gnat1
+      id: ENSMUSG00000034837
+    detail: homozygous IRD2
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: inherited retinal dystrophy
+      id: MONDO:0019118
+    short_anchor: We also used MMEJ-mediated mutation
+    sentence_sha256: 0814d404b14550d43ae46ac22ff923c428f0c146b0edde0017c047b1f96690b9
+- model_id: cone
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Pde6c
+      id: ENSMUSG00000024992
+    detail: homozygous cpfl1
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: rd
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: young adult
+  model_id: rd
+- context_id: rod
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: young adult
+  model_id: rod
+- context_id: cone
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: young adult
+  model_id: cone
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: young adult
+experiments:
+- experiment_id: e01
+  locator: Figure 3a
+  assay: UNRESOLVED:flash visual evoked potential recording
+  design: cross_sectional
+  context_id: rd
+  reported_n: 9 eyes per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3b
+  assay: UNRESOLVED:pattern visual evoked potential recording
+  design: cross_sectional
+  context_id: rd
+  reported_n: 11 treated and 10 untreated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3d
+  assay: UNRESOLVED:optomotor response
+  design: cross_sectional
+  context_id: rd
+  reported_n: 10 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3d
+  assay: UNRESOLVED:optomotor response
+  design: cross_sectional
+  context_id: rd
+  reported_n: 4 versus 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4b
+  assay: UNRESOLVED:flash visual evoked potential recording
+  design: cross_sectional
+  context_id: rod
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4b
+  assay: UNRESOLVED:flash visual evoked potential recording
+  design: cross_sectional
+  context_id: rod
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4b
+  assay: UNRESOLVED:flash visual evoked potential recording
+  design: cross_sectional
+  context_id: rod
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3c
+  assay: UNRESOLVED:behavioral observation
+  design: cross_sectional
+  context_id: rd
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3c
+  assay: UNRESOLVED:behavioral observation
+  design: cross_sectional
+  context_id: rd
+  reported_n: 9
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3c
+  assay: UNRESOLVED:behavioral observation
+  design: cross_sectional
+  context_id: cone
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4c
+  assay: UNRESOLVED:behavioral observation
+  design: cross_sectional
+  context_id: rod
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4c
+  assay: UNRESOLVED:behavioral observation
+  design: cross_sectional
+  context_id: rod
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4c
+  assay: UNRESOLVED:behavioral observation
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure 7b–d
+  assay: UNRESOLVED:pattern visual evoked potential recording
+  design: cross_sectional
+  context_id: rod
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figure 7b–d
+  assay: UNRESOLVED:optomotor response
+  design: cross_sectional
+  context_id: rod
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

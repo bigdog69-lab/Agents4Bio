@@ -1,0 +1,756 @@
+schema_version: '0.4'
+paper_id: PMC9843062
+claims:
+- claim_id: PMC9843062.c01
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Tumors carrying a KRAS variant
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: increase
+  context_id: fresh
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - surface
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Patients with KRAS mutations showed a higher level of CD47 expression on the tumor cell surface (Figure 2A and Supplemental Figure
+      4A).
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild-type tumors from the same cohort
+  notes: Cell surface signal in aggregate human tumor specimens.
+- claim_id: PMC9843062.c02
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: increase
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13A
+    quote: We performed IHC analysis of CD47, p-STAT3, and p-AKT and found that CD47 levels were consistently higher in the tumor tissues
+      than in the normal control tissues (Supplemental Figure 13A).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched adjacent normal lung tissue
+- claim_id: PMC9843062.c03
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Higher tumor grade
+  direction: increase
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13B
+    quote: High CD47 expression was also positively correlated with advanced tumor grade and poor survival (Supplemental Figure 13, B and
+      C).
+  significance: not_reported
+  comparison:
+    type: multi_level
+- claim_id: PMC9843062.c04
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  - clin
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13C
+    quote: High CD47 expression was also positively correlated with advanced tumor grade and poor survival (Supplemental Figure 13, B and
+      C).
+  significance: not_reported
+  comparison:
+    type: survival
+  notes: The main text describes the prognostic direction. Hazard ratios are not assigned separately without the supplementary curves.
+- claim_id: PMC9843062.c05
+  subject:
+    kind: measured_outcome
+    label: High phospho-AKT staining
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  - clin
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13D
+    quote: Moreover, while high p-AKT expression was positively correlated with poor overall survival in patients with lung adenocarcinoma,
+      coordinated activation of KRAS (p-AKThi) and CD47 further increased the probability of a poor prognosis (Supplemental Figure 13, D
+      and E; HR, 1.81 vs.
+  significance: not_reported
+  comparison:
+    type: survival
+  notes: The main text describes the prognostic direction. Hazard ratios are not assigned separately without the supplementary curves.
+- claim_id: PMC9843062.c06
+  subject:
+    kind: measured_outcome
+    label: High phospho-AKT and CD47 staining
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  - clin
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13E
+    quote: Moreover, while high p-AKT expression was positively correlated with poor overall survival in patients with lung adenocarcinoma,
+      coordinated activation of KRAS (p-AKThi) and CD47 further increased the probability of a poor prognosis (Supplemental Figure 13, D
+      and E; HR, 1.81 vs.
+  significance: not_reported
+  comparison:
+    type: survival
+  notes: The main text describes the prognostic direction. Hazard ratios are not assigned separately without the supplementary curves.
+- claim_id: PMC9843062.c07
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: High phospho-AKT staining
+  direction: increase
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    quote: As expected, both CD47 and p-STAT3 levels were higher in the high p-AKT group than in the low p-AKT group (Figure 7A).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Low phospho-AKT staining
+  notes: Expression categories in clinical specimens. No genotype information was available for this cohort.
+- claim_id: PMC9843062.c08
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: High phospho-AKT staining
+  direction: increase
+  context_id: one
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tma
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    quote: As expected, both CD47 and p-STAT3 levels were higher in the high p-AKT group than in the low p-AKT group (Figure 7A).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Low phospho-AKT staining
+  notes: Expression categories in clinical specimens. No genotype information was available for this cohort.
+- claim_id: PMC9843062.c09
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Tumors carrying a KRAS variant
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: increase
+  context_id: two
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - array
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    quote: Compared with KRASWT tumors, the tumor samples with KRAS mutations displayed higher expression of CD47 and p-STAT3 (Figure 7B).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild-type tumors from the same cohort
+  notes: Aggregate distribution of staining scores.
+- claim_id: PMC9843062.c10
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Tumors carrying a KRAS variant
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: increase
+  context_id: two
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - array
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    quote: Compared with KRASWT tumors, the tumor samples with KRAS mutations displayed higher expression of CD47 and p-STAT3 (Figure 7B).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild-type tumors from the same cohort
+  notes: Aggregate distribution of staining scores.
+- claim_id: PMC9843062.c11
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: disease
+    label: KRAS-mutant lung adenocarcinoma
+  direction: increase
+  context_id: two
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - array
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13F
+    quote: In both KRASMUT and KRASWT patients, we found that CD47 was highly expressed in the tumor samples compared with their normal counterpart
+      samples (Supplemental Figure 13F).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched adjacent normal lung tissue in KRAS-mutant cases
+- claim_id: PMC9843062.c12
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: disease
+    label: KRAS wild-type lung adenocarcinoma
+  direction: increase
+  context_id: two
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - array
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13F
+    quote: In both KRASMUT and KRASWT patients, we found that CD47 was highly expressed in the tumor samples compared with their normal counterpart
+      samples (Supplemental Figure 13F).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched adjacent normal lung tissue in KRAS wild-type cases
+- claim_id: PMC9843062.c13
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Tumors carrying a KRAS variant
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: increase
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: In the tumor samples, CD47 and p-STAT3 expression levels were much higher in the KRASMUT patients than in the KRASWT patients
+      (Figure 7, C and D).
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    threshold_p: 0.0001
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild-type tumors from the same cohort
+- claim_id: PMC9843062.c14
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: increase
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blot
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13G–I
+    quote: CD47 and p-STAT3 protein levels were consistently upregulated, and miR-34a was downregulated in the lung adenocarcinoma samples
+      compared with the paired normal controls, regardless of KRAS mutation status (Supplemental Figure 13, G-I).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched adjacent normal lung tissue
+  notes: Reported in both tumor genotype groups.
+- claim_id: PMC9843062.c15
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Tumors carrying a KRAS variant
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: increase
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    quote: In the tumor samples, CD47 and p-STAT3 expression levels were much higher in the KRASMUT patients than in the KRASWT patients
+      (Figure 7, C and D).
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    threshold_p: 0.0001
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild-type tumors from the same cohort
+- claim_id: PMC9843062.c16
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: increase
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blot
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13G–I
+    quote: CD47 and p-STAT3 protein levels were consistently upregulated, and miR-34a was downregulated in the lung adenocarcinoma samples
+      compared with the paired normal controls, regardless of KRAS mutation status (Supplemental Figure 13, G-I).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched adjacent normal lung tissue
+  notes: Reported in both tumor genotype groups.
+- claim_id: PMC9843062.c17
+  subject:
+    kind: rna
+    label: MIR34A
+    id: ENSG00000284357
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Tumors carrying a KRAS variant
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: decrease
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - microrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    quote: The opposite trend was observed for miR-34a (Figure 7E).
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    threshold_p: 0.0001
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild-type tumors from the same cohort
+- claim_id: PMC9843062.c18
+  subject:
+    kind: rna
+    label: MIR34A
+    id: ENSG00000284357
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: decrease
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - microrna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13G–I
+    quote: CD47 and p-STAT3 protein levels were consistently upregulated, and miR-34a was downregulated in the lung adenocarcinoma samples
+      compared with the paired normal controls, regardless of KRAS mutation status (Supplemental Figure 13, G-I).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched adjacent normal lung tissue
+  notes: Reported in both tumor genotype groups.
+- claim_id: PMC9843062.c19
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: negatively_associated_with
+  object:
+    kind: rna
+    label: MIR34A
+    id: ENSG00000284357
+  direction: decrease
+  context_id: mut
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mutblot
+  - mutrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    quote: The tight correlation between KRAS mutation status and CD47, p-STAT3, and miR-34a expression levels was further demonstrated by
+      Pearson's correlation coefficient analysis, in which a reciprocal expression pattern between p-STAT3 and miR-34a and between CD47 and
+      miR-34a, as well as a coincident pattern between p-STAT3 and CD47, were observed in KRASMUT patients but not in KRASWT patients (Figure
+      7, F and G).
+  significance: not_reported
+  reported_stats:
+    pearson_r: -0.925
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation of log fold changes in paired tissue. No per-panel significance marker assumed.
+- claim_id: PMC9843062.c20
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: increase
+  context_id: mut
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mutblot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    quote: The tight correlation between KRAS mutation status and CD47, p-STAT3, and miR-34a expression levels was further demonstrated by
+      Pearson's correlation coefficient analysis, in which a reciprocal expression pattern between p-STAT3 and miR-34a and between CD47 and
+      miR-34a, as well as a coincident pattern between p-STAT3 and CD47, were observed in KRASMUT patients but not in KRASWT patients (Figure
+      7, F and G).
+  significance: not_reported
+  reported_stats:
+    pearson_r: 0.833
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation of log fold changes in paired tissue. No per-panel significance marker assumed.
+- claim_id: PMC9843062.c21
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: negatively_associated_with
+  object:
+    kind: rna
+    label: MIR34A
+    id: ENSG00000284357
+  direction: decrease
+  context_id: mut
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mutblot
+  - mutrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    quote: The tight correlation between KRAS mutation status and CD47, p-STAT3, and miR-34a expression levels was further demonstrated by
+      Pearson's correlation coefficient analysis, in which a reciprocal expression pattern between p-STAT3 and miR-34a and between CD47 and
+      miR-34a, as well as a coincident pattern between p-STAT3 and CD47, were observed in KRASMUT patients but not in KRASWT patients (Figure
+      7, F and G).
+  significance: not_reported
+  reported_stats:
+    pearson_r: -0.755
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation of log fold changes in paired tissue. No per-panel significance marker assumed.
+- claim_id: PMC9843062.c22
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: MIR34A
+    id: ENSG00000284357
+  direction: 'null'
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtblot
+  - wtrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7G
+    quote: The tight correlation between KRAS mutation status and CD47, p-STAT3, and miR-34a expression levels was further demonstrated by
+      Pearson's correlation coefficient analysis, in which a reciprocal expression pattern between p-STAT3 and miR-34a and between CD47 and
+      miR-34a, as well as a coincident pattern between p-STAT3 and CD47, were observed in KRASMUT patients but not in KRASWT patients (Figure
+      7, F and G).
+  significance: not_reported
+  reported_stats:
+    pearson_r: -0.235
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation of log fold changes in paired tissue. The authors report no corresponding relationship in this group.
+- claim_id: PMC9843062.c23
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: not_associated_with
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: 'null'
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtblot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7G
+    quote: The tight correlation between KRAS mutation status and CD47, p-STAT3, and miR-34a expression levels was further demonstrated by
+      Pearson's correlation coefficient analysis, in which a reciprocal expression pattern between p-STAT3 and miR-34a and between CD47 and
+      miR-34a, as well as a coincident pattern between p-STAT3 and CD47, were observed in KRASMUT patients but not in KRASWT patients (Figure
+      7, F and G).
+  significance: not_reported
+  reported_stats:
+    pearson_r: 0.096
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation of log fold changes in paired tissue. The authors report no corresponding relationship in this group.
+- claim_id: PMC9843062.c24
+  subject:
+    kind: protein
+    label: CD47
+    id: ENSG00000196776
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: MIR34A
+    id: ENSG00000284357
+  direction: 'null'
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtblot
+  - wtrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7G
+    quote: The tight correlation between KRAS mutation status and CD47, p-STAT3, and miR-34a expression levels was further demonstrated by
+      Pearson's correlation coefficient analysis, in which a reciprocal expression pattern between p-STAT3 and miR-34a and between CD47 and
+      miR-34a, as well as a coincident pattern between p-STAT3 and CD47, were observed in KRASMUT patients but not in KRASWT patients (Figure
+      7, F and G).
+  significance: not_reported
+  reported_stats:
+    pearson_r: -0.216
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation of log fold changes in paired tissue. The authors report no corresponding relationship in this group.

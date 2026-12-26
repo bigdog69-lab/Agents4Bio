@@ -1,0 +1,195 @@
+schema_version: '0.4'
+paper_id: PMC9843062
+models: []
+contexts:
+- context_id: fresh
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  strain_or_population: Fresh lung resections
+- context_id: one
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  strain_or_population: Commercial tissue microarray
+- context_id: two
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  strain_or_population: Second tissue microarray
+- context_id: three
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  strain_or_population: Paired tissue cohort
+- context_id: mut
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  strain_or_population: KRAS-mutant tumors in paired tissue cohort
+- context_id: wt
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  strain_or_population: KRAS wild-type tumors in paired tissue cohort
+experiments:
+- experiment_id: surface
+  locator: Figure 2A
+  assay: OBI:0000916
+  context_id: fresh
+  design: retrospective_cohort
+  reported_n: 6 KRAS-mutant and 12 wild-type cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tma
+  locator: Figure 7A
+  assay: OBI:0001986
+  context_id: one
+  design: retrospective_cohort
+  reported_n: 157 cases, including 59 with high and 98 with low phospho-AKT
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: clin
+  locator: Supplementary Figure 13B–E
+  assay: OBI:0200194
+  context_id: one
+  design: retrospective_cohort
+  reported_n: 157 cases in the tissue cohort, evaluable survival count unspecified
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: array
+  locator: Figure 7B
+  assay: OBI:0001986
+  context_id: two
+  design: retrospective_cohort
+  reported_n: 12 KRAS-mutant and 28 wild-type cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: blot
+  locator: Figure 7C–D
+  assay: OBI:0000854
+  context_id: three
+  design: retrospective_cohort
+  reported_n: 30 KRAS-mutant and 70 wild-type cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: microrna
+  locator: Figure 7E
+  assay: OBI:0000893
+  context_id: three
+  design: retrospective_cohort
+  reported_n: 30 KRAS-mutant and 70 wild-type cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mutblot
+  locator: Figure 7F
+  assay: OBI:0000854
+  context_id: mut
+  design: retrospective_cohort
+  reported_n: 30 KRAS-mutant cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mutrna
+  locator: Figure 7F
+  assay: OBI:0000893
+  context_id: mut
+  design: retrospective_cohort
+  reported_n: 30 KRAS-mutant cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wtblot
+  locator: Figure 7G
+  assay: OBI:0000854
+  context_id: wt
+  design: retrospective_cohort
+  reported_n: 70 KRAS wild-type cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wtrna
+  locator: Figure 7G
+  assay: OBI:0000893
+  context_id: wt
+  design: retrospective_cohort
+  reported_n: 70 KRAS wild-type cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

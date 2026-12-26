@@ -1,0 +1,434 @@
+schema_version: '0.4'
+paper_id: PMC9896022
+models: []
+contexts:
+- context_id: coad
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Colon
+    id: UBERON:0001155
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: COAD and reference samples
+- context_id: gbm
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: GBM and reference samples
+- context_id: laml
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: LAML and reference samples
+- context_id: lgg
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: LGG and reference samples
+- context_id: lgggroup
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lower grade glioma
+    id: MONDO:0021637
+- context_id: ov
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Ovary
+    id: UBERON:0000992
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: OV and reference samples
+- context_id: paad
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: PAAD and reference samples
+- context_id: paadgroup
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Pancreatic adenocarcinoma
+    id: MONDO:0006047
+- context_id: read
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Rectum
+    id: UBERON:0001052
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: READ and reference samples
+- context_id: stad
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Stomach
+    id: UBERON:0000945
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: STAD and reference samples
+- context_id: thca
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Thyroid gland
+    id: UBERON:0002046
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: THCA and reference samples
+- context_id: ucec
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Endometrium
+    id: UBERON:0001295
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: UCEC and reference samples
+- context_id: accgroup
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Adrenal cortex
+    id: UBERON:0001235
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Adrenal cortex carcinoma
+    id: MONDO:0006639
+- context_id: atlas
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Normal human tissue panel
+experiments:
+- experiment_id: coadexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: coad
+  design: in_silico_reanalysis
+  reported_n: 275 tumor and 349 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: gbmexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: gbm
+  design: in_silico_reanalysis
+  reported_n: 163 tumor and 207 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: lamlexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: laml
+  design: in_silico_reanalysis
+  reported_n: 173 tumor and 70 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: lggexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: lgg
+  design: in_silico_reanalysis
+  reported_n: 518 tumor and 207 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: lggos
+  locator: Supplementary Figure 1
+  assay: OBI:0200194
+  context_id: lgggroup
+  design: retrospective_cohort
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: lggprog
+  locator: Supplementary Figure 4A–C
+  assay: OBI:0001271
+  context_id: lgggroup
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: ovexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: ov
+  design: in_silico_reanalysis
+  reported_n: 426 tumor and 88 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: paadexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: paad
+  design: in_silico_reanalysis
+  reported_n: 179 tumor and 171 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: paados
+  locator: Supplementary Figure 1
+  assay: OBI:0200194
+  context_id: paadgroup
+  design: retrospective_cohort
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: paadprog
+  locator: Supplementary Figure 4A–C
+  assay: OBI:0001271
+  context_id: paadgroup
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: readexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: read
+  design: in_silico_reanalysis
+  reported_n: 92 tumor and 318 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: stadexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: stad
+  design: in_silico_reanalysis
+  reported_n: 408 tumor and 211 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: thcaexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: thca
+  design: in_silico_reanalysis
+  reported_n: 512 tumor and 337 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: ucecexp
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: ucec
+  design: in_silico_reanalysis
+  reported_n: 174 tumor and 91 reference samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: accos
+  locator: Supplementary Figure 1
+  assay: OBI:0200194
+  context_id: accgroup
+  design: retrospective_cohort
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: accprog
+  locator: Supplementary Figure 4A–C
+  assay: OBI:0001271
+  context_id: accgroup
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Population summaries for the indicated cancer group
+- experiment_id: hpa
+  locator: Figure 5A
+  assay: UNRESOLVED:protein atlas tissue abundance scores
+  context_id: atlas
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: Human Protein Atlas
+    use: reused
+    source_kind: atlas
+    locatable: false
+    described_as: Normal tissue protein scores

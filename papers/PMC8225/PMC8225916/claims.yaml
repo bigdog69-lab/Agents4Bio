@@ -1,0 +1,1281 @@
+schema_version: '0.4'
+paper_id: PMC8225916
+claims:
+- claim_id: PMC8225916.c01
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - liverq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 1A, the RT-PCR analysis showed that CD11B and CD68 mRNA levels were much higher in BA patients than in control subjects (Fig.
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    threshold_p: 0.05
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c02
+  subject:
+    kind: measured_outcome
+    label: CD11b positive cells per field
+    measures:
+      kind: protein
+      label: ITGAM
+      id: ENSG00000169896
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - counts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B–C
+    quote: Immunofluorescence (IF) staining showed that the infiltration of CD11B+ monocytes/macrophages and the number of CD68+ macrophages
+      increased in livers of BA patients (Fig.
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    threshold_p: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c03
+  subject:
+    kind: rna
+    label: CD68
+    id: ENSG00000129226
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - liverq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: 1A, the RT-PCR analysis showed that CD11B and CD68 mRNA levels were much higher in BA patients than in control subjects (Fig.
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    threshold_p: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c04
+  subject:
+    kind: measured_outcome
+    label: CD68 positive cells per field
+    measures:
+      kind: protein
+      label: CD68
+      id: ENSG00000129226
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - counts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B–C
+    quote: Immunofluorescence (IF) staining showed that the infiltration of CD11B+ monocytes/macrophages and the number of CD68+ macrophages
+      increased in livers of BA patients (Fig.
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    threshold_p: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c05
+  subject:
+    kind: cell_type
+    label: CD68-positive macrophages
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Liver parenchyma
+    id: UBERON:0001280
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: The CD68+ macrophages mainly accumulated in the parenchymal area (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c06
+  subject:
+    kind: cell_type
+    label: CD11b-positive cells
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Peribiliary area
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: The CD11B+ cells infiltrated and accumulated in the peribiliary areas and the fibrotic niche.
+  significance: not_tested
+- claim_id: PMC8225916.c07
+  subject:
+    kind: cell_type
+    label: CD11b-positive cells
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Fibrotic niche
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: The CD11B+ cells infiltrated and accumulated in the peribiliary areas and the fibrotic niche.
+  significance: not_tested
+- claim_id: PMC8225916.c08
+  subject:
+    kind: cell_type
+    label: CD206-positive macrophages
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Liver parenchyma
+    id: UBERON:0001280
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: Interestingly, both pro-inflammatory (iNOS+) and anti-inflammatory (CD206+) macrophages were observed in the parenchyma, the peribiliary
+      areas, and around the fibrotic niche (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c09
+  subject:
+    kind: cell_type
+    label: CD206-positive macrophages
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Peribiliary area
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: Interestingly, both pro-inflammatory (iNOS+) and anti-inflammatory (CD206+) macrophages were observed in the parenchyma, the peribiliary
+      areas, and around the fibrotic niche (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c10
+  subject:
+    kind: cell_type
+    label: CD206-positive macrophages
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Fibrotic niche
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: Interestingly, both pro-inflammatory (iNOS+) and anti-inflammatory (CD206+) macrophages were observed in the parenchyma, the peribiliary
+      areas, and around the fibrotic niche (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c11
+  subject:
+    kind: cell_type
+    label: iNOS-positive macrophages
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Liver parenchyma
+    id: UBERON:0001280
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: Interestingly, both pro-inflammatory (iNOS+) and anti-inflammatory (CD206+) macrophages were observed in the parenchyma, the peribiliary
+      areas, and around the fibrotic niche (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c12
+  subject:
+    kind: cell_type
+    label: iNOS-positive macrophages
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Peribiliary area
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: Interestingly, both pro-inflammatory (iNOS+) and anti-inflammatory (CD206+) macrophages were observed in the parenchyma, the peribiliary
+      areas, and around the fibrotic niche (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c13
+  subject:
+    kind: cell_type
+    label: iNOS-positive macrophages
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Fibrotic niche
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D–E
+    quote: Interestingly, both pro-inflammatory (iNOS+) and anti-inflammatory (CD206+) macrophages were observed in the parenchyma, the peribiliary
+      areas, and around the fibrotic niche (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c14
+  subject:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Fibrotic niche
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - tem
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: The transmission electron microscope (TEM) analysis also showed the macrophages presented in the fibrotic niche and hepatic vascule
+      (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c15
+  subject:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Hepatic vasculature
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - tem
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    quote: The transmission electron microscope (TEM) analysis also showed the macrophages presented in the fibrotic niche and hepatic vascule
+      (Fig.
+  significance: not_tested
+- claim_id: PMC8225916.c16
+  subject:
+    kind: rna
+    label: CXCL3
+    id: ENSG00000163734
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: RT-PCR analysis also showed that the mRNA levels of C-X-C motif chemokine ligand 3 (CXCL3), monocyte chemoattractant protein-1
+      (MCP-1, CCL2) and its receptor chemokine (C-C motif) receptor 2 (CCR2) were higher in livers of BA patients than in controls, but not
+      significant (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c17
+  subject:
+    kind: rna
+    label: CCL2
+    id: ENSG00000108691
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: RT-PCR analysis also showed that the mRNA levels of C-X-C motif chemokine ligand 3 (CXCL3), monocyte chemoattractant protein-1
+      (MCP-1, CCL2) and its receptor chemokine (C-C motif) receptor 2 (CCR2) were higher in livers of BA patients than in controls, but not
+      significant (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c18
+  subject:
+    kind: rna
+    label: CCR2
+    id: ENSG00000121807
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: RT-PCR analysis also showed that the mRNA levels of C-X-C motif chemokine ligand 3 (CXCL3), monocyte chemoattractant protein-1
+      (MCP-1, CCL2) and its receptor chemokine (C-C motif) receptor 2 (CCR2) were higher in livers of BA patients than in controls, but not
+      significant (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c19
+  subject:
+    kind: rna
+    label: CCL20
+    id: ENSG00000115009
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The pro-inflammatory markers, chemokine (C-C motif) ligand 20 (CCL20), interleukin 6 (IL6), and C-X-C motif chemokine ligand 8
+      (CXCL8, IL8), were increased significantly in livers of BA patients relative to controls (Fig.
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c20
+  subject:
+    kind: rna
+    label: IL6
+    id: ENSG00000136244
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The pro-inflammatory markers, chemokine (C-C motif) ligand 20 (CCL20), interleukin 6 (IL6), and C-X-C motif chemokine ligand 8
+      (CXCL8, IL8), were increased significantly in livers of BA patients relative to controls (Fig.
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c21
+  subject:
+    kind: rna
+    label: CXCL8
+    id: ENSG00000169429
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The pro-inflammatory markers, chemokine (C-C motif) ligand 20 (CCL20), interleukin 6 (IL6), and C-X-C motif chemokine ligand 8
+      (CXCL8, IL8), were increased significantly in livers of BA patients relative to controls (Fig.
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c22
+  subject:
+    kind: rna
+    label: KRT19
+    id: ENSG00000171345
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The marker genes for cholangiocyte proliferation and liver fibrosis, including keratin 19 (KRT19), actin, alpha 2 smooth muscle
+      (ACTA2), collagen type I alpha 1 (COL1A1), and cystic fibrosis transmembrane conductance regulator (CFTR), were increased markedly
+      in livers of BA patients compared to controls (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c23
+  subject:
+    kind: rna
+    label: ACTA2
+    id: ENSG00000107796
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The marker genes for cholangiocyte proliferation and liver fibrosis, including keratin 19 (KRT19), actin, alpha 2 smooth muscle
+      (ACTA2), collagen type I alpha 1 (COL1A1), and cystic fibrosis transmembrane conductance regulator (CFTR), were increased markedly
+      in livers of BA patients compared to controls (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c24
+  subject:
+    kind: rna
+    label: COL1A1
+    id: ENSG00000108821
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The marker genes for cholangiocyte proliferation and liver fibrosis, including keratin 19 (KRT19), actin, alpha 2 smooth muscle
+      (ACTA2), collagen type I alpha 1 (COL1A1), and cystic fibrosis transmembrane conductance regulator (CFTR), were increased markedly
+      in livers of BA patients compared to controls (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c25
+  subject:
+    kind: rna
+    label: CFTR
+    id: ENSG00000001626
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: increase
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The marker genes for cholangiocyte proliferation and liver fibrosis, including keratin 19 (KRT19), actin, alpha 2 smooth muscle
+      (ACTA2), collagen type I alpha 1 (COL1A1), and cystic fibrosis transmembrane conductance regulator (CFTR), were increased markedly
+      in livers of BA patients compared to controls (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+- claim_id: PMC8225916.c26
+  subject:
+    kind: rna
+    label: ICAM1
+    id: ENSG00000090339
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The mRNA expression levels of angiogenesis genes, including intercellular adhesion molecule-1 (ICAM1), platelet and endothelial
+      cell adhesion molecule-1 (PECAM), C-type lectin domain family 4 member G (CLEC4G), and alanyl aminopeptidase and membrane (ANPEP),
+      were also increased in the livers of BA patients compared to controls, but did not reach significance (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c27
+  subject:
+    kind: rna
+    label: PECAM1
+    id: ENSG00000261371
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The mRNA expression levels of angiogenesis genes, including intercellular adhesion molecule-1 (ICAM1), platelet and endothelial
+      cell adhesion molecule-1 (PECAM), C-type lectin domain family 4 member G (CLEC4G), and alanyl aminopeptidase and membrane (ANPEP),
+      were also increased in the livers of BA patients compared to controls, but did not reach significance (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c28
+  subject:
+    kind: rna
+    label: CLEC4G
+    id: ENSG00000182566
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The mRNA expression levels of angiogenesis genes, including intercellular adhesion molecule-1 (ICAM1), platelet and endothelial
+      cell adhesion molecule-1 (PECAM), C-type lectin domain family 4 member G (CLEC4G), and alanyl aminopeptidase and membrane (ANPEP),
+      were also increased in the livers of BA patients compared to controls, but did not reach significance (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c29
+  subject:
+    kind: rna
+    label: ANPEP
+    id: ENSG00000166825
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Biliary atresia
+    id: MONDO:0008867
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: The mRNA expression levels of angiogenesis genes, including intercellular adhesion molecule-1 (ICAM1), platelet and endothelial
+      cell adhesion molecule-1 (PECAM), C-type lectin domain family 4 member G (CLEC4G), and alanyl aminopeptidase and membrane (ANPEP),
+      were also increased in the livers of BA patients compared to controls, but did not reach significance (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-tumor liver adjacent to hepatoblastoma
+  notes: A higher point estimate was reported without statistical significance.
+- claim_id: PMC8225916.c30
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: CD68
+    id: ENSG00000129226
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: The linear regression analysis showed that the relative mRNA level of hepatic CD11B was correlated with CD68, CCL2, CCR2, and
+      NOS2 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c31
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: CCL2
+    id: ENSG00000108691
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: The linear regression analysis showed that the relative mRNA level of hepatic CD11B was correlated with CD68, CCL2, CCR2, and
+      NOS2 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c32
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: CCR2
+    id: ENSG00000121807
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: The linear regression analysis showed that the relative mRNA level of hepatic CD11B was correlated with CD68, CCL2, CCR2, and
+      NOS2 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c33
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: NOS2
+    id: ENSG00000007171
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: The linear regression analysis showed that the relative mRNA level of hepatic CD11B was correlated with CD68, CCL2, CCR2, and
+      NOS2 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c34
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: IL1B
+    id: ENSG00000125538
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: S6), as well as the pro-inflammatory markers, including IL1B, TNFA, and IL6, but there was no significant correlation between
+      relative mRNA level of hepatic CD11B and IL10 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c35
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: TNF
+    id: ENSG00000232810
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: S6), as well as the pro-inflammatory markers, including IL1B, TNFA, and IL6, but there was no significant correlation between
+      relative mRNA level of hepatic CD11B and IL10 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c36
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: associated_with
+  object:
+    kind: rna
+    label: IL6
+    id: ENSG00000136244
+  direction: not_stated
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: S6), as well as the pro-inflammatory markers, including IL1B, TNFA, and IL6, but there was no significant correlation between
+      relative mRNA level of hepatic CD11B and IL10 (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c37
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: IL10
+    id: ENSG00000136634
+  direction: 'null'
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: S6), as well as the pro-inflammatory markers, including IL1B, TNFA, and IL6, but there was no significant correlation between
+      relative mRNA level of hepatic CD11B and IL10 (Fig.
+  significance: not_significant
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c38
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: KRT19
+    id: ENSG00000171345
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c39
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: ACTA2
+    id: ENSG00000107796
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c40
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: COL1A1
+    id: ENSG00000108821
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c41
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: CFTR
+    id: ENSG00000001626
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c42
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: ICAM1
+    id: ENSG00000090339
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c43
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: PECAM1
+    id: ENSG00000261371
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c44
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: CLEC4G
+    id: ENSG00000182566
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c45
+  subject:
+    kind: rna
+    label: ITGAM
+    id: ENSG00000169896
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: ANPEP
+    id: ENSG00000166825
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    quote: In addition, hepatic CD11B mRNA level was positively correlated with mRNA levels of KRT19, ACTA2, COL1A1, CFTR, and angiogenesis
+      marker genes, including ICAM1, PECAM, CLEC4G, and ANPEP (Fig.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Hepatic CD11B transcript is encoded by ITGAM. No slope or P value inferred.
+- claim_id: PMC8225916.c46
+  subject:
+    kind: rna
+    label: H19
+    id: ENSG00000130600
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: CD68-positive macrophage
+    id: CL:0000235
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - fish
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: The fluorescent in situ hybridization assay showed that the H19 was expressed in CD68+ macrophages in the livers of BA patients
+      (Fig.
+  significance: not_tested
+  notes: Human liver panel only.
+- claim_id: PMC8225916.c47
+  subject:
+    kind: rna
+    label: CD68
+    id: ENSG00000129226
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: H19
+    id: ENSG00000130600
+  direction: increase
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pair
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: B Hepatic levels of CD68 were positively correlated with the expression of H19 in livers of BA patients.
+  significance: significant
+  reported_stats:
+    correlation_r: 0.5154
+    p_value: 0.0003
+    read_from_figure: true
+  comparison:
+    type: continuous

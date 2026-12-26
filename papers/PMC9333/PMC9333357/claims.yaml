@@ -1,0 +1,262 @@
+schema_version: '0.4'
+paper_id: PMC9333357
+claims:
+- claim_id: PMC9333357.c01
+  subject:
+    kind: measured_outcome
+    label: synaptic colocalization of GluA1 and PSD95
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: hippocampal neurons
+  direction: present
+  context_id: hip
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: f7a2706b7987fbf77d2675de7c352eb56c34cbfbc496256784d975a8b70b616e
+    short_anchor: co-localized at synapses
+  significance: not_tested
+- claim_id: PMC9333357.c02
+  subject:
+    kind: measured_outcome
+    label: discrete GluA1 and PSD95 nanodomains within synapses
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: hippocampal neurons
+  direction: present
+  context_id: hip
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: a9436ef3cbf3f6f5c1732db7f07a5ba5315f84ce822872a175f3b86df96c4fe7
+    short_anchor: within individual synapses
+  significance: not_tested
+- claim_id: PMC9333357.c03
+  subject:
+    kind: measured_outcome
+    label: nanodomain count per synaptic density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GluA1 nanodomains
+  direction: decrease
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 39c9ea51254f416add544ca832b6f3727006c271b477b4cc9cf6b661cd1fbe95
+    short_anchor: more PSD95 nanodomains
+  comparison:
+    type: two_group
+    comparator:
+      label: PSD95 nanodomains
+  significance: significant
+  reported_stats:
+    p_value: 0.0002
+- claim_id: PMC9333357.c04
+  subject:
+    kind: measured_outcome
+    label: nanodomain diameter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GluA1 nanodomains
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 39c9ea51254f416add544ca832b6f3727006c271b477b4cc9cf6b661cd1fbe95
+    short_anchor: more PSD95 nanodomains
+  comparison:
+    type: two_group
+    comparator:
+      label: PSD95 nanodomains
+  significance: significant
+  reported_stats:
+    p_value: 6.4e-08
+- claim_id: PMC9333357.c05
+  subject:
+    kind: measured_outcome
+    label: distance to postsynaptic density center
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GluA1 nanodomains
+  direction: decrease
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: 07f1ca3527f149b1db0018ac3f39463f01e6889e78c91552c0348e08c9bde7b4
+    short_anchor: closer to the center
+  comparison:
+    type: two_group
+    comparator:
+      label: PSD95 nanodomains
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 5.2e-08
+  notes: About 14 nm closer for GluA1. The text cites a t test and the caption a Mann-Whitney test.
+- claim_id: PMC9333357.c06
+  subject:
+    kind: measured_outcome
+    label: postsynaptic density area
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: separation of GluA1 and PSD95 domains
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: 4559301c7ba0f582bc6d4d080ba5c0b734d931cfcb08a60e8116798948166847
+    short_anchor: unpaired t test
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+  notes: Synapse-level fit with R squared of 0.021.
+- claim_id: PMC9333357.c07
+  subject:
+    kind: measured_outcome
+    label: postsynaptic density area
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: GluA1 and PSD95 colocalization
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 9a3a114549022371c7df1b7739456ef05c5bc5e5de03e33e54f9cf74d176ee42
+    short_anchor: correlated with PSD size
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.0e-15
+  notes: Synapse-level fit with R squared of 0.192.
+- claim_id: PMC9333357.c08
+  subject:
+    kind: measured_outcome
+    label: GluA1 localization density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: inside PSD95 domains
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    sentence_sha256: 3373a1ddf74b438a0014d8c785739fbb684ed5ef2beedba9437253aafd9bf35e
+    short_anchor: higher inside nanodomains
+  comparison:
+    type: two_group
+    comparator:
+      label: elsewhere in the postsynaptic density
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.6e-07
+  notes: One-sample test of the enrichment ratio against unity.
+- claim_id: PMC9333357.c09
+  subject:
+    kind: measured_outcome
+    label: PSD95 localization density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: inside GluA1 domains
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    sentence_sha256: 3373a1ddf74b438a0014d8c785739fbb684ed5ef2beedba9437253aafd9bf35e
+    short_anchor: higher inside nanodomains
+  comparison:
+    type: two_group
+    comparator:
+      label: elsewhere in the postsynaptic density
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 6.1e-06
+  notes: One-sample test of the enrichment ratio against unity.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC9333357.c05
+  statements:
+  - sentence_sha256: 4559301c7ba0f582bc6d4d080ba5c0b734d931cfcb08a60e8116798948166847
+    short_anchor: unpaired t test
+    locator:
+      section: Results
+  - sentence_sha256: cfd22072b2da9dab4efc3129403f32ba272b2749340d01fb9024c22e30c504f7
+    short_anchor: Mann-Whitney test
+    locator:
+      section: Results
+      figure_or_table: Figure 6C

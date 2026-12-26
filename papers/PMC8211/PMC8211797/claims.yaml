@@ -1,0 +1,773 @@
+schema_version: '0.4'
+paper_id: PMC8211797
+claims:
+- claim_id: PMC8211797.c01
+  subject:
+    kind: measured_outcome
+    label: fibrotic area fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: increase
+  context_id: dia
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    short_anchor: As compared to WT mice,
+    sentence_sha256: 8e839bfb0decd46eb7b5ecc3453b038b28e81ed7bbfc42758a4d1d65a9f2fc05
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 10 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+- claim_id: PMC8211797.c02
+  subject:
+    kind: measured_outcome
+    label: fibrotic area fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: decrease
+  context_id: dia
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    short_anchor: As compared to WT mice,
+    sentence_sha256: 8e839bfb0decd46eb7b5ecc3453b038b28e81ed7bbfc42758a4d1d65a9f2fc05
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.021
+- claim_id: PMC8211797.c03
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: decrease
+  context_id: dia
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6e
+    short_anchor: AAV9-iNG treatment also significantly reduced
+    sentence_sha256: a4636cb10499a889e9aaea1c48815814b29bd6233e0d53097580fe745906a85e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 weeks
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.015
+- claim_id: PMC8211797.c04
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: dia
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: By 10 months of age,
+    sentence_sha256: d28d4b29ce4c41e7b342ecf8ae4bcccf6d76869d77aa52ffc0a432dabb9793e0
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.128
+- claim_id: PMC8211797.c05
+  subject:
+    kind: measured_outcome
+    label: myofiber cross-sectional area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: dia
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Although we did not observe
+    sentence_sha256: cb035b79008f1512ae93e730dcada33aa8938b4ec7f2c20bc3c6d4465304c72c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 weeks
+- claim_id: PMC8211797.c06
+  subject:
+    kind: measured_outcome
+    label: similarity of fiber size distribution to wild type
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: increase
+  context_id: dia
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6k
+    short_anchor: 20a, b), the AAV9-iNG treatment
+    sentence_sha256: d3f97bf8e8d7b9e88bfbc5d0795f36260162dcd43142b3307ff3549931647eca
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 weeks
+  notes: Qualitative distribution trend, distinct from the mean cross-sectional area.
+- claim_id: PMC8211797.c07
+  subject:
+    kind: measured_outcome
+    label: fibrotic area fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: increase
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    short_anchor: As compared to WT mice,
+    sentence_sha256: 8e839bfb0decd46eb7b5ecc3453b038b28e81ed7bbfc42758a4d1d65a9f2fc05
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 10 months
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8211797.c08
+  subject:
+    kind: measured_outcome
+    label: fibrotic area fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: decrease
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    short_anchor: As compared to WT mice,
+    sentence_sha256: 8e839bfb0decd46eb7b5ecc3453b038b28e81ed7bbfc42758a4d1d65a9f2fc05
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.025
+- claim_id: PMC8211797.c09
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: decrease
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: AAV9-iNG treatment also significantly reduced
+    sentence_sha256: a4636cb10499a889e9aaea1c48815814b29bd6233e0d53097580fe745906a85e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 weeks
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.022
+- claim_id: PMC8211797.c10
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6h
+    short_anchor: By 10 months of age,
+    sentence_sha256: d28d4b29ce4c41e7b342ecf8ae4bcccf6d76869d77aa52ffc0a432dabb9793e0
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.81
+- claim_id: PMC8211797.c11
+  subject:
+    kind: measured_outcome
+    label: myofiber cross-sectional area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6j
+    short_anchor: Although we did not observe
+    sentence_sha256: cb035b79008f1512ae93e730dcada33aa8938b4ec7f2c20bc3c6d4465304c72c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 weeks
+- claim_id: PMC8211797.c12
+  subject:
+    kind: measured_outcome
+    label: myofiber cross-sectional area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: decrease
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6j
+    short_anchor: i-l Muscle fiber size measurement
+    sentence_sha256: 2621c220da7bb3736386cbbe3a932f79632fc339999cdc0e8f9990ec4f23022d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 10 weeks
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.006
+- claim_id: PMC8211797.c13
+  subject:
+    kind: measured_outcome
+    label: similarity of fiber size distribution to wild type
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: increase
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6l
+    short_anchor: 20a, b), the AAV9-iNG treatment
+    sentence_sha256: d3f97bf8e8d7b9e88bfbc5d0795f36260162dcd43142b3307ff3549931647eca
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 weeks
+  notes: Qualitative distribution trend, distinct from the mean cross-sectional area.
+- claim_id: PMC8211797.c14
+  subject:
+    kind: measured_outcome
+    label: fibrotic area fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: 'null'
+  context_id: ht
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: Consistent with previous studies that
+    sentence_sha256: 84822f77152b25f4936ffe78699c56ccf0b41ceb1bbc1216ea899e22e57b2985
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 10 months
+- claim_id: PMC8211797.c15
+  subject:
+    kind: measured_outcome
+    label: fibrotic area fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ht
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: Consistent with previous studies that
+    sentence_sha256: 84822f77152b25f4936ffe78699c56ccf0b41ceb1bbc1216ea899e22e57b2985
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+- claim_id: PMC8211797.c16
+  subject:
+    kind: measured_outcome
+    label: tetanic torque relative to body weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: decrease
+  context_id: mov
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6m
+    short_anchor: While the mdx4cv mice produced
+    sentence_sha256: 8cace020da91417f3ef4a3fe1dd37cf1100edfc4471d85669dd6938cea59db13
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8211797.c17
+  subject:
+    kind: measured_outcome
+    label: tetanic torque relative to body weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: increase
+  context_id: mov
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6m
+    short_anchor: While the mdx4cv mice produced
+    sentence_sha256: 8cace020da91417f3ef4a3fe1dd37cf1100edfc4471d85669dd6938cea59db13
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.01
+- claim_id: PMC8211797.c18
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7c
+    short_anchor: However, treatment of mdx4cv mice
+    sentence_sha256: 5d22fcd270dd2e50c27bc3afba0e30274a2187f37598997f9bad9688af9cae7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 8 weeks
+  notes: The axis and Results identify eight weeks. The legend assigns the early group sizes to ten weeks.
+- claim_id: PMC8211797.c19
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7c
+    short_anchor: However, treatment of mdx4cv mice
+    sentence_sha256: 5d22fcd270dd2e50c27bc3afba0e30274a2187f37598997f9bad9688af9cae7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+- claim_id: PMC8211797.c20
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: increase
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7c
+    short_anchor: As compared to WT mice,
+    sentence_sha256: 0d89cba3df3c293520ffd0527baea0ae6521abbf3561bd801594291e8a2dc6f3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: No separate significance inferred for this comparison.
+- claim_id: PMC8211797.c21
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: However, treatment of mdx4cv mice
+    sentence_sha256: 5d22fcd270dd2e50c27bc3afba0e30274a2187f37598997f9bad9688af9cae7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 8 weeks
+  notes: The axis and Results identify eight weeks. The legend assigns the early group sizes to ten weeks.
+- claim_id: PMC8211797.c22
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: However, treatment of mdx4cv mice
+    sentence_sha256: 5d22fcd270dd2e50c27bc3afba0e30274a2187f37598997f9bad9688af9cae7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+- claim_id: PMC8211797.c23
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv mice
+  direction: increase
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: As compared to WT mice,
+    sentence_sha256: 0d89cba3df3c293520ffd0527baea0ae6521abbf3561bd801594291e8a2dc6f3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: No separate significance inferred for this comparison.
+- claim_id: PMC8211797.c24
+  subject:
+    kind: measured_outcome
+    label: blood urea nitrogen concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7e
+    short_anchor: Measurement of BUN did not
+    sentence_sha256: ff7372ae214160613fae31e78f71a0a25bb62ec40b0361088653d57ca7421fd3
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 8 weeks
+  notes: The axis and Results identify eight weeks. The legend assigns the early group sizes to ten weeks.
+- claim_id: PMC8211797.c25
+  subject:
+    kind: measured_outcome
+    label: blood urea nitrogen concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx4cv mice
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7e
+    short_anchor: Measurement of BUN did not
+    sentence_sha256: ff7372ae214160613fae31e78f71a0a25bb62ec40b0361088653d57ca7421fd3
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv mice
+    time:
+      label: 10 months
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC8211797.c18
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 7c
+    short_anchor: n = 6 WT, 4
+    sentence_sha256: d1dc0edd919bbbb671c87a5f191f0f43b4761fe525eebdfcb4f56f5d0fb6b377
+  - locator:
+      section: Results
+      figure_or_table: Figure 7c
+    read_from_figure: true
+    quote: The left serum group is labeled 8 weeks on the plot.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC8211797.c21
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 7d
+    short_anchor: n = 6 WT, 4
+    sentence_sha256: d1dc0edd919bbbb671c87a5f191f0f43b4761fe525eebdfcb4f56f5d0fb6b377
+  - locator:
+      section: Results
+      figure_or_table: Figure 7d
+    read_from_figure: true
+    quote: The left serum group is labeled 8 weeks on the plot.

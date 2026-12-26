@@ -1,0 +1,369 @@
+schema_version: '0.4'
+paper_id: PMC8570284
+claims:
+- claim_id: PMC8570284.c01
+  subject:
+    kind: protein
+    label: Hvcn1
+    id: ENSMUSG00000064267
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: microglial cell
+    id: CL:0000129
+  direction: present
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: cc3f33baaec95ef72446a761ae78725c0a0a944f9c7959ea63896bf195907b4b
+    short_anchor: a small proportion
+  significance: not_tested
+  notes: Immunoreactivity in a small subset of cortical microglia.
+- claim_id: PMC8570284.c02
+  subject:
+    kind: protein
+    label: HVCN1
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: microglial cell
+    id: CL:0000129
+  direction: present
+  context_id: marmoset
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: cc3f33baaec95ef72446a761ae78725c0a0a944f9c7959ea63896bf195907b4b
+    short_anchor: a small proportion
+  significance: not_tested
+  notes: Marmoset cortical signal. Species unspecified in the article.
+- claim_id: PMC8570284.c03
+  subject:
+    kind: protein
+    label: Hvcn1
+    id: ENSMUSG00000064267
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: oligodendrocyte
+    id: CL:0000128
+  direction: present
+  context_id: native
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: c645ec835947c79a30f86befed6c8abafbb0d91fcfea420e95fd9fe2cb36b0c6
+    short_anchor: but not in GFAP+
+  significance: not_tested
+  notes: A subset of SOX10-positive lineage cells showed the signal.
+- claim_id: PMC8570284.c04
+  subject:
+    kind: protein
+    label: Hvcn1
+    id: ENSMUSG00000064267
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: astrocyte
+    id: CL:0000127
+  direction: absent
+  context_id: native
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: c645ec835947c79a30f86befed6c8abafbb0d91fcfea420e95fd9fe2cb36b0c6
+    short_anchor: but not in GFAP+
+  significance: not_tested
+  notes: No detectable signal in cortical GFAP-positive cells.
+- claim_id: PMC8570284.c05
+  subject:
+    kind: protein
+    label: HVCN1
+    id: ENSG00000122986
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: cingulate cortex
+    id: UBERON:0003027
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    sentence_sha256: 53bddf76252b78259706cb7751baf050a3cd2cdf55babc2c1a7c8daa72b9a018
+    short_anchor: postmortem adult human
+  significance: not_tested
+- claim_id: PMC8570284.c06
+  subject:
+    kind: measured_outcome
+    label: HVCN1 transcript level
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: microglial cell
+    id: CL:0000129
+  direction: increase
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    sentence_sha256: d1dbfd27c659e0fdeeaa7deddb6c0d08362e421c7c2758a69cf1fc1911fcd4c8
+    short_anchor: highly expressed
+  comparison:
+    type: two_group
+    comparator:
+      label: whole cortical tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Reanalysis of the Gosselin study in epilepsy. Samples may overlap by donor.
+- claim_id: PMC8570284.c07
+  subject:
+    kind: measured_outcome
+    label: whole-brain HVCN1 protein abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: SOD1 G93A mice
+  direction: increase
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: c7f80c8451289349c443e46bd693815b61e7d886f8d39bf541c6bbf4dbb0024d
+    short_anchor: trend of increase
+  comparison:
+    type: two_group
+    comparator:
+      label: B6SJL littermate controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Numerical increase only.
+- claim_id: PMC8570284.c08
+  subject:
+    kind: measured_outcome
+    label: fraction of Iba1-positive cells also positive for HVCN1
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: SOD1 G93A mice
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 39a74aebdad419e7911c5c4bfcb37d98161fd1084e7a291b8cba55b13fe90c0f
+    short_anchor: a significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: B6SJL littermate controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC8570284.c09
+  subject:
+    kind: measured_outcome
+    label: fraction of Iba1-positive cells also positive for HVCN1
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: SOD1 G93A mice
+  direction: increase
+  context_id: ventral
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: 94a194cd47673acb0f4ac374cb8101e602247b564b3c333809daa50fea7ba170
+    short_anchor: over three times
+  comparison:
+    type: two_group
+    comparator:
+      label: B6SJL littermate controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: More than threefold in the spinal region.
+- claim_id: PMC8570284.c10
+  subject:
+    kind: measured_outcome
+    label: fraction of Iba1-positive cells also positive for HVCN1
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: R6/2 mice
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    sentence_sha256: 1382f802871d34b81e4aa87764641fe6c0c62409a84191432782b3a2525e5970
+    short_anchor: doubled
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Approximately twice the wild-type proportion.
+- claim_id: PMC8570284.c11
+  subject:
+    kind: measured_outcome
+    label: degraded myelin basic protein staining intensity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: SOD1 G93A mice
+  direction: increase
+  context_id: ventral
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9D
+    sentence_sha256: f7caffe180a8a0e95502ac80b125862c6d882121ebf81b2a2edfebf3c9096d7e
+    short_anchor: increase of degraded myelin
+  comparison:
+    type: two_group
+    comparator:
+      label: B6SJL littermate controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC8570284.c12
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: whole brain HVCN1 protein level
+  direction: 'null'
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 005cf6f40b456c93d876a0f75e660a777f5e7d21375cadabe3250585de0b4c6c
+    short_anchor: naturally aging mice
+  comparison:
+    type: continuous
+  significance: not_reported
+  notes: Reported as stable with age. No exact probability in the text.
+- claim_id: PMC8570284.c13
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: cingulate cortex HVCN1 protein level
+  direction: 'null'
+  context_id: cingulate
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c7a7846377923e13b8d1e8eaf69bf837e8cf170321f6e309c56aba8766050488
+    short_anchor: did not change
+  comparison:
+    type: continuous
+  significance: not_reported
+  notes: Reported as stable with age. No exact probability in the text.

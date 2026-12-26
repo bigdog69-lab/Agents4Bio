@@ -1,0 +1,219 @@
+schema_version: '0.4'
+paper_id: PMC8570284
+models: []
+contexts:
+- context_id: motor
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: primary motor cortex
+    id: UBERON:0001384
+  cell_type:
+  - kind: cell_type
+    label: microglial cell
+    id: CL:0000129
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: marmoset
+  taxon: NCBITaxon:38020
+  anatomy:
+  - kind: anatomy
+    label: secondary somatosensory cortex
+    id: UBERON:0008934
+  cell_type:
+  - kind: cell_type
+    label: microglial cell
+    id: CL:0000129
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: native
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: adult
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: cingulate cortex
+    id: UBERON:0003027
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult postmortem tissue
+- context_id: human
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: cortical transcriptome series
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported for disease comparison
+- context_id: cortex
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported for disease comparison
+- context_id: ventral
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: ventral horn of spinal cord
+    id: UBERON:0002257
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported for disease comparison
+- context_id: aging
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: natural aging
+- context_id: cingulate
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: cingulate cortex
+    id: UBERON:0003027
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult postmortem age series
+experiments:
+- experiment_id: e01
+  locator: Figure 1F
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: motor
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: marmoset
+  reported_n: 2 healthy marmosets provided brain tissue
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1H
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: native
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1J
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4 lanes from adult brains
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1K
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: human
+  reported_n: 4 cortex and 7 microglial samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3A-B
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3D
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3F
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: ventral
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3G-H
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 9C-D
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: ventral
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure 1A-B
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: aging
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Supplementary Figure 1E-F
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: cingulate
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

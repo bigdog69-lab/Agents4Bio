@@ -1,0 +1,460 @@
+schema_version: '0.4'
+paper_id: PMC9896022
+claims:
+- claim_id: PMC9896022.c01
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Colon adenocarcinoma
+    id: MONDO:0002271
+  direction: increase
+  context_id: coad
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - coadexp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: 1A), including colon adenocarcinoma and
+    sentence_sha256: a1735329a515967e8a608641849b6315272940f219bda6234afb42be6a68a6b9
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c02
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Glioblastoma
+    id: MONDO:0018177
+  direction: increase
+  context_id: gbm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gbmexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c03
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Acute myeloid leukemia
+    id: MONDO:0018874
+  direction: increase
+  context_id: laml
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lamlexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c04
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lower grade glioma
+    id: MONDO:0021637
+  direction: increase
+  context_id: lgg
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lggexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c05
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: lgggroup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lggos
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    short_anchor: Then, the relationship between OS
+    sentence_sha256: ed81b5b4a2053efe6def66d04f810a512df6c5ab9e9d8752888151f9494a09c7
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower transcript abundance.
+- claim_id: PMC9896022.c06
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: More advanced clinical grade
+  direction: increase
+  context_id: lgggroup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lggprog
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A–C
+    short_anchor: We then analyzed the clinical
+    sentence_sha256: e09dbb6f368a21647ef9d4de5f65e58174ef5ae0da213b94da4911401889a034
+  significance: not_reported
+  comparison:
+    type: multi_level
+  notes: Ordinal cross-sectional trend. Significance for individual grade comparisons was not given.
+- claim_id: PMC9896022.c07
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Ovarian serous cystadenocarcinoma
+    id: MONDO:0006046
+  direction: increase
+  context_id: ov
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ovexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c08
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Pancreatic adenocarcinoma
+    id: MONDO:0006047
+  direction: increase
+  context_id: paad
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paadexp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: 1A), including colon adenocarcinoma and
+    sentence_sha256: a1735329a515967e8a608641849b6315272940f219bda6234afb42be6a68a6b9
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c09
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: paadgroup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paados
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    short_anchor: Then, the relationship between OS
+    sentence_sha256: ed81b5b4a2053efe6def66d04f810a512df6c5ab9e9d8752888151f9494a09c7
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower transcript abundance.
+- claim_id: PMC9896022.c10
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: More advanced clinical grade
+  direction: increase
+  context_id: paadgroup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paadprog
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A–C
+    short_anchor: We then analyzed the clinical
+    sentence_sha256: e09dbb6f368a21647ef9d4de5f65e58174ef5ae0da213b94da4911401889a034
+  significance: not_reported
+  comparison:
+    type: multi_level
+  notes: Ordinal cross-sectional trend. Significance for individual grade comparisons was not given.
+- claim_id: PMC9896022.c11
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Rectal adenocarcinoma
+    id: MONDO:0002169
+  direction: increase
+  context_id: read
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - readexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c12
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Gastric adenocarcinoma
+    id: MONDO:0005036
+  direction: increase
+  context_id: stad
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stadexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c13
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Thyroid gland carcinoma
+    id: MONDO:0015075
+  direction: increase
+  context_id: thca
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - thcaexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c14
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Endometrial carcinoma
+    id: MONDO:0002447
+  direction: increase
+  context_id: ucec
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ucecexp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal sample group in GEPIA
+  notes: The red label indicates Wilcoxon significance. No P value is shown for this tissue comparison.
+- claim_id: PMC9896022.c15
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: accgroup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - accos
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    short_anchor: Then, the relationship between OS
+    sentence_sha256: ed81b5b4a2053efe6def66d04f810a512df6c5ab9e9d8752888151f9494a09c7
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower transcript abundance.
+- claim_id: PMC9896022.c16
+  subject:
+    kind: rna
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: More advanced clinical grade
+  direction: increase
+  context_id: accgroup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - accprog
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A–C
+    short_anchor: We then analyzed the clinical
+    sentence_sha256: e09dbb6f368a21647ef9d4de5f65e58174ef5ae0da213b94da4911401889a034
+  significance: not_reported
+  comparison:
+    type: multi_level
+  notes: Ordinal cross-sectional trend. Significance for individual grade comparisons was not given.
+- claim_id: PMC9896022.c17
+  subject:
+    kind: protein
+    label: CMTM6
+    id: ENSG00000091317
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: Multiple normal human tissues
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hpa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: Through searching the Human Protein
+    sentence_sha256: 4c3777a239f708b4f303a5fa5216bb25b3baa28ab2319feaaa1f1b1479ed99f3
+  significance: not_tested
+  notes: Widespread detection across the atlas panel, with some tissues below detection.

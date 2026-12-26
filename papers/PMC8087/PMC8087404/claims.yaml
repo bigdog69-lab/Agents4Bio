@@ -1,0 +1,282 @@
+schema_version: '0.4'
+paper_id: PMC8087404
+claims:
+- claim_id: PMC8087404.c01
+  subject:
+    kind: measured_outcome
+    label: fibrotic change
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tibialis anterior
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 8ea77228c1c89db718ddfb6ab556f1af911bb01af3c40eb875067894588363bb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral saline-treated muscle
+    time:
+      label: 3 weeks
+- claim_id: PMC8087404.c02
+  subject:
+    kind: measured_outcome
+    label: necrotic muscle fibers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tibialis anterior
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 8ea77228c1c89db718ddfb6ab556f1af911bb01af3c40eb875067894588363bb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral saline-treated muscle
+    time:
+      label: 3 weeks
+- claim_id: PMC8087404.c03
+  subject:
+    kind: measured_outcome
+    label: regenerating fibers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tibialis anterior
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 8ea77228c1c89db718ddfb6ab556f1af911bb01af3c40eb875067894588363bb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral saline-treated muscle
+    time:
+      label: 3 weeks
+- claim_id: PMC8087404.c04
+  subject:
+    kind: measured_outcome
+    label: centrally located nuclei
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tibialis anterior
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 8ea77228c1c89db718ddfb6ab556f1af911bb01af3c40eb875067894588363bb
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral saline-treated muscle
+    time:
+      label: 3 weeks
+  reported_stats:
+    percent: 5.9
+    error: 1.1
+    control_percent: 51.5
+    control_error: 2.8
+- claim_id: PMC8087404.c05
+  subject:
+    kind: measured_outcome
+    label: arrhythmic calcium traces
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD cardiomyocytes
+  direction: increase
+  context_id: heart
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: This observation recapitulates patient phenotypes
+    sentence_sha256: 8fb5b5f3a603a1d409d22b16dbe58c3d3495ec329ec7c10605bb030e73e398dd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy control cardiomyocytes
+  reported_stats:
+    percent: 64.7
+    sem: 3.8
+    control_percent: 33.7
+    control_sem: 5.6
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8087404.c06
+  subject:
+    kind: measured_outcome
+    label: arrhythmic calcium traces
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocyte group 1
+  direction: decrease
+  context_id: heart
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: In contrast, prime-edited ∆Ex51 cardiomyocytes
+    sentence_sha256: 52b898d5750e108df191b138a0ba427804e46423aedc524807144fb190dde82b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DMD cardiomyocytes
+  reported_stats:
+    percent: 38
+    sem: 2.5
+    control_percent: 64.7
+    control_sem: 3.8
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8087404.c07
+  subject:
+    kind: measured_outcome
+    label: arrhythmic calcium traces
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocyte group 1
+  direction: 'null'
+  context_id: heart
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: In contrast, prime-edited ∆Ex51 cardiomyocytes
+    sentence_sha256: 52b898d5750e108df191b138a0ba427804e46423aedc524807144fb190dde82b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy control cardiomyocytes
+  notes: Comparable proportions described in text. The panel does not indicate an equivalence test.
+- claim_id: PMC8087404.c08
+  subject:
+    kind: measured_outcome
+    label: arrhythmic calcium traces
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocyte group 2
+  direction: decrease
+  context_id: heart
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: In contrast, prime-edited ∆Ex51 cardiomyocytes
+    sentence_sha256: 52b898d5750e108df191b138a0ba427804e46423aedc524807144fb190dde82b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DMD cardiomyocytes
+  reported_stats:
+    percent: 41.7
+    sem: 6.6
+    control_percent: 64.7
+    control_sem: 3.8
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8087404.c09
+  subject:
+    kind: measured_outcome
+    label: arrhythmic calcium traces
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocyte group 2
+  direction: 'null'
+  context_id: heart
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: In contrast, prime-edited ∆Ex51 cardiomyocytes
+    sentence_sha256: 52b898d5750e108df191b138a0ba427804e46423aedc524807144fb190dde82b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy control cardiomyocytes
+  notes: Comparable proportions described in text. The panel does not indicate an equivalence test.
