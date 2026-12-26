@@ -1,0 +1,160 @@
+schema_version: '0.4'
+paper_id: PMC12744688
+models: []
+contexts:
+- context_id: trial
+  anatomy: []
+  taxon: NCBITaxon:9606
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Adults aged 41 to 84 years
+  disease_state:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  strain_or_population: FIBROMET phase II single-arm study in Brazil
+- context_id: marrow
+  anatomy:
+  - kind: anatomy
+    id: UBERON:0002371
+    label: bone marrow
+  taxon: NCBITaxon:9606
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Adults aged 41 to 84 years
+  disease_state:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  strain_or_population: FIBROMET phase II single-arm study in Brazil
+experiments:
+- experiment_id: clinical
+  locator: Results and Table 1
+  assay: UNRESOLVED:clinical and laboratory evaluation
+  design: non_randomised_intervention
+  context_id: trial
+  reported_n: 10
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic
+- experiment_id: stain
+  locator: Results, Masson trichrome staining
+  assay: OBI:0600020
+  design: non_randomised_intervention
+  context_id: marrow
+  reported_n: 10
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic
+- experiment_id: shg
+  locator: Figure 1A and 1B
+  assay: UNRESOLVED:second harmonic generation microscopy
+  design: non_randomised_intervention
+  context_id: marrow
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic
+- experiment_id: flow
+  locator: Figure 1C
+  assay: OBI:0000916
+  design: non_randomised_intervention
+  context_id: trial
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic
+- experiment_id: variants
+  locator: Figure 2A, mutation distribution
+  assay: OBI:0000626
+  design: cross_sectional
+  context_id: trial
+  reported_n: 8 columns in the driver mutation matrix
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: clones
+  locator: Figure 2A, clonal dynamics
+  assay: OBI:0000626
+  design: non_randomised_intervention
+  context_id: trial
+  reported_n: Longitudinal subset size not given
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic
+- experiment_id: expression
+  locator: Figure 2B
+  assay: OBI:0002692
+  design: non_randomised_intervention
+  context_id: trial
+  reported_n: Not reported
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic
+- experiment_id: cytokines
+  locator: Figure 2C
+  assay: UNRESOLVED:Multiplex assay
+  design: non_randomised_intervention
+  context_id: marrow
+  reported_n: 6
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+    delivery:
+      mode: systemic

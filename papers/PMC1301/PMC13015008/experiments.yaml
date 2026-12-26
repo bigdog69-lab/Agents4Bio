@@ -1,0 +1,254 @@
+schema_version: '0.4'
+paper_id: PMC13015008
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infants and toddlers
+  disease_state: null
+  strain_or_population: DySMA observational study with 35 treated children with SMA and 92 healthy controls
+- context_id: sma
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Birth to 35 months
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Children with 5q SMA receiving disease-modifying treatment
+- context_id: hc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Birth to 23 months
+  disease_state: healthy
+  strain_or_population: Healthy controls in the DySMAnorm reference group
+- context_id: symp
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy and early childhood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: SMA, clinical symptoms at first treatment
+- context_id: pre
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy and early childhood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: SMA, no clinical symptoms at first treatment
+- context_id: two
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy and early childhood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: SMA and two SMN2 copies
+- context_id: three
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy and early childhood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: SMA and three SMN2 copies
+experiments:
+- experiment_id: scores
+  locator: Table 2, pooled assessments
+  assay: UNRESOLVED:Development of swallowing in SMA assessment
+  design: prospective_cohort
+  context_id: study
+  reported_n: 127
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: secondary
+  locator: Table 2, secondary clinical measures
+  assay: UNRESOLVED:clinical feeding and growth assessments
+  design: prospective_cohort
+  context_id: study
+  reported_n: 127
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motor
+  locator: Table 2, motor function in children with SMA
+  assay: UNRESOLVED:CHOP-INTEND
+  design: prospective_cohort
+  context_id: sma
+  reported_n: 35
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: bulbsma
+  locator: Table 2, bulbar signs and nutrition
+  assay: UNRESOLVED:clinical swallowing and feeding history
+  design: prospective_cohort
+  context_id: sma
+  reported_n: 35
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motorlinksma
+  locator: Supplementary Table S3, DySMA and CHOP-INTEND
+  assay: UNRESOLVED:Spearman correlation of swallowing with motor function
+  design: prospective_cohort
+  context_id: sma
+  reported_n: Exact paired sample size unspecified in Table S3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: bulbpre
+  locator: Table 2, bulbar signs and nutrition
+  assay: UNRESOLVED:clinical swallowing and feeding history
+  design: prospective_cohort
+  context_id: pre
+  reported_n: 18
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motorlinkpre
+  locator: Supplementary Table S3, DySMA and CHOP-INTEND
+  assay: UNRESOLVED:Spearman correlation of swallowing with motor function
+  design: prospective_cohort
+  context_id: pre
+  reported_n: Exact paired sample size unspecified in Table S3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: bulbsymp
+  locator: Table 2, bulbar signs and nutrition
+  assay: UNRESOLVED:clinical swallowing and feeding history
+  design: prospective_cohort
+  context_id: symp
+  reported_n: 17
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motorlinksymp
+  locator: Supplementary Table S3, DySMA and CHOP-INTEND
+  assay: UNRESOLVED:Spearman correlation of swallowing with motor function
+  design: prospective_cohort
+  context_id: symp
+  reported_n: Exact paired sample size unspecified in Table S3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: bulbtwo
+  locator: Table 2, bulbar signs and nutrition
+  assay: UNRESOLVED:clinical swallowing and feeding history
+  design: prospective_cohort
+  context_id: two
+  reported_n: 26
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motorlinktwo
+  locator: Supplementary Table S3, DySMA and CHOP-INTEND
+  assay: UNRESOLVED:Spearman correlation of swallowing with motor function
+  design: prospective_cohort
+  context_id: two
+  reported_n: Exact paired sample size unspecified in Table S3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: bulbthree
+  locator: Table 2, bulbar signs and nutrition
+  assay: UNRESOLVED:clinical swallowing and feeding history
+  design: prospective_cohort
+  context_id: three
+  reported_n: 9
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motorlinkthree
+  locator: Supplementary Table S3, DySMA and CHOP-INTEND
+  assay: UNRESOLVED:Spearman correlation of swallowing with motor function
+  design: prospective_cohort
+  context_id: three
+  reported_n: Exact paired sample size unspecified in Table S3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: m1
+  locator: Table 3 and Figure 2, group coefficient
+  assay: UNRESOLVED:linear mixed model of DySMA score by age and group
+  design: prospective_cohort
+  context_id: study
+  reported_n: 127
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: m1sma
+  locator: Table 3 and Figure 2, age slope
+  assay: UNRESOLVED:linear mixed model of DySMA score by age and group
+  design: prospective_cohort
+  context_id: sma
+  reported_n: 35
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: m1hc
+  locator: Table 3 and Figure 2, age slope
+  assay: UNRESOLVED:linear mixed model of DySMA score by age and group
+  design: prospective_cohort
+  context_id: hc
+  reported_n: 92
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: m2
+  locator: Figure 3, symptom status at treatment initiation
+  assay: UNRESOLVED:linear mixed model of DySMA score by age and initial symptoms
+  design: prospective_cohort
+  context_id: study
+  reported_n: 127
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: m3
+  locator: Figure 4, SMN2 copy number
+  assay: UNRESOLVED:linear mixed model of DySMA score by age and SMN2 copy number
+  design: prospective_cohort
+  context_id: study
+  reported_n: 127
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: fees
+  locator: Methods, Procedure and Supplementary Figure S1
+  assay: UNRESOLVED:DySMA and endoscopic penetration-aspiration score
+  design: prospective_cohort
+  context_id: symp
+  reported_n: 10
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
