@@ -1,0 +1,94 @@
+schema_version: '0.4'
+paper_id: PMC5957010
+models: []
+contexts:
+- context_id: stem
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Undifferentiated
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+- context_id: card
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Wild-type WA09 cardiomyocyte-like derivatives
+- context_id: mi
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: Postinfarct follow-up
+  disease_state:
+    kind: disease
+    label: Myocardial infarction
+    id: MONDO:0005068
+  strain_or_population: Sham group without cell treatment
+experiments:
+- experiment_id: stem
+  locator: Figure 1A
+  assay: OBI:0000893
+  context_id: stem
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rate
+  locator: Figure 5A
+  assay: OBI:0003854
+  context_id: card
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: marker
+  locator: Figure 5B
+  assay: OBI:0000893
+  context_id: card
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: prot
+  locator: Figure 5C
+  assay: EFO:0022944
+  context_id: card
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mri
+  locator: Supplementary Figure 2A-B
+  assay: OBI:0002985
+  context_id: mi
+  design: prospective_cohort
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

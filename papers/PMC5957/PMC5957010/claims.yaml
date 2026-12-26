@@ -1,0 +1,431 @@
+schema_version: '0.4'
+paper_id: PMC5957010
+claims:
+- claim_id: PMC5957010.c01
+  subject:
+    kind: rna
+    label: POU5F1
+    id: ENSG00000204531
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  direction: present
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: not_tested
+  notes: Wild-type cells only.
+- claim_id: PMC5957010.c02
+  subject:
+    kind: rna
+    label: NANOG
+    id: ENSG00000111704
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  direction: present
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: not_tested
+  notes: Wild-type cells only.
+- claim_id: PMC5957010.c03
+  subject:
+    kind: rna
+    label: SOX2
+    id: ENSG00000181449
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  direction: present
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: not_tested
+  notes: Wild-type cells only.
+- claim_id: PMC5957010.c04
+  subject:
+    kind: rna
+    label: MYC
+    id: ENSG00000136997
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  direction: present
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: not_tested
+  notes: Wild-type cells only.
+- claim_id: PMC5957010.c05
+  subject:
+    kind: measured_outcome
+    label: Spontaneous beat frequency
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  direction: present
+  context_id: card
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rate
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: After 8 days, spontaneous beating
+    sentence_sha256: 27b7e13606f142ccba9409e661956989fd44d3f81fb455342b7b042529f5da93
+  significance: not_tested
+  reported_stats:
+    mean_beats_per_minute: 55
+    sd_beats_per_minute: 34
+  notes: Day 8 in unmodified cells.
+- claim_id: PMC5957010.c06
+  subject:
+    kind: rna
+    label: SOX2
+    id: ENSG00000181449
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  direction: decrease
+  context_id: card
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: After 15 days of differentiation,
+    sentence_sha256: ced8ea1776e3b350eb1724afe7d33100aeddcea2508d669bf99e2738f64d390d
+  significance: significant
+  reported_stats:
+    day_0_mean_delta_ct: 3.3
+    day_0_sd: 2.1
+    day_15_mean_delta_ct: -4.1
+    day_15_sd: 2.9
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Undifferentiated wild-type cells
+  notes: Day 15. Delta Ct and direction according to the authors.
+- claim_id: PMC5957010.c07
+  subject:
+    kind: rna
+    label: TBX5
+    id: ENSG00000089225
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  direction: increase
+  context_id: card
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The TBX5 transcript was upregulated
+    sentence_sha256: 8065249f1fe84f1eecb14c98d80cfdc0f971ef2710b79dddd80e56b8a0a0dd7b
+  significance: significant
+  reported_stats:
+    day_0_mean_delta_ct: -7.9
+    day_0_sd: 2.2
+    day_15_mean_delta_ct: -0.5
+    day_15_sd: 3.3
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Undifferentiated wild-type cells
+  notes: Day 15. Delta Ct and direction according to the authors.
+- claim_id: PMC5957010.c08
+  subject:
+    kind: measured_outcome
+    label: Cardiac myosin heavy chain transcript
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  direction: increase
+  context_id: card
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - marker
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: This same upregulation was observed
+    sentence_sha256: e58d6d65d1e6717ee70404558a7087e840367d1334b0188171c4a8a8cabd9d73
+  significance: significant
+  reported_stats:
+    day_0_mean_delta_ct: -4.8
+    day_0_sd: 2.7
+    day_15_mean_delta_ct: 3.4
+    day_15_sd: 5.6
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Undifferentiated wild-type cells
+  notes: Day 15. Delta Ct and direction according to the authors.
+- claim_id: PMC5957010.c09
+  subject:
+    kind: protein
+    label: GJA1
+    id: ENSG00000152661
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  direction: present
+  context_id: card
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - prot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: These findings were confirmed at
+    sentence_sha256: 78769f3eecdd8e35476da550406ff6467fdab5a0be515df0b410a8e17b3737a2
+  significance: not_tested
+  notes: Day 15 in wild-type derivatives.
+- claim_id: PMC5957010.c10
+  subject:
+    kind: protein
+    label: ACTA2
+    id: ENSG00000107796
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Cardiac muscle cell
+    id: CL:0000746
+  direction: present
+  context_id: card
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - prot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: These findings were confirmed at
+    sentence_sha256: 78769f3eecdd8e35476da550406ff6467fdab5a0be515df0b410a8e17b3737a2
+  significance: not_tested
+  notes: Day 15 in wild-type derivatives.
+- claim_id: PMC5957010.c11
+  subject:
+    kind: measured_outcome
+    label: Loss of cardiac muscle cells
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Heart
+    id: UBERON:0000948
+  direction: present
+  context_id: mi
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mri
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    short_anchor: After the induction of a
+    sentence_sha256: f4c2044f3a67357ccc12a18ea50580a8aa79f59a45c50597dbb771b984bd7c46
+  significance: not_tested
+- claim_id: PMC5957010.c12
+  subject:
+    kind: measured_outcome
+    label: Regional akinesis
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Heart
+    id: UBERON:0000948
+  direction: present
+  context_id: mi
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mri
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    short_anchor: After the induction of a
+    sentence_sha256: f4c2044f3a67357ccc12a18ea50580a8aa79f59a45c50597dbb771b984bd7c46
+  significance: not_tested
+- claim_id: PMC5957010.c13
+  subject:
+    kind: measured_outcome
+    label: Ejection fraction of the left ventricle
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Myocardial infarction
+    id: MONDO:0005068
+  direction: decrease
+  context_id: mi
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mri
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2B
+    short_anchor: This resulted in significantly reduced
+    sentence_sha256: cd1ee3d0d9cff214295dd7baa1069b2e9627450f8173c5df3cb88514b7a7f7a7
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pre-infarction baseline
+  notes: Authors report a decline following infarction. Exact P value not specified.
+- claim_id: PMC5957010.c14
+  subject:
+    kind: measured_outcome
+    label: Ejection fraction of the left ventricle
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Week 1 after infarction
+  direction: present
+  context_id: mi
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mri
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2B
+    short_anchor: Between the sham- and cell-injected
+    sentence_sha256: 74ac4b5e8803c6187d5b4a9c094b672ac9d3a6366254c41fc8a78569d711a9dd
+  significance: not_tested
+  reported_stats:
+    mean_percent: 55.7
+    sd_percent: 13.7
+  notes: Sham group only.
+- claim_id: PMC5957010.c15
+  subject:
+    kind: measured_outcome
+    label: Ejection fraction of the left ventricle
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Week 2 after infarction
+  direction: present
+  context_id: mi
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mri
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2B
+    short_anchor: Between the sham- and cell-injected
+    sentence_sha256: 74ac4b5e8803c6187d5b4a9c094b672ac9d3a6366254c41fc8a78569d711a9dd
+  significance: not_tested
+  reported_stats:
+    mean_percent: 49.3
+    sd_percent: 10.4
+  notes: Sham group only.
+- claim_id: PMC5957010.c16
+  subject:
+    kind: measured_outcome
+    label: Ejection fraction of the left ventricle
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Week 4 after infarction
+  direction: present
+  context_id: mi
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mri
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2B
+    short_anchor: Between the sham- and cell-injected
+    sentence_sha256: 74ac4b5e8803c6187d5b4a9c094b672ac9d3a6366254c41fc8a78569d711a9dd
+  significance: not_tested
+  reported_stats:
+    mean_percent: 50.0
+    sd_percent: 11.3
+  notes: Sham group only.

@@ -1,0 +1,405 @@
+schema_version: '0.4'
+paper_id: PMC4793046
+claims:
+- claim_id: PMC4793046.c01
+  subject:
+    kind: protein
+    label: Sgca
+    id: ENSMUSG00000001508
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: the sarcolemma of treated mdx muscle
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: (e) Re-localization of DAPC components
+    sentence_sha256: 43601d276886c9dbeeb703fe6d8479b18ce2450ff33c18fb8e5fa214df23f4d8
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4793046.c02
+  subject:
+    kind: protein
+    label: Sgcb
+    id: ENSMUSG00000029156
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: the sarcolemma of treated mdx muscle
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: (e) Re-localization of DAPC components
+    sentence_sha256: 43601d276886c9dbeeb703fe6d8479b18ce2450ff33c18fb8e5fa214df23f4d8
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4793046.c03
+  subject:
+    kind: protein
+    label: Dag1
+    id: ENSMUSG00000039952
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: the sarcolemma of treated mdx muscle
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: (e) Re-localization of DAPC components
+    sentence_sha256: 43601d276886c9dbeeb703fe6d8479b18ce2450ff33c18fb8e5fa214df23f4d8
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The panel shows beta-dystroglycan.
+- claim_id: PMC4793046.c04
+  subject:
+    kind: protein
+    label: Nos1
+    id: ENSMUSG00000029361
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: the sarcolemma of treated mdx muscle
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: (e) Re-localization of DAPC components
+    sentence_sha256: 43601d276886c9dbeeb703fe6d8479b18ce2450ff33c18fb8e5fa214df23f4d8
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Focal signal.
+- claim_id: PMC4793046.c05
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: decrease
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: Data show a significant fall
+    sentence_sha256: 8ae69d24b1c7638b3294038d4de1fe248a4320681c496b30eeff942144b3f2bd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+  reported_stats:
+    p_value: 0.02
+- claim_id: PMC4793046.c06
+  subject:
+    kind: measured_outcome
+    label: fraction of centrally nucleated fibers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: decrease
+  context_id: quad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: 2f, n=6); and a reduction
+    sentence_sha256: d20fc1a5c08aa479cb3babb9f5f83ccddb7742bb88dab21c9560c1e864eb61ee
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC4793046.c07
+  subject:
+    kind: measured_outcome
+    label: fraction of centrally nucleated fibers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: decrease
+  context_id: gast
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: 2f, n=6); and a reduction
+    sentence_sha256: d20fc1a5c08aa479cb3babb9f5f83ccddb7742bb88dab21c9560c1e864eb61ee
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC4793046.c08
+  subject:
+    kind: measured_outcome
+    label: weight-normalized grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: Functional rescue was evident from
+    sentence_sha256: 438a5dffd4c26f24c787eb040788933c708730a1283b06b0d38bfa2f4eb389b0
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+    time:
+      label: longitudinal, most evident late in follow-up
+  notes: The caption gives a threshold for a different pair of groups.
+- claim_id: PMC4793046.c09
+  subject:
+    kind: measured_outcome
+    label: absence of detectable liver toxicity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2a-d
+    short_anchor: Analysis of serum biochemical indices
+    sentence_sha256: 550a096ec7d3b883bd5f76564af9fba61e8cf4323f2f90de931f79b318bc4786
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4793046.c10
+  subject:
+    kind: measured_outcome
+    label: absence of detectable renal toxicity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2a-d
+    short_anchor: Analysis of serum biochemical indices
+    sentence_sha256: 550a096ec7d3b883bd5f76564af9fba61e8cf4323f2f90de931f79b318bc4786
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4793046.c11
+  subject:
+    kind: measured_outcome
+    label: absence of detectable abnormally high blood glucose
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2a-d
+    short_anchor: Analysis of serum biochemical indices
+    sentence_sha256: 550a096ec7d3b883bd5f76564af9fba61e8cf4323f2f90de931f79b318bc4786
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4793046.c12
+  subject:
+    kind: measured_outcome
+    label: mild elevation of serum AST
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2a-d
+    short_anchor: Levels of AST and ALT
+    sentence_sha256: 1a0b6ede71183289ab05641e763974cb162f952c5370e434cef699dfea1fed68
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The authors caution against interpreting this as liver toxicity.
+- claim_id: PMC4793046.c13
+  subject:
+    kind: measured_outcome
+    label: mild elevation of serum ALT
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2a-d
+    short_anchor: Levels of AST and ALT
+    sentence_sha256: 1a0b6ede71183289ab05641e763974cb162f952c5370e434cef699dfea1fed68
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The authors caution against interpreting this as liver toxicity.
+- claim_id: PMC4793046.c14
+  subject:
+    kind: measured_outcome
+    label: excess weight gain
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: 'null'
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2f
+    short_anchor: Repeated administration of PMO-GF did
+    sentence_sha256: 0799be0bd99b4ffc0b4158f7a47b432c7eea2af7b10a1c2bcba23e6d23e883d8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+- claim_id: PMC4793046.c15
+  subject:
+    kind: measured_outcome
+    label: muscle ATP production
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx mice
+  direction: decrease
+  context_id: sk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4a
+    short_anchor: We directly confirmed the energy-deficient
+    sentence_sha256: af8905800b124c0e7887a1464d7927714fe9f64edc2fa699d1d0b7defd743ba6
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched C57BL6 mice
+- claim_id: PMC4793046.c16
+  subject:
+    kind: measured_outcome
+    label: muscle ATP content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mdx mice
+  direction: increase
+  context_id: quad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4b
+    short_anchor: In contrast, ATP levels were
+    sentence_sha256: fa6b5956b6ed55ff4c9cbe57735d068ab328da76d8cafb5d9c353cc860606082
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx mice
+  notes: Partial recovery.

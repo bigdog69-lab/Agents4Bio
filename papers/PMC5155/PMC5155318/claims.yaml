@@ -1,0 +1,162 @@
+schema_version: '0.4'
+paper_id: PMC5155318
+claims:
+- claim_id: PMC5155318.c01
+  subject:
+    action: other
+    entity:
+      kind: variant
+      label: H9 NRL knock-in colony
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: stem cell colony morphology
+  direction: 'null'
+  context_id: h9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - appearance
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: No notable change has been
+    sentence_sha256: ab262d00bbff4921a2cc6142a0bef5b84decc1638edd156d77ccf23d3ce48b68
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: parental H9 cells
+  notes: The authors report no notable difference in appearance. The images are qualitative.
+- claim_id: PMC5155318.c02
+  subject:
+    action: other
+    entity:
+      kind: variant
+      label: H9 NRL knock-in colony
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: stem cell proliferation
+    id: GO:0072089
+  direction: 'null'
+  context_id: h9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: No notable change has been
+    sentence_sha256: ab262d00bbff4921a2cc6142a0bef5b84decc1638edd156d77ccf23d3ce48b68
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: parental H9 cells
+  notes: The narrative covers proliferation as well as morphology. No quantitative growth data are plotted in panel 2b.
+- claim_id: PMC5155318.c03
+  subject:
+    kind: rna
+    label: SOX2
+    id: ENSG00000181449
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: H9 cells in parental and knock-in colonies
+  direction: present
+  context_id: h9
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Then we asked whether the
+    sentence_sha256: 98bfff12e1d7b6670fb349b64e68848cb8929b6378e95a186ebf2e98cecff621
+  significance: not_tested
+  notes: Transcript visible in the parental sample and at passages 5 and 10 in the knock-in colony.
+- claim_id: PMC5155318.c04
+  subject:
+    kind: rna
+    label: POU5F1
+    id: ENSG00000204531
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: H9 cells in parental and knock-in colonies
+  direction: present
+  context_id: h9
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Then we asked whether the
+    sentence_sha256: 98bfff12e1d7b6670fb349b64e68848cb8929b6378e95a186ebf2e98cecff621
+  significance: not_tested
+  notes: Transcript visible in the parental sample and at passages 5 and 10 in the knock-in colony. The band is labeled OCT4.
+- claim_id: PMC5155318.c05
+  subject:
+    kind: rna
+    label: NANOG
+    id: ENSG00000111704
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: H9 cells in parental and knock-in colonies
+  direction: present
+  context_id: h9
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Then we asked whether the
+    sentence_sha256: 98bfff12e1d7b6670fb349b64e68848cb8929b6378e95a186ebf2e98cecff621
+  significance: not_tested
+  notes: Transcript visible in the parental sample and at passages 5 and 10 in the knock-in colony.
+- claim_id: PMC5155318.c06
+  subject:
+    action: other
+    entity:
+      kind: variant
+      label: H9 NRL knock-in colony
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: OCT4 immunostaining pattern at passage 10
+  direction: 'null'
+  context_id: h9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - protein
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Immunostaining for OCT4 confirmed that
+    sentence_sha256: a92b05dcbb11c9316d1fb8981921bc68b8073b1eefdda5546b2cd3eabf581420
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: parental H9 cells
+  notes: The reported similarity is qualitative. This comparison addresses the staining pattern alone.

@@ -1,0 +1,484 @@
+schema_version: '0.4'
+paper_id: PMC13781047
+claims:
+- claim_id: PMC13781047.c01
+  subject:
+    kind: measured_outcome
+    label: pancreatic necrosis score
+  predicate: differs_between
+  object:
+    kind: disease
+    label: acute pancreatitis
+    id: MONDO:0006515
+  direction: increase
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 1F
+    sentence_sha256: 8a04e3cc1caee82ba3167e83129da0187f1f5c2b460fe2329b57703c8581bcc4
+    short_anchor: histopathological scores
+  comparison:
+    type: two_group
+    comparator:
+      label: normal pancreatic tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Panel F appears to summarize only three points per group. The plotted unit is unclear.
+- claim_id: PMC13781047.c02
+  subject:
+    kind: measured_outcome
+    label: pancreatic PGAM5 abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: acute pancreatitis
+    id: MONDO:0006515
+  direction: increase
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 5f223784c4dd8fb709c8791bbb71c35ea3ce39beb9aa175e97dbf623f2ee37fa
+    short_anchor: necrotic PACs
+  comparison:
+    type: two_group
+    comparator:
+      label: normal pancreatic tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Greater signal in necrotic regions. The text describes amylase but panel G labels TOMM20.
+- claim_id: PMC13781047.c03
+  subject:
+    kind: measured_outcome
+    label: PGAM5 fluorescence
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: pancreatic necrosis score
+  direction: increase
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    sentence_sha256: 8fbeffacbf7e7790c9f1d4e75cad502f962bca1ba294fd1f105fe4a812d3b375
+    short_anchor: significantly positively correlated
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0005
+  notes: Panel I reports r = 0.5673 and P = 0.0005. The number of independent observations is unclear.
+- claim_id: PMC13781047.c04
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: acute
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9B
+    sentence_sha256: 2166485b078e601eac7c6380c1c53bb25b86562686e642e3fc82bd0df6564a24
+    short_anchor: no body weight loss
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: No loss of weight described. No pairwise significance shown.
+- claim_id: PMC13781047.c05
+  subject:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: acuteblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9C
+    sentence_sha256: 28e6c70e88e349cf9a6106d481265d4d65ca9b47476a4abee54391e3d2dc87e5
+    short_anchor: significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c06
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: acuteblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9C
+    sentence_sha256: 28e6c70e88e349cf9a6106d481265d4d65ca9b47476a4abee54391e3d2dc87e5
+    short_anchor: significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c07
+  subject:
+    kind: measured_outcome
+    label: serum creatinine concentration
+    id: OBA:2050096
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: acuteblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9C
+    sentence_sha256: 28e6c70e88e349cf9a6106d481265d4d65ca9b47476a4abee54391e3d2dc87e5
+    short_anchor: significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c08
+  subject:
+    kind: measured_outcome
+    label: blood urea nitrogen
+    id: OBA:VT0005265
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: acuteblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9C
+    sentence_sha256: 28e6c70e88e349cf9a6106d481265d4d65ca9b47476a4abee54391e3d2dc87e5
+    short_anchor: significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c09
+  subject:
+    kind: measured_outcome
+    label: histopathological abnormalities across five organs
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: acuteorgan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9D
+    sentence_sha256: bc74cfa9f0847762d2f296b7a6def832cf0f10e6b3d6e6f911653a455d8b416a
+    short_anchor: any pathological abnormalities
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: No abnormalities were reported in the five organs examined.
+- claim_id: PMC13781047.c10
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extended
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 10B
+    sentence_sha256: 2e074622e02b77b2d8538866e387542661a04413f5385edac6f726ec35952554
+    short_anchor: significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c11
+  subject:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extendedblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 10C
+    sentence_sha256: 2aea49c866ca9d691003f6de584a2049c26f3f904ba70e40abc52f88d8d6d24a
+    short_anchor: no obvious alterations
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c12
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extendedblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 10C
+    sentence_sha256: 2aea49c866ca9d691003f6de584a2049c26f3f904ba70e40abc52f88d8d6d24a
+    short_anchor: no obvious alterations
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c13
+  subject:
+    kind: measured_outcome
+    label: serum creatinine concentration
+    id: OBA:2050096
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extendedblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 10C
+    sentence_sha256: 2aea49c866ca9d691003f6de584a2049c26f3f904ba70e40abc52f88d8d6d24a
+    short_anchor: no obvious alterations
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c14
+  subject:
+    kind: measured_outcome
+    label: blood urea nitrogen
+    id: OBA:VT0005265
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extendedblood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 10C
+    sentence_sha256: 2aea49c866ca9d691003f6de584a2049c26f3f904ba70e40abc52f88d8d6d24a
+    short_anchor: no obvious alterations
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel C marks each contrast as nonsignificant.
+- claim_id: PMC13781047.c15
+  subject:
+    kind: measured_outcome
+    label: histopathological abnormalities across five organs
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extendedorgan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 10D
+    sentence_sha256: 58b262a76f7d5e1b564d3f4dfc329e1732045eb1dc7501c9b77008603dfe01e8
+    short_anchor: abnormal pathological lesions
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: No abnormalities were reported in the five organs examined.
+- claim_id: PMC13781047.c16
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PD safety study groups
+  direction: 'null'
+  context_id: extended
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 9ee8d986e7c6d43411318f56ff0773a18318fa8fe27ef5b46cdeacd1d0ec0e02
+    short_anchor: no mortality occurred
+  comparison:
+    type: two_group
+    comparator:
+      label: concurrent control mice
+  significance: not_tested
+  notes: No deaths in any group.

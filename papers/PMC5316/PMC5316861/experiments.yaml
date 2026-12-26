@@ -1,0 +1,144 @@
+schema_version: '0.4'
+paper_id: PMC5316861
+models:
+- model_id: mdx
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: mdx4cv nonsense allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: To determine the applicability of
+    sentence_sha256: 88dbfcfc9c55254da1c5c608fa78d0bdb0d44245db666e7ec1fc8f3ccb0abea3
+contexts:
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 2 to 12 weeks at entry
+  model_id: mdx
+- context_id: force
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 20 weeks
+  model_id: mdx
+experiments:
+- experiment_id: e01
+  locator: Figure 3e
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: over 12,500 fibers per group
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3g
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: over 12,500 fibers per group
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4a
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4b
+  assay: UNRESOLVED:in situ contractile force assay
+  design: cross_sectional
+  context_id: force
+  reported_n: 6 mdx4cv and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4b
+  assay: UNRESOLVED:in situ contractile force assay
+  design: cross_sectional
+  context_id: force
+  reported_n: 8 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4b
+  assay: UNRESOLVED:in situ contractile force assay
+  design: cross_sectional
+  context_id: force
+  reported_n: 6 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4b
+  assay: UNRESOLVED:in situ contractile force assay
+  design: cross_sectional
+  context_id: force
+  reported_n: 8 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4c
+  assay: UNRESOLVED:in situ contractile force assay
+  design: cross_sectional
+  context_id: force
+  reported_n: 8 and 7 treated, 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

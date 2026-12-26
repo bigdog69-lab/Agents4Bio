@@ -1,0 +1,210 @@
+schema_version: '0.4'
+paper_id: PMC6411840
+models: []
+contexts:
+- context_id: c
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: Proliferating cells
+  cell_line:
+    kind: cell_line
+    label: HCT 116
+    id: CVCL_0291
+- context_id: g
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: G2 arrest
+  cell_line:
+    kind: cell_line
+    label: HCT 116
+    id: CVCL_0291
+- context_id: long
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: Extended cell culture
+  cell_line:
+    kind: cell_line
+    label: HCT 116
+    id: CVCL_0291
+experiments:
+- experiment_id: rna
+  locator: Figure 1C
+  assay: OBI:0000893
+  context_id: c
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: p
+  locator: Figure 1E
+  assay: OBI:0000916
+  context_id: c
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: dna
+  locator: Figure 1F
+  assay: OBI:0000916
+  context_id: c
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: diam
+  locator: Figure 1G
+  assay: UNRESOLVED:cell diameter measurement
+  context_id: g
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: morph
+  locator: Supplementary Figure 1G-H
+  assay: OBI:0003854
+  context_id: c
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: size
+  locator: Supplementary Figure 1I
+  assay: UNRESOLVED:cell size and count assessment
+  context_id: long
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: viab
+  locator: Supplementary Figure 1I
+  assay: OBI:0003583
+  context_id: long
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: late
+  locator: Supplementary Figure 1I
+  assay: OBI:0000893
+  context_id: long
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: ar
+  locator: Figure 3B
+  assay: OBI:0000916
+  context_id: g
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+    delivery:
+      mode: in_culture
+- experiment_id: growth
+  locator: Figure 1D
+  assay: UNRESOLVED:cell counting
+  context_id: c
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

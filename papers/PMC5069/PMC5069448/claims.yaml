@@ -1,0 +1,153 @@
+schema_version: '0.4'
+paper_id: PMC5069448
+claims:
+- claim_id: PMC5069448.c01
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: relative cell number by CCK-8
+  direction: decrease
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - growtha
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: By CCK-8 assay, it was
+    sentence_sha256: 22855c1e83af2a8d9dab91d1d0de7ded0686d970d9c8890d8f8ff6c5218f23d2
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: negative controls
+    time:
+      value: 72
+      unit: hours
+  notes: The reported threshold covers the growth comparison over 72 hours. No separate significance tests are assigned to individual time
+    points.
+- claim_id: PMC5069448.c02
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: relative number of EdU-positive cells
+  direction: decrease
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - edua
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Relative number of Edu-positive cell
+    sentence_sha256: cd207daf8f113415c98cb2fef50c79f6f68a435c4992305516ed2a9cefce27ba
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    percent_decrease: 22
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normalized negative control at one, NC dark
+  notes: Percentage from Results, consistent with the normalized reference bar. The star is on the induced group and the panel does not specify
+    a pairwise test bracket.
+- claim_id: PMC5069448.c03
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: relative cell number by CCK-8
+  direction: decrease
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - growthb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: By CCK-8 assay, it was
+    sentence_sha256: 22855c1e83af2a8d9dab91d1d0de7ded0686d970d9c8890d8f8ff6c5218f23d2
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: negative controls
+    time:
+      value: 72
+      unit: hours
+  notes: The reported threshold covers the growth comparison over 72 hours. No separate significance tests are assigned to individual time
+    points.
+- claim_id: PMC5069448.c04
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: relative number of EdU-positive cells
+  direction: decrease
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - edub
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: Relative number of Edu-positive cell
+    sentence_sha256: cd207daf8f113415c98cb2fef50c79f6f68a435c4992305516ed2a9cefce27ba
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    percent_decrease: 29
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: normalized negative control at one, NC dark
+  notes: Percentage from Results, consistent with the normalized reference bar. The star is on the induced group and the panel does not specify
+    a pairwise test bracket.

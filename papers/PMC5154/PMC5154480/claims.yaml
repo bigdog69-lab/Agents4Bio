@@ -1,0 +1,1372 @@
+schema_version: '0.4'
+paper_id: PMC5154480
+claims:
+- claim_id: PMC5154480.c01
+  subject:
+    kind: measured_outcome
+    label: myocardial miR-21 expression
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dilated cardiomyopathy group
+  direction: increase
+  context_id: human
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: In patients with dilated cardiomyopathy,
+    sentence_sha256: 7b4a199c16e44ee366d8f1622c796d2664d0ebd20137a39321dfb267f170be75
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy myocardium
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c02
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: 'null'
+  context_id: globecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Importantly, global deficiency of miR-21
+    sentence_sha256: dbe00ac407174b8746d62c240a1696ac3b6bc279212eb4c4046b570fa998af53
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c03
+  subject:
+    kind: measured_outcome
+    label: left ventricular systolic volume
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: 'null'
+  context_id: globecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: (d) Left ventricular volume (LV
+    sentence_sha256: 53d95d862d81a609ed2baa49ff582640a41bf0f23dcbfab80a567802d8afa3b6
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c04
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    short_anchor: Interestingly, global miR-21 deficiency also
+    sentence_sha256: e2d8c847177508cae292a643c94bbe31173586aab183e4d52357159a07d0317f
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c05
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Interestingly, global miR-21 deficiency also
+    sentence_sha256: e2d8c847177508cae292a643c94bbe31173586aab183e4d52357159a07d0317f
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC5154480.c06
+  subject:
+    kind: measured_outcome
+    label: interstitial fibrosis fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: This was likewise observed in
+    sentence_sha256: 9ad279ddab5a6d4a39d4f03f579a6970fea62ae5bfc41f5f2790bb5eefdbf1b2
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c07
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: pressure overload in wild-type mice
+  direction: decrease
+  context_id: globecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Expectedly, sham groups that received
+    sentence_sha256: 4d156add0faeb184e104aeb4c265b428a9025398eecbd45f34ab14e78f0109e1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding sham controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c08
+  subject:
+    kind: measured_outcome
+    label: Col1a1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c09
+  subject:
+    kind: measured_outcome
+    label: Col1a2 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c10
+  subject:
+    kind: measured_outcome
+    label: Col3a1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c11
+  subject:
+    kind: measured_outcome
+    label: Nppa transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c12
+  subject:
+    kind: measured_outcome
+    label: Nppb transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: global miR-21 deficiency
+  direction: decrease
+  context_id: globtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: (d) Quantitative PCR assessment of
+    sentence_sha256: 91f136cff22adab8883149d9a451e8aed6234f2f87fbc84afc5af7d54e06f930
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c13
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: 'null'
+  context_id: cmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Importantly, global deficiency of miR-21
+    sentence_sha256: dbe00ac407174b8746d62c240a1696ac3b6bc279212eb4c4046b570fa998af53
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c14
+  subject:
+    kind: measured_outcome
+    label: left ventricular systolic volume
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: 'null'
+  context_id: cmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: (d) Left ventricular volume (LV
+    sentence_sha256: 53d95d862d81a609ed2baa49ff582640a41bf0f23dcbfab80a567802d8afa3b6
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c15
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: 'null'
+  context_id: cmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    short_anchor: AAV9-iCre-mediated deletion of miR-21 in
+    sentence_sha256: 6fbf5476563325df1d9dc9ffcb5e81f7f0d813575083c2b4d223d07241589c2a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c16
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: 'null'
+  context_id: cmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: In line with this, wheat
+    sentence_sha256: 466dc73bf747825a8e7b35b2581ee4579a327f677f9bef3bc8b7832eaf4a4d39
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c17
+  subject:
+    kind: measured_outcome
+    label: interstitial fibrosis fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: increase
+  context_id: cmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: In contrast to the results
+    sentence_sha256: f69157b48b1ac7f06101f291e4a2ad51d58614c34dacb31bca84c8b9b2f83378
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c18
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: pressure overload in myocyte reference mice
+  direction: decrease
+  context_id: cmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Expectedly, sham groups that received
+    sentence_sha256: 4d156add0faeb184e104aeb4c265b428a9025398eecbd45f34ab14e78f0109e1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding sham controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c19
+  subject:
+    kind: measured_outcome
+    label: Nppb transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: increase
+  context_id: cmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: (d) Quantitative PCR assessment of
+    sentence_sha256: 91f136cff22adab8883149d9a451e8aed6234f2f87fbc84afc5af7d54e06f930
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c20
+  subject:
+    kind: measured_outcome
+    label: Acta1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: increase
+  context_id: cmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: (d) Quantitative PCR assessment of
+    sentence_sha256: 91f136cff22adab8883149d9a451e8aed6234f2f87fbc84afc5af7d54e06f930
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC5154480.c21
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: increase
+  context_id: nmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Importantly, global deficiency of miR-21
+    sentence_sha256: dbe00ac407174b8746d62c240a1696ac3b6bc279212eb4c4046b570fa998af53
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC5154480.c22
+  subject:
+    kind: measured_outcome
+    label: left ventricular systolic volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: This was also reflected by
+    sentence_sha256: 3a0ad29b8c674d4042d11b88417877fa4f7b32ad3259ab1a4a4acf7b48a91170
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC5154480.c23
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    short_anchor: Targeting nonmyocyte cardiac cells by
+    sentence_sha256: d668efa00eabc74c14af000951dd975bc04892b1bba9c65331c52c9262d91d47
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC5154480.c24
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Targeting nonmyocyte cardiac cells by
+    sentence_sha256: d668efa00eabc74c14af000951dd975bc04892b1bba9c65331c52c9262d91d47
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c25
+  subject:
+    kind: measured_outcome
+    label: interstitial fibrosis fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: Staining extracellular matrix proteins in
+    sentence_sha256: 2f81d239a6908da94b7464d66594e89b73a930a05995e6a14ecb63a805d26c32
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c26
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: pressure overload in nonmyocyte reference mice
+  direction: decrease
+  context_id: nmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Expectedly, sham groups that received
+    sentence_sha256: 4d156add0faeb184e104aeb4c265b428a9025398eecbd45f34ab14e78f0109e1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding sham controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c27
+  subject:
+    kind: measured_outcome
+    label: Col1a1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c28
+  subject:
+    kind: measured_outcome
+    label: Col1a2 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c29
+  subject:
+    kind: measured_outcome
+    label: Col3a1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c30
+  subject:
+    kind: measured_outcome
+    label: Nppa transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Consistent with these findings, the
+    sentence_sha256: c3f9a16ecc7fcfaaece6317ea5c8c58f9c31e0bf2efba5bd72ac718bec98e065
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c31
+  subject:
+    kind: measured_outcome
+    label: Nppb transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: (d) Quantitative PCR assessment of
+    sentence_sha256: 91f136cff22adab8883149d9a451e8aed6234f2f87fbc84afc5af7d54e06f930
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c32
+  subject:
+    kind: measured_outcome
+    label: Myh7 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: (d) Quantitative PCR assessment of
+    sentence_sha256: 91f136cff22adab8883149d9a451e8aed6234f2f87fbc84afc5af7d54e06f930
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c33
+  subject:
+    kind: measured_outcome
+    label: Acta1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21
+  direction: decrease
+  context_id: nmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: (d) Quantitative PCR assessment of
+    sentence_sha256: 91f136cff22adab8883149d9a451e8aed6234f2f87fbc84afc5af7d54e06f930
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC5154480.c34
+  subject:
+    kind: measured_outcome
+    label: left ventricular systolic volume
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low nonmyocyte miR-21 under load
+  direction: 'null'
+  context_id: nmecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: This was also reflected by
+    sentence_sha256: 3a0ad29b8c674d4042d11b88417877fa4f7b32ad3259ab1a4a4acf7b48a91170
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+    time:
+      label: four weeks
+  notes: Described as similar without a formal equivalence test.
+- claim_id: PMC5154480.c35
+  subject:
+    kind: measured_outcome
+    label: TUNEL-positive myocardial cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low myocyte miR-21
+  direction: increase
+  context_id: cmtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3a
+    short_anchor: In support of this, TAC-treated
+    sentence_sha256: c866b685046c1b84d57a9b074908429382d567d167521be835baa19b45fb0195
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+  reported_stats:
+    percent: 0.35
+    reported_error: 0.08
+    reference_percent: 0.2
+    reference_error: 0.05
+- claim_id: PMC5154480.c36
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte death after doxorubicin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high miR-21 rat myocytes
+  direction: decrease
+  context_id: rat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3b
+    short_anchor: Since TAC typically does not
+    sentence_sha256: 6ba0e6ee8c52280d5c3204685825debbd6feece39aae491d107f7ca12e8b2bba
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control myocytes
+- claim_id: PMC5154480.c37
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high myocyte miR-21 in sham mice
+  direction: 'null'
+  context_id: hitissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Cardiac hypertrophy was largely unchanged
+    sentence_sha256: 2d7757978a64b3c8c0a85b2827b561c68a150fa7911013e578ed94ec7062ef91
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched sham controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c38
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high myocyte miR-21
+  direction: 'null'
+  context_id: hitissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Cardiac hypertrophy was largely unchanged
+    sentence_sha256: 2d7757978a64b3c8c0a85b2827b561c68a150fa7911013e578ed94ec7062ef91
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c39
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high myocyte miR-21
+  direction: 'null'
+  context_id: hitissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: Furthermore, TAC-treated mice that overexpressed
+    sentence_sha256: 65ed079bac4c8c8468efca4515087f1737d87bffcfe5a7d29f96d155f72d8584
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c40
+  subject:
+    kind: measured_outcome
+    label: interstitial fibrosis fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high myocyte miR-21
+  direction: 'null'
+  context_id: hitissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Furthermore, TAC-treated mice that overexpressed
+    sentence_sha256: 65ed079bac4c8c8468efca4515087f1737d87bffcfe5a7d29f96d155f72d8584
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c41
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high myocyte miR-21
+  direction: 'null'
+  context_id: hiecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: These morphologic alterations were accompanied
+    sentence_sha256: 8ca683ef80b7bcef35dbb033f9bf1da3b74f831d5a84d0c70dc0dc7c78f1a92e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c42
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high nonmyocyte miR-21 in sham mice
+  direction: 'null'
+  context_id: nhtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Cardiac hypertrophy was largely unchanged
+    sentence_sha256: 2d7757978a64b3c8c0a85b2827b561c68a150fa7911013e578ed94ec7062ef91
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched sham controls
+    time:
+      label: four weeks
+- claim_id: PMC5154480.c43
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high nonmyocyte miR-21
+  direction: increase
+  context_id: nhtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Cardiac hypertrophy was largely unchanged
+    sentence_sha256: 2d7757978a64b3c8c0a85b2827b561c68a150fa7911013e578ed94ec7062ef91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC5154480.c44
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high nonmyocyte miR-21
+  direction: increase
+  context_id: nhtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: Furthermore, TAC-treated mice that overexpressed
+    sentence_sha256: 65ed079bac4c8c8468efca4515087f1737d87bffcfe5a7d29f96d155f72d8584
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c45
+  subject:
+    kind: measured_outcome
+    label: interstitial fibrosis fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high nonmyocyte miR-21
+  direction: increase
+  context_id: nhtissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Furthermore, TAC-treated mice that overexpressed
+    sentence_sha256: 65ed079bac4c8c8468efca4515087f1737d87bffcfe5a7d29f96d155f72d8584
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC5154480.c46
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high nonmyocyte miR-21
+  direction: decrease
+  context_id: nhecho
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: These morphologic alterations were accompanied
+    sentence_sha256: 8ca683ef80b7bcef35dbb033f9bf1da3b74f831d5a84d0c70dc0dc7c78f1a92e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded matched controls
+    time:
+      label: four weeks
+  reported_stats:
+    stars: 1
+    read_from_figure: true

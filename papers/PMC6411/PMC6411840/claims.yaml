@@ -1,0 +1,524 @@
+schema_version: '0.4'
+paper_id: PMC6411840
+claims:
+- claim_id: PMC6411840.c01
+  subject:
+    kind: measured_outcome
+    label: Population growth at 48 hours
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: LIG1 haploinsufficiency
+  direction: 'null'
+  context_id: c
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.743
+      relation: equal
+  comparison:
+    type: multi_level
+  notes: Overall test across wild-type, LIG1 haploinsufficient and LIG3/LIG4-deficient cells.
+- claim_id: PMC6411840.c02
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: LIG3
+    id: ENSG00000005156
+  direction: 'null'
+  context_id: c
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: In contrast, expression of LIG3 and LIG4 mRNA was not substantially altered by the deletion of LIG1 (Figure 1C), thus permitting
+      separation of ligase functions.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+  notes: No substantial change reported across the surveyed cell cycle states.
+- claim_id: PMC6411840.c03
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: LIG4
+    id: ENSG00000174405
+  direction: 'null'
+  context_id: c
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: In contrast, expression of LIG3 and LIG4 mRNA was not substantially altered by the deletion of LIG1 (Figure 1C), thus permitting
+      separation of ligase functions.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+  notes: No substantial change reported across the surveyed cell cycle states.
+- claim_id: PMC6411840.c04
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Mitotic fraction positive for phospho-histone H3
+  direction: decrease
+  context_id: c
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: At 24 h post 4-OHT treatment, we determined a robust arrest in cell cycle progression of LIG1-depleted cells that manifested as
+      an almost complete loss (11.8-fold reduction; P = 0.0044) of phospho-histone H3 (pHH3)-expressing G2/M phase mitotic cells (Figure
+      1E, Supplementary Figure S1D(i)) and an accumulation of tetraploid cells with ≥ 4N DNA content (Figure 1F, Supplementary Figure S1D(ii)).
+  significance: significant
+  reported_stats:
+    fold_reduction: 11.8
+    p_value: 0.0044
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+    time:
+      label: 24 hours
+- claim_id: PMC6411840.c05
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Diploid cell fraction
+  direction: decrease
+  context_id: c
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: LIG1-depleted cells exhibited a 2.22-fold increase (P < 0.001) in post-replicated populations at the expense of a 3-fold reduction
+      (P < 0.001) in proportions with normal diploid (2N) DNA content (Figure 1F).
+  significance: significant
+  reported_stats:
+    fold_reduction: 3
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+    time:
+      label: 24 hours
+- claim_id: PMC6411840.c06
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Cells with at least 4N DNA content
+  direction: increase
+  context_id: c
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: LIG1-depleted cells exhibited a 2.22-fold increase (P < 0.001) in post-replicated populations at the expense of a 3-fold reduction
+      (P < 0.001) in proportions with normal diploid (2N) DNA content (Figure 1F).
+  significance: significant
+  reported_stats:
+    fold_change: 2.22
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+    time:
+      label: 24 hours
+- claim_id: PMC6411840.c07
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Mean cell diameter
+  direction: increase
+  context_id: g
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - diam
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+  significance: significant
+  reported_stats:
+    p_value: 0.0412
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+  notes: During G2 arrest the narrative reports 1.11-fold enlargement.
+- claim_id: PMC6411840.c08
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Cell size
+    id: OBA:0000055
+  direction: increase
+  context_id: c
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - morph
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1G-H
+    quote: In association with the increased DNA content of arrested LIG1-depleted cells, notable enlargement and altered adhesion properties
+      were also observed (Supplementary Figures S1G, H).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+- claim_id: PMC6411840.c09
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Viability of cultured cells
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - viab
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1I
+    quote: LIG1 depletion did not, however, result in any appreciable impairment of cell viability over longer term (7 days) culture (Supplementary
+      Figure S1I).
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+    time:
+      value: 7
+      unit: days
+- claim_id: PMC6411840.c10
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Cell size
+    id: OBA:0000055
+  direction: increase
+  context_id: long
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - size
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1I
+    quote: The patent alterations in cell morphology (Supplementary Figure S1I(i)) and size (1.5-fold greater in 4-OHT-treated compared with
+      MeOH-treated; Supplementary Figure S1I(ii)) were exacerbated, whilst the depressed cell number (0.6-fold in 4-OHT-treated compared
+      with MeOH-treated; Supplementary Figure S1I(ii)) underscores the cytostatic impact of the LIG1 deletion evidenced in Supplementary
+      Figure S1I(iii) and (iv).
+  significance: not_reported
+  reported_stats:
+    fold_change: 1.5
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+    time:
+      value: 7
+      unit: days
+- claim_id: PMC6411840.c11
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Cell number
+  direction: decrease
+  context_id: long
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - size
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1I
+    quote: The patent alterations in cell morphology (Supplementary Figure S1I(i)) and size (1.5-fold greater in 4-OHT-treated compared with
+      MeOH-treated; Supplementary Figure S1I(ii)) were exacerbated, whilst the depressed cell number (0.6-fold in 4-OHT-treated compared
+      with MeOH-treated; Supplementary Figure S1I(ii)) underscores the cytostatic impact of the LIG1 deletion evidenced in Supplementary
+      Figure S1I(iii) and (iv).
+  significance: not_reported
+  reported_stats:
+    fold_change: 0.6
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+    time:
+      value: 7
+      unit: days
+- claim_id: PMC6411840.c12
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: rna
+    label: DPP4
+    id: ENSG00000197635
+  direction: decrease
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - late
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1I
+    quote: Interestingly, the reduced expression of senescence-associated genes, DPP4 (55) and HMGA2 (56), suggests that LIG1 depletion does
+      not activate a global senescence program, whereas the moderate (1.2-fold) up-regulation of CDKN1A transcripts is indicative of increased
+      DNA damage signalling in response to the ongoing replication stress (Supplementary Figure S1i(iv)).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+- claim_id: PMC6411840.c13
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: rna
+    label: HMGA2
+    id: ENSG00000149948
+  direction: decrease
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - late
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1I
+    quote: Interestingly, the reduced expression of senescence-associated genes, DPP4 (55) and HMGA2 (56), suggests that LIG1 depletion does
+      not activate a global senescence program, whereas the moderate (1.2-fold) up-regulation of CDKN1A transcripts is indicative of increased
+      DNA damage signalling in response to the ongoing replication stress (Supplementary Figure S1i(iv)).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+- claim_id: PMC6411840.c14
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: increases
+  object:
+    kind: rna
+    label: CDKN1A
+    id: ENSG00000124762
+  direction: increase
+  context_id: long
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - late
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1I
+    quote: Interestingly, the reduced expression of senescence-associated genes, DPP4 (55) and HMGA2 (56), suggests that LIG1 depletion does
+      not activate a global senescence program, whereas the moderate (1.2-fold) up-regulation of CDKN1A transcripts is indicative of increased
+      DNA damage signalling in response to the ongoing replication stress (Supplementary Figure S1i(iv)).
+  significance: not_reported
+  reported_stats:
+    fold_change: 1.2
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+- claim_id: PMC6411840.c15
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Sub-G1 apoptotic fraction
+  direction: decrease
+  context_id: g
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B(ii)
+    quote: LIG1 deletion resulted in moderate reductions in both SubG1 apoptotic cells (Figure 3B(ii); 2.57-fold, P = 0.0003) and ≥8N fractions
+      (1.49-fold, P = 0.0114), suggesting a potent G2-arrest.
+  significance: significant
+  reported_stats:
+    p_value: 0.0003
+    fold_reduction: 2.57
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells
+- claim_id: PMC6411840.c16
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: LIG1
+      id: ENSG00000105486
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Cell fraction with at least 8N DNA content
+  direction: decrease
+  context_id: g
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B(ii)
+    quote: LIG1 deletion resulted in moderate reductions in both SubG1 apoptotic cells (Figure 3B(ii); 2.57-fold, P = 0.0003) and ≥8N fractions
+      (1.49-fold, P = 0.0114), suggesting a potent G2-arrest.
+  significance: significant
+  reported_stats:
+    p_value: 0.0114
+    fold_reduction: 1.49
+  comparison:
+    type: two_group
+    comparator:
+      label: Ligase-competent matched cells

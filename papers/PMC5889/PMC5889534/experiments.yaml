@@ -1,0 +1,93 @@
+schema_version: '0.4'
+paper_id: PMC5889534
+models: []
+contexts:
+- context_id: ip
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Parental induced pluripotent cells
+  disease_state:
+    kind: disease
+    label: Hemophilia B
+    id: MONDO:0010604
+- context_id: hp
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Hepatocyte
+    id: CL:0000182
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Hepatocyte derivatives of parental stem cells
+  disease_state:
+    kind: disease
+    label: Hemophilia B
+    id: MONDO:0010604
+experiments:
+- experiment_id: rna
+  locator: Figure 1d
+  assay: OBI:0000893
+  context_id: ip
+  design: cross_sectional
+  reported_n: Three independent experiments per sample
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: prot
+  locator: Figure 1e
+  assay: EFO:0022944
+  context_id: ip
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: kary
+  locator: Figure 1c
+  assay: UNRESOLVED:karyotype analysis
+  context_id: ip
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: factor
+  locator: Figure 5a
+  assay: OBI:0000893
+  context_id: hp
+  design: cross_sectional
+  reported_n: Three independent experiments per sample
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ab
+  locator: Figure 5b
+  assay: OBI:0000661
+  context_id: hp
+  design: cross_sectional
+  reported_n: Eight observations in the parental derivative group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: act
+  locator: Figure 5c
+  assay: UNRESOLVED:factor IX activity assay
+  context_id: hp
+  design: cross_sectional
+  reported_n: Four observations in the parental derivative group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

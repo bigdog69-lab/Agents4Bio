@@ -1,0 +1,566 @@
+schema_version: '0.4'
+paper_id: PMC4786489
+claims:
+- claim_id: PMC4786489.c01
+  subject:
+    kind: measured_outcome
+    label: OTC enzyme activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deficient mice
+  direction: increase
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Direct measurements of OTC enzyme
+    sentence_sha256: c552c0504a2769b1bea357fb6a09f5984663fe752f6f478bb7af8ba59372bde0
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: 3 weeks
+  reported_stats:
+    mean_percent_normal: 20
+    min_percent_normal: 13.4
+    max_percent_normal: 33.7
+    stars: 3
+    read_from_figure: true
+  notes: Bar comparison is with affected controls. Percent activity or transcript level is scaled to wild type.
+- claim_id: PMC4786489.c02
+  subject:
+    kind: measured_outcome
+    label: OTC enzyme activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deficient mice
+  direction: increase
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Direct measurements of OTC enzyme
+    sentence_sha256: c552c0504a2769b1bea357fb6a09f5984663fe752f6f478bb7af8ba59372bde0
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: 8 weeks
+  reported_stats:
+    mean_percent_normal: 16
+    min_percent_normal: 11
+    max_percent_normal: 25.4
+    stars: 2
+    read_from_figure: true
+  notes: Bar comparison is with affected controls. Percent activity or transcript level is scaled to wild type.
+- claim_id: PMC4786489.c03
+  subject:
+    kind: measured_outcome
+    label: OTC enzyme activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deficient mice at week 8
+  direction: 'null'
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Despite the decrease in OTC+
+    sentence_sha256: f11425e258fabed508d84ebfcca8cdcbc7be179f1ae3cb6f7964918eedca0026
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated at week 3
+  notes: Lower point estimate without statistical significance.
+- claim_id: PMC4786489.c04
+  subject:
+    kind: measured_outcome
+    label: OTC transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deficient mice
+  direction: increase
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: 2e), and 13% (8.6% -
+    sentence_sha256: 012723c4644ccaecb0dd65f36846e060f55f40f9acbec9bf53bb7db6fa274df4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: 3 weeks
+  reported_stats:
+    mean_percent_normal: 13
+    min_percent_normal: 8.6
+    max_percent_normal: 21.8
+    stars: 3
+    read_from_figure: true
+  notes: Bar comparison is with affected controls. Percent activity or transcript level is scaled to wild type.
+- claim_id: PMC4786489.c05
+  subject:
+    kind: measured_outcome
+    label: OTC transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deficient mice
+  direction: increase
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: 2e), and 13% (8.6% -
+    sentence_sha256: 012723c4644ccaecb0dd65f36846e060f55f40f9acbec9bf53bb7db6fa274df4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: 8 weeks
+  reported_stats:
+    mean_percent_normal: 9
+    min_percent_normal: 5
+    max_percent_normal: 16.8
+    stars: 1
+    read_from_figure: true
+  notes: Bar comparison is with affected controls. Percent activity or transcript level is scaled to wild type.
+- claim_id: PMC4786489.c06
+  subject:
+    kind: measured_outcome
+    label: OTC transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deficient mice at week 8
+  direction: 'null'
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: Despite the decrease in OTC+
+    sentence_sha256: f11425e258fabed508d84ebfcca8cdcbc7be179f1ae3cb6f7964918eedca0026
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated at week 3
+  notes: Lower point estimate without statistical significance.
+- claim_id: PMC4786489.c07
+  subject:
+    kind: measured_outcome
+    label: circulating ammonia concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated deficient mice
+  direction: increase
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: In assessing the impact of
+    sentence_sha256: bbc8173889aa231c00b7746b5a0e28dead50a176cadb764cbdba699a498ac44d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    mean_umol_l: 312
+    sem_umol_l: 30
+    reference_umol_l: 83
+    reference_sem_umol_l: 9
+    stars: 4
+    read_from_figure: true
+  notes: After protein challenge. Some moribund animals were sampled earlier.
+- claim_id: PMC4786489.c08
+  subject:
+    kind: measured_outcome
+    label: circulating ammonia concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: disease controls
+  direction: 'null'
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: There was no significant difference
+    sentence_sha256: aea207bf0c1cbf15a37c2dc3aadfdd342e3d5d38872afd5ca70c6cf7ec8d337e
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: protein challenge
+  reported_stats:
+    p_value: 0.83
+- claim_id: PMC4786489.c09
+  subject:
+    kind: measured_outcome
+    label: circulating ammonia concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deficient mice
+  direction: decrease
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: In contrast, we observed a
+    sentence_sha256: 5cb29b6a26b94544e4f5e06761522c88a4dcd61b93b1cb1a614bd9094f951f3c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: protein challenge
+  reported_stats:
+    percent_reduction: 40
+    p_value: 0.0014
+- claim_id: PMC4786489.c10
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deficient mice
+  direction: increase
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: 3d; p=0.0014), and treated spfash
+    sentence_sha256: f8867149636c4ac7022638d259aa1c2ff16bcc698e933572670aff0ac4a98699
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated deficient mice
+    time:
+      label: protein challenge
+  reported_stats:
+    treated_survivors: 13
+    reference_event_percent: 30
+    p_value: 0.03
+  notes: Events included humane endpoints.
+- claim_id: PMC4786489.c11
+  subject:
+    kind: measured_outcome
+    label: survival under protein challenge
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: disease controls
+  direction: present
+  context_id: surv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: During the course of the
+    sentence_sha256: 7fe11d09857b4eecaf47affa514439c1c5229d0a16ed9f77c437478bbe58c0e4
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mortality_or_humane_endpoint_percent: 30
+- claim_id: PMC4786489.c12
+  subject:
+    kind: measured_outcome
+    label: survival under protein challenge
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: wild type
+  direction: present
+  context_id: surv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: During the course of the
+    sentence_sha256: 7fe11d09857b4eecaf47affa514439c1c5229d0a16ed9f77c437478bbe58c0e4
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mortality_or_humane_endpoint_percent: 0
+- claim_id: PMC4786489.c13
+  subject:
+    kind: measured_outcome
+    label: abnormal liver histology
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: treated mice after protein challenge
+  direction: absent
+  context_id: surv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4
+    short_anchor: Detailed histological analyses of liver
+    sentence_sha256: 278e4ffe794a02d42143cf9855e13469a894524bf23ab64148e347cb684d4759
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4786489.c14
+  subject:
+    kind: measured_outcome
+    label: ALT elevation
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: treated mice after protein challenge
+  direction: absent
+  context_id: surv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4
+    short_anchor: Detailed histological analyses of liver
+    sentence_sha256: 278e4ffe794a02d42143cf9855e13469a894524bf23ab64148e347cb684d4759
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4786489.c15
+  subject:
+    kind: measured_outcome
+    label: AST elevation
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: treated mice after protein challenge
+  direction: absent
+  context_id: surv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4
+    short_anchor: Detailed histological analyses of liver
+    sentence_sha256: 278e4ffe794a02d42143cf9855e13469a894524bf23ab64148e347cb684d4759
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4786489.c16
+  subject:
+    kind: measured_outcome
+    label: clinical decline to humane endpoint
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: adult follow-up cohort
+  direction: present
+  context_id: adult
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Between 3 to 4 weeks
+    sentence_sha256: 634a44e1c09adf76ef37921bc23a0a9dcae9bd8dd23d44c2d446ba62570705a5
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    cumulative_endpoints: 10
+    by_week: 5
+- claim_id: PMC4786489.c17
+  subject:
+    kind: measured_outcome
+    label: urinary orotate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: symptomatic adult groups
+  direction: increase
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Further analysis of symptomatic animals
+    sentence_sha256: 818f22512649fe56feedce4dc626c22b43e251ae3636e834929f648cb8806fe7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched adult disease controls
+  notes: Direction only. Group-specific tests are not pooled.
+- claim_id: PMC4786489.c18
+  subject:
+    kind: measured_outcome
+    label: plasma ammonia
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: symptomatic adult groups
+  direction: increase
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: 4e) and plasma ammonia (Fig.
+    sentence_sha256: d98c4476c7e7e25b996ce9e4c0aeba86897a4bd287d1a0cd2b37c63da4c8af82
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched adult disease controls
+  notes: Direction only. Group-specific tests are not pooled.
+- claim_id: PMC4786489.c19
+  subject:
+    kind: measured_outcome
+    label: normal liver histology
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: symptomatic adults
+  direction: present
+  context_id: adult
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5a
+    short_anchor: These findings suggested a compromise
+    sentence_sha256: 3afb86c44d56f66d3d8640da02750eaa7cb7db0ffa502233f19d0ac514952e58
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC4786489.c20
+  subject:
+    kind: measured_outcome
+    label: serum transaminases
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: affected symptomatic adults
+  direction: increase
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5b
+    short_anchor: 5a) and serum transaminases were
+    sentence_sha256: a426195c4991215e1a79d344fda7a5ddd6363d3771f132b22cf0431f6c4271a3
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: adult disease controls
