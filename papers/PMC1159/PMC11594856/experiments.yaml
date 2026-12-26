@@ -1,0 +1,104 @@
+schema_version: '0.4'
+paper_id: PMC11594856
+models: []
+contexts:
+- context_id: both
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Clinical cohort
+  model_system: human_in_vivo
+  strain_or_population: Patients with nonacral cutaneous melanoma and blood donor controls
+  disease_state: null
+- context_id: cm
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Clinical cohort
+  model_system: human_in_vivo
+  strain_or_population: Nonacral cutaneous melanoma cases from two Brazilian centres
+  disease_state:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+- context_id: blood
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Clinical cohort
+  model_system: human_in_vivo
+  strain_or_population: Peripheral blood leukocyte subset
+  disease_state:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+- context_id: follow
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Clinical cohort
+  model_system: human_in_vivo
+  strain_or_population: Cases with reliable survival data
+  disease_state:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+experiments:
+- experiment_id: risk
+  context_id: both
+  locator: Tables 1 and 2
+  assay: UNRESOLVED:Germline CTLA4 case-control associations
+  reported_unit: patient
+  reported_n: 936
+  design: case_control
+  data_availability:
+    kind: not_deposited
+- experiment_id: strata
+  context_id: cm
+  locator: Table 3
+  assay: UNRESOLVED:Genotype frequency across clinical strata
+  reported_unit: patient
+  reported_n: 432
+  design: cross_sectional
+  data_availability:
+    kind: not_deposited
+- experiment_id: expr
+  context_id: blood
+  locator: Figure 2A
+  assay: UNRESOLVED:CTLA4 expression in peripheral blood leukocytes
+  reported_unit: patient
+  reported_n: 92
+  design: cross_sectional
+  data_availability:
+    kind: not_deposited
+- experiment_id: course
+  context_id: follow
+  locator: Survival Analysis
+  assay: UNRESOLVED:Outcome status at last follow-up
+  reported_unit: patient
+  reported_n: 411
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: km
+  context_id: follow
+  locator: Survival Analysis
+  assay: UNRESOLVED:Kaplan–Meier survival and log-rank comparison
+  reported_unit: patient
+  reported_n: 411
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: cox
+  context_id: follow
+  locator: Table 4
+  assay: UNRESOLVED:Cox proportional hazards models
+  reported_unit: patient
+  reported_n: 411
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited

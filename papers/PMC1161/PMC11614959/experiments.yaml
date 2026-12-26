@@ -1,0 +1,134 @@
+schema_version: '0.4'
+paper_id: PMC11614959
+models: []
+contexts:
+- context_id: all
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Children
+  model_system: human_in_vivo
+  strain_or_population: Four Israeli centres, children treated with onasemnogene abeparvovec, including nine previously treated children
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+- context_id: alive
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Children
+  model_system: human_in_vivo
+  strain_or_population: Children completing one year of follow-up after onasemnogene abeparvovec
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+- context_id: sleep
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Children
+  model_system: human_in_vivo
+  strain_or_population: Subset selected for baseline sleep studies on clinical grounds
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+- context_id: naive
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Children
+  model_system: human_in_vivo
+  strain_or_population: Type 1 treatment-naive subgroup as defined in the Results text. Table 2 uses a wider denominator.
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+experiments:
+- experiment_id: history
+  context_id: all
+  locator: Table 1 and Results
+  assay: UNRESOLVED:Baseline characteristics
+  reported_unit: patient
+  reported_n: 25
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: base
+  context_id: all
+  locator: Table 2, Graphs 1–2 and baseline assessment
+  assay: UNRESOLVED:Respiratory and nutritional status before treatment
+  reported_unit: patient
+  reported_n: 25
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: psg
+  context_id: sleep
+  locator: Baseline assessment
+  assay: UNRESOLVED:Polysomnography and carbon dioxide assessment
+  reported_unit: patient
+  reported_n: 7
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: safety
+  context_id: all
+  locator: Treatment complications and mortality
+  assay: UNRESOLVED:Survival and early complications
+  reported_unit: patient
+  reported_n: 25
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: year
+  context_id: alive
+  locator: Table 2, Graphs 1–2 and assessment at one year
+  assay: UNRESOLVED:One-year respiratory status and complications
+  reported_unit: patient
+  reported_n: 23
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: nutrition
+  context_id: alive
+  locator: Assessment at one year
+  assay: UNRESOLVED:Feeding and growth
+  reported_unit: patient
+  reported_n: 23
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: admit
+  context_id: all
+  locator: Table 2 and assessment at one year
+  assay: UNRESOLVED:Hospital admissions per life year
+  reported_unit: patient
+  reported_n: 25
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: naivebase
+  context_id: naive
+  locator: Subgroup analysis and Table 2
+  assay: UNRESOLVED:Type 1 baseline respiratory and feeding assessment
+  reported_unit: patient
+  reported_n: 14
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: naiveyear
+  context_id: naive
+  locator: Subgroup analysis and Table 2
+  assay: UNRESOLVED:Type 1 respiratory and feeding follow-up
+  reported_unit: patient
+  reported_n: 12
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
