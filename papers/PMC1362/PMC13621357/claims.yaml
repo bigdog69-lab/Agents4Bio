@@ -1,0 +1,782 @@
+schema_version: '0.4'
+paper_id: PMC13621357
+claims:
+- claim_id: PMC13621357.c001
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: In the GSE115821 cohort (anti-CTLA-4, anti-PD-1 and anti-CTLA-4+anti-PD-1), baseline PRELP expression was significantly
+      higher in clinical responders than in non-responders (Wilcoxon p = 0.038).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.038
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values.
+- claim_id: PMC13621357.c002
+  subject:
+    kind: rna
+    label: IRF7
+    id: ENSG00000185507
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: 'null'
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: IRF7 and IFI44 showed a trend toward increased expression in responders that did not reach statistical significance
+      (both p = 0.053), whereas IFI27L1 expression was significantly lower in responders (p = 0.0095).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.053
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values. Expression trended higher among responders.
+- claim_id: PMC13621357.c003
+  subject:
+    kind: rna
+    label: IFI44
+    id: ENSG00000137965
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: 'null'
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: IRF7 and IFI44 showed a trend toward increased expression in responders that did not reach statistical significance
+      (both p = 0.053), whereas IFI27L1 expression was significantly lower in responders (p = 0.0095).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.053
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values. Expression trended higher among responders.
+- claim_id: PMC13621357.c004
+  subject:
+    kind: rna
+    label: IFI27L1
+    id: ENSG00000165948
+  predicate: differs_between
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: decrease
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: IRF7 and IFI44 showed a trend toward increased expression in responders that did not reach statistical significance
+      (both p = 0.053), whereas IFI27L1 expression was significantly lower in responders (p = 0.0095).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.0095
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values.
+- claim_id: PMC13621357.c005
+  subject:
+    kind: rna
+    label: IFI27
+    id: ENSG00000165949
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: 'null'
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant baseline differences were observed for IFI27, IFITM3, WARS, and IL24 (p = 0.72, 0.68, 0.98, and
+      0.72, respectively) in this cohort (Figure 5).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.72
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values. The Results name IFI27. The corresponding top-right panel is labeled IRF27.
+- claim_id: PMC13621357.c006
+  subject:
+    kind: rna
+    label: IFITM3
+    id: ENSG00000142089
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: 'null'
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: No significant baseline differences were observed for IFI27, IFITM3, WARS, and IL24 (p = 0.72, 0.68, 0.98, and
+      0.72, respectively) in this cohort (Figure 5).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.68
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values.
+- claim_id: PMC13621357.c007
+  subject:
+    kind: rna
+    label: WARS1
+    id: ENSG00000140105
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: 'null'
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: No significant baseline differences were observed for IFI27, IFITM3, WARS, and IL24 (p = 0.72, 0.68, 0.98, and
+      0.72, respectively) in this cohort (Figure 5).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.98
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values. The paper also calls this transcript WARS.
+- claim_id: PMC13621357.c008
+  subject:
+    kind: rna
+    label: IL24
+    id: ENSG00000162892
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Clinical responders
+    description: GSE115821 clinical response group. The comparison uses pretreatment melanoma biopsies.
+  direction: 'null'
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: No significant baseline differences were observed for IFI27, IFITM3, WARS, and IL24 (p = 0.72, 0.68, 0.98, and
+      0.72, respectively) in this cohort (Figure 5).
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.72
+    responders: 3
+    nonresponders: 34
+  notes: Only three responders contributed to this exploratory baseline comparison. The authors report individual Wilcoxon
+    p-values.
+- claim_id: PMC13621357.c009
+  subject:
+    kind: measured_outcome
+    label: Mean PRELP-related eight-gene signature score
+  predicate: differs_between
+  object:
+    kind: other
+    label: Clinical responders in the anti-CTLA-4 cohort
+    description: Melanoma patients classified by clinical response to immune checkpoint blockade.
+  direction: increase
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    quote: In both the anti-CTLA-4-treated melanoma cohort and the PRJEB23709 ICB cohort, responders exhibited significantly
+      higher signature scores than non-responders, as determined by the Wilcoxon rank-sum test with p = 0.027 and p = 0.00021,
+      respectively.
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.027
+    responders: 8
+    nonresponders: 16
+  notes: The score combines PRELP, IRF7, IFI27, IFI27L1, IFI44, IFITM3, WARS1 and IL24. A group difference alone does not
+    establish prospective predictive accuracy.
+- claim_id: PMC13621357.c010
+  subject:
+    kind: measured_outcome
+    label: Mean PRELP-related eight-gene signature score
+  predicate: differs_between
+  object:
+    kind: other
+    label: Clinical responders in the PRJEB23709 cohort
+    description: Melanoma patients classified by clinical response to immune checkpoint blockade.
+  direction: increase
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    quote: In both the anti-CTLA-4-treated melanoma cohort and the PRJEB23709 ICB cohort, responders exhibited significantly
+      higher signature scores than non-responders, as determined by the Wilcoxon rank-sum test with p = 0.027 and p = 0.00021,
+      respectively.
+  comparison:
+    type: two_group
+    comparator:
+      label: Clinical nonresponders from the same cohort
+  reported_stats:
+    p_value: 0.00021
+    responders: 49
+    nonresponders: 42
+  notes: The score combines PRELP, IRF7, IFI27, IFI27L1, IFI44, IFITM3, WARS1 and IL24. A group difference alone does not
+    establish prospective predictive accuracy.
+- claim_id: PMC13621357.c011
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: cancer-associated fibroblast
+  direction: increase
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    quote: Characterization of individual gene expressions revealed that PRELP expression was strongly enriched within the
+      CAF compartment with limited baseline expression in either malignant and immune cells (Figure 7B).
+  comparison:
+    type: two_group
+    comparator:
+      label: Malignant and immune cells in the same dataset
+  notes: GSE115978 melanoma tumors. The authors describe the strongest expression in fibroblast-rich populations. This does
+    not establish exclusive expression.
+- claim_id: PMC13621357.c012
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: cancer-associated fibroblast
+  direction: increase
+  context_id: c6
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: Consistent with primary observations, PRELP expression was predominantly localized to stromal regions corresponding
+      to CAF-enriched stromal populations (Supplementary Figure 5B).
+  comparison:
+    type: two_group
+    comparator:
+      label: Malignant and immune cells in the same dataset
+  notes: GSE72056 melanoma tumors. The authors describe the strongest expression in fibroblast-rich populations. This does
+    not establish exclusive expression.
+- claim_id: PMC13621357.c013
+  subject:
+    kind: rna
+    label: IRF7
+    id: ENSG00000185507
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: macrophage
+    id: CL:0000235
+  direction: present
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B and 7C
+    quote: For instance, IRF7 expression was most prominent localized in macrophages, whereas IFI27, IFI44, IFITM3, and WARS/WARS1
+      were detected across malignant, stromal, and immune compartments (Figure 7C).
+  notes: The highest IRF7 expression was observed among macrophages in this tumor cohort.
+- claim_id: PMC13621357.c014
+  subject:
+    kind: rna
+    label: IFI27
+    id: ENSG00000165949
+  predicate: expressed_in
+  object:
+    kind: other
+    label: Malignant, stromal and immune populations
+    description: Cell compartments of GSE115978 melanoma tumors.
+  direction: present
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: For instance, IRF7 expression was most prominent localized in macrophages, whereas IFI27, IFI44, IFITM3, and WARS/WARS1
+      were detected across malignant, stromal, and immune compartments (Figure 7C).
+  notes: The transcript was detected across multiple compartments. The authors do not report a test comparing these compartments.
+- claim_id: PMC13621357.c015
+  subject:
+    kind: rna
+    label: IFI44
+    id: ENSG00000137965
+  predicate: expressed_in
+  object:
+    kind: other
+    label: Malignant, stromal and immune populations
+    description: Cell compartments of GSE115978 melanoma tumors.
+  direction: present
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: For instance, IRF7 expression was most prominent localized in macrophages, whereas IFI27, IFI44, IFITM3, and WARS/WARS1
+      were detected across malignant, stromal, and immune compartments (Figure 7C).
+  notes: The transcript was detected across multiple compartments. The authors do not report a test comparing these compartments.
+- claim_id: PMC13621357.c016
+  subject:
+    kind: rna
+    label: IFITM3
+    id: ENSG00000142089
+  predicate: expressed_in
+  object:
+    kind: other
+    label: Malignant, stromal and immune populations
+    description: Cell compartments of GSE115978 melanoma tumors.
+  direction: present
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: For instance, IRF7 expression was most prominent localized in macrophages, whereas IFI27, IFI44, IFITM3, and WARS/WARS1
+      were detected across malignant, stromal, and immune compartments (Figure 7C).
+  notes: The transcript was detected across multiple compartments. The authors do not report a test comparing these compartments.
+- claim_id: PMC13621357.c017
+  subject:
+    kind: rna
+    label: WARS1
+    id: ENSG00000140105
+  predicate: expressed_in
+  object:
+    kind: other
+    label: Malignant, stromal and immune populations
+    description: Cell compartments of GSE115978 melanoma tumors.
+  direction: present
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: For instance, IRF7 expression was most prominent localized in macrophages, whereas IFI27, IFI44, IFITM3, and WARS/WARS1
+      were detected across malignant, stromal, and immune compartments (Figure 7C).
+  notes: The transcript was detected across multiple compartments. The authors do not report a test comparing these compartments.
+- claim_id: PMC13621357.c018
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: ECM myofibroblastic cancer-associated fibroblast
+  direction: increase
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: PRELP expression was most prominent in ECM myCAFs and IFN-responsive CAFs with lower expression in inflammatory
+      CAFs (Figure 8B).
+  comparison:
+    type: two_group
+    comparator:
+      label: Inflammatory cancer-associated fibroblasts
+  notes: Qualitative comparison of fibroblast subsets in GSE115978 tumors.
+- claim_id: PMC13621357.c019
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Interferon-responsive cancer-associated fibroblast
+  direction: increase
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: PRELP expression was most prominent in ECM myCAFs and IFN-responsive CAFs with lower expression in inflammatory
+      CAFs (Figure 8B).
+  comparison:
+    type: two_group
+    comparator:
+      label: Inflammatory cancer-associated fibroblasts
+  notes: Qualitative comparison of fibroblast subsets in GSE115978 tumors.
+- claim_id: PMC13621357.c020
+  subject:
+    kind: rna
+    label: IRF7
+    id: ENSG00000185507
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Interferon-responsive cancer-associated fibroblast
+  direction: present
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: Among IFN-related genes, IRF7 and IFI44 were heavily restricted to the IFN-responsive CAF subtype, supporting their
+      activation state.
+  notes: The authors highlight expression in this subset. Other populations may also express the transcript.
+- claim_id: PMC13621357.c021
+  subject:
+    kind: rna
+    label: IFI44
+    id: ENSG00000137965
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Interferon-responsive cancer-associated fibroblast
+  direction: present
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: Among IFN-related genes, IRF7 and IFI44 were heavily restricted to the IFN-responsive CAF subtype, supporting their
+      activation state.
+  notes: The authors highlight expression in this subset. Other populations may also express the transcript.
+- claim_id: PMC13621357.c022
+  subject:
+    kind: rna
+    label: IFI27
+    id: ENSG00000165949
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: ECM myofibroblastic cancer-associated fibroblast
+  direction: present
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: IFI27 and WARS were enriched in ECM myCAFs, while IFITM3 demonstrated broader distribution across multiple CAF
+      identities.
+  notes: The authors highlight expression in this subset. Other populations may also express the transcript.
+- claim_id: PMC13621357.c023
+  subject:
+    kind: rna
+    label: WARS1
+    id: ENSG00000140105
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: ECM myofibroblastic cancer-associated fibroblast
+  direction: present
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: IFI27 and WARS were enriched in ECM myCAFs, while IFITM3 demonstrated broader distribution across multiple CAF
+      identities.
+  notes: The authors highlight expression in this subset. Other populations may also express the transcript.
+- claim_id: PMC13621357.c024
+  subject:
+    kind: rna
+    label: IFITM3
+    id: ENSG00000142089
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: cancer-associated fibroblast
+  direction: present
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: IFI27 and WARS were enriched in ECM myCAFs, while IFITM3 demonstrated broader distribution across multiple CAF
+      identities.
+  notes: IFITM3 was observed across multiple fibroblast subsets.
+- claim_id: PMC13621357.c025
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: other
+    label: Post-treatment samples, all annotated cell types
+    description: Clinical specimens from GSE115978 melanoma tumors.
+  direction: increase
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8F
+    quote: Further analysis of the GSE115978 dataset showed that PRELP expression was significantly elevated in post-treatment
+      samples compared with treatment-naive samples within the GSE115978 cohort (p 2 × 10-16, Figure 8F; Supplementary Figure
+      4).
+  comparison:
+    type: two_group
+    comparator:
+      label: Treatment-naive samples, all annotated cell types
+  reported_stats:
+    p_value:
+      relation: below
+      value: 2.0e-16
+  notes: The p-value comes from the panel. This comparison of cells grouped by treatment status does not establish a within-patient
+    change or a causal treatment effect.
+- claim_id: PMC13621357.c026
+  subject:
+    kind: rna
+    label: PRELP
+    id: ENSG00000188783
+  predicate: differs_between
+  object:
+    kind: other
+    label: Post-treatment samples, cancer-associated fibroblasts
+    description: Clinical specimens from GSE115978 melanoma tumors.
+  direction: increase
+  context_id: c5
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    quote: This increase was particularly pronounced within the CAF compartment, where post-treatment CAFs displayed a drastic
+      increase in PRELP transcript abundance relative to baseline CAFs (p 6.1 × 10-7, Figure 8G).
+  comparison:
+    type: two_group
+    comparator:
+      label: Treatment-naive samples, cancer-associated fibroblasts
+  reported_stats:
+    p_value: 6.1e-07
+  notes: The p-value comes from the panel. This comparison of cells grouped by treatment status does not establish a within-patient
+    change or a causal treatment effect.
+discrepancies:
+- discrepancy_id: PMC13621357.d01
+  kind: within_paper
+  statements:
+  - quote: No significant baseline differences were observed for IFI27, IFITM3, WARS, and IL24 (p = 0.72, 0.68, 0.98, and
+      0.72, respectively) in this cohort (Figure 5).
+    locator:
+      section: Results
+  - quote: The upper-right panel is labeled IRF27 and gives a Wilcoxon p-value of 0.72.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 5
+  claim_ids:
+  - PMC13621357.c005
