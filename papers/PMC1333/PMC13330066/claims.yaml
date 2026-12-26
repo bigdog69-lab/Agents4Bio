@@ -1,0 +1,504 @@
+schema_version: '0.4'
+paper_id: PMC13330066
+claims:
+- claim_id: PMC13330066.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated SMNΔ7 mice
+  direction: increase
+  context_id: sma
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: ef652d6ef9bba0199a93d500f30637195c1ad1c220f8769ea2c1288f043ecf28
+    short_anchor: improvement in survival
+  comparison:
+    type: survival
+    comparator:
+      label: vehicle-treated SMNΔ7 mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The four treated groups showed longer survival than vehicle. No pooled probability was reported.
+- claim_id: PMC13330066.c02
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated SMNΔ7 mice
+  direction: increase
+  context_id: sma
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 663104060509e20e1f91febe6d7cc6ac961f7fb109e0c8546912cb501045bced
+    short_anchor: enhanced righting reflex
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated SMNΔ7 mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Direction of the growth trajectories. Attrition limits late comparisons.
+- claim_id: PMC13330066.c03
+  subject:
+    kind: measured_outcome
+    label: righting latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated SMNΔ7 mice
+  direction: decrease
+  context_id: sma
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 663104060509e20e1f91febe6d7cc6ac961f7fb109e0c8546912cb501045bced
+    short_anchor: enhanced righting reflex
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated SMNΔ7 mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Day 14 comparisons to the same-day vehicle group.
+- claim_id: PMC13330066.c04
+  subject:
+    kind: measured_outcome
+    label: locomotor speed
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated SMNΔ7 mice
+  direction: increase
+  context_id: sma
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 663104060509e20e1f91febe6d7cc6ac961f7fb109e0c8546912cb501045bced
+    short_anchor: enhanced righting reflex
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated SMNΔ7 mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Day 14 comparison only. Vehicle animals did not survive to day 17.
+- claim_id: PMC13330066.c05
+  subject:
+    kind: measured_outcome
+    label: treatment-related hindlimb clasping or gait abnormality
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated SMNΔ7 mice
+  direction: 'null'
+  context_id: sma
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 526ce6ef562099e6014d951fd599203fdd6eb6d725c53c6cd31e7eafc75ed72a
+    short_anchor: gait abnormalities
+  comparison:
+    type: two_group
+    comparator:
+      label: control animals
+  significance: not_tested
+  notes: No treatment-related signs observed during longitudinal monitoring. No formal test stated.
+- claim_id: PMC13330066.c06
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated adult rats
+  direction: 'null'
+  context_id: rat
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: afdee1213769d5377f718db31bb6e308b01f298dddad3f33ca47ed003b199c86
+    short_anchor: no mortality
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: not_tested
+  notes: No attributable adverse signs were reported.
+- claim_id: PMC13330066.c07
+  subject:
+    kind: measured_outcome
+    label: clinical signs
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated adult rats
+  direction: 'null'
+  context_id: rat
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: afdee1213769d5377f718db31bb6e308b01f298dddad3f33ca47ed003b199c86
+    short_anchor: no mortality
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: not_tested
+  notes: No attributable adverse signs were reported.
+- claim_id: PMC13330066.c08
+  subject:
+    kind: measured_outcome
+    label: behavioral or neurologic deficits
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated adult rats
+  direction: 'null'
+  context_id: rat
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: afdee1213769d5377f718db31bb6e308b01f298dddad3f33ca47ed003b199c86
+    short_anchor: no mortality
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: not_tested
+  notes: No attributable adverse signs were reported.
+- claim_id: PMC13330066.c09
+  subject:
+    kind: measured_outcome
+    label: neurofilament light chain concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated adult rats
+  direction: 'null'
+  context_id: ratserum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 5b916c5a8704e8ef29dfbd29b25ff25bab99bb484f943494838597a572eedc4b
+    short_anchor: remained stable
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Stable over follow-up with no difference reported.
+- claim_id: PMC13330066.c10
+  subject:
+    kind: measured_outcome
+    label: histological lesion score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated adult rats
+  direction: 'null'
+  context_id: ratcord
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E–F
+    sentence_sha256: 54135eccbae1b46b2d4b315ebf2694de5def2ff7d5d9a45515de28828c00da6b
+    short_anchor: mild background changes
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: above
+  notes: Mild background findings were present.
+- claim_id: PMC13330066.c11
+  subject:
+    kind: measured_outcome
+    label: histological lesion score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated adult rats
+  direction: 'null'
+  context_id: ratdrg
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E–F
+    sentence_sha256: 54135eccbae1b46b2d4b315ebf2694de5def2ff7d5d9a45515de28828c00da6b
+    short_anchor: mild background changes
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: above
+  notes: Mild background findings were present.
+- claim_id: PMC13330066.c12
+  subject:
+    kind: measured_outcome
+    label: adverse functional observations
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated juvenile macaques
+  direction: 'null'
+  context_id: monkey
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 0499122a852b65984b6ce453a3898b6170d241bbec6302bccd36f3565a388a6c
+    short_anchor: functional observational battery
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: not_tested
+  notes: No treatment-related observations reported.
+- claim_id: PMC13330066.c13
+  subject:
+    kind: measured_outcome
+    label: neurofilament light chain concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: all macaque cohorts at day 15
+  direction: increase
+  context_id: mcsf
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 81263d48f3c9333414da15990a7646317f9f6b09971a8c88b791762b06893ae3
+    short_anchor: across all groups
+  comparison:
+    type: two_group
+    comparator:
+      label: respective baselines
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Transient peak also occurred in vehicle controls.
+- claim_id: PMC13330066.c14
+  subject:
+    kind: measured_outcome
+    label: neurofilament light chain concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated juvenile macaques
+  direction: increase
+  context_id: mserum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 3c2307e17d105aa54c24248f95099befc8b79026332b3f1afc736dc1a4b38aad
+    short_anchor: transient increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Transient serum increase between days 15 and 27.
+- claim_id: PMC13330066.c15
+  subject:
+    kind: measured_outcome
+    label: neurofilament light chain concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated juvenile macaques
+  direction: 'null'
+  context_id: mserum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 3c2307e17d105aa54c24248f95099befc8b79026332b3f1afc736dc1a4b38aad
+    short_anchor: transient increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Subsequently comparable to controls without formal equivalence testing.
+- claim_id: PMC13330066.c16
+  subject:
+    kind: measured_outcome
+    label: minimal to mild cell infiltration at week 4
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: all macaque groups
+  direction: present
+  context_id: mdrg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 45c8173be9770745abe5420527905b5bfa5d96ee3f471339a1ece4c2a211e054
+    short_anchor: minimal to mild
+  significance: not_tested
+  notes: Predominantly lumbar and sacral ganglia. Control animals also showed abnormalities.
+- claim_id: PMC13330066.c17
+  subject:
+    kind: measured_outcome
+    label: mild axonopathy at week 4
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated juvenile macaques
+  direction: present
+  context_id: mdrg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 92751466bb33fb708ff231f887fa27d188732413a9336dcdb733865a1adc187e
+    short_anchor: mild axonopathy
+  significance: not_tested
+  notes: Two of six animals in one treated subgroup. Similar findings occurred in controls.
+- claim_id: PMC13330066.c18
+  subject:
+    kind: measured_outcome
+    label: residual treatment-related lesions at week 26
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated juvenile macaques
+  direction: 'null'
+  context_id: mdrg
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 29b48db82c3fa81d9d15ee1052a8465bd84cc0747e89ea69bca51cac3b77f233
+    short_anchor: fully resolved
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: not_tested
+  notes: Authors report resolution. Different cohorts contributed to each tissue time point.

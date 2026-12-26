@@ -1,0 +1,256 @@
+schema_version: '0.4'
+paper_id: PMC4293257
+claims:
+- claim_id: PMC4293257.c01
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 2C
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: tumor CD31-positive vessel area fraction
+  direction: decrease
+  context_id: u
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e2C
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Immunohistochemistry (IHC) for the endothelial
+    sentence_sha256: 71532dfbc5874e56f20e86a205c3b29d159451be1b7e1f7d4b48addc771b66de
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: PBS
+  notes: Between-group tumor contrast. The within-group normal tissue comparisons have separate tests.
+- claim_id: PMC4293257.c02
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 3B
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: MRI tumor volume
+  direction: decrease
+  context_id: u
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e3B
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Serial MRI imaging using Gd-DTPA
+    sentence_sha256: 127f6143c6c82c67975fc84dd41793780c413d4ba258ed2951373e24bb072e6a
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.02
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: PBS
+    time:
+      value: 18
+      unit: days
+  notes: The first cohort had a greater than fivefold difference in tumor volume.
+- claim_id: PMC4293257.c03
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 3D
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: MRI tumor volume
+  direction: decrease
+  context_id: u
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e3D
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: MRI showed a statistically significant
+    sentence_sha256: df30acbefea7f41510321236759330e00e049810072c8a9590fd267c6e6b3d13
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.04
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in panel D
+    time:
+      value: 20
+      unit: days
+  notes: The second cohort had a 2.4-fold difference. Results and panel C label a vector comparator, whereas the caption names PBS. I retain
+    the plotted control without resolving its identity.
+- claim_id: PMC4293257.c04
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 4A
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: median survival
+  direction: increase
+  context_id: u
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e4A
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Concurrent treatment with AAVrh.10BevMab increased
+    sentence_sha256: 61af6ac9ee0006143874aca869d13b81a6499b5cf540d5c125af1abbe099fc31
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.003
+      relation: below
+    read_from_figure: true
+    percent_increase: 42
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm in Figure 4A
+  notes: Median change from Results. The Mantel-Cox test compares the full curves, with no direct test across cohorts.
+- claim_id: PMC4293257.c05
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 4B
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: median survival
+  direction: increase
+  context_id: u
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e4B
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Concurrent treatment with AAVrh.10BevMab increased
+    sentence_sha256: 61af6ac9ee0006143874aca869d13b81a6499b5cf540d5c125af1abbe099fc31
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.004
+      relation: below
+    read_from_figure: true
+    percent_increase: 64
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm in Figure 4B
+  notes: Median change from Results. The Mantel-Cox test compares the full curves, with no direct test across cohorts.
+- claim_id: PMC4293257.c06
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 5A
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: increase in whole brain volume
+  direction: decrease
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e5A
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: MRI volumetric assessment showed a
+    sentence_sha256: ae38aefcc89cb159b7b9136f260830928699fc19cd2f278169492bff30ae35b0
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.002
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: PBS
+    time:
+      value: 12
+      unit: weeks
+  notes: The authors used whole brain volume change as a proxy for diffuse disease. The 3.3-fold difference refers to this measure.
+- claim_id: PMC4293257.c07
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bevacizumab study arm, Figure 5B
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: survival through week 15
+  direction: increase
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e5B
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: Survival was also extended in
+    sentence_sha256: d0c1d8679ee8c5b748b9851ab903fcc84a7ccf421b1471615a74e9963fef6d8e
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.006
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm in panel B
+    time:
+      value: 15
+      unit: weeks
+  notes: The authors limit the reported benefit to week 15. The plotted curves converge with longer follow-up.

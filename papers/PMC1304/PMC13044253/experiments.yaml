@@ -1,0 +1,160 @@
+schema_version: '0.4'
+paper_id: PMC13044253
+models: []
+contexts:
+- context_id: lung
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult lung tissue
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: aging assessment
+- context_id: adipose
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: white adipose tissue
+    id: UBERON:0001347
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: aging assessment
+- context_id: liver
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: aging assessment
+- context_id: pulmonary
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: aging assessment
+experiments:
+- experiment_id: e01
+  locator: Figure 8G–I
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: lung
+  reported_n: 6 per group
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 8J–K
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: lung
+  reported_n: 4 per group
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 8L–M
+  assay: UNRESOLVED:Spearman correlation
+  design: cross_sectional
+  context_id: lung
+  reported_n: 10 controls, 4 smokers without COPD, 10 COPD
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 6A
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: body
+  reported_n: 10 variant and 9 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 6B
+  assay: UNRESOLVED:wire hang test
+  design: controlled_laboratory_experiment
+  context_id: body
+  reported_n: 10 variant and 9 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 6C
+  assay: UNRESOLVED:treadmill endurance test
+  design: controlled_laboratory_experiment
+  context_id: body
+  reported_n: 10 variant and 9 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 6D
+  assay: UNRESOLVED:Y maze test
+  design: controlled_laboratory_experiment
+  context_id: body
+  reported_n: 10 variant and 9 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 6E
+  assay: UNRESOLVED:bone densitometry
+  design: controlled_laboratory_experiment
+  context_id: body
+  reported_n: 10 variant and 9 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 6F
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: adipose
+  reported_n: 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 6F
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: liver
+  reported_n: 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 6F
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: pulmonary
+  reported_n: 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 6H
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: adipose
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
