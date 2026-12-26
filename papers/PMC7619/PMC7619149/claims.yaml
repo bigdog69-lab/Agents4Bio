@@ -1,0 +1,441 @@
+schema_version: '0.4'
+paper_id: PMC7619149
+claims:
+- claim_id: PMC7619149.c01
+  subject:
+    kind: measured_outcome
+    label: Nonsense variants with evidence of transcript degradation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Cancer
+    id: MONDO:0004992
+  direction: present
+  context_id: pan
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: text
+  locator:
+    section: Results
+    quote: We first compiled a comprehensive dataset of somatic and germline PTC-generating nonsense mutations using matched DNA and RNA
+      sequencing (RNA-seq) data from 3,765 patients across 11 cancer types from The Cancer Genome Atlas (TCGA) and CPI1000+ cohorts.9 We
+      then used transcriptomic data to confidently identify all genomic nonsense mutations subjected to NMD, yielding >35,000 validated events.
+  significance: not_tested
+  reported_stats:
+    minimum_events: 35000
+  notes: The reported count exceeds 35000.
+- claim_id: PMC7619149.c02
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: UPF3A truncating variant
+    measures:
+      kind: gene
+      label: UPF3A
+      id: ENSG00000169062
+  direction: increase
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Aggregate clinical cohort comparison. Results are observational.
+- claim_id: PMC7619149.c03
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: UPF3B truncating variant
+    measures:
+      kind: gene
+      label: UPF3B
+      id: ENSG00000125351
+  direction: decrease
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Aggregate clinical cohort comparison. Results are observational.
+- claim_id: PMC7619149.c04
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: SMG1 truncating variant
+    measures:
+      kind: gene
+      label: SMG1
+      id: ENSG00000157106
+  direction: decrease
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Aggregate clinical cohort comparison. Results are observational.
+- claim_id: PMC7619149.c05
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: SMG1 truncating variant
+    measures:
+      kind: gene
+      label: SMG1
+      id: ENSG00000157106
+  direction: decrease
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - other
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Aggregate clinical cohort comparison. Results are observational.
+- claim_id: PMC7619149.c06
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: SMG9 truncating variant
+    measures:
+      kind: gene
+      label: SMG9
+      id: ENSG00000105771
+  direction: increase
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c07
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: SMG5 truncating variant
+    measures:
+      kind: gene
+      label: SMG5
+      id: ENSG00000198952
+  direction: 'null'
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c08
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: UPF1 truncating variant
+    measures:
+      kind: gene
+      label: UPF1
+      id: ENSG00000005007
+  direction: 'null'
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c09
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: UPF2 truncating variant
+    measures:
+      kind: gene
+      label: UPF2
+      id: ENSG00000151461
+  direction: 'null'
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c10
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: SMG7 truncating variant
+    measures:
+      kind: gene
+      label: SMG7
+      id: ENSG00000116698
+  direction: 'null'
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c11
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: SMG8 truncating variant
+    measures:
+      kind: gene
+      label: SMG8
+      id: ENSG00000167447
+  direction: 'null'
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c12
+  subject:
+    kind: measured_outcome
+    label: Nonsense-mediated RNA decay score
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: SMG6 truncating variant
+    measures:
+      kind: gene
+      label: SMG6
+      id: ENSG00000070366
+  direction: 'null'
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - genes
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Tumors without the corresponding variant
+  notes: Panel D uses a dashed line at the nominal significance cutoff.
+- claim_id: PMC7619149.c13
+  subject:
+    kind: measured_outcome
+    label: Expression of RNA surveillance pathway genes
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Cancer
+    id: MONDO:0004992
+  direction: increase
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1C
+    quote: Additionally, the expression of NMD-related genes was elevated in tumors (from TCGA) compared with normal tissues (from the Genotype-Tissue
+      Expression [GTEx]), suggesting that increased NMD activity is associated with tumor progression (Figure S1C).37,40,60
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant tissues
+- claim_id: PMC7619149.c14
+  subject:
+    kind: rna
+    label: SMG1
+    id: ENSG00000157106
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Cancer
+    id: MONDO:0004992
+  direction: increase
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1C
+    quote: SMG1 expression was found to be elevated in tumors compared with normal tissues
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant tissues
+discrepancies:
+- discrepancy_id: PMC7619149.d01
+  kind: within_paper
+  statements:
+  - quote: Next, to quantify NMD pathway activity at a sample level, we developed a metric termed "NMD score," defined as the proportion
+      of expressed PTC-containing transcripts among all PTC-inducing mutations detected at the DNA and/or RNA level, with lower values reflecting
+      weaker and higher values stronger NMD activity, respectively (Figure 1A).
+    locator:
+      section: Results
+      figure_or_table: Figure 1A
+  - quote: The formula in the panel subtracts the fraction from one, whereas the prose defines the score as the fraction itself.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1A
+  claim_ids:
+  - PMC7619149.c02
+  - PMC7619149.c03
+  - PMC7619149.c04
+  - PMC7619149.c05
+  - PMC7619149.c06
+  - PMC7619149.c07
+  - PMC7619149.c08
+  - PMC7619149.c09
+  - PMC7619149.c10
+  - PMC7619149.c11
+  - PMC7619149.c12

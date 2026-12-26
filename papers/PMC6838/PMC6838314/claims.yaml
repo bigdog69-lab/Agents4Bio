@@ -1,0 +1,284 @@
+schema_version: '0.4'
+paper_id: PMC6838314
+claims:
+- claim_id: PMC6838314.c01
+  subject:
+    kind: measured_outcome
+    label: DJ-1 protein abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: P301L tau
+  direction: 'null'
+  context_id: imr
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 5fc789d656b7a71af863dc8d2a047e8c4ca0b6df7b56f743f74c6e4d9ab54957
+    short_anchor: steady-state DJ-1 protein levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type tau cells
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative comparison in the lysate lanes.
+- claim_id: PMC6838314.c02
+  subject:
+    kind: measured_outcome
+    label: 4-HNE adduct abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: P301L tau
+  direction: 'null'
+  context_id: imr
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 73c58d92e096317638d532f1c973c75b9bcd7b41c2ac65536df1bdff7789ba8c
+    short_anchor: levels of prominent 4-HNE adducts
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type tau cells
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The text gives 18 hours and the caption 12 hours for this null result.
+- claim_id: PMC6838314.c03
+  subject:
+    kind: measured_outcome
+    label: total MYH10 protein abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: P301L tau
+  direction: 'null'
+  context_id: ren
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 376f86e5158f3ec72f264dd0ff68f74ac7648809c0e0f29dcf2fe1bdaa96d380
+    short_anchor: MYH10 in lysates
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type tau cells
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative comparison in the lysate lanes.
+- claim_id: PMC6838314.c04
+  subject:
+    kind: measured_outcome
+    label: brain DJ-1 abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: P301L tau
+  direction: 'null'
+  context_id: old
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: d714f6dc1b2dc455dff4801f4d946057c4f8ea6242c26b5ac1e8dbd2aeb008c9
+    short_anchor: no effect on steady-state
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonmutant controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive immunoblot comparison.
+- claim_id: PMC6838314.c05
+  subject:
+    kind: measured_outcome
+    label: endogenous tau abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: DJ-1 deficiency
+  direction: 'null'
+  context_id: old
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: d6725c24bcd84c10de5f54d61a44b342c8c829cc98aa108bb91942a94e49adf9
+    short_anchor: no changes to endogenous Tau
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonmutant controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive immunoblot comparison.
+- claim_id: PMC6838314.c06
+  subject:
+    kind: measured_outcome
+    label: MYH10 abundance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: tau deficiency
+  direction: decrease
+  context_id: ren
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 8D
+    sentence_sha256: 81e514713dfa93f3d7f56782f8c6a07dde273405c1ad2431d817c2c8a01147c7
+    short_anchor: significantly lower
+  comparison:
+    type: two_group
+    comparator:
+      label: cells retaining endogenous tau
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC6838314.c07
+  subject:
+    kind: measured_outcome
+    label: brain MYH10 abundance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: tau deficiency
+  direction: decrease
+  context_id: tm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 8F
+    sentence_sha256: 7d93586b172e679d553bd00c237a7ff176a9992b7e933676cb86b8b3b651444c
+    short_anchor: protein levels were significantly
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC6838314.c08
+  subject:
+    kind: measured_outcome
+    label: regulatory myosin light chain phosphorylation at Ser19
+  predicate: differs_between
+  object:
+    kind: variant
+    label: P301L tau
+  direction: decrease
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8I
+    sentence_sha256: f081f24cb589f1caa648e8476a4b9f1d3af08a920c3263dcf47cf1201088d6c9
+    short_anchor: significant reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nontransgenic controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC6838314.c09
+  subject:
+    kind: measured_outcome
+    label: tau phosphorylation profile and relative site occupancy
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: P301L tau
+  direction: 'null'
+  context_id: imr
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    sentence_sha256: fec7f7ecca5916b494bcabc20a5bdcbf0916b4d04f3a0a1b40739b3efcbd3712
+    short_anchor: no differences in the phosphorylation patterns
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type tau cells
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No apparent difference in the reported cellular comparison.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC6838314.c02
+  statements:
+  - sentence_sha256: 73c58d92e096317638d532f1c973c75b9bcd7b41c2ac65536df1bdff7789ba8c
+    short_anchor: levels of prominent 4-HNE adducts
+    locator:
+      section: Results
+  - sentence_sha256: 106bcd3c17d361b2ca52a407f085e7c7cf0580f2ae81bc1b6fc3e52e78f71ff9
+    short_anchor: No differences
+    locator:
+      section: Results
+      figure_or_table: Figure 5F

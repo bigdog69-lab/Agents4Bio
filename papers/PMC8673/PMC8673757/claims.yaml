@@ -1,0 +1,617 @@
+schema_version: '0.4'
+paper_id: PMC8673757
+claims:
+- claim_id: PMC8673757.c01
+  subject:
+    kind: protein
+    label: Strc
+    id: ENSMUSG00000033498
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: stereocilia of Strc heterozygotes
+  direction: absent
+  context_id: heti
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Confocal images revealed robust STRC
+    sentence_sha256: b26a114221df99cbbb938e71fbf9f50c89d8debf941dd8ff074eff4aeb441c63
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c02
+  subject:
+    kind: protein
+    label: Strc
+    id: ENSMUSG00000033498
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: stereocilia of Strc null mice
+  direction: absent
+  context_id: muti
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: There was no STRC staining
+    sentence_sha256: e187f418c9183b79a461cc6f0b080b6bb0b5531482515d007b97ced1e92f0c82
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c03
+  subject:
+    kind: measured_outcome
+    label: mechanosensory current amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Strc null mice
+  direction: 'null'
+  context_id: i
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Consistent with a prior report
+    sentence_sha256: cec200226a28816dff17060552236af980972b684083a0d2ed7815840e18904b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Strc heterozygotes
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.82
+- claim_id: PMC8673757.c04
+  subject:
+    kind: protein
+    label: Strc
+    id: ENSMUSG00000033498
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: stereocilia of Strc heterozygotes
+  direction: present
+  context_id: heto
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Confocal images revealed robust STRC
+    sentence_sha256: b26a114221df99cbbb938e71fbf9f50c89d8debf941dd8ff074eff4aeb441c63
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c05
+  subject:
+    kind: protein
+    label: Strc
+    id: ENSMUSG00000033498
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: stereocilia of Strc null mice
+  direction: absent
+  context_id: muto
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: There was no STRC staining
+    sentence_sha256: e187f418c9183b79a461cc6f0b080b6bb0b5531482515d007b97ced1e92f0c82
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c06
+  subject:
+    kind: measured_outcome
+    label: mechanosensory current amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Strc null mice
+  direction: 'null'
+  context_id: o
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Consistent with a prior report
+    sentence_sha256: cec200226a28816dff17060552236af980972b684083a0d2ed7815840e18904b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Strc heterozygotes
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.26
+- claim_id: PMC8673757.c07
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Strc null mice
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: StrcΔ/Δ mice had no measurable
+    sentence_sha256: e659936d8a81e01ad79b7825aeb9af2f89243c6473917ff36da7fdfd38b81964
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Strc heterozygotes
+  reported_stats:
+    lower_bound_dB: 80
+  notes: No response at the 80 dB ceiling. The plotted value is censored.
+- claim_id: PMC8673757.c08
+  subject:
+    kind: measured_outcome
+    label: ABR threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Strc null mice
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: As a result, we found
+    sentence_sha256: 2388d9274f4a9edd2674ea7e0c10f3906521c19b71338d0faf58818fedb597f6
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Strc heterozygotes
+  reported_stats:
+    shift_dB: 60
+    approximate: true
+- claim_id: PMC8673757.c09
+  subject:
+    kind: measured_outcome
+    label: top connectors
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: outer hair bundles in Strc null mice
+  direction: absent
+  context_id: mb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: StrcΔ/Δ cochleas had outer hair
+    sentence_sha256: 80ec58b4d8bd598c79b75ecb2ce2a7496f2d5a9676a34e06c20c221afa615237
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c10
+  subject:
+    kind: measured_outcome
+    label: top connectors
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: outer hair bundles in wild type
+  direction: present
+  context_id: wb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: WT cochleas had outer hair
+    sentence_sha256: 9485f43d736e24d266f8a8fdd17a25879c9293b87e4894150bf4eaef46035d79
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c11
+  subject:
+    kind: measured_outcome
+    label: outer hair bundle disorganization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Strc null mice
+  direction: increase
+  context_id: mb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: StrcΔ/Δ cochleas had outer hair
+    sentence_sha256: 80ec58b4d8bd598c79b75ecb2ce2a7496f2d5a9676a34e06c20c221afa615237
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+- claim_id: PMC8673757.c12
+  subject:
+    kind: measured_outcome
+    label: organized outer hair bundles
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice at 4 weeks
+  direction: present
+  context_id: mb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: The percentage of bundles with
+    sentence_sha256: d5661101303ae9e0568a6413266dcfade6fa6a944b13d37ab4f4c90a4c9a305e
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 31
+    denominator: 51
+    percent: 61
+  notes: Counts are hair bundles, not animals.
+- claim_id: PMC8673757.c13
+  subject:
+    kind: measured_outcome
+    label: organized outer hair bundles
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice at 12 weeks
+  direction: present
+  context_id: mb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: The percentage of bundles with
+    sentence_sha256: d5661101303ae9e0568a6413266dcfade6fa6a944b13d37ab4f4c90a4c9a305e
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 63
+    denominator: 99
+    percent: 64
+  notes: Counts are hair bundles, not animals.
+- claim_id: PMC8673757.c14
+  subject:
+    kind: measured_outcome
+    label: top connectors in outer hair bundles
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice
+  direction: present
+  context_id: mb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: 3C) was 65% (37 of
+    sentence_sha256: 6dc3dfa03cd65c070e168ca2e2f9b7a50235718dd30792da16598187aa5c7bb8
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 37
+    denominator: 57
+    percent: 65
+  notes: Hair bundle counts.
+- claim_id: PMC8673757.c15
+  subject:
+    kind: measured_outcome
+    label: recovery of distortion product otoacoustic emissions
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: We injected 40 StrcΔ/Δ mice
+    sentence_sha256: a9082cca0503ec75a4ffd70122201cab7a33b5bb4a85634f5bf2ebdcc3a43104
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 20
+    denominator: 40
+    percent: 50
+  notes: Recovery extended across the reported frequency range.
+- claim_id: PMC8673757.c16
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 16 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: five strongest recoveries
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: In five mice with the
+    sentence_sha256: d910b87f61f41f2c3361c992b0e7e13323b689333d0cfbe5ebb349267db5c367
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_dB: 40
+- claim_id: PMC8673757.c17
+  subject:
+    kind: measured_outcome
+    label: ABR threshold
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: some treated mice
+  direction: 'null'
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Analysis of ABR waveforms revealed
+    sentence_sha256: b006970a5669ea5a2ce784bf58d9ca81e40f5f673d8f494b8092fc2708c72c22
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    minimum_dB: 30
+  notes: Qualitative similarity in a subset.
+- claim_id: PMC8673757.c18
+  subject:
+    kind: measured_outcome
+    label: frequency of ABR recovery
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice with DPOAE recovery
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: However, all 20 mice with
+    sentence_sha256: 8a6b6b65486dc5cfbbf55a3b956dcca98eca40557a04f3d3fe0c7fdfab48a6ad
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 20
+    denominator: 20
+- claim_id: PMC8673757.c19
+  subject:
+    kind: measured_outcome
+    label: frequency of ABR recovery
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice without DPOAE recovery
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: None of the injected mice
+    sentence_sha256: 5c8d2f5d3b652a9ba4cd4db8c7de2c4de91baf35519c1fcb25090a296ab3cd36
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 0
+    denominator: 20
+- claim_id: PMC8673757.c20
+  subject:
+    kind: measured_outcome
+    label: ABR threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: five strongest recoveries
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: In the five StrcΔ/Δ mice
+    sentence_sha256: 34f6ee4eeee671f4b1ddeb3e8445a31dfd000a542f1d31f62de6636d27aae9d5
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Strc null mice
+  reported_stats:
+    improvement_min_dB: 50
+    improvement_max_dB: 60
+- claim_id: PMC8673757.c21
+  subject:
+    kind: measured_outcome
+    label: persistence of ABR threshold recovery through week 12
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6
+    short_anchor: The recovery of DPOAE and
+    sentence_sha256: 064d1d04f98d3aa4a0d3a71b860674e6a80b5629555f477507807f1de9151f63
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c22
+  subject:
+    kind: measured_outcome
+    label: ABR threshold
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: w
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S8
+    short_anchor: Last, to confirm safety of
+    sentence_sha256: 9411059b0eb182a22e7b82bd2dcc305bf8387eb2a52fca74f1854818cf0b0b1d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type reference
+- claim_id: PMC8673757.c23
+  subject:
+    kind: measured_outcome
+    label: persistence of DPOAE threshold recovery through week 12
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Strc null mice
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6
+    short_anchor: The recovery of DPOAE and
+    sentence_sha256: 064d1d04f98d3aa4a0d3a71b860674e6a80b5629555f477507807f1de9151f63
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8673757.c24
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: w
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S8
+    short_anchor: Last, to confirm safety of
+    sentence_sha256: 9411059b0eb182a22e7b82bd2dcc305bf8387eb2a52fca74f1854818cf0b0b1d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type reference

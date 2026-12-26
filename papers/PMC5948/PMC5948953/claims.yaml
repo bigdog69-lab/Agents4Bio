@@ -1,0 +1,159 @@
+schema_version: '0.4'
+paper_id: PMC5948953
+claims:
+- claim_id: PMC5948953.c01
+  subject:
+    kind: measured_outcome
+    label: loss of proliferative capacity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated HeLa cells
+  direction: present
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: As a result of Cas9/sgRNA-mediated
+    sentence_sha256: 3252a86641e64e8b620dc006b6c77d395f4f93cf32857cfa74f1fbcd854f305a
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    inhibition_percent: 43.2
+  notes: The bar chart reports viability. The Results describe this as proliferation inhibition.
+- claim_id: PMC5948953.c02
+  subject:
+    kind: measured_outcome
+    label: apoptotic cell fraction
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated HeLa cells
+  direction: present
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7C
+    short_anchor: As a result of Cas9/sgRNA-mediated
+    sentence_sha256: 3252a86641e64e8b620dc006b6c77d395f4f93cf32857cfa74f1fbcd854f305a
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 46.2
+- claim_id: PMC5948953.c03
+  subject:
+    kind: measured_outcome
+    label: tumor growth
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tumor-bearing mice
+  direction: decrease
+  context_id: x
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: P-HNPPCas9+sgPlk1 achieved significant tumor inhibition
+    sentence_sha256: 6d90619a71ecf429d1492e7cd29ba74397f19d71c6220fcc3c15db8b91915b1e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control mice
+  reported_stats:
+    suppression_lower_bound_percent: 71
+- claim_id: PMC5948953.c04
+  subject:
+    kind: measured_outcome
+    label: survival fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tumor-bearing mice
+  direction: increase
+  context_id: x
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Accordingly, P-HNPPCas9+sgPlk1 notably improved the
+    sentence_sha256: 962f8a84f12fcf2af2620abb183cbe1da8b983756712de89f8cc94c8c16768f8
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control mice
+  reported_stats:
+    percent_as_reported: 60
+  notes: Prose gives a rounded percentage. The survival endpoint included euthanasia for tumor burden.
+- claim_id: PMC5948953.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated tumor-bearing mice
+  direction: 'null'
+  context_id: x
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7D
+    short_anchor: The body weight of mice
+    sentence_sha256: 54750a70e251f81b9bb87a4fc683762cc366d714dcac3f26dfb09b998f1987f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control mice
+  notes: Descriptive observation.
+- claim_id: PMC5948953.c06
+  subject:
+    kind: measured_outcome
+    label: prominent tumor necrosis
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated tumor-bearing mice
+  direction: present
+  context_id: tum
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7E
+    short_anchor: In consistence with the antitumor
+    sentence_sha256: 39e6bce5d28828bee8c4309de4f3cd837dcde9456102268a72fd94d015afa456
+  significance: not_tested
+  claim_type: qualitative_result

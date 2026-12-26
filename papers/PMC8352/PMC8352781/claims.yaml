@@ -1,0 +1,316 @@
+schema_version: '0.4'
+paper_id: PMC8352781
+claims:
+- claim_id: PMC8352781.c01
+  subject:
+    kind: measured_outcome
+    label: plasma LDL cholesterol
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mice in panel 1e
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    short_anchor: Phenotypic analysis of these mice
+    sentence_sha256: 66215716fd7a8bab15c156cf6489aa23c685863e5a9a51956e5c131f403141ae
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice
+  reported_stats:
+    mean_mmol_L: 0.46
+    sd: 0.09
+    reference_mean_mmol_L: 1.53
+    reference_sd: 0.14
+    stars: 3
+    read_from_figure: true
+    p_value: 0.0003
+  notes: Same untreated reference values appear in Figure 1e and 1i.
+- claim_id: PMC8352781.c02
+  subject:
+    kind: measured_outcome
+    label: plasma LDL cholesterol
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mice in panel 1i
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1i
+    short_anchor: 4c,d), and phenotypic analysis revealed
+    sentence_sha256: 65aebb7af12e055533a951d2a9d1681de3fda1677ee13e4695f09973b0d82fd8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice
+  reported_stats:
+    mean_mmol_L: 0.64
+    sd: 0.04
+    reference_mean_mmol_L: 1.53
+    reference_sd: 0.14
+    stars: 3
+    read_from_figure: true
+    p_value: 0.0004
+  notes: Same untreated reference values appear in Figure 1e and 1i.
+- claim_id: PMC8352781.c03
+  subject:
+    kind: measured_outcome
+    label: transient serum transaminase elevation
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mice in panel 1i
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4f,g
+    short_anchor: Although LNP administration led to
+    sentence_sha256: 30c6a956ba7da4e307300d8d09c3e4ea9a9e32d3a33e3e2df954c67874491d08
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8352781.c04
+  subject:
+    kind: measured_outcome
+    label: otherwise asymptomatic clinical course
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mice in panel 1i
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 4f,g
+    short_anchor: Although LNP administration led to
+    sentence_sha256: 30c6a956ba7da4e307300d8d09c3e4ea9a9e32d3a33e3e2df954c67874491d08
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8352781.c05
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated macaques
+  direction: increase
+  context_id: mac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Although serum transaminases (aspartate transaminase
+    sentence_sha256: 8a9c83a64acb6d4d6c41be6fca47795049c8bfcc20f6188fddd8b7e1210e0263
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment baseline
+  notes: The elevation was transient.
+- claim_id: PMC8352781.c06
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated macaques
+  direction: 'null'
+  context_id: mac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Although serum transaminases (aspartate transaminase
+    sentence_sha256: 8a9c83a64acb6d4d6c41be6fca47795049c8bfcc20f6188fddd8b7e1210e0263
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment baseline
+    time:
+      label: by day 7
+  notes: Described as resolved, without a formal equivalence test.
+- claim_id: PMC8352781.c07
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated macaques
+  direction: increase
+  context_id: mac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9
+    short_anchor: Although serum transaminases (aspartate transaminase
+    sentence_sha256: 8a9c83a64acb6d4d6c41be6fca47795049c8bfcc20f6188fddd8b7e1210e0263
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment baseline
+  notes: The elevation was transient.
+- claim_id: PMC8352781.c08
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated macaques
+  direction: 'null'
+  context_id: mac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9
+    short_anchor: Although serum transaminases (aspartate transaminase
+    sentence_sha256: 8a9c83a64acb6d4d6c41be6fca47795049c8bfcc20f6188fddd8b7e1210e0263
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment baseline
+    time:
+      label: by day 7
+  notes: Described as resolved, without a formal equivalence test.
+- claim_id: PMC8352781.c09
+  subject:
+    kind: measured_outcome
+    label: sporadic mild lobular mixed-cell infiltrates
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: macaque liver specimens at day 29
+  direction: present
+  context_id: liv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Moreover, a histological examination of
+    sentence_sha256: 3da2fea5f235218ebd6bae994e813bbbb47561c3c055c0c4992b9f071d3d2bde
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Lobes are subsamples within animals.
+- claim_id: PMC8352781.c10
+  subject:
+    kind: measured_outcome
+    label: serum LDL cholesterol level
+    id: OBA:2045398
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: third macaque cohort in panel 4h
+  direction: decrease
+  context_id: mac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4h
+    short_anchor: 4g), which was associated with
+    sentence_sha256: 9ff52443dd51d1a36982a92c639cbff7d6a38b7cb027ba8d6937df184c5c1d53
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment baseline
+  reported_stats:
+    reduction_percent: 9
+    p_value: 0.091
+- claim_id: PMC8352781.c11
+  subject:
+    kind: measured_outcome
+    label: serum LDL cholesterol level
+    id: OBA:2045398
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: fourth macaque cohort in panel 4h
+  direction: decrease
+  context_id: mac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4h
+    short_anchor: 4g), which was associated with
+    sentence_sha256: 9ff52443dd51d1a36982a92c639cbff7d6a38b7cb027ba8d6937df184c5c1d53
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment baseline
+  reported_stats:
+    reduction_percent: 19
+    stars: 2
+    read_from_figure: true
+    p_value: 0.008

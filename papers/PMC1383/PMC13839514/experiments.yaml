@@ -1,0 +1,179 @@
+schema_version: '0.4'
+paper_id: PMC13839514
+models: []
+contexts:
+- context_id: helper
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: CD4-positive alpha-beta T cell
+    id: CL:0000624
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  strain_or_population: Rheumatoid arthritis and healthy groups
+- context_id: cyto
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: CD8-positive alpha-beta T cell
+    id: CL:0000625
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  strain_or_population: Rheumatoid arthritis and healthy groups
+- context_id: th1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: T-helper 1 cell
+    id: CL:0000545
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  strain_or_population: Rheumatoid arthritis and healthy groups
+- context_id: th2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: T-helper 2 cell
+    id: CL:0000546
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  strain_or_population: Rheumatoid arthritis and healthy groups
+- context_id: th17
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: T-helper 17 cell
+    id: CL:0000899
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  strain_or_population: Rheumatoid arthritis and healthy groups
+- context_id: treg
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: Regulatory T cell
+    id: CL:0000815
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  strain_or_population: Rheumatoid arthritis and healthy groups
+- context_id: subset
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: CD4-positive alpha-beta T cell
+    id: CL:0000624
+  - kind: cell_type
+    label: CD8-positive alpha-beta T cell
+    id: CL:0000625
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Adult
+  disease_state:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+experiments:
+- experiment_id: helperblood
+  locator: Figure 2B
+  assay: OBI:0000916
+  context_id: helper
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cytoblood
+  locator: Figure 2B
+  assay: OBI:0000916
+  context_id: cyto
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: th1blood
+  locator: Figure 2G
+  assay: OBI:0000916
+  context_id: th1
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: th2blood
+  locator: Figure 2G
+  assay: OBI:0000916
+  context_id: th2
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: th17blood
+  locator: Figure 2G
+  assay: OBI:0000916
+  context_id: th17
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tregblood
+  locator: Figure 2G
+  assay: OBI:0000916
+  context_id: treg
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: compare
+  locator: Figure 2B
+  assay: OBI:0000916
+  context_id: subset
+  design: cross_sectional
+  reported_n: n = 10 as stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

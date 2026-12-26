@@ -1,0 +1,531 @@
+schema_version: '0.4'
+paper_id: PMC9637721
+claims:
+- claim_id: PMC9637721.c01
+  subject:
+    kind: measured_outcome
+    label: MECOM amplification
+    measures:
+      kind: gene
+      label: MECOM
+      id: ENSG00000085276
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: present
+  context_id: tcga
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - amp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Among them, MECOM had the
+    sentence_sha256: 912a9b1ee29226b54aef02601e67b20e75eac1ac8fe4406bc2185982b9de3795
+  significance: not_tested
+  reported_stats:
+    percent: 89.82
+    denominator: 501
+  notes: Frequency is given in the text. The graph separates amplification from sequence variants.
+- claim_id: PMC9637721.c02
+  subject:
+    kind: measured_outcome
+    label: MECOM amplification
+    measures:
+      kind: gene
+      label: MECOM
+      id: ENSG00000085276
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: present
+  context_id: local
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - series
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: In addition, MECOM amplification was
+    sentence_sha256: d14f2ce58a54da442bd53145535f8606e94841c9701a457899b3ba0fc6d7a1c5
+  significance: not_tested
+  reported_stats:
+    positive_cases: 5
+- claim_id: PMC9637721.c03
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: km
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kmrna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: The high mRNA levels of
+    sentence_sha256: 177ca05e57634b6737b7bc59750af4b98dd7de15622d7450e61723b3fae42b03
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower tumor transcript abundance.
+- claim_id: PMC9637721.c04
+  subject:
+    kind: rna
+    label: BRAF
+    id: ENSG00000157764
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: km
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kmrna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: The high mRNA levels of
+    sentence_sha256: 177ca05e57634b6737b7bc59750af4b98dd7de15622d7450e61723b3fae42b03
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower tumor transcript abundance.
+- claim_id: PMC9637721.c05
+  subject:
+    kind: rna
+    label: GRM8
+    id: ENSG00000179603
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: km
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kmrna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: The high mRNA levels of
+    sentence_sha256: 177ca05e57634b6737b7bc59750af4b98dd7de15622d7450e61723b3fae42b03
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower tumor transcript abundance.
+- claim_id: PMC9637721.c06
+  subject:
+    kind: rna
+    label: MET
+    id: ENSG00000105976
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: km
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kmrna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: The high mRNA levels of
+    sentence_sha256: 177ca05e57634b6737b7bc59750af4b98dd7de15622d7450e61723b3fae42b03
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower tumor transcript abundance.
+- claim_id: PMC9637721.c07
+  subject:
+    kind: rna
+    label: SNAI1
+    id: ENSG00000124216
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: km
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kmrna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: The high mRNA levels of
+    sentence_sha256: 177ca05e57634b6737b7bc59750af4b98dd7de15622d7450e61723b3fae42b03
+  significance: significant
+  comparison:
+    type: survival
+  notes: Higher versus lower tumor transcript abundance.
+- claim_id: PMC9637721.c08
+  subject:
+    kind: protein
+    label: MECOM
+    id: ENSG00000085276
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-free survival
+  direction: decrease
+  context_id: local
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  - survival
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: High MECOM expression levels were
+    sentence_sha256: 136c7621f48f45cc4f39b30d3bbd5982990a35673ee027bfa362632ddc105892
+  significance: significant
+  reported_stats:
+    p_value: 0.044
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: High versus low tumor staining. The authors also report independence in multivariable analysis.
+- claim_id: PMC9637721.c09
+  subject:
+    kind: protein
+    label: MECOM
+    id: ENSG00000085276
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Disease-free survival
+  direction: decrease
+  context_id: local
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  - survival
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: Furthermore, the univariate and multivariate
+    sentence_sha256: 79e5313580afd8ea5d6855d11890784355b8ac697efedc20dbb86eff082ab892
+  significance: significant
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Multivariable model covariates unspecified in the main text
+  notes: Tables S6 and S7 are cited together. No effect size or specific adjustment variable is assumed.
+- claim_id: PMC9637721.c10
+  subject:
+    kind: protein
+    label: MECOM
+    id: ENSG00000085276
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: local
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  - survival
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: High MECOM expression levels were
+    sentence_sha256: 136c7621f48f45cc4f39b30d3bbd5982990a35673ee027bfa362632ddc105892
+  significance: significant
+  reported_stats:
+    p_value: 0.025
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: High versus low tumor staining. The authors also report independence in multivariable analysis.
+- claim_id: PMC9637721.c11
+  subject:
+    kind: protein
+    label: MECOM
+    id: ENSG00000085276
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: local
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  - survival
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: Furthermore, the univariate and multivariate
+    sentence_sha256: 79e5313580afd8ea5d6855d11890784355b8ac697efedc20dbb86eff082ab892
+  significance: significant
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Multivariable model covariates unspecified in the main text
+  notes: Tables S6 and S7 are cited together. No effect size or specific adjustment variable is assumed.
+- claim_id: PMC9637721.c12
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: SOX2
+    id: ENSG00000181449
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c13
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: FGFR3
+    id: ENSG00000068078
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c14
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: WNT4
+    id: ENSG00000162552
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c15
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: WNT3A
+    id: ENSG00000154342
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c16
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: FZD4
+    id: ENSG00000174804
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c17
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: TCF7L1
+    id: ENSG00000152284
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c18
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: JAK3
+    id: ENSG00000105639
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.
+- claim_id: PMC9637721.c19
+  subject:
+    kind: rna
+    label: MECOM
+    id: ENSG00000085276
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: MEIS1
+    id: ENSG00000143995
+  direction: increase
+  context_id: link
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4
+    short_anchor: In addition, we found positive
+    sentence_sha256: 2cf6246e1fdcbcd11a1657f5fe47fae385df51561d1cb4981a9f13101e0a41e3
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Tumor expression correlation. The sentence does not state a significance level.

@@ -1,0 +1,121 @@
+schema_version: '0.4'
+paper_id: PMC6961573
+models:
+- model_id: ht
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Fah
+      id: ENSMUSG00000030630
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: tyrosinemia type I
+      id: MONDO:0010161
+    short_anchor: To test the cleavage activity
+    sentence_sha256: a66cae7b789198957645a635f416af23c6cc0315bf382bbe8140abb513553336
+contexts:
+- context_id: ht
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: after weaning
+  model_id: ht
+- context_id: met
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 6 weeks
+  strain_or_population: C57BL/6N
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 6 weeks
+  strain_or_population: C57BL/6N
+experiments:
+- experiment_id: e01
+  locator: Figure 4E
+  assay: UNRESOLVED:urine metabolite measurement
+  design: cross_sectional
+  context_id: ht
+  reported_n: 4–5 mice per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4F
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ht
+  reported_n: 6 per treated group versus 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4G
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: ht
+  reported_n: 6 per treated group versus 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4H
+  assay: UNRESOLVED:blood glucose measurement
+  design: prospective_cohort
+  context_id: ht
+  reported_n: 6 per treated group versus 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplemental Figure S6E
+  assay: UNRESOLVED:metabolic profiling
+  design: cross_sectional
+  context_id: met
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplemental Figure S6E
+  assay: UNRESOLVED:metabolic profiling
+  design: cross_sectional
+  context_id: liv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplemental Figure S6E
+  assay: UNRESOLVED:metabolic profiling
+  design: cross_sectional
+  context_id: met
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplemental Figure S6E
+  assay: UNRESOLVED:metabolic profiling
+  design: cross_sectional
+  context_id: liv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,266 @@
+schema_version: '0.4'
+paper_id: PMC7335164
+claims:
+- claim_id: PMC7335164.c01
+  subject:
+    kind: measured_outcome
+    label: Percentage of cells positive for CD34
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor-derived macrophages
+    id: CL:0000235
+  direction: decrease
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - precursormarkers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: HSPCs differentiated in this manner exhibited characteristic ameboid morphology as well as expression of the monocyte/macrophage
+      lineage markers CD14 and CD11b, with concurrent loss of the HSPC marker CD34 (Fig.
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: CD34-positive hematopoietic precursor cells
+  notes: Descriptive bar heights.
+- claim_id: PMC7335164.c02
+  subject:
+    kind: measured_outcome
+    label: Percentage of cells positive for CD14
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor-derived macrophages
+    id: CL:0000235
+  direction: increase
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - precursormarkers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: HSPCs differentiated in this manner exhibited characteristic ameboid morphology as well as expression of the monocyte/macrophage
+      lineage markers CD14 and CD11b, with concurrent loss of the HSPC marker CD34 (Fig.
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: CD34-positive hematopoietic precursor cells
+  notes: Descriptive bar heights.
+- claim_id: PMC7335164.c03
+  subject:
+    kind: measured_outcome
+    label: Percentage of cells positive for ITGAM
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor-derived macrophages
+    id: CL:0000235
+  direction: increase
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - precursormarkers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: HSPCs differentiated in this manner exhibited characteristic ameboid morphology as well as expression of the monocyte/macrophage
+      lineage markers CD14 and CD11b, with concurrent loss of the HSPC marker CD34 (Fig.
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: CD34-positive hematopoietic precursor cells
+  notes: Descriptive bar heights. CD11b denotes ITGAM.
+- claim_id: PMC7335164.c04
+  subject:
+    kind: measured_outcome
+    label: Percentage of cells positive for CD34
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Monocyte-derived macrophages
+    id: CL:0000235
+  direction: decrease
+  context_id: monocyte
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - monocytemarkers
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: CD34-positive hematopoietic precursor cells
+  notes: Descriptive bar heights.
+- claim_id: PMC7335164.c05
+  subject:
+    kind: measured_outcome
+    label: Percentage of cells positive for CD14
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Monocyte-derived macrophages
+    id: CL:0000235
+  direction: increase
+  context_id: monocyte
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - monocytemarkers
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: CD34-positive hematopoietic precursor cells
+  notes: Descriptive bar heights.
+- claim_id: PMC7335164.c06
+  subject:
+    kind: measured_outcome
+    label: Percentage of cells positive for ITGAM
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Monocyte-derived macrophages
+    id: CL:0000235
+  direction: increase
+  context_id: monocyte
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - monocytemarkers
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: CD34-positive hematopoietic precursor cells
+  notes: Descriptive bar heights. CD11b denotes ITGAM.
+- claim_id: PMC7335164.c07
+  subject:
+    kind: measured_outcome
+    label: Amoeboid cell morphology
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  direction: present
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - morph
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: HSPCs differentiated in this manner exhibited characteristic ameboid morphology as well as expression of the monocyte/macrophage
+      lineage markers CD14 and CD11b, with concurrent loss of the HSPC marker CD34 (Fig.
+  significance: not_tested
+- claim_id: PMC7335164.c08
+  subject:
+    kind: measured_outcome
+    label: Fraction positive for CD11b
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  direction: increase
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paired
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d–e
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Undifferentiated hematopoietic precursors in mock group
+  notes: Mock controls only. The plot in panel e illustrates the phenotype of a sample and does not give group means.
+- claim_id: PMC7335164.c09
+  subject:
+    kind: measured_outcome
+    label: Fraction positive for CD14
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  direction: increase
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paired
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d–e
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Undifferentiated hematopoietic precursors in mock group
+  notes: Mock controls only. The plot in panel e illustrates the phenotype of a sample and does not give group means.
+- claim_id: PMC7335164.c10
+  subject:
+    kind: measured_outcome
+    label: Fraction positive for both CD11b and CD14
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  direction: increase
+  context_id: precursor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paired
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d–e
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Undifferentiated hematopoietic precursors in mock group
+  notes: Mock controls only. The plot in panel e illustrates the phenotype of a sample and does not give group means.

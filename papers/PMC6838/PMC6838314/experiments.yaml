@@ -1,0 +1,129 @@
+schema_version: '0.4'
+paper_id: PMC6838314
+models: []
+contexts:
+- context_id: imr
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: neuronal cells
+  cell_line:
+    kind: cell_line
+    label: IMR-32
+    id: CVCL_0346
+- context_id: ren
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: differentiated neural cells
+  cell_line:
+    kind: cell_line
+    label: ReNcell VM
+    id: CVCL_E921
+- context_id: old
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: two years
+- context_id: tm
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: age-matched mice
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse brain
+experiments:
+- experiment_id: e01
+  locator: Figure 5C
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: imr
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5F
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: imr
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 7F
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: ren
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5D
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: old
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 8D
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: ren
+  reported_n: 2 deficient clones
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 8F
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: tm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 8I
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: triplicate brain samples per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 9C
+  assay: OBI:0000470
+  design: cross_sectional
+  context_id: imr
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

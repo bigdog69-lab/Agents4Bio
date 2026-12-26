@@ -1,0 +1,420 @@
+schema_version: '0.4'
+paper_id: PMC13839514
+claims:
+- claim_id: PMC13839514.c01
+  subject:
+    kind: protein
+    label: TRBV12-4
+    id: ENSG00000276953
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: CD4-positive alpha-beta T cell
+    id: CL:0000624
+  direction: present
+  context_id: helper
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - helperblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In adult blood samples from
+    sentence_sha256: beb1dc65e2daeb8d22fcaa8b8e8e3f18060378b5a952ffa9afaa3db36d3eec84
+  significance: not_tested
+  notes: Detectable positive fractions in both clinical groups.
+- claim_id: PMC13839514.c02
+  subject:
+    kind: measured_outcome
+    label: Percentage of CD4-positive alpha-beta T cells expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+  direction: increase
+  context_id: helper
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - helperblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: We observed that the TRβV12-4
+    sentence_sha256: 28958f41963686be1e50dd59e005762d15c157ae6a2b0d509c11707df71a528c
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+- claim_id: PMC13839514.c03
+  subject:
+    kind: protein
+    label: TRBV12-4
+    id: ENSG00000276953
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: CD8-positive alpha-beta T cell
+    id: CL:0000625
+  direction: present
+  context_id: cyto
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cytoblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In adult blood samples from
+    sentence_sha256: beb1dc65e2daeb8d22fcaa8b8e8e3f18060378b5a952ffa9afaa3db36d3eec84
+  significance: not_tested
+  notes: Detectable positive fractions in both clinical groups.
+- claim_id: PMC13839514.c04
+  subject:
+    kind: measured_outcome
+    label: Percentage of CD8-positive alpha-beta T cells expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+  direction: increase
+  context_id: cyto
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytoblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: We observed that the TRβV12-4
+    sentence_sha256: 28958f41963686be1e50dd59e005762d15c157ae6a2b0d509c11707df71a528c
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+- claim_id: PMC13839514.c05
+  subject:
+    kind: protein
+    label: TRBV12-4
+    id: ENSG00000276953
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: T-helper 1 cell
+    id: CL:0000545
+  direction: present
+  context_id: th1
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - th1blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Similarly, TRβV12-4 was constitutively expressed
+    sentence_sha256: e3bde643f8067986bf1f1f63c0dae59f5021f05e44c3b931819853c911dc754b
+  significance: not_tested
+  notes: Detectable positive fractions in both clinical groups.
+- claim_id: PMC13839514.c06
+  subject:
+    kind: measured_outcome
+    label: Percentage of T-helper 1 cells expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+  direction: increase
+  context_id: th1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - th1blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Similarly, TRβV12-4 was constitutively expressed
+    sentence_sha256: e3bde643f8067986bf1f1f63c0dae59f5021f05e44c3b931819853c911dc754b
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Direction follows the main results and plotted data. The caption gives the opposite direction.
+- claim_id: PMC13839514.c07
+  subject:
+    kind: protein
+    label: TRBV12-4
+    id: ENSG00000276953
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: T-helper 2 cell
+    id: CL:0000546
+  direction: present
+  context_id: th2
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - th2blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: TRβV12-4 was constitutively expressed on
+    sentence_sha256: 5b6ba59c26834f6476313bb8fc261f5955a4d0cf2c8a8b91b55f7bd67ea5d8ff
+  significance: not_tested
+  notes: Detectable positive fractions in both clinical groups.
+- claim_id: PMC13839514.c08
+  subject:
+    kind: measured_outcome
+    label: Percentage of T-helper 2 cells expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+  direction: 'null'
+  context_id: th2
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - th2blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: TRβV12-4 was constitutively expressed on
+    sentence_sha256: 5b6ba59c26834f6476313bb8fc261f5955a4d0cf2c8a8b91b55f7bd67ea5d8ff
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+- claim_id: PMC13839514.c09
+  subject:
+    kind: protein
+    label: TRBV12-4
+    id: ENSG00000276953
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: T-helper 17 cell
+    id: CL:0000899
+  direction: present
+  context_id: th17
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - th17blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Similarly, TRβV12-4 was constitutively expressed
+    sentence_sha256: e3bde643f8067986bf1f1f63c0dae59f5021f05e44c3b931819853c911dc754b
+  significance: not_tested
+  notes: Detectable positive fractions in both clinical groups.
+- claim_id: PMC13839514.c10
+  subject:
+    kind: measured_outcome
+    label: Percentage of T-helper 17 cells expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+  direction: increase
+  context_id: th17
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - th17blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Similarly, TRβV12-4 was constitutively expressed
+    sentence_sha256: e3bde643f8067986bf1f1f63c0dae59f5021f05e44c3b931819853c911dc754b
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Direction follows the main results and plotted data. The caption gives the opposite direction.
+- claim_id: PMC13839514.c11
+  subject:
+    kind: protein
+    label: TRBV12-4
+    id: ENSG00000276953
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Regulatory T cell
+    id: CL:0000815
+  direction: present
+  context_id: treg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - tregblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: In contrast, in patients with
+    sentence_sha256: e04651d2cf6d87dae65b7b62b6289b366b1df8540bac1537ac0e31eb13bae672
+  significance: not_tested
+  notes: Detectable positive fractions in both clinical groups.
+- claim_id: PMC13839514.c12
+  subject:
+    kind: measured_outcome
+    label: Percentage of Regulatory T cells expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Rheumatoid arthritis
+    id: MONDO:0008383
+  direction: decrease
+  context_id: treg
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tregblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: In contrast, in patients with
+    sentence_sha256: e04651d2cf6d87dae65b7b62b6289b366b1df8540bac1537ac0e31eb13bae672
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+- claim_id: PMC13839514.c13
+  subject:
+    kind: measured_outcome
+    label: Percentage expressing TRBV12-4
+    measures:
+      kind: protein
+      label: TRBV12-4
+      id: ENSG00000276953
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: CD4-positive alpha-beta T cell
+    id: CL:0000624
+  direction: increase
+  context_id: subset
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - compare
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: And what's more, the TRβV12-4
+    sentence_sha256: cc96e85c86b5a459ce40e6ba673368f1a46700a6b93c7d9a2ed18d7fa720510e
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: CD8-positive T cells in rheumatoid arthritis
+  notes: The legend reports a separate subset comparison. The visible brackets compare clinical groups.
+discrepancies:
+- discrepancy_id: PMC13839514.d01
+  kind: within_paper
+  statements:
+  - short_anchor: In adult blood samples from
+    sentence_sha256: 3ecd30a61a899e1dc8d0f71c838ba411043023a20b248608f3600e92f6096a95
+    locator:
+      section: Results
+      figure_or_table: Figure 2G
+  - quote: For both Th1 and Th17 the rheumatoid arthritis group has a taller bar than the healthy group. The regulatory T-cell mean is lower
+      in arthritis.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 2G
+  claim_ids:
+  - PMC13839514.c06
+  - PMC13839514.c10

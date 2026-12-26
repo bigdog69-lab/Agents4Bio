@@ -1,0 +1,228 @@
+schema_version: '0.4'
+paper_id: PMC6961573
+claims:
+- claim_id: PMC6961573.c01
+  subject:
+    kind: measured_outcome
+    label: urinary succinylacetone relative to creatinine
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia cohorts
+  direction: decrease
+  context_id: ht
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Systemic delivery via a single
+    sentence_sha256: 01348fd2f91b44c9c8c040c0d3143a9c6419a7d1ee995c516d7fb313bcd99731
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated tyrosinemia controls
+    time:
+      label: short-term follow-up
+  notes: Group urine samples. No inference of independent measurements per mouse.
+- claim_id: PMC6961573.c02
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia cohorts
+  direction: increase
+  context_id: ht
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Consequently, treatment rescued lethality in
+    sentence_sha256: e5e97ae1c69c505d743e9ca8e1dadf9ba015234421cda3b868cf2fc121831751
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated tyrosinemia controls
+    time:
+      label: 40 days of follow-up
+  reported_stats:
+    treated_percent: 100
+    control_percent: 0
+    read_from_figure: true
+  notes: Control animals reached the weight-loss endpoint by about three weeks.
+- claim_id: PMC6961573.c03
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia cohorts
+  direction: increase
+  context_id: ht
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    short_anchor: Likewise, glycemia and weight loss
+    sentence_sha256: ec7a9840d797e82115d8e0feaf195e512a9715114ce9476859faaefdbcb255f0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated tyrosinemia controls
+    time:
+      label: third week
+- claim_id: PMC6961573.c04
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia cohorts
+  direction: increase
+  context_id: ht
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: Likewise, glycemia and weight loss
+    sentence_sha256: ec7a9840d797e82115d8e0feaf195e512a9715114ce9476859faaefdbcb255f0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated tyrosinemia controls
+    time:
+      label: third week
+- claim_id: PMC6961573.c05
+  subject:
+    kind: measured_outcome
+    label: plasma triglyceride concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with hepatic Pck1 disruption
+  direction: increase
+  context_id: met
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S6E
+    short_anchor: Plasma and hepatic triglyceride content
+    sentence_sha256: f7433f10d01100a46a02f42eb075485b885d51875c6b672d0ca606c37338a312
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+- claim_id: PMC6961573.c06
+  subject:
+    kind: measured_outcome
+    label: liver triglyceride concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with hepatic Pck1 disruption
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S6E
+    short_anchor: Plasma and hepatic triglyceride content
+    sentence_sha256: f7433f10d01100a46a02f42eb075485b885d51875c6b672d0ca606c37338a312
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+- claim_id: PMC6961573.c07
+  subject:
+    kind: measured_outcome
+    label: circulating free fatty acids
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mice with hepatic Pck1 disruption
+  direction: 'null'
+  context_id: met
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S6E
+    short_anchor: However, we found no change
+    sentence_sha256: 327158749ff93392f4e8792bb68e072a9816715cbb40ccc9b500a2216ab5b6b4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+- claim_id: PMC6961573.c08
+  subject:
+    kind: measured_outcome
+    label: hepatic glycogen content
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mice with hepatic Pck1 disruption
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S6E
+    short_anchor: However, we found no change
+    sentence_sha256: 327158749ff93392f4e8792bb68e072a9816715cbb40ccc9b500a2216ab5b6b4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding control group
+  notes: The authors report no depletion. A formal test is not stated.

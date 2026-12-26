@@ -1,0 +1,194 @@
+schema_version: '0.4'
+paper_id: PMC7264232
+models: []
+contexts:
+- context_id: mel
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Melanocyte
+    id: CL:0000148
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Population panel of primary human melanocytes
+- context_id: testis
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Testis
+    id: UBERON:0000473
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: GTEx tissue panel
+- context_id: ovary
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Ovary
+    id: UBERON:0000992
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: GTEx tissue panel
+- context_id: nerve
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Tibial nerve
+    id: UBERON:0001323
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: GTEx tissue panel
+- context_id: blood
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: GTEx tissue panel
+experiments:
+- experiment_id: risk
+  locator: Supplementary Table 7
+  assay: OBI:0001271
+  context_id: mel
+  design: in_silico_reanalysis
+  reported_n: 106 individuals
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: eqtl
+  locator: Figure 2d
+  assay: OBI:0001271
+  context_id: mel
+  design: in_silico_reanalysis
+  reported_n: 106 individuals
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tad
+  locator: Supplementary Table 9
+  assay: OBI:0001271
+  context_id: mel
+  design: in_silico_reanalysis
+  reported_n: 106 individuals
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: iso
+  locator: Supplementary Figure 11
+  assay: OBI:0001271
+  context_id: mel
+  design: in_silico_reanalysis
+  reported_n: 106 individuals
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: balance
+  locator: Supplementary Figure 12
+  assay: OBI:0000435
+  context_id: mel
+  design: cross_sectional
+  reported_n: 27 heterozygous individuals
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: meth
+  locator: Supplementary Figure 13
+  assay: OBI:0000634
+  context_id: mel
+  design: cross_sectional
+  reported_n: 106 individuals
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: path
+  locator: Figure 6a
+  assay: UNRESOLVED:pathway enrichment analysis
+  context_id: mel
+  design: in_silico_reanalysis
+  reported_n: 28 individuals in each expression group
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: testis
+  locator: Results, tissue comparison following Figure 2d
+  assay: OBI:0001271
+  context_id: testis
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: GTEx Portal
+    use: reused
+    source_kind: atlas
+    locatable: false
+    described_as: Tissue-level expression association results from GTEx V6p
+- experiment_id: ovary
+  locator: Results, tissue comparison following Figure 2d
+  assay: OBI:0001271
+  context_id: ovary
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: GTEx Portal
+    use: reused
+    source_kind: atlas
+    locatable: false
+    described_as: Tissue-level expression association results from GTEx V6p
+- experiment_id: nerve
+  locator: Results, tissue comparison following Figure 2d
+  assay: OBI:0001271
+  context_id: nerve
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: GTEx Portal
+    use: reused
+    source_kind: atlas
+    locatable: false
+    described_as: Tissue-level expression association results from GTEx V6p
+- experiment_id: blood
+  locator: Results, tissue comparison following Figure 2d
+  assay: OBI:0001271
+  context_id: blood
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: GTEx Portal
+    use: reused
+    source_kind: atlas
+    locatable: false
+    described_as: Tissue-level expression association results from GTEx V6p
