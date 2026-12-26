@@ -1,0 +1,62 @@
+schema_version: '0.4'
+paper_id: PMC8866115
+models: []
+contexts:
+- context_id: gel
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: GEL chronic lymphocytic leukemia cohort
+- context_id: icgc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: ICGC chronic lymphocytic leukemia cohort
+- context_id: combined
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: two pooled chronic lymphocytic leukemia cohorts
+experiments:
+- experiment_id: e01
+  locator: Figure 5a
+  assay: OBI:0002117
+  design: in_silico_reanalysis
+  context_id: gel
+  reported_n: 116 wild type, 72 heterozygous, 10 null tumors
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5a
+  assay: OBI:0002117
+  design: in_silico_reanalysis
+  context_id: icgc
+  reported_n: 85 wild type, 59 heterozygous, 6 null tumors
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Extended Data Figure 8a
+  assay: OBI:0002117
+  design: in_silico_reanalysis
+  context_id: combined
+  reported_n: 201 wild type, 131 heterozygous and 16 null tumors
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Extended Data Figure 8d
+  assay: OBI:0002117
+  design: in_silico_reanalysis
+  context_id: combined
+  reported_n: 2140 transcribed and 2427 untranscribed indels
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

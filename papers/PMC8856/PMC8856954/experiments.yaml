@@ -1,0 +1,61 @@
+schema_version: '0.4'
+paper_id: PMC8856954
+models: []
+contexts:
+- context_id: young
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: young mice
+- context_id: older
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: approximately eight months
+experiments:
+- experiment_id: e01
+  locator: Figure 3A
+  assay: CHMO:0000103
+  design: cross_sectional
+  context_id: young
+  reported_n: 2 C57BL/6 controls and more than 3 mice in each rd9 group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3B
+  assay: CHMO:0000103
+  design: cross_sectional
+  context_id: young
+  reported_n: 2 C57BL/6 controls and more than 3 mice in each rd9 group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3C
+  assay: CHMO:0000103
+  design: cross_sectional
+  context_id: older
+  reported_n: 2 C57BL/6 controls and more than 3 mice in each rd9 group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3D
+  assay: CHMO:0000103
+  design: cross_sectional
+  context_id: older
+  reported_n: 2 C57BL/6 controls and more than 3 mice in each rd9 group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

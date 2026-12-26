@@ -1,0 +1,745 @@
+schema_version: '0.4'
+paper_id: PMC8509266
+claims:
+- claim_id: PMC8509266.c01
+  subject:
+    kind: measured_outcome
+    label: larval survival
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: decrease
+  context_id: survival
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: b9ea0e5de781affcea9cd95ea9d5d6a7ff1d80e953ba325a92a3ae8282f9e367
+    short_anchor: deceased within three days
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control zebrafish
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: More than 85 percent mortality by the third day.
+- claim_id: PMC8509266.c02
+  subject:
+    kind: measured_outcome
+    label: pericardial edema
+    id: MP:0001787
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: present
+  context_id: fish
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: bf60d8a82739127c6c637af2198880805872f00949aa9f7cebb1df8086265ff8
+    short_anchor: pericardial edema
+  significance: not_tested
+- claim_id: PMC8509266.c03
+  subject:
+    kind: measured_outcome
+    label: atrial and ventricular enlargement
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: present
+  context_id: fish
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: bf60d8a82739127c6c637af2198880805872f00949aa9f7cebb1df8086265ff8
+    short_anchor: pericardial edema
+  significance: not_tested
+- claim_id: PMC8509266.c04
+  subject:
+    kind: measured_outcome
+    label: heart rate
+    id: OBA:1001087
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: decrease
+  context_id: fish
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: bf60d8a82739127c6c637af2198880805872f00949aa9f7cebb1df8086265ff8
+    short_anchor: pericardial edema
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control zebrafish
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC8509266.c05
+  subject:
+    kind: measured_outcome
+    label: cardiac output
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: decrease
+  context_id: fish
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: bf60d8a82739127c6c637af2198880805872f00949aa9f7cebb1df8086265ff8
+    short_anchor: pericardial edema
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control zebrafish
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC8509266.c06
+  subject:
+    kind: measured_outcome
+    label: fractional shortening
+    id: EFO:0009285
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: decrease
+  context_id: fish
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: bf60d8a82739127c6c637af2198880805872f00949aa9f7cebb1df8086265ff8
+    short_anchor: pericardial edema
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control zebrafish
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC8509266.c07
+  subject:
+    kind: measured_outcome
+    label: ejection fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: zebrafish with reduced CNPase
+  direction: decrease
+  context_id: fish
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: bf60d8a82739127c6c637af2198880805872f00949aa9f7cebb1df8086265ff8
+    short_anchor: pericardial edema
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control zebrafish
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC8509266.c08
+  subject:
+    kind: measured_outcome
+    label: developmental delay
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: CNPase-deficient mutant zebrafish
+  direction: present
+  context_id: mutant
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2D
+    sentence_sha256: 4924885cca5d67ba3ab99bac7c8cb20cc3fb4e561b7f50ad48ee8768a074c890
+    short_anchor: developmental retardation
+  significance: not_tested
+  notes: Independent mutant cohort.
+- claim_id: PMC8509266.c09
+  subject:
+    kind: measured_outcome
+    label: cardiac failure phenotype
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: CNPase-deficient mutant zebrafish
+  direction: present
+  context_id: mutant
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    sentence_sha256: 4924885cca5d67ba3ab99bac7c8cb20cc3fb4e561b7f50ad48ee8768a074c890
+    short_anchor: developmental retardation
+  significance: not_tested
+  notes: Independent mutant cohort.
+- claim_id: PMC8509266.c10
+  subject:
+    kind: measured_outcome
+    label: reduced ventricular dilation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: present
+  context_id: cardiac
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: dfa34b24e33d1b94babc416cfe89c2ef729d8b10b94125feb81cffff5bfd420d
+    short_anchor: left ventricular internal diameter
+  significance: not_tested
+  notes: Representative images only. Text mentions four weeks while panels B through E label six weeks. Exact time is uncertain.
+- claim_id: PMC8509266.c11
+  subject:
+    kind: measured_outcome
+    label: heart rate
+    id: OBA:1001087
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: 'null'
+  context_id: cardiac
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 37f4a056595ac6571190f5c15626a5cf1fa4008573d6c0006ef96fa3a1565637
+    short_anchor: on heart rate
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Follow-up comparison. Figure axis indicates six weeks and the results paragraph refers to four.
+- claim_id: PMC8509266.c12
+  subject:
+    kind: measured_outcome
+    label: cardiac output
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: increase
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 6db94701d7761d98a517c2a709ecf4ad807ade50822a4fe0439d3f69649bd84e
+    short_anchor: cardiac output
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Follow-up comparison. Figure axis indicates six weeks and the results paragraph refers to four.
+- claim_id: PMC8509266.c13
+  subject:
+    kind: measured_outcome
+    label: cardiac output
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls with baseline CNPase
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Comparison of first and third follow-up groups.
+- claim_id: PMC8509266.c14
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: increase
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 6db94701d7761d98a517c2a709ecf4ad807ade50822a4fe0439d3f69649bd84e
+    short_anchor: cardiac output
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Follow-up comparison. Figure axis indicates six weeks and the results paragraph refers to four.
+- claim_id: PMC8509266.c15
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls with baseline CNPase
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Comparison of first and third follow-up groups.
+- claim_id: PMC8509266.c16
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: increase
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 6db94701d7761d98a517c2a709ecf4ad807ade50822a4fe0439d3f69649bd84e
+    short_anchor: cardiac output
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Follow-up comparison. Figure axis indicates six weeks and the results paragraph refers to four.
+- claim_id: PMC8509266.c17
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls with baseline CNPase
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Comparison of first and third follow-up groups.
+- claim_id: PMC8509266.c18
+  subject:
+    kind: measured_outcome
+    label: heart weight to body weight ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 61dfb4bec85133e2aa0ce1032f923e1985897dd098d32d96358ba4c77032f2b1
+    short_anchor: hypertrophic myocardiopathy responses
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC8509266.c19
+  subject:
+    kind: measured_outcome
+    label: heart weight to body weight ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: increase
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls with baseline CNPase
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC8509266.c20
+  subject:
+    kind: measured_outcome
+    label: heart weight to tibia length ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 61dfb4bec85133e2aa0ce1032f923e1985897dd098d32d96358ba4c77032f2b1
+    short_anchor: hypertrophic myocardiopathy responses
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8509266.c21
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte cross-sectional area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: aa73f571d7e24973d1fd2836936884f790137f03fb22e42514038243336a58a7
+    short_anchor: reduction of cardiomyocyte size
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC8509266.c22
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte cross-sectional area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: increase
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls with baseline CNPase
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC8509266.c23
+  subject:
+    kind: measured_outcome
+    label: ventricular interstitial fibrosis fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: decrease
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 4ae9b35a454ce03331b4885a9cb36fb8994c414f5f9f8da7524156ec9cf588c1
+    short_anchor: trimmed the fibrosis response
+  comparison:
+    type: two_group
+    comparator:
+      label: pressure-overloaded control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC8509266.c24
+  subject:
+    kind: measured_outcome
+    label: ventricular interstitial fibrosis fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: increase
+  context_id: cardiac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls with baseline CNPase
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8509266.c25
+  subject:
+    kind: measured_outcome
+    label: loss of myofiber striation and abnormal mitochondrial cristae
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pressure-overloaded control rats
+  direction: present
+  context_id: cardiac
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 38157514be62b9ab712b8fe9ab1da8ea66bf6f2e820216bbc3ffe6c27bccbaea
+    short_anchor: lose cross striations
+  significance: not_tested
+- claim_id: PMC8509266.c26
+  subject:
+    kind: measured_outcome
+    label: preserved myofiber and mitochondrial ultrastructure
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: pressure-overloaded rats with enhanced myocardial CNPase
+  direction: present
+  context_id: cardiac
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: dd00afc57bbda74adb86d4c3fdc8db920e5fdfbcf8a3dfdcfc22401977bf5b91
+    short_anchor: were well preserved
+  significance: not_tested

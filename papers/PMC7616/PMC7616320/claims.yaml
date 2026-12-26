@@ -1,0 +1,899 @@
+schema_version: '0.4'
+paper_id: PMC7616320
+claims:
+- claim_id: PMC7616320.c01
+  subject:
+    kind: measured_outcome
+    label: absent auditory brainstem responses across the tested frequencies
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous Mir96 14C>A
+  direction: present
+  context_id: week4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 026c764b534dba603887fec8b7ca2247597938d5397e01a97d6f25279242b064
+    short_anchor: complete hearing loss
+  significance: not_tested
+  notes: Thresholds at the upper recording limit.
+- claim_id: PMC7616320.c02
+  subject:
+    kind: measured_outcome
+    label: absent distortion product otoacoustic emissions across the tested frequencies
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous Mir96 14C>A
+  direction: present
+  context_id: week4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: 026c764b534dba603887fec8b7ca2247597938d5397e01a97d6f25279242b064
+    short_anchor: complete hearing loss
+  significance: not_tested
+  notes: Thresholds at the upper recording limit.
+- claim_id: PMC7616320.c03
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold at 32 kHz
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: increase
+  context_id: week4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: d98ab81c4b7153b53c58edf8ed92e5b1b83a447010736607434d2d1b4f87551b
+    short_anchor: 30-dB elevation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Elevation of 30 dB.
+- claim_id: PMC7616320.c04
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds from 5.6 through 22.6 kHz
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: 'null'
+  context_id: week4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: da5165f36e0b2e9834e85f7282ccd962940cc46d7e56961a1ca0bb6edef8109f
+    short_anchor: at other frequencies
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: above
+- claim_id: PMC7616320.c05
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 32 kHz
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: increase
+  context_id: week4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: 95a7969b576248c045411f65eca76cf763441919afca757fd5289267c7087ad2
+    short_anchor: 19-dB elevation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Elevation of 19 dB.
+- claim_id: PMC7616320.c06
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission thresholds from 5.6 through 22.6 kHz
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: 'null'
+  context_id: week4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: da5165f36e0b2e9834e85f7282ccd962940cc46d7e56961a1ca0bb6edef8109f
+    short_anchor: at other frequencies
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: above
+- claim_id: PMC7616320.c07
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds at 16 to 32 kHz
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: increase
+  context_id: week8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: faa15485de9ca64d54f0e5ea19791a002a347cc3866fd1fd5f23ef75ce27fff2
+    short_anchor: average increase of 20 dB
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Mean increase of 20 dB.
+- claim_id: PMC7616320.c08
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission thresholds at 11.3 to 22.6 kHz
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: increase
+  context_id: week8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: fa46e3ab48ebe05282cbd67a82a154e58ce358dcfea0791216cae499ec55d1fe
+    short_anchor: an average of 16 dB
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean increase of 16 dB.
+- claim_id: PMC7616320.c09
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds across tested frequencies
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: increase
+  context_id: week12
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: 47ec50fc7c662410a8ece4c832b415a09a4cc783269413c12dfbb795e74a716e
+    short_anchor: elevated across all frequencies
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Authors report an average increase of 15 dB. The panel shows only one star at 8 kHz and none at 5.6 kHz. The stated threshold refers to the
+    narrative summary.
+- claim_id: PMC7616320.c10
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission thresholds at 11.3 and 16 kHz
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Mir96 14C>A
+  direction: increase
+  context_id: week12
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: c4bd8ca0dd9a48ef4bbe4fcfb94d830a980ea81898c9be8b3435887fccf26745
+    short_anchor: particularly at 11.3 and 16
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The text summarizes a 15 dB mean elevation.
+- claim_id: PMC7616320.c11
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds from 5.6 through 16 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup16
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 735b6affaf67cdc2702000ef9a77f9d31af3f60fa4b8a2fc08e5f6234e86a6e5
+    short_anchor: overall lower ABR thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Mean reduction of 13 dB. Significance varies by frequency.
+- claim_id: PMC7616320.c12
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup16
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 30d8f8fdb93df617efd48b734c7ac6de5fddc98ea812ff83de41ba06a9539abc
+    short_anchor: lower DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reduction of 14 dB.
+- claim_id: PMC7616320.c13
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 16 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup16
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 30d8f8fdb93df617efd48b734c7ac6de5fddc98ea812ff83de41ba06a9539abc
+    short_anchor: lower DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reduction of 21 dB.
+- claim_id: PMC7616320.c14
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds from 5.6 through 16 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup20
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 266d76d28682692c45cb2ff51a4de6f0c3b8939ad2572b947814fe7c29bf0cc5
+    short_anchor: lower ABR thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean reduction of 21 dB. Significance varies by frequency.
+- claim_id: PMC7616320.c15
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup20
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 6186cd5f502a7b59c55cbc159ab7b4b56576923ceffa411099ee378492297296
+    short_anchor: reductions in DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reduction of 15 dB.
+- claim_id: PMC7616320.c16
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 16 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup20
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 6186cd5f502a7b59c55cbc159ab7b4b56576923ceffa411099ee378492297296
+    short_anchor: reductions in DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reduction of 19 dB.
+- claim_id: PMC7616320.c17
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds from 5.6 through 16 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup26
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 92705fc7b7232295d21caa5ec509277327ecd65e5c4bad21d5d36cf041edd2f6
+    short_anchor: average reduction of 28 dB
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Mean reduction of 28 dB. Significance varies by frequency.
+- claim_id: PMC7616320.c18
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup26
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: c0c591f4941269ccd432e2fdf69500c94cdd45e4eb461e39fc214d8a73b0e8d8
+    short_anchor: markedly lower DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reduction of 27 dB.
+- claim_id: PMC7616320.c19
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold at 16 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: decrease
+  context_id: followup26
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: c0c591f4941269ccd432e2fdf69500c94cdd45e4eb461e39fc214d8a73b0e8d8
+    short_anchor: markedly lower DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Reduction of 7 dB.
+- claim_id: PMC7616320.c20
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response thresholds
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: 'null'
+  context_id: advanced
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 047cc76bb3fda786c5eb729b2591eb052720c3fff097f33750d15857dcbb576e
+    short_anchor: no difference in ABR
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: not_significant
+  notes: Separate cohort with severe hearing loss at baseline.
+- claim_id: PMC7616320.c21
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission thresholds
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: 'null'
+  context_id: advanced
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 047cc76bb3fda786c5eb729b2591eb052720c3fff097f33750d15857dcbb576e
+    short_anchor: no difference in ABR
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral untreated ears in the same heterozygous mice
+  significance: not_significant
+  notes: Separate cohort with severe hearing loss at baseline.
+- claim_id: PMC7616320.c22
+  subject:
+    kind: measured_outcome
+    label: outer hair cell loss
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: outer
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: aa4841e76e4311a1668ec7cac9f72d90a8112f2e3f8915b47c9ee8db60689469
+    short_anchor: most severe loss
+  significance: not_tested
+  notes: Most apparent toward the base.
+- claim_id: PMC7616320.c23
+  subject:
+    kind: measured_outcome
+    label: surviving outer hair cell count in the apex
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: increase
+  context_id: outer
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 44c140ca5881eed3256d9de2fe5dedbaa966ddd0735f4f9bc34d533766883d1b
+    short_anchor: improved OHC survival
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated heterozygous ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7616320.c24
+  subject:
+    kind: measured_outcome
+    label: surviving outer hair cell count in the middle turn
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: increase
+  context_id: outer
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 44c140ca5881eed3256d9de2fe5dedbaa966ddd0735f4f9bc34d533766883d1b
+    short_anchor: improved OHC survival
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated heterozygous ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7616320.c25
+  subject:
+    kind: measured_outcome
+    label: surviving outer hair cell count in the middle to basal region
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: increase
+  context_id: outer
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 44c140ca5881eed3256d9de2fe5dedbaa966ddd0735f4f9bc34d533766883d1b
+    short_anchor: improved OHC survival
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated heterozygous ears
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC7616320.c26
+  subject:
+    kind: measured_outcome
+    label: missing stereocilia on apical outer hair cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: outerapex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H-I
+    sentence_sha256: a997e444f3c9ec24a30cfc4dde02f7fab7b732f46366bf8bb4950642dc952c7a
+    short_anchor: missing stereocilia
+  significance: not_tested
+- claim_id: PMC7616320.c27
+  subject:
+    kind: measured_outcome
+    label: preserved stereociliary organization on apical outer hair cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: outerapex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H-I
+    sentence_sha256: 6e5f9acd5ab8b3c28fb4922d59ef5a884589371afdb5328faaa5cce4318c2fd3
+    short_anchor: well-preserved stereocilia
+  significance: not_tested
+- claim_id: PMC7616320.c28
+  subject:
+    kind: measured_outcome
+    label: inner hair cell loss
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: inner
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    sentence_sha256: 358e5ab4c21d4f666a6c07d38769fcf7ec28bf511d3ab37a2ac03d4c4966f738
+    short_anchor: a slight loss
+  significance: not_tested
+  notes: Slight loss confined to the basal region.
+- claim_id: PMC7616320.c29
+  subject:
+    kind: measured_outcome
+    label: slight reduction of basal inner hair cell count
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: inner
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    sentence_sha256: 25b4a71a85b10ea9aaaf21e37601826d19377a12b06d2a09aa27afd5611e283c
+    short_anchor: a slight reduction
+  significance: not_tested
+  notes: Appeared similar to the corresponding untreated ears. No formal equivalence inferred.
+- claim_id: PMC7616320.c30
+  subject:
+    kind: measured_outcome
+    label: disorganized stereocilia on apical inner hair cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: innerapex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J-K
+    sentence_sha256: a997e444f3c9ec24a30cfc4dde02f7fab7b732f46366bf8bb4950642dc952c7a
+    short_anchor: missing stereocilia
+  significance: not_tested
+- claim_id: PMC7616320.c31
+  subject:
+    kind: measured_outcome
+    label: preserved stereociliary organization on apical inner hair cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated Mir96 14C>A heterozygotes
+  direction: present
+  context_id: innerapex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J-K
+    sentence_sha256: 6e5f9acd5ab8b3c28fb4922d59ef5a884589371afdb5328faaa5cce4318c2fd3
+    short_anchor: well-preserved stereocilia
+  significance: not_tested

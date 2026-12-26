@@ -1,0 +1,299 @@
+schema_version: '0.4'
+paper_id: PMC8577829
+claims:
+- claim_id: PMC8577829.c01
+  subject:
+    kind: measured_outcome
+    label: earlier rise in estimated division history near the ventricles
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: developing cortical progenitor zones
+  direction: present
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: fe961502e7abf18982b30b400f3f5e722478eec91e938444d9901f672bcd4cbf
+    short_anchor: initial increase in the ventricular
+  significance: not_tested
+  notes: The relative signal rose first in ventricular and subventricular regions, followed by the intermediate zone and cortical plate.
+- claim_id: PMC8577829.c02
+  subject:
+    kind: measured_outcome
+    label: zero to more than four estimated prior divisions over 50 hours
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: embryonic radial glia
+  direction: present
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: dcf70b84446028fe79c2e220e789cb7a1fdcb0396e130ffa21fbf984d8436214
+    short_anchor: within 50 hours
+  significance: not_tested
+  notes: The distribution represents an indirect estimate from fluorescence.
+- claim_id: PMC8577829.c03
+  subject:
+    kind: measured_outcome
+    label: relative fluorescence indicating more prior divisions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: upper cortical layers
+  direction: increase
+  context_id: layers
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 9effed4e6ae1cbd79fe4073454355631d766288d1b275024dd9e8dedebce7e87
+    short_anchor: upper layers compared
+  comparison:
+    type: two_group
+    comparator:
+      label: deep cortical layers
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: The statistical comparison concerns fluorescence. Division counts are inferred.
+- claim_id: PMC8577829.c04
+  subject:
+    kind: measured_outcome
+    label: overlap in estimated division histories
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: upper and deep cortical layers
+  direction: present
+  context_id: layers
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 8615884be244032dfb6f350e31e4ab8b741644156ea384616ac4d6ecb2a89648
+    short_anchor: overlap between the two layers
+  significance: not_tested
+  notes: Estimated contributions of cells with three or four prior divisions were 31 and 36 percent in upper layers and 36 and 39 percent in deep layers.
+- claim_id: PMC8577829.c05
+  subject:
+    kind: measured_outcome
+    label: estimated division distribution peaking at three to four divisions
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: cortical cells at completion of neurogenesis
+  direction: present
+  context_id: layers
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 374967d3a2dee65506b4ef4ee7552bdf95156f4a96e7c16178e18e750b91f883
+    short_anchor: peaking at 3 to 4
+  significance: not_tested
+- claim_id: PMC8577829.c06
+  subject:
+    kind: measured_outcome
+    label: predominance of radial and nonradial progenitors and newborn neurons
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: sampled cells in the adult dentate gyrus
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 599e7d83b5f0cb4fa2123136bbb6609f606d8434b37b2e2a916a6e496af753b8
+    short_anchor: R, NR cells, or newborn neurons
+  significance: not_tested
+- claim_id: PMC8577829.c07
+  subject:
+    kind: measured_outcome
+    label: relative fluorescence indicating more previous divisions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nonradial progenitors
+  direction: increase
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: a0e9cbd16c0b10c7f040b0bcab85cad4215545c2356b2563360c50a31268034f
+    short_anchor: dividing (KI67+) NR cells
+  comparison:
+    type: two_group
+    comparator:
+      label: radial glia-like progenitors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Cell-level indicator of division history. The plot shows stars over each nonreference group.
+- claim_id: PMC8577829.c08
+  subject:
+    kind: measured_outcome
+    label: relative fluorescence indicating more previous divisions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cycling nonradial progenitors
+  direction: increase
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: a0e9cbd16c0b10c7f040b0bcab85cad4215545c2356b2563360c50a31268034f
+    short_anchor: dividing (KI67+) NR cells
+  comparison:
+    type: two_group
+    comparator:
+      label: radial glia-like progenitors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Cell-level indicator of division history. The plot shows stars over each nonreference group.
+- claim_id: PMC8577829.c09
+  subject:
+    kind: measured_outcome
+    label: relative fluorescence indicating more previous divisions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: newborn neurons
+  direction: increase
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: a0e9cbd16c0b10c7f040b0bcab85cad4215545c2356b2563360c50a31268034f
+    short_anchor: dividing (KI67+) NR cells
+  comparison:
+    type: two_group
+    comparator:
+      label: radial glia-like progenitors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Cell-level indicator of division history. The plot shows stars over each nonreference group.
+- claim_id: PMC8577829.c10
+  subject:
+    kind: measured_outcome
+    label: modal estimated prior division count of zero to one
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: radial glia-like cells
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+  significance: not_tested
+  notes: Descriptive reading of the left distribution only.
+- claim_id: PMC8577829.c11
+  subject:
+    kind: measured_outcome
+    label: modal estimated prior division count of two to three
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: nonradial progenitors
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+  significance: not_tested
+  notes: Descriptive reading of the left distribution only.
+- claim_id: PMC8577829.c12
+  subject:
+    kind: measured_outcome
+    label: modal estimated prior division count of four or more
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: newborn neurons
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+  significance: not_tested
+  notes: Descriptive reading of the left distribution only.

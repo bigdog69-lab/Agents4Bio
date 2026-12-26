@@ -1,0 +1,227 @@
+schema_version: '0.4'
+paper_id: PMC8769545
+claims:
+- claim_id: PMC8769545.c01
+  subject:
+    kind: measured_outcome
+    label: age at peak body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 7825fa7b90043808ed7102f1bcca26f02676dcbd1f17ec7a185804fc784abf8d
+    short_anchor: no delay in the onset
+  comparison:
+    type: two_group
+    comparator:
+      label: matched G93A disease controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: above
+  notes: Onset was defined by peak weight. Log-rank comparison.
+- claim_id: PMC8769545.c02
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: increase
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: bcf91acc891b29cb464418335c81d0fa12ca02d6aacf468cef27e988c6d35424
+    short_anchor: significantly increased survival
+  comparison:
+    type: two_group
+    comparator:
+      label: matched G93A disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Log-rank comparison.
+- claim_id: PMC8769545.c03
+  subject:
+    kind: measured_outcome
+    label: interval from onset to end stage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: increase
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 29135ac0f3c49e640485330c4e1867e389ef6c96f7fe724c7e6bc21a6e7866cf
+    short_anchor: duration of disease
+  comparison:
+    type: two_group
+    comparator:
+      label: matched G93A disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean intervals of 50.7 versus 38.1 days. The panel marks two stars and text reports the stricter bound. One-sided comparison.
+- claim_id: PMC8769545.c04
+  subject:
+    kind: measured_outcome
+    label: late-stage rotarod time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: increase
+  context_id: later
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: 69cae243341c8a3bf4384160e94f8e56ee690bfdccc10ac5f41e4ce1956e4041
+    short_anchor: significantly improved rotarod times
+  comparison:
+    type: two_group
+    comparator:
+      label: matched G93A disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Relative to the early baseline. Only a single control remained at week 20.
+- claim_id: PMC8769545.c05
+  subject:
+    kind: measured_outcome
+    label: rate of normalized body weight loss
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: decrease
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: fc684646fb8e69fd96729e97c128abb4baff41bc90379815ad2b70b87e8f5f97
+    short_anchor: over the course of the entire disease
+  comparison:
+    type: two_group
+    comparator:
+      label: matched G93A disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Reported weight slopes of −1.3 versus −4.6 percentage points per measurement. Weight change is a proxy for atrophy.
+- claim_id: PMC8769545.c06
+  subject:
+    kind: measured_outcome
+    label: rate of hindlimb grip strength loss
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: decrease
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 510853c805ce3dae21558cd5108e15cf488e6f1c74e5eaea59b9a15e0805e49c
+    short_anchor: decline in hindlimb grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: matched G93A disease controls
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Normalized strength slopes of −6 versus −11 percentage points per measurement.
+- claim_id: PMC8769545.c07
+  subject:
+    kind: measured_outcome
+    label: fraction of assessed striatal cells with mutant huntingtin inclusions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: R6/2 hemisphere with reduced mutant huntingtin
+  direction: decrease
+  context_id: striatal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: be25b74abd70caad483752db2846af51aaa128f8dfa4069ab1a0cdcdc67dc795
+    short_anchor: control hemisphere
+  comparison:
+    type: two_group
+    comparator:
+      label: control hemisphere in the same mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Approximately half the control proportion among labeled cells. More than 100 cells counted per animal. The authors used a one-sided unpaired
+    test.

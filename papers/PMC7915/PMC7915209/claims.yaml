@@ -1,0 +1,203 @@
+schema_version: '0.4'
+paper_id: PMC7915209
+claims:
+- claim_id: PMC7915209.c01
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: 'null'
+  context_id: native
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cd27afe18059bea0243759e9788d6274a71d888d32aff4a64441b21b2dd5da67
+    short_anchor: neither a change
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+- claim_id: PMC7915209.c02
+  subject:
+    kind: measured_outcome
+    label: input resistance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: 'null'
+  context_id: native
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cd27afe18059bea0243759e9788d6274a71d888d32aff4a64441b21b2dd5da67
+    short_anchor: neither a change
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+- claim_id: PMC7915209.c03
+  subject:
+    kind: measured_outcome
+    label: Ih current amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: 'null'
+  context_id: native
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cd27afe18059bea0243759e9788d6274a71d888d32aff4a64441b21b2dd5da67
+    short_anchor: neither a change
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+- claim_id: PMC7915209.c04
+  subject:
+    kind: measured_outcome
+    label: sag potential amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: 'null'
+  context_id: native
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cd27afe18059bea0243759e9788d6274a71d888d32aff4a64441b21b2dd5da67
+    short_anchor: neither a change
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+- claim_id: PMC7915209.c05
+  subject:
+    kind: measured_outcome
+    label: half-maximal activation voltage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: increase
+  context_id: native
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B(c)
+    sentence_sha256: 80d0b4998570927864bd8fbf33ee5729b7629a42338b4bf0ddf42c7b8f31d2cb
+    short_anchor: shift in half-maximal activation voltage
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Less negative by approximately 5 mV, from −111.3 to −106.4 mV.
+- claim_id: PMC7915209.c06
+  subject:
+    kind: measured_outcome
+    label: Ih activation time constant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: decrease
+  context_id: native
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A(b)
+    sentence_sha256: ffe2a3bfd7d4d47cec65677ea9e36e39a48ac555061bcaa2bd0aa23b9a346c2b
+    short_anchor: faster activation time constants
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: 382 versus 238.1 ms, control first.
+- claim_id: PMC7915209.c07
+  subject:
+    kind: measured_outcome
+    label: sag potential half-width
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced HCN4 expression
+  direction: decrease
+  context_id: native
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B(b)
+    sentence_sha256: ffe2a3bfd7d4d47cec65677ea9e36e39a48ac555061bcaa2bd0aa23b9a346c2b
+    short_anchor: faster activation time constants
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: 143.2 versus 92.06 ms, control first.

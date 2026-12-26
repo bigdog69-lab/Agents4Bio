@@ -1,0 +1,178 @@
+schema_version: '0.4'
+paper_id: PMC8216720
+models:
+- model_id: fuchs
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Col8a2
+      id: ENSMUSG00000056174
+    detail: homozygous p.Gln455Lys
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Fuchs' endothelial dystrophy
+      id: MONDO:0005321
+    sentence_sha256: 267a087f9c5720fa9589e259ff6be9daf23ae26e67993505882db1c66060d93a
+    short_anchor: early-onset Col8a2Q455K/Q455K FECD
+contexts:
+- context_id: course
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cornea
+    id: UBERON:0000964
+  cell_type:
+  - kind: cell_type
+    label: corneal endothelial cell
+    id: CL:0000132
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 2 to 9 months
+  model_id: fuchs
+- context_id: mature
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cornea
+    id: UBERON:0000964
+  cell_type:
+  - kind: cell_type
+    label: corneal endothelial cell
+    id: CL:0000132
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 12 months
+  model_id: fuchs
+- context_id: tissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cornea
+    id: UBERON:0000964
+  cell_type:
+  - kind: cell_type
+    label: corneal endothelial cell
+    id: CL:0000132
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 12 months
+  model_id: fuchs
+- context_id: pump
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cornea
+    id: UBERON:0000964
+  cell_type:
+  - kind: cell_type
+    label: corneal endothelial cell
+    id: CL:0000132
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: functional follow-up
+  model_id: fuchs
+experiments:
+- experiment_id: e01
+  locator: Figure 7B
+  assay: CHMO:0000103
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 5
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure7_source data.xlsx
+- experiment_id: e02
+  locator: Figure 7D
+  assay: CHMO:0000103
+  design: controlled_laboratory_experiment
+  context_id: mature
+  reported_n: 4
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure7_source data.xlsx
+- experiment_id: e03
+  locator: Figure 7F
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: tissue
+  reported_n: 4
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure7_source data.xlsx
+- experiment_id: e04
+  locator: Figure 8A
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: tissue
+  reported_n: 4 mice with paired corneas
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure8_source data.xlsx
+- experiment_id: e05
+  locator: Figure 8B-D
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: tissue
+  reported_n: 200 cells from 4 corneas per group
+  reported_unit: cell
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure8_source data.xlsx
+- experiment_id: e06
+  locator: Figure 9A-B
+  assay: UNRESOLVED:optical coherence tomography
+  design: controlled_laboratory_experiment
+  context_id: mature
+  reported_n: 16 observations per arm
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure9_source data.xlsx
+- experiment_id: e07
+  locator: Figure 9C-D
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: tissue
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 10-figure supplement 1
+  assay: UNRESOLVED:optical coherence tomography
+  design: controlled_laboratory_experiment
+  context_id: mature
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure10-figure supplement1_source data.xlsx
+- experiment_id: e09
+  locator: Figure 10D
+  assay: UNRESOLVED:optical coherence tomography
+  design: controlled_laboratory_experiment
+  context_id: pump
+  reported_n: 6
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure10_source data.xlsx
+- experiment_id: e10
+  locator: Figure 10E
+  assay: UNRESOLVED:optical coherence tomography
+  design: controlled_laboratory_experiment
+  context_id: pump
+  reported_n: 6
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure10_source data.xlsx

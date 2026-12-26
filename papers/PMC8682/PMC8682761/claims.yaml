@@ -1,0 +1,1281 @@
+schema_version: '0.4'
+paper_id: PMC8682761
+claims:
+- claim_id: PMC8682761.c01
+  subject:
+    kind: measured_outcome
+    label: best corrected decimal visual acuity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: ac726a8b0f2272ba337ebd228e0ef053d751a2e866e466eaade5cf6428aacc55
+    short_anchor: VA 0.63
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c02
+  subject:
+    kind: measured_outcome
+    label: mean macular sensitivity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 8a8eec49f8677a3d535b54c6eb1ddc3ee9ce3de62e1104a8e7c4373ac830339c
+    short_anchor: MS 14.65
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c03
+  subject:
+    kind: measured_outcome
+    label: central retinal sensitivity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 762c598f2833af9bceec65324cfbc1a869bd357852b3e48edc949282f7598533
+    short_anchor: CS 27.00
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value: 0.003
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c04
+  subject:
+    kind: measured_outcome
+    label: retinal thickness within the central 1 mm
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: 'null'
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: bd1de850f4c45ad693aae7095a8686da0e671faf264a35e8f90f3b2220b5b1bc
+    short_anchor: OCT_Ep_0-1 253.00
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: not_significant
+  reported_stats:
+    p_value: 0.058
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c05
+  subject:
+    kind: measured_outcome
+    label: retinal thickness at 1 to 3 mm
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 820212bbcdd11f0394685c586d56f7802900d75297b74f2b9cafcd182288f51a
+    short_anchor: OCT_Ep_1-3 276.38
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c06
+  subject:
+    kind: measured_outcome
+    label: retinal thickness at 3 to 6 mm
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 893cc2376e7fbe9ebf30ff2c0510fcaaaacaa48db08445c7c96c8f8e9edafb92
+    short_anchor: OCT_Ep_3-6 233.13
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c07
+  subject:
+    kind: measured_outcome
+    label: retinal volume within 6 mm
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b9f5ba3e92bdb5337f5a3ab196846eb8aaedd7e49dfc49a4d15812f9402c0908
+    short_anchor: OCT_Volg 6.75
+    figure_or_table: Table 2
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mann–Whitney comparison of the structure and function cohort.
+- claim_id: PMC8682761.c08
+  subject:
+    kind: measured_outcome
+    label: mean macular sensitivity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7a26c096d3171355ae4acae5e9da3c839cd4e840ac72052c84e3e9f46e216c87
+    short_anchor: MS 8.63
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c09
+  subject:
+    kind: measured_outcome
+    label: central retinal sensitivity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 8169b4c219d8c75f5c755ca88791b3c142f3cd4b5f1c8fd211a4c53d6c9dae2c
+    short_anchor: CS 14.90
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c10
+  subject:
+    kind: measured_outcome
+    label: area within the inner autofluorescent ring boundary
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1a23b30806dc4cf9081be563f8312c8948fef7a29f471f7e84bec1f9331a6b72
+    short_anchor: FAF_ACI 1.41
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value: 0.014
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c11
+  subject:
+    kind: measured_outcome
+    label: area of the hyperautofluorescent ring
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: 'null'
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 8e9a36a4e58c296c0a0bc30ec07ab93f5162c7523f0ba12002e3a2e77633772d
+    short_anchor: FAF_area-HAF 2.47
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    p_value: 0.554
+  notes: Omnibus analysis of variance.
+- claim_id: PMC8682761.c12
+  subject:
+    kind: measured_outcome
+    label: horizontal inner ring diameter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b6ac515db89432a5bb2030e85f6c377c3c38364d9ad8d14cd8a0a603ac31d2c8
+    short_anchor: FAF_GAH 865.2
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c13
+  subject:
+    kind: measured_outcome
+    label: horizontal ring width
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 9690299f3c2a723c71bdef735bd5366f8932fca1770c2a5fab0edcc21595cf6b
+    short_anchor: FAF-HAFh 604.1
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value: 0.0035
+  notes: Omnibus analysis of variance. Mean values fell across increasing acuity strata.
+- claim_id: PMC8682761.c14
+  subject:
+    kind: measured_outcome
+    label: vertical inner ring diameter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 61f12363049ce3d75cb00a50dbab0de24becc87f66bc690cf7f9c7bbf5e4aeed
+    short_anchor: FAF-GAV 699.9
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c15
+  subject:
+    kind: measured_outcome
+    label: vertical ring width
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: ef31c9e1a8b21479c1c9ef9fd3543b6b2246186529a4785af67ae6b5c0f00ba5
+    short_anchor: FAF_HAFv 478.9
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value: 0.037
+  notes: Omnibus analysis of variance. Mean values fell across increasing acuity strata.
+- claim_id: PMC8682761.c16
+  subject:
+    kind: measured_outcome
+    label: horizontal ellipsoid zone length
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f595909ec80b2208e7a2e987c9b531a7fe7e553ff598a747a27ef4c0e5453ddf
+    short_anchor: OCT-EZh 918.9
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c17
+  subject:
+    kind: measured_outcome
+    label: horizontal external limiting membrane length
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7be76990d258b3e992121974e6b7a69b5a5e45b1d9f3c921d8b25571930e7ee3
+    short_anchor: OCT_ELMh 1,970.8
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c18
+  subject:
+    kind: measured_outcome
+    label: vertical ellipsoid zone length
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 2c025b7c4fd81c03e64423b5e059b6473589177fa94535fa2c7ed316f00cf6b2
+    short_anchor: OCT_EZv 773.5
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c19
+  subject:
+    kind: measured_outcome
+    label: vertical external limiting membrane length
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f28eb4182b095c1ac27e3fff8d14b8a3a8ae8abf203d05c625b29b2dfd04c355
+    short_anchor: OCT_ELMv 1,652.9
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c20
+  subject:
+    kind: measured_outcome
+    label: retinal thickness within the central 1 mm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: ffc1a843a5a44c3bc5e0bfe98d19fcaa333dd4c31dea0a435854335054aece67
+    short_anchor: OCT_Ep_0-1 203.3
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c21
+  subject:
+    kind: measured_outcome
+    label: retinal thickness at 1 to 3 mm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: not_stated
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 0d0bbe2aacd99c4367add6dd676d5f64b89b060327dd0159db255108433ba1bd
+    short_anchor: OCT_Ep_1-3 266.6
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    p_value: 0.001
+  notes: Omnibus analysis of variance. Mean values rose across increasing acuity strata.
+- claim_id: PMC8682761.c22
+  subject:
+    kind: measured_outcome
+    label: retinal thickness at 3 to 6 mm
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: 'null'
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 658e309f5f1fed0b28a5275aea7a00002f9630d965fe4e27ec4926a55d73d234
+    short_anchor: OCT_Ep_3-6 239.1
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    p_value: 0.369
+  notes: Omnibus analysis of variance.
+- claim_id: PMC8682761.c23
+  subject:
+    kind: measured_outcome
+    label: retinal volume within 6 mm
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: visual acuity strata within retinitis pigmentosa
+  direction: 'null'
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7cb4c505a60c8c0758b8ff7bbafb6c31abd8cc7b59a4bbdb8be933a955a198a4
+    short_anchor: OCT_Volg 6.44
+    figure_or_table: Table 7
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    p_value: 0.271
+  notes: Omnibus analysis of variance.
+- claim_id: PMC8682761.c24
+  subject:
+    kind: measured_outcome
+    label: horizontal ring width
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: mean sensitivity strata within retinitis pigmentosa
+  direction: 'null'
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: ac2d5bb690950ee1f1d8e806a111c339a0140f5de80823709473c2e2afb7932b
+    short_anchor: FAF_HAFh 604.1
+    figure_or_table: Table 9
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    p_value: 0.4
+  notes: The text confirms the null test. Table 9 duplicates descriptive values from Table 7, so no group means were inferred.
+- claim_id: PMC8682761.c25
+  subject:
+    kind: measured_outcome
+    label: vertical ring width
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: mean sensitivity strata within retinitis pigmentosa
+  direction: 'null'
+  context_id: retinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 336b2086333db0dbff20c73f776ca10b7fa57bfb30d4f498521565f7658d6c03
+    short_anchor: FAF_HAFv 478.9
+    figure_or_table: Table 9
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    p_value: 0.872
+  notes: The text confirms the null test. Table 9 duplicates descriptive values from Table 7, so no group means were inferred.
+- claim_id: PMC8682761.c26
+  subject:
+    kind: measured_outcome
+    label: logMAR acuity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: increase
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c7691f209001373f63d69fd1c04952026177929313b4ca7760d9158a2b27eb7b
+    short_anchor: Visual acuity
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Higher logMAR denotes poorer acuity.
+- claim_id: PMC8682761.c27
+  subject:
+    kind: measured_outcome
+    label: contrast sensitivity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a165a368d2b7f8239dd4539fab19e2dedd71e018ee945d00f8d4b54f3bd8dd70
+    short_anchor: Contrast sensitivity
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC8682761.c28
+  subject:
+    kind: measured_outcome
+    label: horizontal visual field extent
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 72b7bfccfcaff42bdacd48fbf391d88f35803ffa7c0798e98279ce85a041c1e7
+    short_anchor: Horizontal visual
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC8682761.c29
+  subject:
+    kind: measured_outcome
+    label: dark adaptation sensitivity at one minute
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 2e6f0c6b5e3df1fd676993ca6ad819a7a414c652645362611ded44b437602da2
+    short_anchor: Dark adaptometry
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC8682761.c30
+  subject:
+    kind: measured_outcome
+    label: dark adaptation sensitivity at ten minutes
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 2a4f26de9a9e49d8648ae3b6d84d7cfc2ed9706886ba7513685dc69c8780334b
+    short_anchor: Dark adaptometry
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC8682761.c31
+  subject:
+    kind: measured_outcome
+    label: dark adaptation sensitivity at ten minutes
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: visual acuity
+  direction: 'null'
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b19f22e466000d320b011ac2ae91a54af63afc1f1c9160a9a56b07357ef5460a
+    short_anchor: except DA
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    p_value: 0.108
+- claim_id: PMC8682761.c32
+  subject:
+    kind: measured_outcome
+    label: preferred walking speed under low illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Low illumination summary across lighting conditions.
+- claim_id: PMC8682761.c33
+  subject:
+    kind: measured_outcome
+    label: percentage of preferred walking speed under low illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Low illumination summary across lighting conditions.
+- claim_id: PMC8682761.c34
+  subject:
+    kind: measured_outcome
+    label: walking initiation time under low illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: increase
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Low illumination summary across lighting conditions.
+- claim_id: PMC8682761.c35
+  subject:
+    kind: measured_outcome
+    label: obstacle collision count under low illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: increase
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Low illumination summary across lighting conditions.
+- claim_id: PMC8682761.c36
+  subject:
+    kind: measured_outcome
+    label: walking path segment count under low illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: increase
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: fcaab9cde97e73ddd4982b2c9720a9d1dede5584d8ec2d6514f20b328773b304
+    short_anchor: mean number of segments
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Low illumination summary across lighting conditions.
+- claim_id: PMC8682761.c37
+  subject:
+    kind: measured_outcome
+    label: preferred walking speed under high illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: High illumination at 235 lux. The text reports significance, although a star is not apparent over the final points.
+- claim_id: PMC8682761.c38
+  subject:
+    kind: measured_outcome
+    label: percentage of preferred walking speed under high illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: decrease
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: High illumination at 235 lux.
+- claim_id: PMC8682761.c39
+  subject:
+    kind: measured_outcome
+    label: walking initiation time under high illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: increase
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: High illumination at 235 lux.
+- claim_id: PMC8682761.c40
+  subject:
+    kind: measured_outcome
+    label: obstacle collision count under high illumination
+  predicate: differs_between
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: increase
+  context_id: mobility
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: 40cafe119c3f1859d508fa2018cefb88ec77f1e5cc97fda330ee4228e6c82987
+    short_anchor: poorer results were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.001
+  notes: High illumination at 235 lux.
+- claim_id: PMC8682761.c41
+  subject:
+    kind: measured_outcome
+    label: walking path segment count under high illumination
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  direction: 'null'
+  context_id: mobility
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 16
+    sentence_sha256: fcaab9cde97e73ddd4982b2c9720a9d1dede5584d8ec2d6514f20b328773b304
+    short_anchor: mean number of segments
+  comparison:
+    type: two_group
+    comparator:
+      label: sighted control group
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: High illumination at 235 lux.
+- claim_id: PMC8682761.c42
+  subject:
+    kind: measured_outcome
+    label: visual field extent
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: percentage of preferred walking speed under low illumination
+  direction: 'null'
+  context_id: mobility
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 6303b118027a9b3088fd55dade0ff68ce0bbb9de591f62101d4b6d291486a025
+    short_anchor: a significant predictor of PPWS
+    figure_or_table: Table 12
+  comparison:
+    type: continuous
+  significance: not_significant
+  notes: Authors describe predictors in the low illumination mobility analysis. Model-level probabilities do not provide individual coefficients.
+- claim_id: PMC8682761.c43
+  subject:
+    kind: measured_outcome
+    label: contrast sensitivity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: percentage of preferred walking speed under low illumination
+  direction: 'null'
+  context_id: mobility
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 6303b118027a9b3088fd55dade0ff68ce0bbb9de591f62101d4b6d291486a025
+    short_anchor: a significant predictor of PPWS
+    figure_or_table: Table 12
+  comparison:
+    type: continuous
+  significance: not_significant
+  notes: Authors describe predictors in the low illumination mobility analysis. Model-level probabilities do not provide individual coefficients.
