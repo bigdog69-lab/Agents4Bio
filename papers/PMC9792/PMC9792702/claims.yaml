@@ -1,0 +1,241 @@
+schema_version: '0.4'
+paper_id: PMC9792702
+claims:
+- claim_id: PMC9792702.c01
+  subject:
+    kind: measured_outcome
+    label: dark-adapted retinal a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice at six weeks
+  direction: increase
+  context_id: retina
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: b17b2f265c02fce1e9329bd150c2642194573238a539999a4cebc8d069a93db4
+    short_anchor: light-induced electrical responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9792702.c02
+  subject:
+    kind: measured_outcome
+    label: dark-adapted retinal a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice at six weeks
+  direction: decrease
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: fd2126e0fb82e6679a29dda314b6abd8f245ea68fda6c14487c9f175b00836c7
+    short_anchor: dark-adapted ERG responses
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: The treated mean reached 59.6 percent of the wild-type value. No direct significance test assigned.
+- claim_id: PMC9792702.c03
+  subject:
+    kind: measured_outcome
+    label: dark-adapted retinal a-wave amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated rd12 mice at three months
+  direction: 'null'
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 0213c10ebfe329edca0cd598ee3640c1dca41c9991bd9cee9bc87e42c640027b
+    short_anchor: were maintained
+  comparison:
+    type: two_group
+    comparator:
+      label: treated rd12 mice at six weeks
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9792702.c04
+  subject:
+    kind: measured_outcome
+    label: dark-adapted retinal b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice at six weeks
+  direction: increase
+  context_id: retina
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: b17b2f265c02fce1e9329bd150c2642194573238a539999a4cebc8d069a93db4
+    short_anchor: light-induced electrical responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9792702.c05
+  subject:
+    kind: measured_outcome
+    label: dark-adapted retinal b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice at six weeks
+  direction: decrease
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: fd2126e0fb82e6679a29dda314b6abd8f245ea68fda6c14487c9f175b00836c7
+    short_anchor: dark-adapted ERG responses
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: The treated mean reached 56.9 percent of the wild-type value. No direct significance test assigned.
+- claim_id: PMC9792702.c06
+  subject:
+    kind: measured_outcome
+    label: dark-adapted retinal b-wave amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated rd12 mice at three months
+  direction: 'null'
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 0213c10ebfe329edca0cd598ee3640c1dca41c9991bd9cee9bc87e42c640027b
+    short_anchor: were maintained
+  comparison:
+    type: two_group
+    comparator:
+      label: treated rd12 mice at six weeks
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9792702.c07
+  subject:
+    kind: measured_outcome
+    label: optomotor acuity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice at six weeks
+  direction: increase
+  context_id: retina
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    sentence_sha256: 21ecddd990a4bfac57b60eb3206f455ca4e8bd222ad08d773ab546ffd90977c9
+    short_anchor: visual thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9792702.c08
+  subject:
+    kind: measured_outcome
+    label: optomotor acuity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated rd12 mice at three months
+  direction: 'null'
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    sentence_sha256: 65763ed121d01464c9eee022357fc17e5ba13d268893314d66a30b3b9d146ef4
+    short_anchor: No significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: treated rd12 mice at six weeks
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true

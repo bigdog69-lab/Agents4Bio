@@ -1,0 +1,310 @@
+schema_version: '0.4'
+paper_id: PMC8169200
+claims:
+- claim_id: PMC8169200.c01
+  subject:
+    kind: measured_outcome
+    label: presynaptic calcium in dopamine axons
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    sentence_sha256: 0b89ed4a0c1a6199b72a7216816bf8c71e7c90217694da31683453695da88730
+    short_anchor: unpredicted rewards
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c02
+  subject:
+    kind: measured_outcome
+    label: accumbens dopamine signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    sentence_sha256: 0b89ed4a0c1a6199b72a7216816bf8c71e7c90217694da31683453695da88730
+    short_anchor: unpredicted rewards
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c03
+  subject:
+    kind: measured_outcome
+    label: presynaptic calcium in dopamine axons
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: accumbens dopamine signal
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    sentence_sha256: 178e3419f544cb496480ebe8022d626a93ceb9a8ad8f4f9045eb6140187f94bc
+    short_anchor: without appreciable lag
+  comparison:
+    type: continuous
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Maximum cross-correlation 0.86 at zero lag over two sessions.
+- claim_id: PMC8169200.c04
+  subject:
+    kind: measured_outcome
+    label: calcium signal in D1-positive neurons
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    sentence_sha256: deba5d01e0e75658de217e79955c9029e9fd3ad3498a5cb898853158a0c8f2d7
+    short_anchor: increases in both signals
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c05
+  subject:
+    kind: measured_outcome
+    label: accumbens dopamine signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    sentence_sha256: deba5d01e0e75658de217e79955c9029e9fd3ad3498a5cb898853158a0c8f2d7
+    short_anchor: increases in both signals
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c06
+  subject:
+    kind: measured_outcome
+    label: calcium signal in D1-positive neurons
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: accumbens dopamine signal
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3k
+    sentence_sha256: 8ea6f001194d84013a3d78e2f8112df27c219421440f36674184aacf8f26cfaf
+    short_anchor: but lagged behind
+  comparison:
+    type: continuous
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Maximum cross-correlation 0.54. Neuronal calcium lagged dopamine by 372 milliseconds.
+- claim_id: PMC8169200.c07
+  subject:
+    kind: measured_outcome
+    label: accumbens dopamine signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: c6b6540ed06b20d6bfd990ec65bc3d6c5e909d1326a5c1659877745efd08934d
+    short_anchor: increased DA release
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c08
+  subject:
+    kind: measured_outcome
+    label: accumbens glutamate signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: decrease
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: d16e59985e9fba8ac43325ecd4a4623a6d95e0db2074943040b279dccd3288ed
+    short_anchor: strong decline in signal
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: The fall followed the rise in dopamine.
+- claim_id: PMC8169200.c09
+  subject:
+    kind: measured_outcome
+    label: accumbens dopamine signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cue predicting greater reward likelihood
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    sentence_sha256: 93c19da6a26bd76f21280a587c8558301b27bece94403423094a12be4786dfc2
+    short_anchor: likelihood of reward
+  comparison:
+    type: two_group
+    comparator:
+      label: cue predicting lower reward likelihood
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c10
+  subject:
+    kind: measured_outcome
+    label: accumbens glutamate signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cue predicting greater reward likelihood
+  direction: decrease
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    sentence_sha256: 0b7d2a2d97300d28ad6aee09cf6758ed61bf54e7ff813fb751070c8bfd36eb15
+    short_anchor: scaled with DA increases
+  comparison:
+    type: two_group
+    comparator:
+      label: cue predicting lower reward likelihood
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8169200.c11
+  subject:
+    kind: measured_outcome
+    label: calcium activity in prefrontal terminals in accumbens
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: unexpected reward
+  direction: decrease
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    sentence_sha256: 846e23cabc6edae19b44367554a92db03d7883cec695433873ef80368de6e239
+    short_anchor: similar activity pattern
+  comparison:
+    type: two_group
+    comparator:
+      label: preceding baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true

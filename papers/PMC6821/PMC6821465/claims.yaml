@@ -1,0 +1,264 @@
+schema_version: '0.4'
+paper_id: PMC6821465
+claims:
+- claim_id: PMC6821465.c01
+  subject:
+    kind: measured_outcome
+    label: severe attenuation of dark-adapted retinal responses
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated rd12 mice
+  direction: present
+  context_id: six
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: b177b533026e95c68708c59dfca7d171a3fdc3dd8c754b0e9efe6ed8cd7e7409
+    short_anchor: severely attenuated
+  significance: not_tested
+- claim_id: PMC6821465.c02
+  subject:
+    kind: measured_outcome
+    label: absence of a detectable dim-light response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: present
+  context_id: six
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 353b79831e8ab26a80d3b9748134d797c97169b5407b333ffce424e6aa2f8c5c
+    short_anchor: no responses
+  significance: not_tested
+- claim_id: PMC6821465.c03
+  subject:
+    kind: measured_outcome
+    label: dark-adapted bright flash a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: increase
+  context_id: six
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 371cc96dbdf8a60454f8fbb7a8bb97674da32f3e0042dc6b775656e4db1a6ac8
+    short_anchor: definite responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC6821465.c04
+  subject:
+    kind: measured_outcome
+    label: dark-adapted bright flash b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: increase
+  context_id: six
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: 371cc96dbdf8a60454f8fbb7a8bb97674da32f3e0042dc6b775656e4db1a6ac8
+    short_anchor: definite responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC6821465.c05
+  subject:
+    kind: measured_outcome
+    label: dark-adapted bright flash a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: increase
+  context_id: seven
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    sentence_sha256: 36e45dbc31fe596f2bb254b98b1cbe21aaa69eb03dd8f3d5b57dca4f06aefdc8
+    short_anchor: were maintained
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC6821465.c06
+  subject:
+    kind: measured_outcome
+    label: dark-adapted bright flash a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: decrease
+  context_id: seven
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    sentence_sha256: c012e57e547b982b37969d731b11a2b9c48963c15cc1d97581b21afcb414bc43
+    short_anchor: estimated a- and b-wave amplitudes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive fraction of normal amplitude was 21.2 percent.
+- claim_id: PMC6821465.c07
+  subject:
+    kind: measured_outcome
+    label: dark-adapted bright flash b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: increase
+  context_id: seven
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    sentence_sha256: 36e45dbc31fe596f2bb254b98b1cbe21aaa69eb03dd8f3d5b57dca4f06aefdc8
+    short_anchor: were maintained
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC6821465.c08
+  subject:
+    kind: measured_outcome
+    label: dark-adapted bright flash b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: decrease
+  context_id: seven
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    sentence_sha256: c012e57e547b982b37969d731b11a2b9c48963c15cc1d97581b21afcb414bc43
+    short_anchor: estimated a- and b-wave amplitudes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive fraction of normal amplitude was 39.8 percent.
+- claim_id: PMC6821465.c09
+  subject:
+    kind: measured_outcome
+    label: number of nuclear rows in the outer retina
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated rd12 mice
+  direction: increase
+  context_id: seven
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    sentence_sha256: 74fe3c6266a3453213395d9f5951a48aafadafcff6f9907c321e6b544c216c54
+    short_anchor: outer nuclear layer
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated rd12 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below

@@ -1,0 +1,225 @@
+schema_version: '0.4'
+paper_id: PMC6980783
+claims:
+- claim_id: PMC6980783.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated homozygous Npc1 I1061T mice
+  direction: 'null'
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    sentence_sha256: 515c8b298693d560026259732806cd562691b838810752af41ad05fd31730bea
+    short_anchor: no difference in lifespan
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous Npc1 I1061T mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Left survival plot.
+- claim_id: PMC6980783.c02
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Npc1 I1061T mice
+  direction: increase
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    sentence_sha256: fad3b2ef596e1154eed91a9fb3247951f1a9785143bf1b2808f324ac01feec50
+    short_anchor: 102.5 to 112 days
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous Npc1 I1061T mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.02
+  notes: The right survival plot shows a median of 112 days compared with 102.5 for untreated animals.
+- claim_id: PMC6980783.c03
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Npc1 I1061T mice
+  direction: increase
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 37726c73f554930480671e24127f0f6d7a27268e1bc1cd7124e435163549c71b
+    short_anchor: 109 to 120 days
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous Npc1 I1061T mice
+  significance: significant
+  reported_stats:
+    p_value: 0.015
+  notes: Independent follow-up cohort. Median 120 versus 109 days.
+- claim_id: PMC6980783.c04
+  subject:
+    kind: measured_outcome
+    label: surviving Purkinje cells per millimeter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Npc1 I1061T mice
+  direction: increase
+  context_id: tissue
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    sentence_sha256: 7392ec12dd848bef7198ac870a1192f8c723661a6a04bbbec63087fd651fe600
+    short_anchor: surviving Purkinje neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous Npc1 I1061T mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0327
+  notes: The caption gives the more precise probability. The means were 8.0 versus 5.1, with a wild-type mean of 21.1.
+- claim_id: PMC6980783.c05
+  subject:
+    kind: measured_outcome
+    label: surviving Purkinje cells per millimeter
+  predicate: differs_between
+  object:
+    kind: variant
+    label: untreated homozygous Npc1 I1061T
+  direction: decrease
+  context_id: tissue
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    sentence_sha256: 7392ec12dd848bef7198ac870a1192f8c723661a6a04bbbec63087fd651fe600
+    short_anchor: surviving Purkinje neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive disease baseline near one quarter of the normal count.
+- claim_id: PMC6980783.c06
+  subject:
+    kind: measured_outcome
+    label: fraction of cerebellar tissue positive for CD68
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Npc1 I1061T mice
+  direction: decrease
+  context_id: tissue
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    sentence_sha256: 8925928c1205d1540c4d21cfab20039eb7307843ca906f276acf745ec264f278
+    short_anchor: modest decreases
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous Npc1 I1061T mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0005
+  notes: Used the caption value, consistent with three stars. The Results give 0.005. Values summarize individual mice.
+- claim_id: PMC6980783.c07
+  subject:
+    kind: measured_outcome
+    label: density of CD68-positive cerebellar cells
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Npc1 I1061T mice
+  direction: decrease
+  context_id: tissue
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1772a060328162ae25ed1d08b2488ca627970d9d5790cf851cdbf546d891d62b
+    short_anchor: not statistically significant
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous Npc1 I1061T mice
+  significance: not_significant
+  reported_stats:
+    p_value: 0.15
+  notes: Small numerical decrease with no significant group difference.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC6980783.c06
+  statements:
+  - sentence_sha256: 8a75bd2c7331218cc3f612b3107fd4d7dc8fbaca060bbce2cbff9db2910f1b09
+    short_anchor: decrease from 19.9
+    locator:
+      section: Results
+  - sentence_sha256: bcc176448acc667b9a9a6aa22b00e517f5b74197a4262133b24eb8713375a3a1
+    short_anchor: two-sided t-test
+    locator:
+      section: Results
+      figure_or_table: Figure 6d

@@ -1,0 +1,142 @@
+schema_version: '0.4'
+paper_id: PMC8065162
+models: []
+contexts:
+- context_id: aging
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: ages 2 through 22 months
+- context_id: behavior
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: ages 2 through 22 months
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 22 months
+- context_id: puncta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 18 months
+- context_id: plasticity
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 2 and 18 months
+experiments:
+- experiment_id: e01
+  locator: Figure 2a
+  assay: OBI:0000661
+  design: controlled_laboratory_experiment
+  context_id: aging
+  reported_n: 5 mice at each of 2 and 6 months, 6 at each later age
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure 2
+  assay: OBI:0000661
+  design: controlled_laboratory_experiment
+  context_id: aging
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2d
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3b
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: aging
+  reported_n: 5 to 16 controls and 6 to 11 humanized animals per age
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5a
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 13 to 18 humanized mice and 11 to 20 controls per age
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5b
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 13 to 18 humanized mice and 12 to 20 controls per age
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 5c
+  assay: OBI:0000454
+  design: cross_sectional
+  context_id: plasticity
+  reported_n: 13 humanized slices per age, 14 young and 20 aged control slices
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 5e
+  assay: OBI:0003857
+  design: controlled_laboratory_experiment
+  context_id: puncta
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5f
+  assay: UNRESOLVED:stereological volume estimation
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Figure 4a-b
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
