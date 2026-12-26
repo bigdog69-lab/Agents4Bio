@@ -1,0 +1,584 @@
+schema_version: '0.4'
+paper_id: PMC6442694
+claims:
+- claim_id: PMC6442694.c01
+  subject:
+    kind: measured_outcome
+    label: onset of sustained weight stability without protective medication
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: female recipients
+  direction: present
+  context_id: f
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wtf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Female mice became NTBC‐independent after
+    sentence_sha256: f23086b7ec8cd3425d86f5bbe270f5e48ac22d4e1c742f66fe59664c27fe5010
+  significance: not_tested
+  reported_stats:
+    days_since_transplant: 68
+  notes: Sex-specific times from Results with no test comparing sexes.
+- claim_id: PMC6442694.c02
+  subject:
+    kind: measured_outcome
+    label: onset of sustained weight stability without protective medication
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: male recipients
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wtm
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Female mice became NTBC‐independent after
+    sentence_sha256: f23086b7ec8cd3425d86f5bbe270f5e48ac22d4e1c742f66fe59664c27fe5010
+  significance: not_tested
+  reported_stats:
+    days_since_transplant: 90
+  notes: Sex-specific times from Results with no test comparing sexes.
+- claim_id: PMC6442694.c03
+  subject:
+    kind: measured_outcome
+    label: failure to sustain weight without protective medication
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: nonrecipient controls
+  direction: present
+  context_id: ref
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wtref
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Control Fah‐/‐ mice that were
+    sentence_sha256: 4196d83a08b257386cdd982d61431e6acf57861939f268e63792d603b552a3b4
+  significance: not_tested
+  notes: Control trajectories end at euthanasia. The four controls differ in number from the five in the chemistry panel.
+- claim_id: PMC6442694.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood ALP
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: In congruence with the weight
+    sentence_sha256: e7e595a20793b883bd5602950a1342d0edc33fdd6cfbacb640477336032a7e06
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients off protective medication
+  notes: Recipients were evaluated at day 165 and the affected reference group 20 days after withdrawal. Threshold from the bracket and legend.
+- claim_id: PMC6442694.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood total bilirubin
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: In congruence with the weight
+    sentence_sha256: e7e595a20793b883bd5602950a1342d0edc33fdd6cfbacb640477336032a7e06
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients off protective medication
+  notes: Recipients were evaluated at day 165 and the affected reference group 20 days after withdrawal. Threshold from the bracket and legend.
+- claim_id: PMC6442694.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood AST
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: In congruence with the weight
+    sentence_sha256: e7e595a20793b883bd5602950a1342d0edc33fdd6cfbacb640477336032a7e06
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients off protective medication
+  notes: Recipients were evaluated at day 165 and the affected reference group 20 days after withdrawal. Threshold from the bracket and legend.
+- claim_id: PMC6442694.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood ALT
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: In congruence with the weight
+    sentence_sha256: e7e595a20793b883bd5602950a1342d0edc33fdd6cfbacb640477336032a7e06
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients off protective medication
+  notes: Recipients were evaluated at day 165 and the affected reference group 20 days after withdrawal. Threshold from the bracket and legend.
+- claim_id: PMC6442694.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood tyrosine
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Considering the HT1 phenotype, tyrosine
+    sentence_sha256: 9eff70595a4e923b4af6c08270732ee46dd155bda41dac2ca3afb6ef27c77ff0
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients off protective medication
+  notes: Recipients were evaluated at day 165 and the affected reference group 20 days after withdrawal. Threshold from the bracket and legend.
+- claim_id: PMC6442694.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: blood albumin
+  direction: increase
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Albumin levels were also significantly
+    sentence_sha256: e3e0d0522de2631d98a46df8d2bc2d6a1557f53ccb2287b83de1e3ffb135ac6c
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients off protective medication
+  notes: Recipients were evaluated at day 165 and the affected reference group 20 days after withdrawal. Threshold from the bracket and legend.
+- claim_id: PMC6442694.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood ALP
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients on continuous protective medication
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c11
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood total bilirubin
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients on continuous protective medication
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c12
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood AST
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients on continuous protective medication
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c13
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood ALT
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients on continuous protective medication
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c14
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood tyrosine
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients on continuous protective medication
+  notes: Threshold from the bracket and legend.
+- claim_id: PMC6442694.c15
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood albumin
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: affected nonrecipients on continuous protective medication
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c16
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood ALP
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c17
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood total bilirubin
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c18
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood AST
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c19
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood ALT
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The bracket is nonsignificant. It does not establish equivalence.
+- claim_id: PMC6442694.c20
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: blood tyrosine
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bio2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Considering the HT1 phenotype, tyrosine
+    sentence_sha256: 9eff70595a4e923b4af6c08270732ee46dd155bda41dac2ca3afb6ef27c77ff0
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The bracket is nonsignificant. It does not establish equivalence.

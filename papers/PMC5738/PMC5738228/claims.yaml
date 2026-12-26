@@ -1,0 +1,250 @@
+schema_version: '0.4'
+paper_id: PMC5738228
+claims:
+- claim_id: PMC5738228.c01
+  subject:
+    kind: measured_outcome
+    label: age at disease onset
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: increase
+  context_id: clinical
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 76aaf08f4b3e163f7dcb13f45fcc5b33d8c6a3c227064aaf2fd677af90890e37
+    short_anchor: was delayed by 33 days
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control groups
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Onset defined by peak weight. Mean 126 days versus 92–93 days in controls.
+- claim_id: PMC5738228.c02
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: increase
+  context_id: clinical
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 2e1efa9906779d8a6b55f8bffc1ef3248c16df961d93da213f41eb6a4b41f9e4
+    short_anchor: Mean survival also increased
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control groups
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Mean 152.4 days versus 122.8–124 days in the two plotted controls.
+- claim_id: PMC5738228.c03
+  subject:
+    kind: measured_outcome
+    label: time from onset to disease end point
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: 'null'
+  context_id: clinical
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 0d8928f39b5c5a29a644698184c3349596cb8a83dea6a229fe8d0cd376bfb8b7
+    short_anchor: no slowing in disease progression
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control groups
+  significance: not_significant
+  notes: No reported slowing of progression after onset in the supplementary analysis.
+- claim_id: PMC5738228.c04
+  subject:
+    kind: measured_outcome
+    label: rotarod performance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: increase
+  context_id: clinical
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: b2e7ec9e96d58a5a343dd72ac54c69e099c7a705547e7ce17cda5b1c1d238d5d
+    short_anchor: improved motor function
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control groups
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Overall effect reported in text. Significance varied over follow-up.
+- claim_id: PMC5738228.c05
+  subject:
+    kind: measured_outcome
+    label: relative body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: increase
+  context_id: clinical
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: a076462f69ad93282f4371ed6f64269c4b506ac0c784e097ade3925b75c6d0e7
+    short_anchor: gained weight
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control groups
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Longer maintenance of body weight beyond expected disease onset.
+- claim_id: PMC5738228.c06
+  subject:
+    kind: measured_outcome
+    label: post-onset weight loss rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: decrease
+  context_id: clinical
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 001f26115291b1a46b57dc687cb0f5d5b7c2544f590823ea84fcd0c9c428e8e1
+    short_anchor: slower rate of weight loss
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control groups
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.005
+      relation: below
+  notes: Magnitude of daily loss averaged 0.42% versus 0.63–0.67% in controls.
+- claim_id: PMC5738228.c07
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive neuron count per ventral horn section
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: increase
+  context_id: lumbar
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: d5dce2ec632e0720261172aecc8306b90ee071ab5cd3a215b740a9afd9f26080
+    short_anchor: more ChAT+ neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ALS mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC5738228.c08
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive neuron count per ventral horn section
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant SOD1 lowering
+  direction: increase
+  context_id: thoracic
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: d5dce2ec632e0720261172aecc8306b90ee071ab5cd3a215b740a9afd9f26080
+    short_anchor: more ChAT+ neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ALS mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below

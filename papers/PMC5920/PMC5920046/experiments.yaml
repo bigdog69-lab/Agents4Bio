@@ -1,0 +1,92 @@
+schema_version: '0.4'
+paper_id: PMC5920046
+models: []
+contexts:
+- context_id: short
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: six to eight weeks at enrollment, followed for six weeks
+  strain_or_population: C57BL/6
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: six to eight weeks at enrollment, followed for 24 weeks
+  strain_or_population: C57BL/6
+- context_id: hepatic
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: six to eight weeks at enrollment, followed for six weeks
+  strain_or_population: C57BL/6
+experiments:
+- experiment_id: e01
+  locator: Figure 2E
+  assay: UNRESOLVED:serum lipid assay
+  design: controlled_laboratory_experiment
+  context_id: short
+  reported_n: 4 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure 3B
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: hepatic
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4A
+  assay: UNRESOLVED:serum enzyme assay
+  design: controlled_laboratory_experiment
+  context_id: short
+  reported_n: 4 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4B
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: hepatic
+  reported_n: 4 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5A
+  assay: UNRESOLVED:serum enzyme assay
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: 4 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5C
+  assay: UNRESOLVED:serum lipid assay
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: 4 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

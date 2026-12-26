@@ -1,0 +1,522 @@
+schema_version: '0.4'
+paper_id: PMC9582634
+claims:
+- claim_id: PMC9582634.c01
+  subject:
+    kind: protein
+    label: TPR
+    id: ENSG00000047410
+  predicate: localizes_to
+  object:
+    kind: cellular_component
+    label: Nuclear envelope
+    id: GO:0005635
+  direction: present
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A1
+  significance: not_tested
+  notes: Reference HCT 116 population.
+- claim_id: PMC9582634.c02
+  subject:
+    kind: protein
+    label: ZC3HC1
+    id: ENSG00000091732
+  predicate: localizes_to
+  object:
+    kind: cellular_component
+    label: Nuclear envelope
+    id: GO:0005635
+  direction: present
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A1
+  significance: not_tested
+  notes: Reference HCT 116 population.
+- claim_id: PMC9582634.c03
+  subject:
+    kind: measured_outcome
+    label: ZC3HC1 nuclear envelope staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A2
+    short_anchor: In addition, this had come
+    sentence_sha256: a17b6f6e98d38a8f947b075ee41ca2d8002758d1b0e81a750ba599e03623aef7
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+- claim_id: PMC9582634.c04
+  subject:
+    kind: measured_outcome
+    label: Nucleoplasmic ZC3HC1 signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: increase
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A2
+    short_anchor: In addition, this had come
+    sentence_sha256: a17b6f6e98d38a8f947b075ee41ca2d8002758d1b0e81a750ba599e03623aef7
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+- claim_id: PMC9582634.c05
+  subject:
+    kind: measured_outcome
+    label: Soluble ZC3HC1 fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: increase
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tw
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: In addition, this had come
+    sentence_sha256: a17b6f6e98d38a8f947b075ee41ca2d8002758d1b0e81a750ba599e03623aef7
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+- claim_id: PMC9582634.c06
+  subject:
+    kind: measured_outcome
+    label: Pellet-associated NUP153
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: 'null'
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tw
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+  notes: Comparable band intensity by visual inspection.
+- claim_id: PMC9582634.c07
+  subject:
+    kind: measured_outcome
+    label: Nuclear envelope abundance of MAD1L1
+    measures:
+      kind: protein
+      label: MAD1L1
+      id: ENSG00000002822
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11
+    short_anchor: Of further note, TPR degradation
+    sentence_sha256: 324fe8fc00b881adeef24d7a35c51389caa256ffbe6240ec77b4dc41d46b49cf
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+- claim_id: PMC9582634.c08
+  subject:
+    kind: measured_outcome
+    label: Nuclear envelope abundance of MCM3AP
+    measures:
+      kind: protein
+      label: MCM3AP
+      id: ENSG00000160294
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11
+    short_anchor: Of further note, TPR degradation
+    sentence_sha256: 324fe8fc00b881adeef24d7a35c51389caa256ffbe6240ec77b4dc41d46b49cf
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+- claim_id: PMC9582634.c09
+  subject:
+    kind: measured_outcome
+    label: Nuclear envelope abundance of SENP1
+    measures:
+      kind: protein
+      label: SENP1
+      id: ENSG00000079387
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11
+    short_anchor: Of further note, TPR degradation
+    sentence_sha256: 324fe8fc00b881adeef24d7a35c51389caa256ffbe6240ec77b4dc41d46b49cf
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: TPR-replete cells
+- claim_id: PMC9582634.c10
+  subject:
+    kind: measured_outcome
+    label: Transient persistence of GANP at nuclear periphery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: TPR deficiency
+  direction: present
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ti
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S12
+    short_anchor: At some early points, when
+    sentence_sha256: 07f00233222e3d74680fab591372e6573b923ac0687b260195ddd8ae1689f238
+  significance: not_tested
+  notes: Loss from the envelope lagged behind the change in ZC3HC1.
+- claim_id: PMC9582634.c11
+  subject:
+    kind: measured_outcome
+    label: Envelope TPR signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ZC3HC1 deficiency
+  direction: decrease
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - zi
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The more precise quantification of
+    sentence_sha256: d1ed7b7dca709ae0d91ad47d6d50e76247315d1d462669412c3957be151ac011
+  significance: not_reported
+  reported_stats:
+    maximum_reduction_percent: 60
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: ZC3HC1-replete cells
+- claim_id: PMC9582634.c12
+  subject:
+    kind: measured_outcome
+    label: TPR in nucleoplasm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ZC3HC1 deficiency
+  direction: increase
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - zi
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A2
+    short_anchor: Instead, a conspicuous amount of
+    sentence_sha256: 8b08c60103cc327da99e8c0cacd6d33d1c78127336591789074bd62cdacd3aae
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: ZC3HC1-replete cells
+- claim_id: PMC9582634.c13
+  subject:
+    kind: measured_outcome
+    label: Soluble TPR abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ZC3HC1 deficiency
+  direction: increase
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - zw
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Note that ZC3HC1 had been
+    sentence_sha256: 346b0d90490a641e2278765956d27bcd50766bea1a7ccc1737e29d19706e8f02
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: ZC3HC1-replete cells
+  notes: Small change relative to the substantial redistribution seen by microscopy.
+- claim_id: PMC9582634.c14
+  subject:
+    kind: measured_outcome
+    label: Pellet-associated NUP153
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ZC3HC1 deficiency
+  direction: 'null'
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - zw
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Note that ZC3HC1 had been
+    sentence_sha256: 346b0d90490a641e2278765956d27bcd50766bea1a7ccc1737e29d19706e8f02
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: ZC3HC1-replete cells
+- claim_id: PMC9582634.c15
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUP153
+      id: ENSG00000124789
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: TPR signal at the nuclear envelope
+    measures:
+      kind: protein
+      label: TPR
+      id: ENSG00000047410
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: In the NUP153-deficient cells, NE
+    sentence_sha256: e6033667b45948bf2001e15b8767ac2ee33fdc742d5513c8a6a1067432fa8025
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC9582634.c16
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUP153
+      id: ENSG00000124789
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: ZC3HC1 signal at the nuclear envelope
+    measures:
+      kind: protein
+      label: ZC3HC1
+      id: ENSG00000091732
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: In the NUP153-deficient cells, NE
+    sentence_sha256: e6033667b45948bf2001e15b8767ac2ee33fdc742d5513c8a6a1067432fa8025
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC9582634.c17
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUP153
+      id: ENSG00000124789
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Cytoplasmic puncta containing both TPR and ZC3HC1
+  direction: increase
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: In the resulting NUP153-deficient cells,
+    sentence_sha256: 8ae91e31cedce3abe1884acac322bc923c725726d10495d2fa0a208a69f50646
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC9582634.c18
+  subject:
+    kind: measured_outcome
+    label: TPR-rich cytoplasmic foci
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ZC3HC1 deficiency
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: Strikingly then, upon treatment with
+    sentence_sha256: 0fafe5e62f88ff8fe041ee5767283ed9198952446229837f9b9065a3b0c79f9b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: NUP153 deficiency alone
+  notes: Both groups had low NUP153.
+- claim_id: PMC9582634.c19
+  subject:
+    kind: measured_outcome
+    label: Nucleoplasmic TPR staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ZC3HC1 deficiency
+  direction: increase
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: Their disappearance, in turn, was
+    sentence_sha256: 574fcf042bb66c3a1dd0a02ffc236b69f9f6e3207d71a6b01ec292b764e83451
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: NUP153 deficiency alone
+  notes: Both groups had low NUP153.

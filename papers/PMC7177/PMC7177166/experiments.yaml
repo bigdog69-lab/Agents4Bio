@@ -1,0 +1,188 @@
+schema_version: '0.4'
+paper_id: PMC7177166
+models:
+- model_id: dko
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+  - action: knockout
+    entity:
+      kind: gene
+      label: Utrn
+      id: ENSMUSG00000019820
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    sentence_sha256: bfd4cb7fa69c01ad7d0841ce9e77ce0772a5928c4bd65f1b6f16edafacf49d1e
+    short_anchor: severe dystrophic phenotype
+contexts:
+- context_id: life
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: longitudinal
+  model_id: dko
+- context_id: w22
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 22 weeks
+  model_id: dko
+- context_id: heart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: nine weeks
+  model_id: dko
+- context_id: lung
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: nine weeks
+  model_id: dko
+- context_id: long
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 40 weeks
+  model_id: dko
+- context_id: muscle
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 22 weeks
+  model_id: dko
+- context_id: diaphragm
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: diaphragm
+    id: UBERON:0001103
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: about 52 weeks
+  model_id: dko
+experiments:
+- experiment_id: e01
+  locator: Figure 2A
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: life
+  reported_n: 47 untreated and 6 combined treatment mice as plotted
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2B
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: life
+  reported_n: 10 per group per caption
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2C
+  assay: UNRESOLVED:organ weight measurement
+  design: controlled_laboratory_experiment
+  context_id: w22
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Table 1
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: heart
+  reported_n: at least 10 per group in the two cohorts compared
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Table 1
+  assay: UNRESOLVED:electrocardiography
+  design: controlled_laboratory_experiment
+  context_id: heart
+  reported_n: at least 10 per group in the two cohorts compared
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4B
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: heart
+  reported_n: at least 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4C
+  assay: UNRESOLVED:plethysmography
+  design: controlled_laboratory_experiment
+  context_id: lung
+  reported_n: 12 wild types and 13 double-deficient mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4C
+  assay: UNRESOLVED:plethysmography
+  design: controlled_laboratory_experiment
+  context_id: long
+  reported_n: 6 wild types and 4 treated mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4D
+  assay: UNRESOLVED:muscle force measurement
+  design: controlled_laboratory_experiment
+  context_id: muscle
+  reported_n: at least 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 5E
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: diaphragm
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

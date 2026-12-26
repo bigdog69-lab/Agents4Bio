@@ -1,0 +1,104 @@
+schema_version: '0.4'
+paper_id: PMC7240049
+models:
+- model_id: mdx
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: mdx52 allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    sentence_sha256: 27708787778803d7c28cb8ebd6ded87f54b5cf81e8e1233e3de037db02d20c57
+    short_anchor: model of Duchenne muscular dystrophy
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: eight weeks of follow-up
+  model_id: mdx
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: six months of follow-up
+  model_id: mdx
+- context_id: labs
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: eight weeks and six months of follow-up
+  model_id: mdx
+experiments:
+- experiment_id: e01
+  locator: Figure 2D
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 11 wild-type, 12 vehicle and 5 treated mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3D
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 5 wild-type, 6 vehicle and 6 treated mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5A
+  assay: UNRESOLVED:inverted grid test
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: 4 wild-type, 5 vehicle and 3 treated mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5B
+  assay: UNRESOLVED:wire suspension test
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: 4 wild-type, 5 vehicle and 3 treated mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: labs
+  reported_n: 6 vehicle and 3 treated mice per time point
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5D
+  assay: UNRESOLVED:serum chemistry
+  design: controlled_laboratory_experiment
+  context_id: labs
+  reported_n: 11 wild-type, 9 vehicle and 3 treated mice at each interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,368 @@
+schema_version: '0.4'
+paper_id: PMC7393320
+claims:
+- claim_id: PMC7393320.c01
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: increase
+  context_id: adultp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 888fd2a8b4f5dcdaa5056e6b7ac2bf6319c883e4a2d2d57de37fd7ad906d4829
+    short_anchor: above-normal levels
+  comparison:
+    type: two_group
+    comparator:
+      label: normal activity reference
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Reported mean 162% of normal. No statistical comparison to the normal reference.
+- claim_id: PMC7393320.c02
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: increase
+  context_id: longp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 2ee6c4760ba30fbea6d7fddb55f64b8b98c98d760b8d2aeae8e4fd5708e34332
+    short_anchor: activity increased more than
+  comparison:
+    type: two_group
+    comparator:
+      label: normal activity reference
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Reported mean 590% of normal. No statistical comparison to the normal reference.
+- claim_id: PMC7393320.c03
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: later follow-up
+  direction: 'null'
+  context_id: longp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: c2717093e98d140da03ecc225902692c24571bb9b8a4f80ffcde04caa333f113
+    short_anchor: remained stable
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier follow-up in the same cohort
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Activity reported stable through week 48.
+- claim_id: PMC7393320.c04
+  subject:
+    kind: measured_outcome
+    label: survival without complications after liver surgery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: present
+  context_id: longp
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 0d4461d405bdac415f1068b15902decf8571fbb1ee334c15b9863a4f26a95be5
+    short_anchor: All five mice survived
+  significance: not_tested
+  notes: All five treated animals survived.
+- claim_id: PMC7393320.c05
+  subject:
+    kind: measured_outcome
+    label: liver morphology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 7881147b6fd13922705a98946270559851f865a3c20ba74223468032fcbe12aa
+    short_anchor: no change in pathology
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: No overt structural change in representative sections.
+- claim_id: PMC7393320.c06
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: adultp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: b2f3d3cbd7725b3711e9f916a22677d16780586f4652a15eb21217e684aeaa96
+    short_anchor: did not show a toxicity effect
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7393320.c07
+  subject:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: adultp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: b2f3d3cbd7725b3711e9f916a22677d16780586f4652a15eb21217e684aeaa96
+    short_anchor: did not show a toxicity effect
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7393320.c08
+  subject:
+    kind: measured_outcome
+    label: liver morphology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: young
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: No overt structural change in representative sections.
+- claim_id: PMC7393320.c09
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: youngp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7393320.c10
+  subject:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: increase
+  context_id: youngp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The neonatal cohort shows a significant AST increase. Adult AST was nonsignificant.
+- claim_id: PMC7393320.c11
+  subject:
+    kind: measured_outcome
+    label: hepatic albumin protein abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 1e73a619caa1bbb215c547249dc4fd91d376a532f2d8563ef7267650022e1941
+    short_anchor: similar Alb protein
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative blot comparison.
+- claim_id: PMC7393320.c12
+  subject:
+    kind: measured_outcome
+    label: hepatic albumin transcript abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: factor IX restoration
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: 1e73a619caa1bbb215c547249dc4fd91d376a532f2d8563ef7267650022e1941
+    short_anchor: similar Alb protein
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia B mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7393320.c13
+  subject:
+    kind: measured_outcome
+    label: hepatic albumin transcript abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: 48 weeks after neonatal treatment
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5N
+  comparison:
+    type: two_group
+    comparator:
+      label: 14 weeks after neonatal treatment
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true

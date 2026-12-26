@@ -1,0 +1,36 @@
+schema_version: '0.4'
+paper_id: PMC7177583
+models: []
+contexts:
+- context_id: baseline
+  taxon: NCBITaxon:9606
+  model_system: human_organoid_or_stem
+  age_or_stage: undifferentiated
+  cell_type:
+  - kind: cell_type
+    label: pluripotent stem cell
+    id: CL:0002248
+  anatomy: []
+  strain_or_population: four human induced pluripotent stem cell lines in Supplementary Figure 1
+  sex: not_reported
+experiments:
+- experiment_id: ap
+  locator: Figure S1A
+  assay: OBI:0600020
+  context_id: baseline
+  design: cross_sectional
+  reported_n: four lines shown, replicate count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rna
+  locator: Figure S1B
+  assay: OBI:0000911
+  context_id: baseline
+  design: cross_sectional
+  reported_n: n = 1 reported, four lines and an H9 reference shown
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

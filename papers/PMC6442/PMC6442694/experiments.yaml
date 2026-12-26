@@ -1,0 +1,118 @@
+schema_version: '0.4'
+paper_id: PMC6442694
+models: []
+contexts:
+- context_id: f
+  taxon: NCBITaxon:10090
+  age_or_stage: adult
+  sex: female
+  anatomy: []
+  cell_type: []
+  strain_or_population: Fah-deficient female recipients
+  model_system: animal_in_vivo
+- context_id: m
+  taxon: NCBITaxon:10090
+  age_or_stage: adult
+  sex: male
+  anatomy: []
+  cell_type: []
+  strain_or_population: Fah-deficient male recipients
+  model_system: animal_in_vivo
+- context_id: ref
+  taxon: NCBITaxon:10090
+  age_or_stage: adult
+  sex: not_reported
+  anatomy: []
+  cell_type: []
+  strain_or_population: Fah-deficient nonrecipient controls
+  model_system: animal_in_vivo
+- context_id: blood
+  taxon: NCBITaxon:10090
+  age_or_stage: adult
+  sex: mixed
+  anatomy: []
+  cell_type: []
+  strain_or_population: Fah-deficient recipients and reference populations
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: wtf
+  locator: Figure 4B
+  assay: UNRESOLVED:weight follow-up
+  context_id: f
+  design: case_series
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wtm
+  locator: Figure 4B
+  assay: UNRESOLVED:weight follow-up
+  context_id: m
+  design: case_series
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wtref
+  locator: Figure 4B
+  assay: UNRESOLVED:weight follow-up
+  context_id: ref
+  design: case_series
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bio0
+  locator: Figure 4C
+  assay: UNRESOLVED:blood chemistry
+  context_id: blood
+  design: controlled_laboratory_experiment
+  reported_n: six recipients, 5 references
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+    delivery:
+      mode: not_stated
+- experiment_id: bio1
+  locator: Figure 4C
+  assay: UNRESOLVED:blood chemistry
+  context_id: blood
+  design: controlled_laboratory_experiment
+  reported_n: six recipients, 5 references
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+    delivery:
+      mode: not_stated
+- experiment_id: bio2
+  locator: Figure 4C
+  assay: UNRESOLVED:blood chemistry
+  context_id: blood
+  design: controlled_laboratory_experiment
+  reported_n: six recipients, 4 references
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: hepatocyte recipients with tyrosinemia
+    delivery:
+      mode: not_stated

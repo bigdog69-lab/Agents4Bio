@@ -1,0 +1,738 @@
+schema_version: '0.4'
+paper_id: PMC7177166
+claims:
+- claim_id: PMC7177166.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: increase
+  context_id: life
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: fe8674b7b357086d3b940ebd1ce811da398a256f8e81bbb9b920f098cdf413db
+    short_anchor: median survival of 7 weeks
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated double-deficient mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Median 53 versus seven weeks. Overall log-rank p < 0.0001 was not assigned to this pair.
+- claim_id: PMC7177166.c02
+  subject:
+    kind: measured_outcome
+    label: weight gain trajectory
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: 'null'
+  context_id: life
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 5ec2beaf4191bb416ba22459e9594fddaa947522de97a20b71af8327204bfbb5
+    short_anchor: restored weight gain
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Similar to wild type for males and females on visual review.
+- claim_id: PMC7177166.c03
+  subject:
+    kind: measured_outcome
+    label: heart to body weight ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: 'null'
+  context_id: w22
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: b1590889f8e3af5bb48b6f002c4f0e4a1d1eb6c2a4d5d5b0c2f48abe5260834f
+    short_anchor: normalized the ratios
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as normalized.
+- claim_id: PMC7177166.c04
+  subject:
+    kind: measured_outcome
+    label: diaphragm to body weight ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: 'null'
+  context_id: w22
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: b1590889f8e3af5bb48b6f002c4f0e4a1d1eb6c2a4d5d5b0c2f48abe5260834f
+    short_anchor: normalized the ratios
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as normalized.
+- claim_id: PMC7177166.c05
+  subject:
+    kind: measured_outcome
+    label: echocardiographic heart rate
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 3bfd35e2a6856633ab76412a17b927b6ae8f22b4faac2fb63bb08c3c6925566b
+    short_anchor: Heart rate (bpm)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Wild-type comparison in the untreated double-deficient column.
+- claim_id: PMC7177166.c06
+  subject:
+    kind: measured_outcome
+    label: echocardiographic heart rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: increase
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 3bfd35e2a6856633ab76412a17b927b6ae8f22b4faac2fb63bb08c3c6925566b
+    short_anchor: Heart rate (bpm)
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated double-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Triple dollar sign denotes the untreated disease comparator.
+- claim_id: PMC7177166.c07
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 819233ba19134e4f1787587b005a106ddf0932d77778970b0163ba8c3f6ad2af
+    short_anchor: FS (%)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Wild-type comparison in the untreated double-deficient column.
+- claim_id: PMC7177166.c08
+  subject:
+    kind: measured_outcome
+    label: end-diastolic diameter relative to body weight
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: increase
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 5b295da089cacb32655a82764b2f6cee2bb0c3bee65e06f9a3893b38ebde425b
+    short_anchor: LVDd/body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Wild-type comparison in the untreated double-deficient column.
+- claim_id: PMC7177166.c09
+  subject:
+    kind: measured_outcome
+    label: end-diastolic diameter relative to body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 5b295da089cacb32655a82764b2f6cee2bb0c3bee65e06f9a3893b38ebde425b
+    short_anchor: LVDd/body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated double-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Triple dollar sign denotes the untreated disease comparator.
+- claim_id: PMC7177166.c10
+  subject:
+    kind: measured_outcome
+    label: electrocardiographic heart rate
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 8e33066d94b81497520206cf4017b091d43283fe532ce8a55098e2c2cfc79ca7
+    short_anchor: HR (bpm)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Wild-type comparison in the untreated double-deficient column.
+- claim_id: PMC7177166.c11
+  subject:
+    kind: measured_outcome
+    label: electrocardiographic heart rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: increase
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 8e33066d94b81497520206cf4017b091d43283fe532ce8a55098e2c2cfc79ca7
+    short_anchor: HR (bpm)
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated double-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Triple dollar sign denotes the untreated disease comparator.
+- claim_id: PMC7177166.c12
+  subject:
+    kind: measured_outcome
+    label: RR interval
+    id: EFO:0004831
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: increase
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: f80dafaca1b603989b4432c5769c37f3c096f16f3073af9867c83f9b569a9b85
+    short_anchor: RR (ms)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Wild-type comparison in the untreated double-deficient column.
+- claim_id: PMC7177166.c13
+  subject:
+    kind: measured_outcome
+    label: RR interval
+    id: EFO:0004831
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: f80dafaca1b603989b4432c5769c37f3c096f16f3073af9867c83f9b569a9b85
+    short_anchor: RR (ms)
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated double-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Triple dollar sign denotes the untreated disease comparator.
+- claim_id: PMC7177166.c14
+  subject:
+    kind: measured_outcome
+    label: PR interval
+    id: EFO:0004462
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: 'null'
+  context_id: heart
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: 672326f0bd854579bba2998573c598fbe5a51f444ae7f9dd3a9a4fd91184a5e4
+    short_anchor: PR (ms)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No significance marker for the PR interval.
+- claim_id: PMC7177166.c15
+  subject:
+    kind: measured_outcome
+    label: QRS interval
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: increase
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: ddda37866273a12a9893dde760291ad45b0b444478a9eca3b2a2f527a43fc44f
+    short_anchor: QRS (ms)
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Wild-type comparison in the untreated double-deficient column.
+- claim_id: PMC7177166.c16
+  subject:
+    kind: measured_outcome
+    label: QRS interval
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    sentence_sha256: ddda37866273a12a9893dde760291ad45b0b444478a9eca3b2a2f527a43fc44f
+    short_anchor: QRS (ms)
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated double-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Triple dollar sign denotes the untreated disease comparator.
+- claim_id: PMC7177166.c17
+  subject:
+    kind: measured_outcome
+    label: connexin 43 colocalization at intercalated discs
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0014
+- claim_id: PMC7177166.c18
+  subject:
+    kind: measured_outcome
+    label: minute ventilation
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: 'null'
+  context_id: lung
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: e46f5234d1617b69ed1b2e33d3fc668f45a514afce815aa585acc18f9fd50bee
+    short_anchor: minute ventilation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as similar.
+- claim_id: PMC7177166.c19
+  subject:
+    kind: measured_outcome
+    label: respiratory rate
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: increase
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 44a982a475b0fd9d9668f8ee28d499b294ebce20ff5caf0f8ffa324ba751447f
+    short_anchor: respiratory frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7177166.c20
+  subject:
+    kind: measured_outcome
+    label: tidal volume relative to body weight
+  predicate: differs_between
+  object:
+    kind: variant
+    label: dystrophin and utrophin deficiency
+  direction: decrease
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 44a982a475b0fd9d9668f8ee28d499b294ebce20ff5caf0f8ffa324ba751447f
+    short_anchor: respiratory frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0145
+- claim_id: PMC7177166.c21
+  subject:
+    kind: measured_outcome
+    label: respiratory function
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: afd64c5b84fd84abf2dc07172e597d7f02efa30900485eff7f4590b87efc455d
+    short_anchor: respiratory function remained normal
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as normal through 40 weeks. The plotted values are from a small surviving cohort.
+- claim_id: PMC7177166.c22
+  subject:
+    kind: measured_outcome
+    label: specific maximal force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: decrease
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7177166.c23
+  subject:
+    kind: measured_outcome
+    label: force loss after contractions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: increase
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 89609c56171e45ed77ab31d8757dfa514e6324a956893378f301e1a30986bf54
+    short_anchor: susceptibility to contraction-induced injury
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: The plot reports remaining force, which is lower in treated mice than in wild-type mice.
+- claim_id: PMC7177166.c24
+  subject:
+    kind: measured_outcome
+    label: marked late diaphragm fibrosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: combined dystrophy therapy
+  direction: present
+  context_id: diaphragm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 61ee5bbd9d637224054b35e2c4a974c3897b9d886aa0498f916143ef2f81fe8c
+    short_anchor: histological analyses of the diaphragm
+  significance: not_tested
