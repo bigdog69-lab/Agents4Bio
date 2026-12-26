@@ -1,0 +1,3536 @@
+schema_version: '0.4'
+paper_id: PMC12891895
+claims:
+- claim_id: PMC12891895.c01
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: However, other AP properties, including
+    sentence_sha256: b0b40ea8acf111820a46a7686cafa7600171c5b6b50170f93b0d138028e6750f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+- claim_id: PMC12891895.c02
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Specifically, oxaliplatin treatment resulted in
+    sentence_sha256: fa39f8695b2a5a66a4ecdac6e291f3dff73e9c9bd8eb80d5bd73dbcc0bc2f1c9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    depolarization_mV: 6.301
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c03
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c04
+  subject:
+    kind: measured_outcome
+    label: first spike latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: TH+ neurons displayed a delayed
+    sentence_sha256: ff7d16afd028804636f1687563d02ea75c88bdd0056d7ea31cdf8657ba4f274d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+  reported_stats:
+    ms: 115.55
+    sem_ms: 21.85
+    control_ms: 16.24
+    control_sem_ms: 2.41
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c05
+  subject:
+    kind: measured_outcome
+    label: first spike latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: 1E), a 65.4% reduction in
+    sentence_sha256: d8957de2879f29248ca50915e309f7210c5dff0828659b85d961195b641f978d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    reduction_percent: 65.4
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c06
+  subject:
+    kind: measured_outcome
+    label: first spike latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c07
+  subject:
+    kind: measured_outcome
+    label: rheobase current
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: Additionally, TH+ neurons presented a
+    sentence_sha256: c9dc846dd555d9e8e260e37d3256702a852f54c2780398c0c3bcc839b8093807
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+  reported_stats:
+    pA: 56.67
+    sem_pA: 9.07
+    control_pA: 116.47
+    control_sem_pA: 24.22
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c08
+  subject:
+    kind: measured_outcome
+    label: rheobase current
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: No significant differences in other
+    sentence_sha256: 819b52a26a0d400a2fbf726b2b88f1d3ad16ccb1bf6bfd9a1d24de66033d5aa2
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+- claim_id: PMC12891895.c09
+  subject:
+    kind: measured_outcome
+    label: rheobase current
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c10
+  subject:
+    kind: measured_outcome
+    label: rheobase current
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: Additionally, under oxaliplatin-induced neuropathic conditions,
+    sentence_sha256: c299b449d809227871d1f967c7139afc4a0b32630f688a6960da029cd5994aea
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: neuropathy
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c11
+  subject:
+    kind: measured_outcome
+    label: action potential threshold
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: However, other AP properties, including
+    sentence_sha256: b0b40ea8acf111820a46a7686cafa7600171c5b6b50170f93b0d138028e6750f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+- claim_id: PMC12891895.c12
+  subject:
+    kind: measured_outcome
+    label: action potential threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: 1F), and a 26.3% decrease
+    sentence_sha256: a7f6b9d58b783bff9ada2347eb59db2bae960fecc415509dd737a8d320988d77
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    reduction_percent: 26.3
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c13
+  subject:
+    kind: measured_outcome
+    label: action potential threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+  reported_stats:
+    reduction_percent: 44.39
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c14
+  subject:
+    kind: measured_outcome
+    label: action potential half-width
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: However, other AP properties, including
+    sentence_sha256: b0b40ea8acf111820a46a7686cafa7600171c5b6b50170f93b0d138028e6750f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+- claim_id: PMC12891895.c15
+  subject:
+    kind: measured_outcome
+    label: action potential half-width
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: No significant differences in other
+    sentence_sha256: 819b52a26a0d400a2fbf726b2b88f1d3ad16ccb1bf6bfd9a1d24de66033d5aa2
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+- claim_id: PMC12891895.c16
+  subject:
+    kind: measured_outcome
+    label: action potential half-width
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c17
+  subject:
+    kind: measured_outcome
+    label: action potential amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: However, other AP properties, including
+    sentence_sha256: b0b40ea8acf111820a46a7686cafa7600171c5b6b50170f93b0d138028e6750f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+- claim_id: PMC12891895.c18
+  subject:
+    kind: measured_outcome
+    label: action potential amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: No significant differences in other
+    sentence_sha256: 819b52a26a0d400a2fbf726b2b88f1d3ad16ccb1bf6bfd9a1d24de66033d5aa2
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+- claim_id: PMC12891895.c19
+  subject:
+    kind: measured_outcome
+    label: action potential amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c20
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: However, other AP properties, including
+    sentence_sha256: b0b40ea8acf111820a46a7686cafa7600171c5b6b50170f93b0d138028e6750f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: baseline
+- claim_id: PMC12891895.c21
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: No significant differences in other
+    sentence_sha256: 819b52a26a0d400a2fbf726b2b88f1d3ad16ccb1bf6bfd9a1d24de66033d5aa2
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+- claim_id: PMC12891895.c22
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: In contrast, TH− neurons in
+    sentence_sha256: 7a562edd72b79d19ea289a8a3e13a139835c3a9ac9a1170d45903163cf2d9292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c23
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: 1G) and lower AHP amplitudes
+    sentence_sha256: e1f842ba9adba54e605ff7654971947dce9011eae1ef019bfa239b945d5f8c53
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative neurons
+    time:
+      label: neuropathy
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c24
+  subject:
+    kind: measured_outcome
+    label: evoked spike count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    short_anchor: 1M), whereas TH− neurons displayed
+    sentence_sha256: e9afedf6f3a3cf3375cea55e6f365b655f57d7d42c4a7cdb84f7ff4bb10af4cc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+    time:
+      label: higher intensity range
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c25
+  subject:
+    kind: measured_outcome
+    label: evoked spike count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1M
+    short_anchor: TH+ neurons exhibited a marked
+    sentence_sha256: 82ef82b7028321c71816f640382ab23256d334b66bd9b90fa2ec5f1ebbb4fb17
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+    time:
+      label: lower to intermediate intensity range
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c26
+  subject:
+    kind: measured_outcome
+    label: mechanical allodynia
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1A-H
+    short_anchor: Beginning on Day 7, the
+    sentence_sha256: ed15c3baa94929c248ce20e12d409148b54e02cd1b21f6aec0a594da050c8922
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+    time:
+      label: from day 7
+- claim_id: PMC12891895.c27
+  subject:
+    kind: measured_outcome
+    label: cold hypersensitivity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1A-H
+    short_anchor: Beginning on Day 7, the
+    sentence_sha256: ed15c3baa94929c248ce20e12d409148b54e02cd1b21f6aec0a594da050c8922
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+    time:
+      label: from day 7
+- claim_id: PMC12891895.c28
+  subject:
+    kind: measured_outcome
+    label: TH co-labeling
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Kv4.3-positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,C
+    short_anchor: Our analysis revealed distinct coexpression
+    sentence_sha256: 6319436f31c76b82542e02e78a79dc7b2e73834d9fc49f7ce6e7dcc00fa0101b
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 51.8
+  notes: Proportion among Kv4.3-positive cells according to Results and plotted axes.
+- claim_id: PMC12891895.c29
+  subject:
+    kind: protein
+    label: Kcnd3
+    id: ENSMUSG00000040896
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: TH positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,B
+    short_anchor: Strikingly, 96.4% of TH+ neurons
+    sentence_sha256: 52d03e88d4b40221bd4fe3bd67ad9dbd3d16371f4987ee343589283e200cb7f1
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 96.4
+- claim_id: PMC12891895.c30
+  subject:
+    kind: measured_outcome
+    label: IB4 co-labeling
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Kv4.3-positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,C
+    short_anchor: Our analysis revealed distinct coexpression
+    sentence_sha256: 6319436f31c76b82542e02e78a79dc7b2e73834d9fc49f7ce6e7dcc00fa0101b
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 41.3
+  notes: Proportion among Kv4.3-positive cells according to Results and plotted axes.
+- claim_id: PMC12891895.c31
+  subject:
+    kind: protein
+    label: Kcnd3
+    id: ENSMUSG00000040896
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: IB4 positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,B
+    short_anchor: Strikingly, 96.4% of TH+ neurons
+    sentence_sha256: 52d03e88d4b40221bd4fe3bd67ad9dbd3d16371f4987ee343589283e200cb7f1
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 38
+- claim_id: PMC12891895.c32
+  subject:
+    kind: measured_outcome
+    label: CGRP co-labeling
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Kv4.3-positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,C
+    short_anchor: Our analysis revealed distinct coexpression
+    sentence_sha256: 6319436f31c76b82542e02e78a79dc7b2e73834d9fc49f7ce6e7dcc00fa0101b
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 11.1
+  notes: Proportion among Kv4.3-positive cells according to Results and plotted axes.
+- claim_id: PMC12891895.c33
+  subject:
+    kind: measured_outcome
+    label: NFH co-labeling
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Kv4.3-positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,C
+    short_anchor: Our analysis revealed distinct coexpression
+    sentence_sha256: 6319436f31c76b82542e02e78a79dc7b2e73834d9fc49f7ce6e7dcc00fa0101b
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 7.8
+  notes: Proportion among Kv4.3-positive cells according to Results and plotted axes.
+- claim_id: PMC12891895.c34
+  subject:
+    kind: measured_outcome
+    label: PV co-labeling
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Kv4.3-positive neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A,C
+    short_anchor: Our analysis revealed distinct coexpression
+    sentence_sha256: 6319436f31c76b82542e02e78a79dc7b2e73834d9fc49f7ce6e7dcc00fa0101b
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 0.5
+  notes: Proportion among Kv4.3-positive cells according to Results and plotted axes.
+- claim_id: PMC12891895.c35
+  subject:
+    kind: measured_outcome
+    label: Kv4.3 staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: increase
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Further quantification of Kv4.3 fluorescence
+    sentence_sha256: 2625d8892321fdb0f5476448f5d828afdc44b16ecedaede63f97f07e6d91c41f
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: IB4 positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c36
+  subject:
+    kind: rna
+    label: Kcnd3
+    id: ENSMUSG00000040896
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: dorsal root ganglion neurons
+  direction: present
+  context_id: drg
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Kcnd3 transcripts were detected in
+    sentence_sha256: 664a10f8eadd73d49f5ed9d8281a21104901e784b1e71a41d7bdc5abf541772c
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    percent: 63.2
+    positive_cells: 1738
+    read_from_figure: true
+- claim_id: PMC12891895.c37
+  subject:
+    kind: measured_outcome
+    label: Kcnd3 RNA staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: increase
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Substantial co-localization was observed with
+    sentence_sha256: b448831d85fb65959234aca0142fecadaa74c846f43e58f3d33759911a78bdbb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: IB4 positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c38
+  subject:
+    kind: measured_outcome
+    label: Kcnd3 RNA staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: increase
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Substantial co-localization was observed with
+    sentence_sha256: b448831d85fb65959234aca0142fecadaa74c846f43e58f3d33759911a78bdbb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: CGRP positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c39
+  subject:
+    kind: measured_outcome
+    label: Kcnd3 RNA staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TH-positive neurons
+  direction: increase
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Substantial co-localization was observed with
+    sentence_sha256: b448831d85fb65959234aca0142fecadaa74c846f43e58f3d33759911a78bdbb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: NFH positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c40
+  subject:
+    kind: measured_outcome
+    label: peak A-type potassium current amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Our results revealed that, compared
+    sentence_sha256: 5711e2dad2d2d365d4ec1699b44bb9c129cd118c19ca1c6f059bbd3823ab7122
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c41
+  subject:
+    kind: measured_outcome
+    label: A-type potassium current density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Our results revealed that, compared
+    sentence_sha256: 5711e2dad2d2d365d4ec1699b44bb9c129cd118c19ca1c6f059bbd3823ab7122
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c42
+  subject:
+    kind: measured_outcome
+    label: peak A-type potassium current amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Unlike in the control groups,
+    sentence_sha256: c6fd9dc7a271c7faac7b7f7d7587b6ec75791df1fefb5a070591ad652a21d469
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c43
+  subject:
+    kind: measured_outcome
+    label: A-type potassium current density
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-negative neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Unlike in the control groups,
+    sentence_sha256: c6fd9dc7a271c7faac7b7f7d7587b6ec75791df1fefb5a070591ad652a21d469
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-negative neurons
+- claim_id: PMC12891895.c44
+  subject:
+    kind: measured_outcome
+    label: A-type current density at depolarizing voltages
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Additionally, peak IA currents were
+    sentence_sha256: a2524fbf95124fa5af27659db3cc8ae0e51d9339421f0fec8649d4cb0fd40cc4
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c45
+  subject:
+    kind: measured_outcome
+    label: half-activation voltage
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E,G
+    short_anchor: Our results indicated that while
+    sentence_sha256: 132789603864dedaaa3e19845827424168c246731a4a29e062981508397853f3
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    mV: -11.4
+    sem_mV: 1.4
+    reference_mV: -9.0
+    reference_sem_mV: 1.3
+  notes: Results give negative activation voltages whereas the plotted activation bars are positive.
+- claim_id: PMC12891895.c46
+  subject:
+    kind: measured_outcome
+    label: half-inactivation voltage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F,G
+    short_anchor: Our results indicated that while
+    sentence_sha256: 132789603864dedaaa3e19845827424168c246731a4a29e062981508397853f3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    mV: -62.5
+    sem_mV: 3.4
+    reference_mV: -43.5
+    reference_sem_mV: 1.7
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c47
+  subject:
+    kind: measured_outcome
+    label: outward potassium current recovery time constant
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e47
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Oxaliplatin significantly slowed the recovery
+    sentence_sha256: f646adb30cf1d44fbfc4cc2a357119aa3df6a006327b0c3ee8e8ed5075a2dabb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+  reported_stats:
+    ms: 65.4
+    sem_ms: 5.3
+    control_ms: 31.5
+    control_sem_ms: 3.6
+- claim_id: PMC12891895.c48
+  subject:
+    kind: measured_outcome
+    label: A-type current
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: 'null'
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e48
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4A-B
+    short_anchor: We found that IA currents
+    sentence_sha256: 7802f338ff8bb19f716acddba07aea2e5eaf0c3c67e54d515767d3310391e770
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+    time:
+      label: days 1 to 3
+- claim_id: PMC12891895.c49
+  subject:
+    kind: measured_outcome
+    label: A-type current
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e49
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4A-B
+    short_anchor: We found that IA currents
+    sentence_sha256: 7802f338ff8bb19f716acddba07aea2e5eaf0c3c67e54d515767d3310391e770
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control in TH-positive neurons
+    time:
+      label: days 14 to 21
+- claim_id: PMC12891895.c50
+  subject:
+    kind: rna
+    label: Kcnd3
+    id: ENSMUSG00000040896
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: decrease
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e50
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: 6A and B, oxaliplatin treatment
+    sentence_sha256: a0ff01b1f25eacd1750d28dee01c769bded8d39c2ffd237a5ea2a771e9c46d60
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c51
+  subject:
+    kind: protein
+    label: Kcnd3
+    id: ENSMUSG00000040896
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: decrease
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e51
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: 6A and B, oxaliplatin treatment
+    sentence_sha256: a0ff01b1f25eacd1750d28dee01c769bded8d39c2ffd237a5ea2a771e9c46d60
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c52
+  subject:
+    kind: measured_outcome
+    label: Kv4.3 fluorescence in TH positive cells
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: decrease
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e52
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Consistent with our Western blot
+    sentence_sha256: bb852aff5f8655bbbf2e33bbb2fc49a4d81d3997629deab81b89692baef0aa56
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c53
+  subject:
+    kind: rna
+    label: Kcnd1
+    id: ENSMUSG00000009731
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e53
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: 6A and B, oxaliplatin treatment
+    sentence_sha256: a0ff01b1f25eacd1750d28dee01c769bded8d39c2ffd237a5ea2a771e9c46d60
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  notes: Small or undetectable change without a reported P value.
+- claim_id: PMC12891895.c54
+  subject:
+    kind: protein
+    label: Kcnd1
+    id: ENSMUSG00000009731
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e54
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: 6A and B, oxaliplatin treatment
+    sentence_sha256: a0ff01b1f25eacd1750d28dee01c769bded8d39c2ffd237a5ea2a771e9c46d60
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  notes: Small or undetectable change without a reported P value.
+- claim_id: PMC12891895.c55
+  subject:
+    kind: measured_outcome
+    label: Kv4.1 fluorescence in TH positive cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e55
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Consistent with our Western blot
+    sentence_sha256: bb852aff5f8655bbbf2e33bbb2fc49a4d81d3997629deab81b89692baef0aa56
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  notes: Small or undetectable change without a reported P value.
+- claim_id: PMC12891895.c56
+  subject:
+    kind: measured_outcome
+    label: membrane Kv4.3 abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: decrease
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e56
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: To determine whether the functional
+    sentence_sha256: 6cbe08e8747c5c8d5db8e958dff6e0b10d130d67a9f83304efce16f11400048b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c57
+  subject:
+    kind: measured_outcome
+    label: nuclear REST abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: increase
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e57
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: We therefore assessed nuclear REST
+    sentence_sha256: 8b5e7bedf2aa70a53e13b7edd42c03e391dd91306452df5a5159dd07d8488887
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c58
+  subject:
+    kind: measured_outcome
+    label: Kv4.3 signal in TH positive sensory terminals
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e58
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5A-B
+    short_anchor: Extending our analysis to peripheral
+    sentence_sha256: f69905148a024b5b760f3d5445f4e8b35a27997c09cc3ef404b411b27abb3f9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c59
+  subject:
+    kind: measured_outcome
+    label: Nav1.7 RNA abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e59
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c60
+  subject:
+    kind: measured_outcome
+    label: Nav1.7 protein abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e60
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c61
+  subject:
+    kind: measured_outcome
+    label: Nav1.8 RNA abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e61
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c62
+  subject:
+    kind: measured_outcome
+    label: Nav1.8 protein abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e62
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c63
+  subject:
+    kind: measured_outcome
+    label: Nav1.9 RNA abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e63
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c64
+  subject:
+    kind: measured_outcome
+    label: Nav1.9 protein abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e64
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c65
+  subject:
+    kind: measured_outcome
+    label: Cav3.2 RNA abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e65
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c66
+  subject:
+    kind: measured_outcome
+    label: Cav3.2 protein abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e66
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A-D
+    short_anchor: Given that C-LTMRs also highly
+    sentence_sha256: 88706ab85f6ced53d3cfb40b6c6fe67dae0aeb32e5a3f60aa176fe75948b4d8e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c67
+  subject:
+    kind: measured_outcome
+    label: Piezo2 staining in TH positive cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e67
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7B-G
+    short_anchor: Our results indicated that oxaliplatin
+    sentence_sha256: 73cf4aa5c140346014d6c984b7c9c6aaa4a1d27682d7424b23a52c858c13be7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c68
+  subject:
+    kind: measured_outcome
+    label: Kv7.2 staining in TH positive cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e68
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7B-G
+    short_anchor: Our results indicated that oxaliplatin
+    sentence_sha256: 73cf4aa5c140346014d6c984b7c9c6aaa4a1d27682d7424b23a52c858c13be7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c69
+  subject:
+    kind: measured_outcome
+    label: HCN1 staining in TH positive cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: oxaliplatin neuropathy
+  direction: 'null'
+  context_id: drg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e69
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7B-G
+    short_anchor: Our results indicated that oxaliplatin
+    sentence_sha256: 73cf4aa5c140346014d6c984b7c9c6aaa4a1d27682d7424b23a52c858c13be7e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c70
+  subject:
+    kind: measured_outcome
+    label: rheobase current
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy in TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e70
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    short_anchor: The acute bath application of
+    sentence_sha256: 556a18a088912c8be21156d3d5f3f5651bf07dde6cb07eb1b6cd39a13b727e05
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cells at baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c71
+  subject:
+    kind: measured_outcome
+    label: action potential threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy in TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e71
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    short_anchor: The acute bath application of
+    sentence_sha256: 556a18a088912c8be21156d3d5f3f5651bf07dde6cb07eb1b6cd39a13b727e05
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cells at baseline
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c72
+  subject:
+    kind: measured_outcome
+    label: first spike latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy in TH-positive neurons
+  direction: increase
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e72
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9D
+    short_anchor: The acute bath application of
+    sentence_sha256: 556a18a088912c8be21156d3d5f3f5651bf07dde6cb07eb1b6cd39a13b727e05
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cells at baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c73
+  subject:
+    kind: measured_outcome
+    label: action potential half-width
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e73
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9F
+    short_anchor: The acute bath application of
+    sentence_sha256: 556a18a088912c8be21156d3d5f3f5651bf07dde6cb07eb1b6cd39a13b727e05
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cells at baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c74
+  subject:
+    kind: measured_outcome
+    label: evoked spike count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy in TH-positive neurons
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e74
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9G
+    short_anchor: The acute bath application of
+    sentence_sha256: 556a18a088912c8be21156d3d5f3f5651bf07dde6cb07eb1b6cd39a13b727e05
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cells at baseline
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12891895.c75
+  subject:
+    kind: measured_outcome
+    label: mechanical paw withdrawal threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e75
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: In the OIPN model, the
+    sentence_sha256: 5e183c8ef27f5590f0cd53a8c69f8b83115d949720bb5814e1e97b5257537cbc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c76
+  subject:
+    kind: measured_outcome
+    label: cotton swab withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e76
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: In the OIPN model, the
+    sentence_sha256: 5e183c8ef27f5590f0cd53a8c69f8b83115d949720bb5814e1e97b5257537cbc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c77
+  subject:
+    kind: measured_outcome
+    label: cotton swab dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e77
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: In the OIPN model, the
+    sentence_sha256: 5e183c8ef27f5590f0cd53a8c69f8b83115d949720bb5814e1e97b5257537cbc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c78
+  subject:
+    kind: measured_outcome
+    label: brush withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e78
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: In the OIPN model, the
+    sentence_sha256: 5e183c8ef27f5590f0cd53a8c69f8b83115d949720bb5814e1e97b5257537cbc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c79
+  subject:
+    kind: measured_outcome
+    label: brush dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e79
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: In the OIPN model, the
+    sentence_sha256: 5e183c8ef27f5590f0cd53a8c69f8b83115d949720bb5814e1e97b5257537cbc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c80
+  subject:
+    kind: measured_outcome
+    label: tape response latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e80
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    short_anchor: In the sticky tape test,
+    sentence_sha256: 5d463d468ff4881d173e91beea3c702e23e806a764e99deb0088a106c7b417bc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c81
+  subject:
+    kind: measured_outcome
+    label: tape removal attempts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e81
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    short_anchor: In the sticky tape test,
+    sentence_sha256: 5d463d468ff4881d173e91beea3c702e23e806a764e99deb0088a106c7b417bc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c82
+  subject:
+    kind: measured_outcome
+    label: cold plate paw licking latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e82
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    short_anchor: The cold plate test revealed
+    sentence_sha256: 72e83afa678ab8eaaf4bfb41229cdb264d16b50bab3f5ec1ce2b03135b0ea836
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c83
+  subject:
+    kind: measured_outcome
+    label: radiant heat withdrawal latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e83
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2L
+    short_anchor: Moreover, in noxious thermal tests,
+    sentence_sha256: a357673b928b806456356d4243b75ec927d234d1d05d100f68ac4cf3027f6b87
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c84
+  subject:
+    kind: measured_outcome
+    label: lower heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e84
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2M
+    short_anchor: Moreover, in noxious thermal tests,
+    sentence_sha256: a357673b928b806456356d4243b75ec927d234d1d05d100f68ac4cf3027f6b87
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c85
+  subject:
+    kind: measured_outcome
+    label: intermediate heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e85
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    short_anchor: Moreover, in noxious thermal tests,
+    sentence_sha256: a357673b928b806456356d4243b75ec927d234d1d05d100f68ac4cf3027f6b87
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c86
+  subject:
+    kind: measured_outcome
+    label: higher heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced TH-positive neuronal activity in neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e86
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2O
+    short_anchor: Moreover, in noxious thermal tests,
+    sentence_sha256: a357673b928b806456356d4243b75ec927d234d1d05d100f68ac4cf3027f6b87
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c87
+  subject:
+    kind: measured_outcome
+    label: mechanical paw withdrawal threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e87
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: As expected, compared with the
+    sentence_sha256: 3695cf2d4b9c82df08d2c21c951e1367e27fe623a23dacc267f9611f8b30dc86
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c88
+  subject:
+    kind: measured_outcome
+    label: cotton swab withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e88
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: As expected, compared with the
+    sentence_sha256: 3695cf2d4b9c82df08d2c21c951e1367e27fe623a23dacc267f9611f8b30dc86
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c89
+  subject:
+    kind: measured_outcome
+    label: cotton swab dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e89
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    short_anchor: As expected, compared with the
+    sentence_sha256: 3695cf2d4b9c82df08d2c21c951e1367e27fe623a23dacc267f9611f8b30dc86
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c90
+  subject:
+    kind: measured_outcome
+    label: brush withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e90
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: As expected, compared with the
+    sentence_sha256: 3695cf2d4b9c82df08d2c21c951e1367e27fe623a23dacc267f9611f8b30dc86
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c91
+  subject:
+    kind: measured_outcome
+    label: brush dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e91
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    short_anchor: As expected, compared with the
+    sentence_sha256: 3695cf2d4b9c82df08d2c21c951e1367e27fe623a23dacc267f9611f8b30dc86
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c92
+  subject:
+    kind: measured_outcome
+    label: tape response latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e92
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7G
+    short_anchor: 7B-F), whereas no significant alterations
+    sentence_sha256: 4b5dd69cf01a4a9591c08fe3f443485437e3bc871ec18dd7c6e3133eeb013132
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c93
+  subject:
+    kind: measured_outcome
+    label: cold plate paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e93
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7H
+    short_anchor: Additionally, nociceptive responses to cold
+    sentence_sha256: 5e5145227a2ba75690c905b1c18087a53b54201ddaa7da2e55b29d9c5120871a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c94
+  subject:
+    kind: measured_outcome
+    label: radiant heat withdrawal latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e94
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7I
+    short_anchor: Additionally, nociceptive responses to cold
+    sentence_sha256: 5e5145227a2ba75690c905b1c18087a53b54201ddaa7da2e55b29d9c5120871a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c95
+  subject:
+    kind: measured_outcome
+    label: lower heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e95
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7J
+    short_anchor: Additionally, nociceptive responses to cold
+    sentence_sha256: 5e5145227a2ba75690c905b1c18087a53b54201ddaa7da2e55b29d9c5120871a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c96
+  subject:
+    kind: measured_outcome
+    label: intermediate heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e96
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7K
+    short_anchor: Additionally, nociceptive responses to cold
+    sentence_sha256: 5e5145227a2ba75690c905b1c18087a53b54201ddaa7da2e55b29d9c5120871a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c97
+  subject:
+    kind: measured_outcome
+    label: higher heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 4-AP group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e97
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7L
+    short_anchor: Additionally, nociceptive responses to cold
+    sentence_sha256: 5e5145227a2ba75690c905b1c18087a53b54201ddaa7da2e55b29d9c5120871a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c98
+  subject:
+    kind: measured_outcome
+    label: mechanical paw withdrawal threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e98
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c99
+  subject:
+    kind: measured_outcome
+    label: cotton swab withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e99
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c100
+  subject:
+    kind: measured_outcome
+    label: cotton swab dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e100
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8F
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c101
+  subject:
+    kind: measured_outcome
+    label: brush withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e101
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c102
+  subject:
+    kind: measured_outcome
+    label: brush dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e102
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Ipsilateral response.
+- claim_id: PMC12891895.c103
+  subject:
+    kind: measured_outcome
+    label: tape response latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e103
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8I
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c104
+  subject:
+    kind: measured_outcome
+    label: tape removal attempts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e104
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8J
+    short_anchor: Compared with the AAV-scramble control
+    sentence_sha256: 1f312b15ccbe87da4eddb2dfd928f5ce7b8d372e296c3b1f1ce0df796696466c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12891895.c105
+  subject:
+    kind: measured_outcome
+    label: cold plate paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e105
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8K
+    short_anchor: In contrast, the cold and
+    sentence_sha256: 5fcbe6a11da1266215b41a22188a12af40e0f807138d1fac3a6fc72590b4b9a5
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+- claim_id: PMC12891895.c106
+  subject:
+    kind: measured_outcome
+    label: radiant heat withdrawal latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e106
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8L
+    short_anchor: In contrast, the cold and
+    sentence_sha256: 5fcbe6a11da1266215b41a22188a12af40e0f807138d1fac3a6fc72590b4b9a5
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+- claim_id: PMC12891895.c107
+  subject:
+    kind: measured_outcome
+    label: lower heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e107
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8M
+    short_anchor: In contrast, the cold and
+    sentence_sha256: 5fcbe6a11da1266215b41a22188a12af40e0f807138d1fac3a6fc72590b4b9a5
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+- claim_id: PMC12891895.c108
+  subject:
+    kind: measured_outcome
+    label: intermediate heat paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e108
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8N
+    short_anchor: In contrast, the cold and
+    sentence_sha256: 5fcbe6a11da1266215b41a22188a12af40e0f807138d1fac3a6fc72590b4b9a5
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+- claim_id: PMC12891895.c109
+  subject:
+    kind: measured_outcome
+    label: higher heat paw licking latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: low Kcnd3 in TH positive neurons
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e109
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8O
+    short_anchor: In contrast, the cold and
+    sentence_sha256: 5fcbe6a11da1266215b41a22188a12af40e0f807138d1fac3a6fc72590b4b9a5
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12891895.c110
+  subject:
+    kind: measured_outcome
+    label: mechanical paw withdrawal threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e110
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9I
+    short_anchor: (I-O) Behavioral assessments revealed that
+    sentence_sha256: c833fdfe721c579b695ee979e1dab6933004f7bf7c97fa6eedc00db57ddf1f20
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  notes: Transient change during follow-up.
+- claim_id: PMC12891895.c111
+  subject:
+    kind: measured_outcome
+    label: cotton swab withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e111
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9J
+    short_anchor: (I-O) Behavioral assessments revealed that
+    sentence_sha256: c833fdfe721c579b695ee979e1dab6933004f7bf7c97fa6eedc00db57ddf1f20
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  notes: Transient change during follow-up.
+- claim_id: PMC12891895.c112
+  subject:
+    kind: measured_outcome
+    label: cotton swab dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e112
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9K
+    short_anchor: (I-O) Behavioral assessments revealed that
+    sentence_sha256: c833fdfe721c579b695ee979e1dab6933004f7bf7c97fa6eedc00db57ddf1f20
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  notes: Transient change during follow-up.
+- claim_id: PMC12891895.c113
+  subject:
+    kind: measured_outcome
+    label: brush withdrawal frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e113
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9L
+    short_anchor: (I-O) Behavioral assessments revealed that
+    sentence_sha256: c833fdfe721c579b695ee979e1dab6933004f7bf7c97fa6eedc00db57ddf1f20
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  notes: Transient change during follow-up.
+- claim_id: PMC12891895.c114
+  subject:
+    kind: measured_outcome
+    label: brush dynamic score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e114
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9M
+    short_anchor: (I-O) Behavioral assessments revealed that
+    sentence_sha256: c833fdfe721c579b695ee979e1dab6933004f7bf7c97fa6eedc00db57ddf1f20
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  notes: Transient change during follow-up.
+- claim_id: PMC12891895.c115
+  subject:
+    kind: measured_outcome
+    label: tape response latency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e115
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9N
+    short_anchor: NS5806 treatment transiently alleviated mechanical
+    sentence_sha256: 1f0e113fdc987eeb03b1431a26e6ee5ddf4e235736cc2de01a9a86fabda793a9
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+  notes: Transient change during follow-up.
+- claim_id: PMC12891895.c116
+  subject:
+    kind: measured_outcome
+    label: tape removal attempts
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e116
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9O
+    short_anchor: However, no improvement was observed
+    sentence_sha256: c739bb8b62a7d126e0b7680399d29f59c3af8e0345b6ab8f58b8aa010aeda3c2
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c117
+  subject:
+    kind: measured_outcome
+    label: cold plate paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e117
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9P
+    short_anchor: (P, Q) NS5806 did not
+    sentence_sha256: 45b869102c33cecde2fd57613f5dd79e7e459f4ea76e6e89fd4306d1cdecfd44
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c118
+  subject:
+    kind: measured_outcome
+    label: radiant heat withdrawal latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e118
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9Q
+    short_anchor: (P, Q) NS5806 did not
+    sentence_sha256: 45b869102c33cecde2fd57613f5dd79e7e459f4ea76e6e89fd4306d1cdecfd44
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy controls
+- claim_id: PMC12891895.c119
+  subject:
+    kind: measured_outcome
+    label: mechanical sensitivity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: baseline TH positive neuron study group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e119
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A-K
+    short_anchor: As expected, hM4D(Gi) receptor expression
+    sentence_sha256: 910aaee9cbc1da6023e25f0a05670cfa73707085641c70052f494cbe2e851160
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+- claim_id: PMC12891895.c120
+  subject:
+    kind: measured_outcome
+    label: thermal sensitivity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: baseline TH positive neuron study group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e120
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A-K
+    short_anchor: As expected, hM4D(Gi) receptor expression
+    sentence_sha256: 910aaee9cbc1da6023e25f0a05670cfa73707085641c70052f494cbe2e851160
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+- claim_id: PMC12891895.c121
+  subject:
+    kind: measured_outcome
+    label: cold sensitivity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: baseline TH positive neuron study group
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e121
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A-K
+    short_anchor: As expected, hM4D(Gi) receptor expression
+    sentence_sha256: 910aaee9cbc1da6023e25f0a05670cfa73707085641c70052f494cbe2e851160
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+- claim_id: PMC12891895.c122
+  subject:
+    kind: measured_outcome
+    label: mechanical paw withdrawal threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: peripheral channel inhibition
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e122
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9
+    short_anchor: Behavioral analyses revealed that peripheral
+    sentence_sha256: bab9969961994e46b46e2087f8b4f562251204a18fd7fea7dcf7aed80dae9cf9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c123
+  subject:
+    kind: measured_outcome
+    label: tactile sensitivity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: peripheral channel inhibition
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e123
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9
+    short_anchor: Behavioral analyses revealed that peripheral
+    sentence_sha256: bab9969961994e46b46e2087f8b4f562251204a18fd7fea7dcf7aed80dae9cf9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c124
+  subject:
+    kind: measured_outcome
+    label: cold plate paw licking latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: peripheral channel inhibition
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e124
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9
+    short_anchor: S9H-S9L).
+    sentence_sha256: de5312de58db0e8b7f1134a7b61147428d44af0e9e2c3563fd4f3e97568154ae
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c125
+  subject:
+    kind: measured_outcome
+    label: radiant heat withdrawal latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: peripheral channel inhibition
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e125
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9
+    short_anchor: S9H-S9L).
+    sentence_sha256: de5312de58db0e8b7f1134a7b61147428d44af0e9e2c3563fd4f3e97568154ae
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC12891895.c126
+  subject:
+    kind: measured_outcome
+    label: mechanical allodynia
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: NS5806-treated neuropathy with low Kcnd3
+  direction: 'null'
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e126
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S11A-L
+    short_anchor: Importantly, in OIPN mice with
+    sentence_sha256: bd5747f4993f87ee268303736acd48e913d2440d8d4ce76a46b09f8a7e5d598e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neuropathy with low Kcnd3
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12891895.c45
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 5E,G
+    short_anchor: Our results indicated that while
+    sentence_sha256: 132789603864dedaaa3e19845827424168c246731a4a29e062981508397853f3
+  - locator:
+      section: Results
+      figure_or_table: Figure 5E,G
+    read_from_figure: true
+    quote: The two activation bars extend above zero, in the opposite direction from the signed values in Results.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC12891895.c92
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 7G
+    short_anchor: 7B-F), whereas no significant alterations
+    sentence_sha256: 4b5dd69cf01a4a9591c08fe3f443485437e3bc871ec18dd7c6e3133eeb013132
+  - locator:
+      section: Results
+      figure_or_table: Figure 7G
+    short_anchor: (B-G) The pharmacological inhibition of
+    sentence_sha256: aefcb4f16a797eaa72593b9dc9b8cc459bb16c280b145413671eb2398a6a1726

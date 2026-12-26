@@ -1,0 +1,442 @@
+schema_version: '0.4'
+paper_id: PMC13646272
+claims:
+- claim_id: PMC13646272.c01
+  subject:
+    kind: rna
+    label: AHR
+    id: ENSG00000106546
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cirrhotic liver
+  direction: decrease
+  context_id: ref
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  conditions:
+  - role: only_in
+    entity:
+      kind: cell_type
+      label: Activated stellate cells
+      id: CL:0000632
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy liver
+  notes: Activated stellate cells. Direction from mean color scale, with no group-specific statistical test.
+- claim_id: PMC13646272.c02
+  subject:
+    kind: rna
+    label: AHR
+    id: ENSG00000106546
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cirrhotic liver
+  direction: decrease
+  context_id: ref
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  conditions:
+  - role: only_in
+    entity:
+      kind: cell_type
+      label: Hepatocytes
+      id: CL:0000182
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy liver
+  notes: Hepatocytes. Direction from mean color scale, with no group-specific statistical test.
+- claim_id: PMC13646272.c03
+  subject:
+    kind: rna
+    label: AHR
+    id: ENSG00000106546
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cirrhotic liver
+  direction: increase
+  context_id: ref
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  conditions:
+  - role: only_in
+    entity:
+      kind: cell_type
+      label: Macrophages of monocyte origin
+      id: CL:0000235
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy liver
+  notes: Macrophages of monocyte origin. Direction from mean color scale, with no group-specific statistical test.
+- claim_id: PMC13646272.c04
+  subject:
+    kind: measured_outcome
+    label: Sirius red staining
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - scar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A-B
+    short_anchor: Human fibrotic liver tissue showed
+    sentence_sha256: edb32fe205754ed173461df2212979f5cec033ec4a5feb629d6b63cd24d7a7d5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Human liver staining. No numerical group test in the panel.
+- claim_id: PMC13646272.c05
+  subject:
+    kind: protein
+    label: ACTA2
+    id: ENSG00000107796
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - if
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A-B
+    short_anchor: Human fibrotic liver tissue showed
+    sentence_sha256: edb32fe205754ed173461df2212979f5cec033ec4a5feb629d6b63cd24d7a7d5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Human liver staining. No numerical group test in the panel.
+- claim_id: PMC13646272.c06
+  subject:
+    kind: protein
+    label: AHR
+    id: ENSG00000106546
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: decrease
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - if
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    short_anchor: Human fibrotic liver tissue showed
+    sentence_sha256: edb32fe205754ed173461df2212979f5cec033ec4a5feb629d6b63cd24d7a7d5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Human liver staining. No numerical group test in the panel.
+- claim_id: PMC13646272.c07
+  subject:
+    kind: measured_outcome
+    label: GTP-bound RHOA staining
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - if
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    short_anchor: Human fibrotic liver tissue showed
+    sentence_sha256: edb32fe205754ed173461df2212979f5cec033ec4a5feb629d6b63cd24d7a7d5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Human liver staining. No numerical group test in the panel.
+- claim_id: PMC13646272.c08
+  subject:
+    kind: measured_outcome
+    label: Phosphorylated myosin light chain 2 staining
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - if
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    short_anchor: Human fibrotic liver tissue showed
+    sentence_sha256: edb32fe205754ed173461df2212979f5cec033ec4a5feb629d6b63cd24d7a7d5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Human liver staining. No numerical group test in the panel.
+- claim_id: PMC13646272.c09
+  subject:
+    kind: chemical
+    label: Indole-3-lactic acid
+    id: CHEBI:24813
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: decrease
+  context_id: s
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - disc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8C
+    short_anchor: In a targeted-metabolomics discovery subset
+    sentence_sha256: d0175c99d8c6ebf5a1e069e90b1bef8d0dd84d6e631a2dd35de12277ef619a39
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Discovery serum analysis.
+- claim_id: PMC13646272.c10
+  subject:
+    kind: chemical
+    label: Indole-3-lactic acid
+    id: CHEBI:24813
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+  direction: decrease
+  context_id: s
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - val
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: In the validation cohort, serum
+    sentence_sha256: 0c95f64937ec3a4a387344b57bda780686347ef8ab17c0b2bb1b1961d9816e98
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy controls
+  notes: Independent serum validation cohort. Figure 8E plots only within-case associations.
+- claim_id: PMC13646272.c11
+  subject:
+    kind: chemical
+    label: Indole-3-lactic acid
+    id: CHEBI:24813
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: ALT activity
+  direction: decrease
+  context_id: s
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: In the validation cohort, serum
+    sentence_sha256: 0c95f64937ec3a4a387344b57bda780686347ef8ab17c0b2bb1b1961d9816e98
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 7.744006e-14
+      relation: equal
+  comparison:
+    type: continuous
+  notes: Within the fibrosis group. Panel labels the signed value -0.7685835 as R2. Interpreted only as an inverse association, without treating
+    this as a squared coefficient.
+- claim_id: PMC13646272.c12
+  subject:
+    kind: chemical
+    label: Indole-3-lactic acid
+    id: CHEBI:24813
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Total bilirubin concentration
+  direction: decrease
+  context_id: s
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: In the validation cohort, serum
+    sentence_sha256: 0c95f64937ec3a4a387344b57bda780686347ef8ab17c0b2bb1b1961d9816e98
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 3.077936e-07
+      relation: equal
+  comparison:
+    type: continuous
+  notes: Within the fibrosis group. Panel labels the signed value -0.5851013 as R2. Interpreted only as an inverse association, without treating
+    this as a squared coefficient.
+- claim_id: PMC13646272.c13
+  subject:
+    kind: chemical
+    label: Indole-3-lactic acid
+    id: CHEBI:24813
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Albumin-bilirubin score
+  direction: decrease
+  context_id: s
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: In the validation cohort, serum
+    sentence_sha256: 0c95f64937ec3a4a387344b57bda780686347ef8ab17c0b2bb1b1961d9816e98
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 5.178518e-06
+      relation: equal
+  comparison:
+    type: continuous
+  notes: Within the fibrosis group. Panel labels the signed value -0.5316795 as R2. Interpreted only as an inverse association, without treating
+    this as a squared coefficient.
+- claim_id: PMC13646272.c14
+  subject:
+    kind: chemical
+    label: Indole-3-lactic acid
+    id: CHEBI:24813
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Fibrosis-4 index
+  direction: decrease
+  context_id: s
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - corr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    short_anchor: In the validation cohort, serum
+    sentence_sha256: 0c95f64937ec3a4a387344b57bda780686347ef8ab17c0b2bb1b1961d9816e98
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 1.312918e-09
+      relation: equal
+  comparison:
+    type: continuous
+  notes: Within the fibrosis group. Panel labels the signed value -0.6669452 as R2. Interpreted only as an inverse association, without treating
+    this as a squared coefficient.
+discrepancies:
+- discrepancy_id: PMC13646272.d01
+  kind: within_paper
+  statements:
+  - short_anchor: C Targeted serum tryptophan metabolomics
+    sentence_sha256: e12bdcf102e164b88914e2fe8dbd86a42f425b72fc75ee432c3b76bf8956357d
+    locator:
+      section: Results
+      figure_or_table: Figure 8C
+  - quote: The colored bands in the heatmap appear to span six columns per group, whereas the reported sample size is five per group.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 8C
+  claim_ids:
+  - PMC13646272.c09

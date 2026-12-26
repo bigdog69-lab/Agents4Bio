@@ -1,0 +1,452 @@
+schema_version: '0.4'
+paper_id: PMC13094248
+claims:
+- claim_id: PMC13094248.c01
+  subject:
+    kind: measured_outcome
+    label: megakaryocyte count
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: thrombocytopenia due to immune destruction
+    id: MONDO:0002048
+  direction: 'null'
+  context_id: lineage
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: abbb9da47cc7ee60a89652e03a3810a8c458cddad968aaf46860849aae2e6e15
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13094248.c02
+  subject:
+    kind: measured_outcome
+    label: platelet yield from marrow-derived cells
+  predicate: differs_between
+  object:
+    kind: disease
+    label: thrombocytopenia due to immune destruction
+    id: MONDO:0002048
+  direction: decrease
+  context_id: lineage
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 7c8d74c59ae877f6d07292314f3659271c73587313cb0e74e99fc60b0cb9520e
+    short_anchor: platelet count was significantly lower
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0381
+  notes: Group means of 21 versus 39 thousand. Counts are from the cellular assay.
+- claim_id: PMC13094248.c03
+  subject:
+    kind: measured_outcome
+    label: apoptotic megakaryocyte percentage
+  predicate: differs_between
+  object:
+    kind: disease
+    label: thrombocytopenia due to immune destruction
+    id: MONDO:0002048
+  direction: increase
+  context_id: lineage
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 37b0517f18321409fadab4de8473fd29df33d50fa8aafb21b85d1d09b53559de
+    short_anchor: apoptosis in HCs was lower
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0075
+  notes: Group means of 60.5% versus 41.4%.
+- claim_id: PMC13094248.c04
+  subject:
+    kind: measured_outcome
+    label: 2N megakaryocyte fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: thrombocytopenia due to immune destruction
+    id: MONDO:0002048
+  direction: increase
+  context_id: lineage
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: One star denotes P ≤ 0.05 in the caption.
+- claim_id: PMC13094248.c05
+  subject:
+    kind: measured_outcome
+    label: 4N megakaryocyte fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: thrombocytopenia due to immune destruction
+    id: MONDO:0002048
+  direction: decrease
+  context_id: lineage
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: b11563b3db2934d44b5d799312ae253f70860e6fdf6a179b76a9aae6b4221ee4
+    short_anchor: polyploidy was lower
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0252
+- claim_id: PMC13094248.c06
+  subject:
+    kind: measured_outcome
+    label: 8N megakaryocyte fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: thrombocytopenia due to immune destruction
+    id: MONDO:0002048
+  direction: decrease
+  context_id: lineage
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: b11563b3db2934d44b5d799312ae253f70860e6fdf6a179b76a9aae6b4221ee4
+    short_anchor: polyploidy was lower
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0106
+- claim_id: PMC13094248.c07
+  subject:
+    kind: measured_outcome
+    label: M1 fraction among marrow monocytes
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary immune thrombocytopenia
+  direction: increase
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: bf0cd69df416e7a1fa6e616b0a44fc6608b63709d1a97f31b770f1235d99f0a5
+    short_anchor: significant increase in the percentage
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0105
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c08
+  subject:
+    kind: measured_outcome
+    label: M1 fraction among marrow monocytes
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: corticosteroid-resistant immune thrombocytopenia
+  direction: increase
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: bf0cd69df416e7a1fa6e616b0a44fc6608b63709d1a97f31b770f1235d99f0a5
+    short_anchor: significant increase in the percentage
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.008
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c09
+  subject:
+    kind: measured_outcome
+    label: M2 fraction among marrow monocytes
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary immune thrombocytopenia
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: a2067399dea8bfc9410c1994df9a59090054365256dc6c4a96184e98ef412ade
+    short_anchor: decrease in the percentage
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0059
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c10
+  subject:
+    kind: measured_outcome
+    label: marrow M1 to M2 ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary immune thrombocytopenia
+  direction: increase
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: ed52481b3d95c8be0838aa288cf2ee611b713dc7da401d683bd51480452f2e3f
+    short_anchor: ratio was elevated
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.005
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c11
+  subject:
+    kind: measured_outcome
+    label: marrow M1 to M2 ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: corticosteroid-resistant immune thrombocytopenia
+  direction: increase
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: ed52481b3d95c8be0838aa288cf2ee611b713dc7da401d683bd51480452f2e3f
+    short_anchor: ratio was elevated
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0381
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c12
+  subject:
+    kind: measured_outcome
+    label: phosphorylated PI3K signal in marrow macrophages
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary immune thrombocytopenia
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 5e53e8ef73e7207bba2115366ab2db6f0742309907523174b8549d37a04518c0
+    short_anchor: higher expression levels
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0043
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c13
+  subject:
+    kind: measured_outcome
+    label: phosphorylated PI3K signal in marrow macrophages
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: corticosteroid-sensitive immune thrombocytopenia
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 5e53e8ef73e7207bba2115366ab2db6f0742309907523174b8549d37a04518c0
+    short_anchor: higher expression levels
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0436
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c14
+  subject:
+    kind: measured_outcome
+    label: phosphorylated PI3K signal in marrow macrophages
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: corticosteroid-resistant immune thrombocytopenia
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 5e53e8ef73e7207bba2115366ab2db6f0742309907523174b8549d37a04518c0
+    short_anchor: higher expression levels
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.007
+  notes: Observational comparison of the labeled disease subgroup with controls.
+- claim_id: PMC13094248.c15
+  subject:
+    kind: measured_outcome
+    label: phosphorylated AKT signal in marrow macrophages
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: primary immune thrombocytopenia
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: 8030b3f8f26b7dd8ee8b2e2dbc2b09a71d8266900526f86a1b5f2350488b4df0
+    short_anchor: were detected in BM
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0403
+  notes: Observational comparison of the labeled disease subgroup with controls.

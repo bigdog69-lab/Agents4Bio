@@ -1,0 +1,169 @@
+schema_version: '0.4'
+paper_id: PMC12969075
+claims:
+- claim_id: PMC12969075.c01
+  subject:
+    kind: measured_outcome
+    label: miscarriage rate
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: pregnancies in the prenatal study
+  direction: decrease
+  context_id: dam
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - preg
+  rests_on: text
+  locator:
+    section: Discussion
+    short_anchor: Because spontaneous abortion is common
+    sentence_sha256: 27d4e8ccb1f9f3af250e15616df58841a838d470f8f248a4719584cd06e50d1c
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0096
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: other pregnancies in the colony
+  notes: Closer monitoring during study pregnancies may have mattered. This association does not imply protection.
+- claim_id: PMC12969075.c02
+  subject:
+    kind: measured_outcome
+    label: absence of increased miscarriage risk
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: dams participating across successive pregnancies
+  direction: present
+  context_id: dam
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rec
+  rests_on: text
+  locator:
+    section: Methods
+    short_anchor: Marmoset dams were reinjected in
+    sentence_sha256: e05b8a3a80c2e154547b2dcbdc3f0b22089e339fd72af6660651771af1e4ac94
+  significance: not_reported
+  notes: Narrative absence of an observed increase. No specific reference group or test for repeat participation was given.
+- claim_id: PMC12969075.c03
+  subject:
+    kind: measured_outcome
+    label: absence of increased fetal death risk
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: dams participating across successive pregnancies
+  direction: present
+  context_id: dam
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rec
+  rests_on: text
+  locator:
+    section: Methods
+    short_anchor: Marmoset dams were reinjected in
+    sentence_sha256: e05b8a3a80c2e154547b2dcbdc3f0b22089e339fd72af6660651771af1e4ac94
+  significance: not_reported
+  notes: Narrative absence of an observed increase. No specific reference group or test for repeat participation was given.
+- claim_id: PMC12969075.c04
+  subject:
+    kind: measured_outcome
+    label: absence of overt neurological deficits
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: adult follow-up animals
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - adult
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: While the maximum duration of
+    sentence_sha256: 0b7d795cd48ffe6fcf869901ab130c77400224f8a82acb072addbe7a477b7fde
+  significance: not_reported
+  notes: No overt deficit attributed to long-term expression in narrative follow-up. No standardized score was reported.
+- claim_id: PMC12969075.c05
+  subject:
+    kind: measured_outcome
+    label: absence of overt behavioral deficits
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: adult follow-up animals
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - adult
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: While the maximum duration of
+    sentence_sha256: 0b7d795cd48ffe6fcf869901ab130c77400224f8a82acb072addbe7a477b7fde
+  significance: not_reported
+  notes: No overt deficit attributed to long-term expression in narrative follow-up. No standardized score was reported.
+- claim_id: PMC12969075.c06
+  subject:
+    kind: measured_outcome
+    label: ventricular enlargement
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: third neonate in supplementary panel S3A
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - shape
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure S3A
+    short_anchor: For instance, enlarged ventricles were
+    sentence_sha256: 1a86b80c6ce709077f5a3245877cb2d32437a0813167726f48ca53a1f23b47e8
+  significance: not_tested
+  notes: Illustrative finding only. The discussion cites a larger histology series without a clear species-specific denominator. Natural
+    variation cannot be excluded.
+- claim_id: PMC12969075.c07
+  subject:
+    kind: measured_outcome
+    label: atypical occipital sulcal morphology
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: second neonate in supplementary panel S3A
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - shape
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure S3A
+    short_anchor: These brains also presented variations
+    sentence_sha256: c1194ad2952e4b3f74962ae6dfbf00de75ec75fdd76a83bdac9b524fb8dc539b
+  significance: not_tested
+  notes: Illustrative finding only. The discussion cites a larger histology series without a clear species-specific denominator. Natural
+    variation cannot be excluded.

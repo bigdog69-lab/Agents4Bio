@@ -1,0 +1,61 @@
+schema_version: '0.4'
+paper_id: PMC13736498
+models: []
+contexts:
+- context_id: histology
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: pancreatic ductal adenocarcinoma liver metastases and nonmetastatic reference tissue
+- context_id: protein
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: human liver specimen subsets
+experiments:
+- experiment_id: e01
+  locator: Figure 1A–B
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: histology
+  reported_n: 32 metastasis cases and 32 normal specimens
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1C
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: histology
+  reported_n: representative images from the 32-case series
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3C
+  assay: OBI:0000661
+  design: cross_sectional
+  context_id: protein
+  reported_n: 16 normal, 18 strong, 13 weak or negative samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Extended Data Figure 5H
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: histology
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

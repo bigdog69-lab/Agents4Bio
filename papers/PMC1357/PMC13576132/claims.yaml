@@ -1,0 +1,508 @@
+schema_version: '0.4'
+paper_id: PMC13576132
+claims:
+- claim_id: PMC13576132.c01
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial CpG methylation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Light strand
+  direction: increase
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - br
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b-c
+    short_anchor: In brain tissues, mitochondrial genomes
+    sentence_sha256: e3d312a5964b24f10ebefa72af30b5a3f0aecb4431054ed0cc0a2bb3698ca08d
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Heavy strand
+  notes: Age series. This is a strand comparison rather than a monotonic association with age.
+- claim_id: PMC13576132.c02
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial CpG methylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Light strand
+  direction: 'null'
+  context_id: th
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - th
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6b-c
+    short_anchor: This pattern, however, was not
+    sentence_sha256: 303b8803c57cbcd704d75b3e8e963b3e438f5f5ed84db03b384f7a6165928134
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Heavy strand
+  notes: Age series. This is a strand comparison rather than a monotonic association with age.
+- claim_id: PMC13576132.c03
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial methylation peaks predominantly at gene boundaries
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  direction: present
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - br
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: In brain tissues, mitochondrial genomes
+    sentence_sha256: e3d312a5964b24f10ebefa72af30b5a3f0aecb4431054ed0cc0a2bb3698ca08d
+  significance: not_tested
+- claim_id: PMC13576132.c04
+  subject:
+    kind: protein
+    label: Igf1
+    id: ENSMUSG00000020053
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7a
+    short_anchor: Serum biochemical analysis revealed age-dependent
+    sentence_sha256: d29e5e5d0de3bd0ee579581741daf76499e592ddf8a9c8bd1da563ee790cd5a0
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c05
+  subject:
+    kind: protein
+    label: Igf1
+    id: ENSMUSG00000020053
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 21 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7a
+    short_anchor: Serum biochemical analysis revealed age-dependent
+    sentence_sha256: d29e5e5d0de3bd0ee579581741daf76499e592ddf8a9c8bd1da563ee790cd5a0
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c06
+  subject:
+    kind: protein
+    label: Nefl
+    id: ENSMUSG00000022055
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 21 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7b
+    short_anchor: NFL levels were markedly reduced
+    sentence_sha256: 083c068c5ffa686903ce537cbf4babebebee3737b2110c78b3296c9df3f211eb
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c07
+  subject:
+    kind: protein
+    label: Trem2
+    id: ENSMUSG00000023992
+    form:
+      isoform: soluble
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 3 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7c
+    short_anchor: sTREM-2 expression showed significant reductions
+    sentence_sha256: 28cad02ae34b9873bacd7948fb1841158fcfb69f5e20458509a33e2eee0aefb4
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c08
+  subject:
+    kind: protein
+    label: Trem2
+    id: ENSMUSG00000023992
+    form:
+      isoform: soluble
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 5 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7c
+    short_anchor: sTREM-2 expression showed significant reductions
+    sentence_sha256: 28cad02ae34b9873bacd7948fb1841158fcfb69f5e20458509a33e2eee0aefb4
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c09
+  subject:
+    kind: protein
+    label: Trem2
+    id: ENSMUSG00000023992
+    form:
+      isoform: soluble
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7c
+    short_anchor: sTREM-2 expression showed significant reductions
+    sentence_sha256: 28cad02ae34b9873bacd7948fb1841158fcfb69f5e20458509a33e2eee0aefb4
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c10
+  subject:
+    kind: protein
+    label: Trem2
+    id: ENSMUSG00000023992
+    form:
+      isoform: soluble
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 21 months of age
+  direction: decrease
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7c
+    short_anchor: sTREM-2 expression showed significant reductions
+    sentence_sha256: 28cad02ae34b9873bacd7948fb1841158fcfb69f5e20458509a33e2eee0aefb4
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c11
+  subject:
+    kind: protein
+    label: Mapt
+    id: ENSMUSG00000018411
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 3 months of age
+  direction: increase
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7d
+    short_anchor: p-Tau levels increased significantly in
+    sentence_sha256: fc77e4a5268869627d7335497461b85bc5f3511e943c5623eff1842382796868
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c12
+  subject:
+    kind: protein
+    label: Mapt
+    id: ENSMUSG00000018411
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 5 months of age
+  direction: increase
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7d
+    short_anchor: p-Tau levels increased significantly in
+    sentence_sha256: fc77e4a5268869627d7335497461b85bc5f3511e943c5623eff1842382796868
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c13
+  subject:
+    kind: protein
+    label: Mapt
+    id: ENSMUSG00000018411
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 12 months of age
+  direction: increase
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7d
+    short_anchor: p-Tau levels increased significantly in
+    sentence_sha256: fc77e4a5268869627d7335497461b85bc5f3511e943c5623eff1842382796868
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c14
+  subject:
+    kind: protein
+    label: Mapt
+    id: ENSMUSG00000018411
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: 21 months of age
+  direction: increase
+  context_id: se
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7d
+    short_anchor: p-Tau levels increased significantly in
+    sentence_sha256: fc77e4a5268869627d7335497461b85bc5f3511e943c5623eff1842382796868
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Cross-sectional serum concentration.
+- claim_id: PMC13576132.c15
+  subject:
+    kind: protein
+    label: Gfap
+    id: ENSMUSG00000020932
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ages 3, 5, 12 and 21 months
+  direction: 'null'
+  context_id: se
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7e
+    short_anchor: GFAP and T-tau expression trended
+    sentence_sha256: a6893d82a23a08740ea14d8bb6db6dcea12f5cf51e0eefc1ef256b0349ca4198
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Total protein trended downward across the older groups. The reported difference was nonsignificant.
+- claim_id: PMC13576132.c16
+  subject:
+    kind: protein
+    label: Mapt
+    id: ENSMUSG00000018411
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Ages 3, 5, 12 and 21 months
+  direction: 'null'
+  context_id: se
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - se
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7f
+    short_anchor: GFAP and T-tau expression trended
+    sentence_sha256: a6893d82a23a08740ea14d8bb6db6dcea12f5cf51e0eefc1ef256b0349ca4198
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: One month of age
+  notes: Total protein trended downward across the older groups. The reported difference was nonsignificant.
