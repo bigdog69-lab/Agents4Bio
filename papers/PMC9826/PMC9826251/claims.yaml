@@ -347,14 +347,14 @@ claims:
   significance: not_tested
 - claim_id: PMC9826251.c15
   subject:
-    kind: measured_outcome
-    label: absence of FoxP2 staining
-  predicate: occurs_in
+    kind: protein
+    label: FoxP2
+  predicate: expressed_in
   object:
     kind: anatomy
     label: hippocampal formation
     id: UBERON:0002421
-  direction: present
+  direction: absent
   context_id: hippocampus
   claim_type: qualitative_result
   asserted_strength: descriptive
@@ -416,14 +416,14 @@ claims:
   significance: not_tested
 - claim_id: PMC9826251.c18
   subject:
-    kind: measured_outcome
-    label: absence of FoxP1 staining
-  predicate: occurs_in
+    kind: protein
+    label: FoxP1
+  predicate: expressed_in
   object:
     kind: anatomy
     label: cerebellum
     id: UBERON:0002037
-  direction: present
+  direction: absent
   context_id: cerebellum
   claim_type: qualitative_result
   asserted_strength: descriptive
@@ -535,8 +535,9 @@ claims:
     label: strong parvalbumin staining
   predicate: occurs_in
   object:
-    kind: exposure
-    label: both colliculi and the pons
+    kind: anatomy
+    label: corpora quadrigemina
+    id: UBERON:0002259
   direction: present
   context_id: brainstem
   claim_type: qualitative_result
@@ -554,11 +555,35 @@ claims:
 - claim_id: PMC9826251.c24
   subject:
     kind: measured_outcome
+    label: strong parvalbumin staining
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: pons
+    id: UBERON:0000988
+  direction: present
+  context_id: brainstem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 4ebbc8bd95ae91831c186bf4d0aaad3f337e659ffd3a4ce711654f54c9db3f26
+    short_anchor: all strongly marked
+  significance: not_tested
+- claim_id: PMC9826251.c25
+  subject:
+    kind: measured_outcome
     label: moderate FoxP2 staining
   predicate: occurs_in
   object:
-    kind: exposure
-    label: both colliculi and the pons
+    kind: anatomy
+    label: corpora quadrigemina
+    id: UBERON:0002259
   direction: present
   context_id: brainstem
   claim_type: qualitative_result
@@ -573,15 +598,39 @@ claims:
     sentence_sha256: 4ebbc8bd95ae91831c186bf4d0aaad3f337e659ffd3a4ce711654f54c9db3f26
     short_anchor: all strongly marked
   significance: not_tested
-- claim_id: PMC9826251.c25
+- claim_id: PMC9826251.c26
   subject:
     kind: measured_outcome
-    label: absence of GluR1 staining
+    label: moderate FoxP2 staining
   predicate: occurs_in
   object:
-    kind: exposure
-    label: both colliculi and the pons
+    kind: anatomy
+    label: pons
+    id: UBERON:0000988
   direction: present
+  context_id: brainstem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 4ebbc8bd95ae91831c186bf4d0aaad3f337e659ffd3a4ce711654f54c9db3f26
+    short_anchor: all strongly marked
+  significance: not_tested
+- claim_id: PMC9826251.c27
+  subject:
+    kind: protein
+    label: GluR1
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: corpora quadrigemina
+    id: UBERON:0002259
+  direction: absent
   context_id: brainstem
   claim_type: qualitative_result
   asserted_strength: descriptive
@@ -595,15 +644,62 @@ claims:
     sentence_sha256: 959815833cee1e948cac45a52520769c9a4016571eada1578fbfcb02710b364a
     short_anchor: was notably absent
   significance: not_tested
-- claim_id: PMC9826251.c26
+- claim_id: PMC9826251.c28
   subject:
-    kind: measured_outcome
-    label: absence of FoxP1 staining
-  predicate: occurs_in
+    kind: protein
+    label: GluR1
+  predicate: expressed_in
   object:
-    kind: exposure
-    label: both colliculi and the pons
-  direction: present
+    kind: anatomy
+    label: pons
+    id: UBERON:0000988
+  direction: absent
+  context_id: brainstem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 959815833cee1e948cac45a52520769c9a4016571eada1578fbfcb02710b364a
+    short_anchor: was notably absent
+  significance: not_tested
+- claim_id: PMC9826251.c29
+  subject:
+    kind: protein
+    label: FoxP1
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: corpora quadrigemina
+    id: UBERON:0002259
+  direction: absent
+  context_id: brainstem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 959815833cee1e948cac45a52520769c9a4016571eada1578fbfcb02710b364a
+    short_anchor: was notably absent
+  significance: not_tested
+- claim_id: PMC9826251.c30
+  subject:
+    kind: protein
+    label: FoxP1
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: pons
+    id: UBERON:0000988
+  direction: absent
   context_id: brainstem
   claim_type: qualitative_result
   asserted_strength: descriptive
