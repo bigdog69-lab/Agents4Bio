@@ -1,0 +1,192 @@
+schema_version: '0.4'
+paper_id: PMC12979839
+models: []
+contexts:
+- context_id: mouse
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Small intestine
+    id: UBERON:0002108
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Postoperative ileus
+- context_id: db
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Small intestine
+    id: UBERON:0002108
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Postoperative ileus
+- context_id: mac
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Small intestine
+    id: UBERON:0002108
+  cell_type:
+  - kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Postoperative ileus
+experiments:
+- experiment_id: gross
+  locator: Figure 1A
+  assay: UNRESOLVED:gross morphology
+  context_id: mouse
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mot
+  locator: Figure 1B
+  assay: UNRESOLVED:intestinal transit assay
+  context_id: mouse
+  design: cross_sectional
+  reported_n: Four per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: blot
+  locator: Figure 1C
+  assay: OBI:0000854
+  context_id: mouse
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hist
+  locator: Figure 1D
+  assay: OBI:0600020
+  context_id: mouse
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: stain
+  locator: Supplementary Figure 1A-B
+  assay: OBI:0001986
+  context_id: mouse
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ih
+  locator: Figure 2O
+  assay: OBI:0001986
+  context_id: mouse
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sc
+  locator: Figure 1E-G
+  assay: EFO:0008913
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE167465
+    described_as: Mouse intestinal muscle leukocyte atlas
+- experiment_id: differ
+  locator: Figure 1H-I
+  assay: EFO:0008913
+  context_id: mac
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE167465
+    described_as: Mouse intestinal muscle leukocyte atlas
+- experiment_id: bulk
+  locator: Figure 2A-E
+  assay: OBI:0001271
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: Three samples per group in heatmap
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE134942
+    described_as: Mouse intestinal muscle transcriptomes
+- experiment_id: scores
+  locator: Figure 2F
+  assay: EFO:0008913
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE167465
+    described_as: Mouse intestinal muscle leukocyte atlas
+- experiment_id: state
+  locator: Figure 2G-L,N
+  assay: EFO:0008913
+  context_id: mac
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE167465
+    described_as: Mouse intestinal muscle leukocyte atlas

@@ -1,0 +1,110 @@
+schema_version: '0.4'
+paper_id: PMC13190734
+models: []
+contexts:
+- context_id: cases
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Clinical cohort with diverse drug exposures
+  disease_state:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+- context_id: high
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Clinical cohort with diverse drug exposures
+  disease_state:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+- context_id: serum
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Clinical cohort with diverse drug exposures
+  disease_state:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+experiments:
+- experiment_id: fish
+  locator: Figure 1K
+  assay: UNRESOLVED:fluorescence in situ hybridization
+  context_id: cases
+  design: cross_sectional
+  reported_n: Eight per group
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 1K
+- experiment_id: mas
+  locator: Figure 2N
+  assay: EFO:0022944
+  context_id: cases
+  design: cross_sectional
+  reported_n: Eight per group
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 2N
+- experiment_id: mito
+  locator: Supplementary Figure 4G-I
+  assay: EFO:0022944
+  context_id: cases
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: labs
+  locator: Supplementary Figure 2G
+  assay: UNRESOLVED:serum aminotransferase assay
+  context_id: high
+  design: cross_sectional
+  reported_n: Six high and five low
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hist
+  locator: Supplementary Figure 2H
+  assay: OBI:0600020
+  context_id: high
+  design: cross_sectional
+  reported_n: Six high and five low
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hmb
+  locator: Figure 5J
+  assay: OBI:0003097
+  context_id: serum
+  design: cross_sectional
+  reported_n: Ten observations plotted in each panel
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 5J

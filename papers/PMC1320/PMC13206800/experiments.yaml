@@ -1,0 +1,333 @@
+schema_version: '0.4'
+paper_id: PMC13206800
+models:
+- model_id: stgd
+  taxon: NCBITaxon:48139
+  perturbations:
+  - action: knockdown
+    entity:
+      kind: gene
+      label: Abca4
+  delivery:
+    mode: site_delivered
+    site:
+    - kind: anatomy
+      label: retina
+      id: UBERON:0000966
+  models_disease:
+  - disease:
+      kind: disease
+      label: Stargardt disease
+      id: MONDO:0019353
+    short_anchor: Taken together, these data rule
+    sentence_sha256: d0722b155b7a64996d3ba4aca73c73385420c90d767ae51bbf00b0df4bbf9ca3
+contexts:
+- context_id: eye
+  taxon: NCBITaxon:48139
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: young, followed for eight weeks
+  model_id: stgd
+  strain_or_population: Psammomys obesus
+- context_id: ctl
+  taxon: NCBITaxon:48139
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: young, eight-week follow-up
+  strain_or_population: Psammomys obesus
+- context_id: early
+  taxon: NCBITaxon:48139
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: young, day 15
+  model_id: stgd
+  strain_or_population: Psammomys obesus
+- context_id: retina
+  taxon: NCBITaxon:48139
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: young, eight-week follow-up
+  model_id: stgd
+  strain_or_population: Psammomys obesus
+experiments:
+- experiment_id: e01
+  locator: Figure 2C
+  assay: UNRESOLVED:fundus photography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2K
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2K
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2K
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2D
+  assay: UNRESOLVED:fundus photography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2L
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2L
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2L
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2K-L
+  assay: UNRESOLVED:optical coherence tomography
+  design: prospective_cohort
+  context_id: eye
+  reported_n: 10 model eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2G-H,K-L
+  assay: UNRESOLVED:optical coherence tomography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2M
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: retina
+  reported_n: two lanes per group at eight weeks
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3B
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 3C
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 3A-C
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: ctl
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 3B
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 3C
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 4B
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4C
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 5B
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: eye
+  reported_n: 10 model eyes and 7 control eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 6D
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 8C
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 8H
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 8H
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 9A
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 9B
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 9C
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 9D
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 9E
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 9F
+  assay: OBI:0001686
+  design: cross_sectional
+  context_id: early
+  reported_n: three animals with three regions per condition per animal
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

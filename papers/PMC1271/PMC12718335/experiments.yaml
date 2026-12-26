@@ -1,0 +1,58 @@
+schema_version: '0.4'
+paper_id: PMC12718335
+models: []
+contexts:
+- context_id: bulbs
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: postnatal day 21
+- context_id: ca1
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: CA1 field of hippocampus
+    id: UBERON:0003881
+  cell_type:
+  - kind: cell_type
+    label: hippocampal pyramidal neuron
+    id: CL:1001571
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: hippocampal slices
+experiments:
+- experiment_id: e01
+  locator: Figure 4A
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: bulbs
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.17713050
+- experiment_id: e02
+  locator: Figure 4A
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: bulbs
+  reported_n: 3 miR-124 deficient and 4 reference mice
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.17713050
+- experiment_id: e03
+  locator: Figure 4B
+  assay: OBI:0002177
+  design: controlled_laboratory_experiment
+  context_id: ca1
+  reported_n: 15 and 18 cells from 6 mice per group
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.17713050

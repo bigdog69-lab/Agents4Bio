@@ -1,0 +1,718 @@
+schema_version: '0.4'
+paper_id: PMC13012253
+claims:
+- claim_id: PMC13012253.c01
+  subject:
+    kind: measured_outcome
+    label: Perineural invasion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - km
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Kaplan-Meier survival analysis revealed that
+    sentence_sha256: 85649d56217ff64a682cfffdb98dccedbc700b0e8e6185947c1acade187745ff
+  significance: significant
+  reported_stats:
+    hazard_ratio: 4.07
+    ci:
+      low: 2.36
+      high: 7.03
+      level: 95
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+  notes: Invasion present versus absent. The stated time horizon extends beyond the plotted follow-up. No absolute five-year survival rate
+    extracted.
+- claim_id: PMC13012253.c02
+  subject:
+    kind: measured_outcome
+    label: Female sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: 'null'
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adj
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_significant
+  reported_stats:
+    hazard_ratio: 1.28
+    ci:
+      low: 0.91
+      high: 3.07
+      level: 95
+    read_from_figure: true
+    p_value: 0.954
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Age
+    - label: Tumor size
+    - label: Histologic grade
+    - label: TNM stage
+    - label: Perineural invasion
+    - label: Neuronal OGA expression
+  notes: Reference is male sex. Values as printed.
+- claim_id: PMC13012253.c03
+  subject:
+    kind: measured_outcome
+    label: Age at least 60 years
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: 'null'
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adj
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_significant
+  reported_stats:
+    hazard_ratio: 1.53
+    ci:
+      low: 0.8
+      high: 2.05
+      level: 95
+    read_from_figure: true
+    p_value: 0.872
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Sex
+    - label: Tumor size
+    - label: Histologic grade
+    - label: TNM stage
+    - label: Perineural invasion
+    - label: Neuronal OGA expression
+  notes: Reference is age under 60. Values as printed.
+- claim_id: PMC13012253.c04
+  subject:
+    kind: measured_outcome
+    label: Tumor diameter at least 3 cm
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adj
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Multivariate Cox regression analysis identified
+    sentence_sha256: c3fbfb7dc12bed0c9ad1575b9f6effc8dd661f0c84f21384c61ce2851c883878
+  significance: significant
+  reported_stats:
+    hazard_ratio: 2.9
+    ci:
+      low: 1.2
+      high: 4.54
+      level: 95
+    read_from_figure: true
+    p_value: 0.048
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Sex
+    - label: Age
+    - label: Histologic grade
+    - label: TNM stage
+    - label: Perineural invasion
+    - label: Neuronal OGA expression
+  notes: Versus tumors below 3 cm.
+- claim_id: PMC13012253.c05
+  subject:
+    kind: measured_outcome
+    label: High or moderate tumor grade
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adj
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Multivariate Cox regression analysis identified
+    sentence_sha256: c3fbfb7dc12bed0c9ad1575b9f6effc8dd661f0c84f21384c61ce2851c883878
+  significance: significant
+  reported_stats:
+    hazard_ratio: 3.84
+    ci:
+      low: 1.9
+      high: 5.54
+      level: 95
+    read_from_figure: true
+    p_value: 0.035
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Sex
+    - label: Age
+    - label: Tumor size
+    - label: TNM stage
+    - label: Perineural invasion
+    - label: Neuronal OGA expression
+  notes: Direction from the Results. The grade label in the forest plot is reversed. Estimate and interval transcribed as displayed, without
+    inversion.
+- claim_id: PMC13012253.c06
+  subject:
+    kind: measured_outcome
+    label: TNM stage III or IV
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adj
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Multivariate Cox regression analysis identified
+    sentence_sha256: c3fbfb7dc12bed0c9ad1575b9f6effc8dd661f0c84f21384c61ce2851c883878
+  significance: significant
+  reported_stats:
+    hazard_ratio: 3.27
+    ci:
+      low: 2.81
+      high: 4.23
+      level: 95
+    read_from_figure: true
+    p_value: 0.022
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Sex
+    - label: Age
+    - label: Tumor size
+    - label: Histologic grade
+    - label: Perineural invasion
+    - label: Neuronal OGA expression
+  notes: Compared with stage I or II.
+- claim_id: PMC13012253.c07
+  subject:
+    kind: measured_outcome
+    label: Perineural invasion
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adj
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Multivariate Cox regression analysis identified
+    sentence_sha256: c3fbfb7dc12bed0c9ad1575b9f6effc8dd661f0c84f21384c61ce2851c883878
+  significance: significant
+  reported_stats:
+    hazard_ratio: 4.07
+    ci:
+      low: 2.36
+      high: 7.03
+      level: 95
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+    adjusted_for:
+    - label: Sex
+    - label: Age
+    - label: Tumor size
+    - label: Histologic grade
+    - label: TNM stage
+    - label: Neuronal OGA expression
+  notes: Adjusted survival analysis of invasion present versus absent. Covariate list follows the Methods.
+- claim_id: PMC13012253.c08
+  subject:
+    kind: measured_outcome
+    label: High neuronal OGA expression
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surgery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - oga
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: These results indicated that PNI-positive
+    sentence_sha256: d1ec898e251e018e22cda6d948f0fb35ea3af910d919c0750babb353a3648339
+  significance: significant
+  reported_stats:
+    hazard_ratio: 3.13
+    ci:
+      low: 1.49
+      high: 6.56
+      level: 95
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: survival
+  notes: Medium expression is the reference within invasion-positive cancers.
+- claim_id: PMC13012253.c09
+  subject:
+    kind: measured_outcome
+    label: Neural sheath or perineural space invasion
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Gallbladder cancer
+    id: MONDO:0005411
+  direction: present
+  context_id: hist
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - he
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: In PNI-positive patients, tumor cells
+    sentence_sha256: 4536f9123ebf3586ee100ea8d7e02f3bec278fe7d9e59723e77caa3ac442c349
+  significance: not_tested
+- claim_id: PMC13012253.c10
+  subject:
+    kind: measured_outcome
+    label: Inferred interaction strength with malignant epithelial cells
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Immature neuron
+    id: CL:4042028
+  direction: increase
+  context_id: sc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - talk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Notably, single-cell sequencing of patients
+    sentence_sha256: bbd5c29dc0dfcca3137703f506658fde5b5b31f3129e8bbff1fcad73cf45ae58
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Schwann cells
+  notes: Inferred from cell transcript profiles.
+- claim_id: PMC13012253.c11
+  subject:
+    kind: protein
+    label: OGA
+    id: ENSG00000198408
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Perineural invasion
+  direction: increase
+  context_id: hist
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mass
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: Proteomic analysis revealed a significant
+    sentence_sha256: b990d5295ae4eefbec0e419e77ac8b7633010a743c4f7571e45d2aaf1a6bb0bf
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: No perineural invasion
+- claim_id: PMC13012253.c12
+  subject:
+    kind: cell_type
+    label: CK19-positive cancer cells
+  predicate: localizes_to
+  object:
+    kind: anatomy
+    label: Perineural space around TUJ1-positive neurons
+  direction: present
+  context_id: hist
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - if
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: IF analysis showed CK19-positive tumor
+    sentence_sha256: cd988f93bafc556d4cd6146452602174dd9f7973220daadacd146861f03e9394
+  significance: not_tested
+- claim_id: PMC13012253.c13
+  subject:
+    kind: protein
+    label: OGA
+    id: ENSG00000198408
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Perineural invasion
+  direction: increase
+  context_id: hist
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ih
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: IHC combined with IF demonstrated
+    sentence_sha256: bfa5012484c644c1f317ca340c205f09c99afa68cffe706573b7d427155607b1
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: No perineural invasion
+  notes: Neural immunostaining. Sample count inconsistent between text and legend.
+- claim_id: PMC13012253.c14
+  subject:
+    kind: measured_outcome
+    label: Medium or high neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: Perineural invasion
+  direction: present
+  context_id: positive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - levels
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: Among them, 34 patients (87.18%)
+    sentence_sha256: 7d3e6bf455caceccf52e71db7c2627fcb13d2b86b8b6241cce82a7690e06d08a
+  significance: not_tested
+  reported_stats:
+    numerator: 34
+    denominator: 39
+    percent: 87.18
+- claim_id: PMC13012253.c15
+  subject:
+    kind: measured_outcome
+    label: Low neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: Perineural invasion
+  direction: present
+  context_id: positive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - levels
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: Among them, 34 patients (87.18%)
+    sentence_sha256: 7d3e6bf455caceccf52e71db7c2627fcb13d2b86b8b6241cce82a7690e06d08a
+  significance: not_tested
+  reported_stats:
+    numerator: 5
+    denominator: 39
+    percent: 12.82
+- claim_id: PMC13012253.c16
+  subject:
+    kind: measured_outcome
+    label: Medium neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: Perineural invasion
+  direction: present
+  context_id: positive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - levels
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+  significance: not_tested
+  reported_stats:
+    percent: 46.15
+    read_from_figure: true
+- claim_id: PMC13012253.c17
+  subject:
+    kind: measured_outcome
+    label: High neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: Perineural invasion
+  direction: present
+  context_id: positive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - levels
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+  significance: not_tested
+  reported_stats:
+    percent: 41.03
+    read_from_figure: true
+- claim_id: PMC13012253.c18
+  subject:
+    kind: measured_outcome
+    label: Tumors with medium or high neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Absent perineural invasion
+  direction: present
+  context_id: hist
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - grade
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 27
+    read_from_figure: true
+  notes: The fraction records the observed frequency in this stratum. The numerators differ from panel J.
+- claim_id: PMC13012253.c19
+  subject:
+    kind: measured_outcome
+    label: Tumors with medium or high neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Mild perineural invasion
+  direction: present
+  context_id: hist
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - grade
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+  significance: not_tested
+  reported_stats:
+    numerator: 10
+    denominator: 18
+    read_from_figure: true
+  notes: The fraction records the observed frequency in this stratum. The numerators differ from panel J.
+- claim_id: PMC13012253.c20
+  subject:
+    kind: measured_outcome
+    label: Tumors with medium or high neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Moderate perineural invasion
+  direction: present
+  context_id: hist
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - grade
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+  significance: not_tested
+  reported_stats:
+    numerator: 13
+    denominator: 15
+    read_from_figure: true
+  notes: The fraction records the observed frequency in this stratum. The numerators differ from panel J.
+- claim_id: PMC13012253.c21
+  subject:
+    kind: measured_outcome
+    label: Tumors with medium or high neuronal OGA staining
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Severe perineural invasion
+  direction: present
+  context_id: hist
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - grade
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+  significance: not_tested
+  reported_stats:
+    numerator: 5
+    denominator: 6
+    read_from_figure: true
+  notes: The fraction records the observed frequency in this stratum. The numerators differ from panel J.
+discrepancies:
+- discrepancy_id: PMC13012253.d01
+  kind: within_paper
+  statements:
+  - short_anchor: Kaplan-Meier survival analysis revealed that
+    sentence_sha256: 85649d56217ff64a682cfffdb98dccedbc700b0e8e6185947c1acade187745ff
+    locator:
+      section: Results
+      figure_or_table: Figure 1B
+  - quote: Panel B labels the estimate as a hazard ratio of 4.07 and the interval as 2.36 to 7.03.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1B
+  claim_ids:
+  - PMC13012253.c01
+- discrepancy_id: PMC13012253.d02
+  kind: within_paper
+  statements:
+  - short_anchor: Multivariate Cox regression analysis identified
+    sentence_sha256: c3fbfb7dc12bed0c9ad1575b9f6effc8dd661f0c84f21384c61ce2851c883878
+    locator:
+      section: Results
+      figure_or_table: Figure 1C
+  - quote: The plotted grade comparison places low grade first and combines the remaining categories in the reference group.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1C
+  claim_ids:
+  - PMC13012253.c05
+- discrepancy_id: PMC13012253.d03
+  kind: within_paper
+  claim_ids:
+  - PMC13012253.c13
+  statements:
+  - short_anchor: IHC combined with IF demonstrated
+    sentence_sha256: bfa5012484c644c1f317ca340c205f09c99afa68cffe706573b7d427155607b1
+    locator:
+      section: Results
+      figure_or_table: Figure 1I
+  - short_anchor: I, Colocalization and relative quantification
+    sentence_sha256: 2c36d826b431e09ddfb77b1c64756c0b656364371e6e61debc662116ce51a54b
+    locator:
+      section: Results
+      figure_or_table: Figure 1I
+- discrepancy_id: PMC13012253.d04
+  kind: within_paper
+  statements:
+  - short_anchor: Among them, 34 patients (87.18%)
+    sentence_sha256: 7d3e6bf455caceccf52e71db7c2627fcb13d2b86b8b6241cce82a7690e06d08a
+    locator:
+      section: Results
+      figure_or_table: Figure 1L
+  - quote: Panel L presents 10 of 18 mild, 13 of 15 moderate and 5 of 6 severe cases above the low staining category. The three numerators
+      sum to 28.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1L
+  claim_ids:
+  - PMC13012253.c14

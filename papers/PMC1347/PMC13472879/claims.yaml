@@ -1,0 +1,391 @@
+schema_version: '0.4'
+paper_id: PMC13472879
+claims:
+- claim_id: PMC13472879.c01
+  subject:
+    kind: measured_outcome
+    label: Parkin abundance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: PRKN-null neurons
+  direction: decrease
+  context_id: 'null'
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    sentence_sha256: 3f9a520b55cf8913f4fe2a122ef9bed06483d42171cdabb0562b86540471b2a1
+    short_anchor: below the limit of quantification
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type neurons
+  significance: not_reported
+  notes: Below quantification in the null cells and 526.1 pg per mg total protein in wild-type cells.
+- claim_id: PMC13472879.c02
+  subject:
+    kind: measured_outcome
+    label: baseline neuronal TOM20 signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: PRKN-null neurons
+  direction: increase
+  context_id: 'null'
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 2ac9a0163daf79710884856455e80da96aec97bf5e46ac6fcfa577b2e72a2a63
+    short_anchor: higher TOM20 signal
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type neurons
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive difference with reported between-run heterogeneity.
+- claim_id: PMC13472879.c03
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: CCCP
+      id: CHEBI:3259
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: polyphosphoubiquitin signal
+  direction: 'null'
+  context_id: 'null'
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: a4f7a138ce5ed1d8d914089fb558b630d706e2111f2f340189298cf0f199f98c
+    short_anchor: did not induce
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated neurons of the same genotype
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    confidence: not_reported
+  notes: Overall lack of response stated in the text.
+- claim_id: PMC13472879.c04
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: CCCP
+      id: CHEBI:3259
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: TOM20-positive mitochondrial area
+  direction: 'null'
+  context_id: 'null'
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 2ac9a0163daf79710884856455e80da96aec97bf5e46ac6fcfa577b2e72a2a63
+    short_anchor: higher TOM20 signal
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated neurons of the same genotype
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    confidence: not_reported
+  notes: Overall lack of response with a reported exception in one assay run.
+- claim_id: PMC13472879.c05
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: CCCP
+      id: CHEBI:3259
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: polyphosphoubiquitin signal
+  direction: increase
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated neurons of the same genotype
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+    confidence: not_reported
+  notes: Direction in the wild-type controls. Statistical annotations vary by run.
+- claim_id: PMC13472879.c06
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: CCCP
+      id: CHEBI:3259
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: TOM20-positive mitochondrial area
+  direction: decrease
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated neurons of the same genotype
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+    confidence: not_reported
+  notes: Direction in the wild-type controls. Statistical annotations vary by run.
+- claim_id: PMC13472879.c07
+  subject:
+    kind: measured_outcome
+    label: ipsilateral TH-positive neuron count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lesioned mice in the oxidative lesion model, two weeks
+  direction: decrease
+  context_id: ox
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonlesioned control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Means of 282.3 versus 451.3 cells in Table 3.
+- claim_id: PMC13472879.c08
+  subject:
+    kind: measured_outcome
+    label: contralateral TH-positive neuron count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lesioned mice in the oxidative lesion model, two weeks
+  direction: 'null'
+  context_id: ox
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonlesioned control group
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13472879.c09
+  subject:
+    kind: measured_outcome
+    label: ipsilateral to contralateral TH-positive cell ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lesioned mice in the oxidative lesion model, two weeks
+  direction: decrease
+  context_id: ox
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonlesioned control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Mean ratios of 0.400 versus 0.692.
+- claim_id: PMC13472879.c10
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: Prkn
+      id: ENSMUSG00000023826
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: lesion severity
+  direction: 'null'
+  context_id: ox
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Discussion
+    sentence_sha256: f03efef105152ea777c00c08b3eff192abb9d128bb60f31324fe2e5b15be39ff
+    short_anchor: No differences in lesion severity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  notes: Authors report no genotype difference without providing the underlying comparison here.
+- claim_id: PMC13472879.c11
+  subject:
+    kind: measured_outcome
+    label: ipsilateral TH-positive neuron count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lesioned mice in the synucleinopathy model, one month
+  direction: decrease
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 7bbd3c5b25850251999096f3c4fd23d5e2d0306dda22e8fc6326732d370c4e7e
+    short_anchor: DA neuronal loss
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonlesioned control group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Means of 360.4 versus 551.1 cells in Table 4.
+- claim_id: PMC13472879.c12
+  subject:
+    kind: measured_outcome
+    label: ipsilateral TH-positive neuronal area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lesioned mice in the synucleinopathy model, one month
+  direction: decrease
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+  comparison:
+    type: two_group
+    comparator:
+      label: matched nonlesioned control group
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.085
+  notes: Lower mean without significant separation.
+- claim_id: PMC13472879.c13
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: Prkn
+      id: ENSMUSG00000023826
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: lesion severity
+  direction: 'null'
+  context_id: syn
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Discussion
+    sentence_sha256: f03efef105152ea777c00c08b3eff192abb9d128bb60f31324fe2e5b15be39ff
+    short_anchor: No differences in lesion severity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  notes: Authors report no genotype difference without providing the underlying comparison here.

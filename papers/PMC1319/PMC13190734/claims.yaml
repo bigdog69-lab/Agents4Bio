@@ -1,0 +1,293 @@
+schema_version: '0.4'
+paper_id: PMC13190734
+claims:
+- claim_id: PMC13190734.c01
+  subject:
+    kind: rna
+    label: SNHG9
+    id: ENSG00000255198
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+  direction: increase
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fish
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: Fluorescence in situ hybridization (FISH)
+    sentence_sha256: 558a5db7061768b0ab6580c7a9b0a62096b9b487c96982ba6bededed74032332
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy control liver
+  notes: Staining-positive area in liver biopsies.
+- claim_id: PMC13190734.c02
+  subject:
+    kind: protein
+    label: MAS1
+    id: ENSG00000130368
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+  direction: increase
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mas
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    short_anchor: Immunofluorescence (IF) staining revealed elevated
+    sentence_sha256: 75570359200a7b16e1ce37ec0dc98eb245e4e8bc7478c56db893fda3fe61d95d
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy control liver
+  notes: Staining-positive area in liver biopsies.
+- claim_id: PMC13190734.c03
+  subject:
+    kind: protein
+    label: PRKN
+    id: ENSG00000185345
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mito
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4G
+    short_anchor: IF analysis revealed elevated expression
+    sentence_sha256: ea6af9f8bf658303e4245f7f0dcf67bf1ec4fdbc103e3aa16c251a4b784d1f8e
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy control liver
+- claim_id: PMC13190734.c04
+  subject:
+    kind: protein
+    label: PINK1
+    id: ENSG00000158828
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mito
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4H
+    short_anchor: IF analysis revealed elevated expression
+    sentence_sha256: ea6af9f8bf658303e4245f7f0dcf67bf1ec4fdbc103e3aa16c251a4b784d1f8e
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy control liver
+- claim_id: PMC13190734.c05
+  subject:
+    kind: measured_outcome
+    label: LC3 and TOMM20 colocalization
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Drug-induced liver injury
+    id: MONDO:0005359
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mito
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4I
+    short_anchor: In parallel, enhanced colocalization of
+    sentence_sha256: cd27fb18d05f8bcc01a65ecebd08449c6a1f5a97fbea3940f1d5297a9912c9c1
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy control liver
+- claim_id: PMC13190734.c06
+  subject:
+    kind: measured_outcome
+    label: Alanine aminotransferase amount
+    id: OBA:2045399
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High hepatic SNHG9 signal
+  direction: decrease
+  context_id: high
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2G
+    short_anchor: Patients in the SNHG9-high group
+    sentence_sha256: 046d493a41272ca4a4ae9dbc5640c53c995d339225b9cc72535dc44886f39b79
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Low hepatic SNHG9 signal
+  notes: Strata defined by the median tissue signal among patients with liver injury.
+- claim_id: PMC13190734.c07
+  subject:
+    kind: measured_outcome
+    label: Serum aspartate aminotransferase level
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High hepatic SNHG9 signal
+  direction: decrease
+  context_id: high
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2G
+    short_anchor: Patients in the SNHG9-high group
+    sentence_sha256: 046d493a41272ca4a4ae9dbc5640c53c995d339225b9cc72535dc44886f39b79
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Low hepatic SNHG9 signal
+  notes: Strata defined by the median tissue signal among patients with liver injury.
+- claim_id: PMC13190734.c08
+  subject:
+    kind: measured_outcome
+    label: Necrotic tissue area fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High hepatic SNHG9 signal
+  direction: decrease
+  context_id: high
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2H
+    short_anchor: Patients in the SNHG9-high group
+    sentence_sha256: 046d493a41272ca4a4ae9dbc5640c53c995d339225b9cc72535dc44886f39b79
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Low hepatic SNHG9 signal
+  notes: Strata defined by the median tissue signal among patients with liver injury.
+- claim_id: PMC13190734.c09
+  subject:
+    kind: measured_outcome
+    label: Serum 2-hydroxy-2-methylbutyric acid concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Alanine aminotransferase amount
+    id: OBA:2045399
+  direction: decrease
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hmb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    short_anchor: To extend these findings to
+    sentence_sha256: 10a69e97c0eabe33e39715cc7e0f8224c848f219be445999b59fec16453eb07d
+  significance: significant
+  reported_stats:
+    correlation_coefficient: -0.8162
+    p_value: 0.0058
+    read_from_figure: true
+  comparison:
+    type: continuous
+- claim_id: PMC13190734.c10
+  subject:
+    kind: measured_outcome
+    label: Serum 2-hydroxy-2-methylbutyric acid concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Serum aspartate aminotransferase level
+  direction: decrease
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hmb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    short_anchor: To extend these findings to
+    sentence_sha256: 10a69e97c0eabe33e39715cc7e0f8224c848f219be445999b59fec16453eb07d
+  significance: significant
+  reported_stats:
+    correlation_coefficient: -0.7416
+    p_value: 0.0176
+    read_from_figure: true
+  comparison:
+    type: continuous

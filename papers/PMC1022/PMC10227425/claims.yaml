@@ -1,0 +1,277 @@
+schema_version: '0.4'
+paper_id: PMC10227425
+claims:
+- claim_id: PMC10227425.c01
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: immune-mediated acute liver injury
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  direction: increase
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC10227425.c02
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: immune-mediated acute liver injury
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  direction: increase
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC10227425.c03
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 3 in Figure 5H
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    sentence_sha256: b0d4d28d3f353bd7a1c5e784b881ad124ee417aaeccdba69ee698221d944325d
+    short_anchor: levels were dramatically decreased
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated liver injury group 2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direct bracket for group 3 versus 2. No comparison between the two treated groups.
+- claim_id: PMC10227425.c04
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 3 in Figure 5H
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    sentence_sha256: b0d4d28d3f353bd7a1c5e784b881ad124ee417aaeccdba69ee698221d944325d
+    short_anchor: levels were dramatically decreased
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated liver injury group 2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direct bracket for group 3 versus 2. No comparison between the two treated groups.
+- claim_id: PMC10227425.c05
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 3 in Figure 5H
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: fraction of liver area showing necrosis
+  direction: decrease
+  context_id: organ
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    sentence_sha256: 80c2ea018a73ef7b1fee1ab4286f5b75e549f8f7d10ae5686c348960676ec008
+    short_anchor: prevented ConA-induced liver damage
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated liver injury group 2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The separate treatment groups retain visible necrosis. Group numbers follow the key in panel H.
+- claim_id: PMC10227425.c06
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 4 in Figure 5H
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated liver injury group 2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direct bracket for group 4 versus 2. No comparison between the two treated groups.
+- claim_id: PMC10227425.c07
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 4 in Figure 5H
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated liver injury group 2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direct bracket for group 4 versus 2. No comparison between the two treated groups.
+- claim_id: PMC10227425.c08
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 4 in Figure 5H
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: fraction of liver area showing necrosis
+  direction: decrease
+  context_id: organ
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated liver injury group 2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The separate treatment groups retain visible necrosis. Group numbers follow the key in panel H.

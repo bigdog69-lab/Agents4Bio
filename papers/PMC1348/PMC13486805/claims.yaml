@@ -1,0 +1,346 @@
+schema_version: '0.4'
+paper_id: PMC13486805
+claims:
+- claim_id: PMC13486805.c01
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: lumbar ChAT-positive motor neuron density
+  direction: decrease
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 1122030595044a70d6df55eca6cd5eb1a1e4de93123f35dc98ceee1f6bea5f69
+    short_anchor: motor neuron losses observed
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated wild-type controls in this cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13486805.c02
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: mean lesser muscle fiber diameter
+  direction: decrease
+  context_id: earlymuscle
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated wild-type controls in this cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13486805.c03
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: lumbar ChAT-positive motor neuron density
+  direction: decrease
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated wild-type controls in this cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13486805.c04
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: mean lesser muscle fiber diameter
+  direction: decrease
+  context_id: adultmuscle
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2L
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated wild-type controls in this cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13486805.c05
+  subject:
+    kind: measured_outcome
+    label: serum phosphorylated neurofilament heavy chain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 22 in vehicle-only mice
+  direction: increase
+  context_id: progression
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  comparison:
+    type: two_group
+    comparator:
+      label: week 6 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison.
+- claim_id: PMC13486805.c06
+  subject:
+    kind: measured_outcome
+    label: rotarod latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 22 in vehicle-only mice
+  direction: decrease
+  context_id: progression
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+  comparison:
+    type: two_group
+    comparator:
+      label: week 9 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison.
+- claim_id: PMC13486805.c07
+  subject:
+    kind: measured_outcome
+    label: grip strength
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 22 in vehicle-only mice
+  direction: decrease
+  context_id: progression
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: c46f8b0b9936d55c49679ebdc36fc5acfb6a7a63985cf1088f0aa667852e2473
+    short_anchor: expected decline in grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: week 9 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison.
+- claim_id: PMC13486805.c08
+  subject:
+    kind: measured_outcome
+    label: compound muscle action potential amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 22 in vehicle-only mice
+  direction: decrease
+  context_id: progression
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: c46f8b0b9936d55c49679ebdc36fc5acfb6a7a63985cf1088f0aa667852e2473
+    short_anchor: expected decline in grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: week 6 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison.
+- claim_id: PMC13486805.c09
+  subject:
+    kind: measured_outcome
+    label: serum phosphorylated neurofilament heavy chain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 21 in vehicle-only mice
+  direction: increase
+  context_id: followup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+  comparison:
+    type: two_group
+    comparator:
+      label: week 5 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison.
+- claim_id: PMC13486805.c10
+  subject:
+    kind: measured_outcome
+    label: compound muscle action potential amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 21 in vehicle-only mice
+  direction: decrease
+  context_id: followup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  comparison:
+    type: two_group
+    comparator:
+      label: week 5 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison. The plot labels the endpoint as voltage despite a conflicting
+    legend.
+- claim_id: PMC13486805.c11
+  subject:
+    kind: measured_outcome
+    label: change in rotarod latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: week 22 in vehicle-only mice
+  direction: decrease
+  context_id: followup
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+  comparison:
+    type: two_group
+    comparator:
+      label: week 8 in the same arm
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive change in the group means. Attrition may affect the comparison.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC13486805.c10
+  statements:
+  - sentence_sha256: d2819bac20cf1eb5f339b2b6f7c2ee3e097e2b9fef53c5853a3a5f91b82b44cf
+    short_anchor: grip strength
+    locator:
+      section: Results
+  - sentence_sha256: 40dff091cb521d91a63421567b25aff7bf0ddf350e6c65e98c5209c1c8f898f4
+    short_anchor: AAV and ASO combo treatment
+    locator:
+      section: Results
+      figure_or_table: Figure 5D
