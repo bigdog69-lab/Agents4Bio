@@ -1,0 +1,956 @@
+schema_version: '0.4'
+paper_id: PMC9295845
+claims:
+- claim_id: PMC9295845.c01
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: increase
+  context_id: sleep8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    sentence_sha256: 8a22473281495ba07b4078bf342a2320a4e66a276b1e734a79265b0d5d72aa71
+    short_anchor: no significant change in NREMS
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c02
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: 'null'
+  context_id: sleep8
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c03
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during dark phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: increase
+  context_id: sleep8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c04
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: decrease
+  context_id: sleep8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c05
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: 'null'
+  context_id: sleep8
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c06
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during dark phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: decrease
+  context_id: sleep8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c07
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: increase
+  context_id: sleep8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8J
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c08
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during light phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: increase
+  context_id: sleep8
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8J
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c09
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during dark phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: 'null'
+  context_id: sleep8
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8J
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c10
+  subject:
+    kind: measured_outcome
+    label: NREM delta power
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Creb1 deficiency
+  direction: 'null'
+  context_id: sleep8
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8F
+    sentence_sha256: 8a22473281495ba07b4078bf342a2320a4e66a276b1e734a79265b0d5d72aa71
+    short_anchor: no significant change in NREMS
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Hourly profile. No single overall p value inferred.
+- claim_id: PMC9295845.c11
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: increase
+  context_id: sleep9
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9E
+    sentence_sha256: 5d90f5e06a2438ed2ef65f7cb464cb911cf232303b5b4c1b89d49e37eae9f4ea
+    short_anchor: marked hypersomnia
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c12
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: 'null'
+  context_id: sleep9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c13
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during dark phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: increase
+  context_id: sleep9
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c14
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: decrease
+  context_id: sleep9
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9H
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c15
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: 'null'
+  context_id: sleep9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9H
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c16
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during dark phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: decrease
+  context_id: sleep9
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9H
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c17
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during 24 hours
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: 'null'
+  context_id: sleep9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9J
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c18
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during light phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: decrease
+  context_id: sleep9
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9J
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c19
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during dark phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: 'null'
+  context_id: sleep9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9J
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c20
+  subject:
+    kind: measured_outcome
+    label: NREM delta power
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sik3 sleep-associated variant
+  direction: increase
+  context_id: sleep9
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9F
+    sentence_sha256: 5d90f5e06a2438ed2ef65f7cb464cb911cf232303b5b4c1b89d49e37eae9f4ea
+    short_anchor: marked hypersomnia
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Hourly profile. No single overall p value inferred.
+- claim_id: PMC9295845.c21
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: decrease
+  context_id: sleep11
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11F
+    sentence_sha256: d6916881f0d51dca0795785107148e30522f3ff1c421b405b07e817306485de8
+    short_anchor: reduction in daily NREMS
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c22
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: 'null'
+  context_id: sleep11
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11F
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c23
+  subject:
+    kind: measured_outcome
+    label: NREM sleep time during dark phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: decrease
+  context_id: sleep11
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11F
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c24
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during 24 hours
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: increase
+  context_id: sleep11
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11I
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c25
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: 'null'
+  context_id: sleep11
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11I
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c26
+  subject:
+    kind: measured_outcome
+    label: wakefulness time during dark phase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: increase
+  context_id: sleep11
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11I
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c27
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during 24 hours
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: 'null'
+  context_id: sleep11
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11K
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Full-day comparison.
+- claim_id: PMC9295845.c28
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during light phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: 'null'
+  context_id: sleep11
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11K
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c29
+  subject:
+    kind: measured_outcome
+    label: REM sleep time during dark phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: 'null'
+  context_id: sleep11
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 11K
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Separate phase-specific comparison.
+- claim_id: PMC9295845.c30
+  subject:
+    kind: measured_outcome
+    label: NREM delta power
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lower Sik3 activity in the Sleepy cohort
+  direction: decrease
+  context_id: sleep11
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11G
+    sentence_sha256: d6916881f0d51dca0795785107148e30522f3ff1c421b405b07e817306485de8
+    short_anchor: reduction in daily NREMS
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls in the same background
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Hourly profile. No single overall p value inferred.
+- claim_id: PMC9295845.c31
+  subject:
+    kind: measured_outcome
+    label: baseline sleep phenotype
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined orexin receptor deficiency
+  direction: 'null'
+  context_id: narco
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f651c593ba29545e30dc3a9e751ea194897bcb95e2a67e13b33486a4dc79589a
+    short_anchor: no sleep abnormality
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  significance: not_tested
+  notes: No overt abnormality initially observed.
+- claim_id: PMC9295845.c32
+  subject:
+    kind: measured_outcome
+    label: narcolepsy-like wake-to-REM transitions
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: combined orexin receptor deficiency
+  direction: present
+  context_id: narco
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12D
+    sentence_sha256: e2a54292077e476ddaa1df490bc7e590c328c4787027e1900d11ae79265627d3
+    short_anchor: frequent narcolepsy-like episodes
+  significance: not_tested
+  notes: Observed in three of eight mice during the subsequent assessment.
+- claim_id: PMC9295845.c33
+  subject:
+    kind: measured_outcome
+    label: absence of observed cataplexy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: combined orexin receptor deficiency
+  direction: present
+  context_id: narco
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 34b0454380d395e8f86b8509240fbf4a6a29ff17bd209e83c9830c9ee56e7fdd
+    short_anchor: did not observe cataplexy
+  significance: not_tested
+  notes: Video review during the episodes.

@@ -1,0 +1,99 @@
+schema_version: '0.4'
+paper_id: PMC7704764
+models: []
+contexts:
+- context_id: ihc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type:
+  - kind: cell_type
+    label: cochlear inner hair cell
+    id: CL:0000589
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: neonatal
+- context_id: aud
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: early postnatal hearing and morphology in Ush1c-associated deafness
+- context_id: vor
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: postnatal vestibular physiology
+- context_id: nerve
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: vestibular nerve
+    id: UBERON:0003723
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: postnatal vestibular physiology
+experiments:
+- experiment_id: e01
+  locator: Figure 2C
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: ihc
+  reported_n: 8 treated, 8 untreated and 16 heterozygote cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3B
+  assay: UNRESOLVED:auditory brainstem response test
+  design: controlled_laboratory_experiment
+  context_id: aud
+  reported_n: 35 treated and 10 untreated mutants, 10 unaffected controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3C
+  assay: UNRESOLVED:distortion product otoacoustic emissions
+  design: controlled_laboratory_experiment
+  context_id: aud
+  reported_n: 35 treated and 10 untreated mutants, 10 unaffected controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 6A
+  assay: UNRESOLVED:vestibulo-ocular reflex test
+  design: controlled_laboratory_experiment
+  context_id: vor
+  reported_n: 5 treated and 8 untreated mutants, 3 hearing controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 7D
+  assay: OBI:0002176
+  design: controlled_laboratory_experiment
+  context_id: nerve
+  reported_n: 120 treated, 48 untreated and 113 wild-type afferents from 3 mice in each group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 8D
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: aud
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

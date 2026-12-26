@@ -1,0 +1,1113 @@
+schema_version: '0.4'
+paper_id: PMC8139829
+claims:
+- claim_id: PMC8139829.c01
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dNUDT21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: Interestingly, there was also a slight but significant increase in intron detention in methionine-replete media (Figure 2F, blue),
+      further supporting a role for CFIm25 in the regulation of MAT2A intron detention.
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c02
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dNUDT21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: CFIm25 depletion using two independent siRNAs increased intron detention under methionine-free conditions, phenocopying METTL16
+      depletion (Figure 2F, red).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c03
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: decreases
+  object:
+    kind: chemical
+    label: S-adenosyl-L-methionine
+    id: CHEBI:15414
+  direction: decrease
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sNUDT21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    quote: Finally, we assessed SAM levels in cells depleted of CFIm25 and found that, like METTL16, depletion of CFIm25 decreased intracellular
+      SAM levels under methionine-rich conditions (Figure 2I).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c04
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: decreases
+  object:
+    kind: chemical
+    label: S-adenosyl-L-methionine
+    id: CHEBI:15414
+  direction: decrease
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hsNUDT21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Similar to 293A-TOA cells (Figure 2I), SAM levels decreased upon METTL16 or CFIm25 depletion in HCT116 cells (Figure 3C).
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c05
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: decreases
+  object:
+    kind: rna
+    label: MAT2A
+    id: ENSG00000168906
+  direction: decrease
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hrNUDT21
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S3A
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Parental cells only, mature mRNA.
+- claim_id: PMC8139829.c06
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: decreases
+  object:
+    kind: rna
+    label: MAT2A
+    id: ENSG00000168906
+  direction: decrease
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hrNUDT21
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S3A
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Parental cells only, mature mRNA.
+- claim_id: PMC8139829.c07
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dMETTL16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c08
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dMETTL16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c09
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: decreases
+  object:
+    kind: chemical
+    label: S-adenosyl-L-methionine
+    id: CHEBI:15414
+  direction: decrease
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sMETTL16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    quote: Finally, we assessed SAM levels in cells depleted of CFIm25 and found that, like METTL16, depletion of CFIm25 decreased intracellular
+      SAM levels under methionine-rich conditions (Figure 2I).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c10
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: decreases
+  object:
+    kind: chemical
+    label: S-adenosyl-L-methionine
+    id: CHEBI:15414
+  direction: decrease
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hsMETTL16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Similar to 293A-TOA cells (Figure 2I), SAM levels decreased upon METTL16 or CFIm25 depletion in HCT116 cells (Figure 3C).
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c11
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: decreases
+  object:
+    kind: rna
+    label: MAT2A
+    id: ENSG00000168906
+  direction: decrease
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hrMETTL16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S3A
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Parental cells only, mature mRNA.
+- claim_id: PMC8139829.c12
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: METTL16
+    id: ENSG00000127804
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    quote: CFIm25 knockdown did not affect METTL16 expression (Figure 2G), so CFIm25 does not regulate MAT2A expression by manipulation of
+      METTL16 abundance.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c13
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pair
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: METTL16
+        id: ENSG00000127804
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c14
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pair
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    quote: Indeed, co-depletion had no greater effects on MAT2A RNA than depletion of each individual factor (Figure 2H).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine replete
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: METTL16
+        id: ENSG00000127804
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: METTL16 loss alone
+  notes: No additional change beyond that seen with individual loss.
+- claim_id: PMC8139829.c15
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pair
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: METTL16
+        id: ENSG00000127804
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c16
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pair
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    quote: Indeed, co-depletion had no greater effects on MAT2A RNA than depletion of each individual factor (Figure 2H).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: METTL16
+        id: ENSG00000127804
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: METTL16 loss alone
+  notes: No additional change beyond that seen with individual loss.
+- claim_id: PMC8139829.c17
+  subject:
+    kind: measured_outcome
+    label: Minor high mobility MAT2A RNA bands
+  predicate: occurs_in
+  object:
+    kind: cell_line
+    label: 293A-TOA
+  direction: present
+  context_id: k
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - iso
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    quote: Two low-abundance bands of higher mobility were observed in 293A-TOA cells, either or both of which could be an APA product (Figure
+      2-figure supplement 2A).
+  significance: not_tested
+  reported_stats:
+    band_count: 2
+  notes: One consistent with alternative polyadenylation, the other of uncertain origin.
+- claim_id: PMC8139829.c18
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Methionine deprivation
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Abundance of minor MAT2A RNA isoforms
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - isom
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    quote: Importantly, neither was responsive to methionine levels nor depletion of METTL16 or CFIm25 (Figure 2-figure supplement 2A).
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Methionine-replete cells
+- claim_id: PMC8139829.c19
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Abundance of minor MAT2A RNA isoforms
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ison
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    quote: Importantly, neither was responsive to methionine levels nor depletion of METTL16 or CFIm25 (Figure 2-figure supplement 2A).
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c20
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Abundance of minor MAT2A RNA isoforms
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - isoa
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    quote: Importantly, neither was responsive to methionine levels nor depletion of METTL16 or CFIm25 (Figure 2-figure supplement 2A).
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c21
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Methionine deprivation
+  predicate: increases
+  object:
+    kind: rna
+    label: MAT2A
+    id: ENSG00000168906
+  direction: increase
+  context_id: h
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ind
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+  significance: not_reported
+  reported_stats:
+    approximate: true
+    read_from_figure: true
+    fold_change: 15
+  comparison:
+    type: two_group
+    comparator:
+      label: Parental cells at baseline
+    time:
+      label: Six hours
+- claim_id: PMC8139829.c22
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Distal polyadenylation site usage
+  direction: decrease
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - apa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: Consistent with previous reports that depletion of CFIm25 favors the use of proximal poly(A) sites, the overwhelming majority
+      of changes were reductions in the percent distal usage (PDU) of poly(A) sites (Figure 3D).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Shortening predominated across genes with a detectable change.
+- claim_id: PMC8139829.c23
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF6
+      id: ENSG00000111605
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - CPSF6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: 'Depletion of CFIm59 with two different siRNAs individually or in combination had no significant effects on MAT2A intron detention,
+      while depletion of CFIm68 had modest effect for only one siRNA (Figure 5A-B; #1).'
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Small change seen with only one of the two individual perturbations. The other and the pooled result lacked a significant increase.
+- claim_id: PMC8139829.c24
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF7
+      id: ENSG00000149532
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - CPSF7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: 'Depletion of CFIm59 with two different siRNAs individually or in combination had no significant effects on MAT2A intron detention,
+      while depletion of CFIm68 had modest effect for only one siRNA (Figure 5A-B; #1).'
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c25
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF3
+      id: ENSG00000119203
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: 'null'
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - CPSF3
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Low values similar to controls. A formal null test is not reported.
+- claim_id: PMC8139829.c26
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF7
+      id: ENSG00000149532
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: In contrast, co-depletion of CFIm68 and CFIm59 increased intron detention upon methionine depletion, with a significant increase
+      in intron detention relative to CFIm68 knockdown alone (Figure 5A-B).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: CPSF6
+        id: ENSG00000111605
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: CPSF6 loss alone
+  notes: Individual subunit stability may depend on other complex members.
+- claim_id: PMC8139829.c27
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF6
+      id: ENSG00000111605
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: In contrast, co-depletion of CFIm68 and CFIm59 increased intron detention upon methionine depletion, with a significant increase
+      in intron detention relative to CFIm68 knockdown alone (Figure 5A-B).
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: CPSF7
+        id: ENSG00000149532
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC8139829.c28
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - curvem
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+    time:
+      label: Twelve hours
+- claim_id: PMC8139829.c29
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - curven
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+    time:
+      label: Twelve hours
+- claim_id: PMC8139829.c30
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF6
+      id: ENSG00000111605
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: MAT2A intron detention
+  direction: increase
+  context_id: k
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - curvecf
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: Methionine deprivation
+  - role: with
+    entity:
+      action: knockdown
+      entity:
+        kind: gene
+        label: CPSF7
+        id: ENSG00000149532
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+    time:
+      label: Twelve hours

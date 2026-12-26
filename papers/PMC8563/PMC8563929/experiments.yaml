@@ -1,0 +1,125 @@
+schema_version: '0.4'
+paper_id: PMC8563929
+models: []
+contexts:
+- context_id: a
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Retinal pigment epithelial cell
+    id: CL:0002586
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Differentiated retinal epithelium
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Retinal pigment epithelial cell
+    id: CL:0002586
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Outgrowing epithelial monolayer
+experiments:
+- experiment_id: mr
+  locator: Figure 2C
+  assay: EFO:0022944
+  context_id: a
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rna
+  locator: Figure 3D
+  assay: UNRESOLVED:reverse transcription PCR assay
+  context_id: a
+  design: cross_sectional
+  reported_n: Two human stem cell lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: m
+  locator: Figure 3B
+  assay: OBI:0003854
+  context_id: b
+  design: cross_sectional
+  reported_n: Two human stem cell lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: p
+  locator: Figure 3C
+  assay: EFO:0022944
+  context_id: b
+  design: cross_sectional
+  reported_n: Two human stem cell lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ep
+  locator: Figure 3E
+  assay: OBI:0003855
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: se
+  locator: Figure 3G
+  assay: OBI:0000661
+  context_id: b
+  design: cross_sectional
+  reported_n: Six wells per line and four reference wells
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cont
+  locator: Figure 4C-D
+  assay: EFO:0022944
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rep
+  locator: Supplementary Figure 4
+  assay: EFO:0022944
+  context_id: b
+  design: cross_sectional
+  reported_n: Two replicates per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: def
+  locator: Figure 4B
+  assay: OBI:0003854
+  context_id: b
+  design: cross_sectional
+  reported_n: Three control wells
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: loss
+  locator: Figure 4E-F
+  assay: OBI:0000661
+  context_id: b
+  design: cross_sectional
+  reported_n: Four control wells in two experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

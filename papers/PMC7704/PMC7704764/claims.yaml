@@ -1,0 +1,490 @@
+schema_version: '0.4'
+paper_id: PMC7704764
+claims:
+- claim_id: PMC7704764.c01
+  subject:
+    kind: measured_outcome
+    label: maximal mechanotransduction current magnitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: ihc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: eab4a3a15069a1f78102776a2f1d3162b3d3ffb4715d1be6de9a0807c2c40efc
+    short_anchor: Significantly larger MET currents
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean 257 versus 80 pA. The caption and plotted markers support p < 0.001. Results prose reverses the inequality.
+- claim_id: PMC7704764.c02
+  subject:
+    kind: measured_outcome
+    label: maximal mechanotransduction current magnitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: decrease
+  context_id: ihc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 2523a502052810136d53e0a97d21e6014948a8cbf8b81e5fabec6b379af28c02
+    short_anchor: remained smaller than IHC currents
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Control mean 440 pA.
+- claim_id: PMC7704764.c03
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: decrease
+  context_id: aud
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: da9b65e98ad76e09cd71f7608ce5c245693e5d7c6f58969c46c34f9cb4799894
+    short_anchor: significant over the entire frequency range
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Group averages throughout the frequency range.
+- claim_id: PMC7704764.c04
+  subject:
+    kind: measured_outcome
+    label: otoacoustic emission threshold
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: decrease
+  context_id: aud
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3C
+    sentence_sha256: 566f7a89dff083382a544d368f09602a468c42fe75ca690de776e01f80a9e926
+    short_anchor: reduction in the average DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Mid-frequency range.
+- claim_id: PMC7704764.c05
+  subject:
+    kind: measured_outcome
+    label: otoacoustic emission threshold
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: 'null'
+  context_id: aud
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Nonsignificant at the two endpoints of the frequency range.
+- claim_id: PMC7704764.c06
+  subject:
+    kind: measured_outcome
+    label: rotational vestibulo-ocular reflex gain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: vor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 77e9e6fbda051c4388008caf7f511ab919e10e1e752d592a793c31adc12ae1b6
+    short_anchor: significant recovery of the rotational
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC7704764.c07
+  subject:
+    kind: measured_outcome
+    label: rotational vestibulo-ocular reflex phase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: 'null'
+  context_id: vor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: e31e4868fe53b297cc17d042f9b01ebacb9d3c52d25e02c0e0df14cc8b0c96d5
+    short_anchor: comparable VOR phases
+  comparison:
+    type: two_group
+    comparator:
+      label: hearing controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as comparable. Phase was undetermined in the untreated mutants. The paper calls the comparator wild type while the plotted legend
+    labels it 216GA.
+- claim_id: PMC7704764.c08
+  subject:
+    kind: measured_outcome
+    label: pooled spontaneous vestibular afferent firing rate
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Ush1c 216AA
+  direction: decrease
+  context_id: nerve
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: 6f3c89f43c6279acdd4fa83ffb9adfb8030fd4b04f9691ec256d11c0038b3559
+    short_anchor: lower spontaneous firing rates
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: The pooled comparison is marked significant. Afferents are nested within three mice in each group.
+- claim_id: PMC7704764.c09
+  subject:
+    kind: measured_outcome
+    label: pooled spontaneous vestibular afferent firing rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: nerve
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: fc3feacfbee50e7f00c58e0090a7596216cdb5f8e4c909de82b1f0a91c43c803
+    short_anchor: restored the spontaneous firing rate
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: The treatment bracket spans the pooled bars. The narrative also describes both subtypes but the graph lacks separate treatment brackets by
+    subtype.
+- claim_id: PMC7704764.c10
+  subject:
+    kind: measured_outcome
+    label: rotation-responsive afferent fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: nerve
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 535db193922751e84ce533964a93b943880062b2e931c8350e071b4b25e4f301
+    short_anchor: percentage of afferents responsive
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: not_reported
+  notes: 27.5% versus 16.7%, with 49.6% in the wild-type group.
+- claim_id: PMC7704764.c11
+  subject:
+    kind: measured_outcome
+    label: irregular afferent sensitivity to rotation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: nerve
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    sentence_sha256: 3c8734b3f7fa23a5fd98945ec9278a7dc7c1d1c8a8ac1a95f991415fb68f1e33
+    short_anchor: partially restored the irregular
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0145
+  notes: One-tailed test.
+- claim_id: PMC7704764.c12
+  subject:
+    kind: measured_outcome
+    label: regular afferent sensitivity to rotation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: 'null'
+  context_id: nerve
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    sentence_sha256: 3c8734b3f7fa23a5fd98945ec9278a7dc7c1d1c8a8ac1a95f991415fb68f1e33
+    short_anchor: partially restored the irregular
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No restoration reported in regular afferents.
+- claim_id: PMC7704764.c13
+  subject:
+    kind: measured_outcome
+    label: vestibular afferent firing irregularity
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Ush1c 216AA
+  direction: decrease
+  context_id: nerve
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 6a390e58d5d5d10109eae9215ffe0c2fcf9c4ae4b7c424e4bee9447b710b028a
+    short_anchor: less irregular
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Two stars correspond to p ≤ 0.01.
+- claim_id: PMC7704764.c14
+  subject:
+    kind: measured_outcome
+    label: vestibular afferent firing irregularity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: nerve
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 802fea8446729288891aa9ba5c95dbcc3f923ff2865e831166211dda02f9ae98
+    short_anchor: increased irregularity of vestibular afferents
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.003
+- claim_id: PMC7704764.c15
+  subject:
+    kind: measured_outcome
+    label: outer hair cell bundle organization
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: aud
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    sentence_sha256: 92c1fb00016bbe1f02589c2e1c1beede8fee0df1526570c07fe28062d8dfe9ac
+    short_anchor: significantly improved morphology
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Appearance improved across cochlear regions. Typical wild-type morphology remained incomplete.
+- claim_id: PMC7704764.c16
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: antisense treatment of Ush1c-deficient mice
+  direction: increase
+  context_id: aud
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 3f88f69116fb907f294daf2c0ff166c983aac42894cb7cc2a6b966ac9bc7a60e
+    short_anchor: increased numbers of OHCs
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Ush1c-deficient mice
+  significance: not_reported
+  notes: Reported across the cochlea.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC7704764.c01
+  statements:
+  - sentence_sha256: eab4a3a15069a1f78102776a2f1d3162b3d3ffb4715d1be6de9a0807c2c40efc
+    short_anchor: Significantly larger MET currents
+    locator:
+      section: Results
+  - sentence_sha256: 1b8a82ce08105ca463d01452f13bd69e3ed34a69f7b6949bd9b589fa4d58363b
+    short_anchor: Average maximal MET currents
+    locator:
+      section: Figure legend
+      figure_or_table: Figure 2C
