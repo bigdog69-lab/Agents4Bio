@@ -1,0 +1,482 @@
+schema_version: '0.4'
+paper_id: PMC13043737
+claims:
+- claim_id: PMC13043737.c01
+  subject:
+    kind: measured_outcome
+    label: number of hindbrain central arteries
+  predicate: differs_between
+  object:
+    kind: variant
+    label: mmp25b-null zebrafish
+  direction: decrease
+  context_id: hindbrain
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+  comparison:
+    type: two_group
+    comparator:
+      label: reference embryos indicated by the common bracket in Figure 2C
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Constitutive mutant observations. The bracket starts at the common scrambled control, not the wild-type bar.
+- claim_id: PMC13043737.c02
+  subject:
+    kind: measured_outcome
+    label: number of trunk intersegmental vessels
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: mmp25b-null zebrafish
+  direction: 'null'
+  context_id: trunk
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type embryos
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Similar plotted medians. No significance bracket for the pair.
+- claim_id: PMC13043737.c03
+  subject:
+    kind: measured_outcome
+    label: number of hindbrain central arteries
+  predicate: differs_between
+  object:
+    kind: variant
+    label: mmp25a and mmp25b double-null zebrafish
+  direction: decrease
+  context_id: hindbrain
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+  comparison:
+    type: two_group
+    comparator:
+      label: reference embryos indicated by the common bracket in Figure 2C
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Constitutive mutant observations. The bracket starts at the common scrambled control, not the wild-type bar.
+- claim_id: PMC13043737.c04
+  subject:
+    kind: measured_outcome
+    label: number of trunk intersegmental vessels
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: mmp25a and mmp25b double-null zebrafish
+  direction: 'null'
+  context_id: trunk
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type embryos
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Similar plotted medians. No significance bracket for the pair.
+- claim_id: PMC13043737.c05
+  subject:
+    kind: measured_outcome
+    label: incidence of seizure-like behavior
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Cldn5 mosaic cohort
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 28fc23b8f79078fd4c8097e1020b216e864b0a6f00e2dc67e4a389429e15b91e
+    short_anchor: seizure-like behaviors
+  comparison:
+    type: survival
+    comparator:
+      label: matched control cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0016
+  notes: The plot shows eight of nine animals with events, while the text implies all animals.
+- claim_id: PMC13043737.c06
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Cldn5 mosaic cohort
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: f123868a626c3455dfa9636d83d0d68506bc0d6ae99c911b1a8518af8ccd4684
+    short_anchor: leakage across the BBB
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0018
+- claim_id: PMC13043737.c07
+  subject:
+    kind: measured_outcome
+    label: incidence of seizure-like behavior
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Slc2a1 mosaic cohort
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 28fc23b8f79078fd4c8097e1020b216e864b0a6f00e2dc67e4a389429e15b91e
+    short_anchor: seizure-like behaviors
+  comparison:
+    type: survival
+    comparator:
+      label: matched control cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0074
+  notes: All three animals in this group showed events. This arm came from one litter.
+- claim_id: PMC13043737.c08
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Slc2a1 mosaic cohort
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: f123868a626c3455dfa9636d83d0d68506bc0d6ae99c911b1a8518af8ccd4684
+    short_anchor: leakage across the BBB
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No overt leakage reported. No specific P value is shown.
+- claim_id: PMC13043737.c09
+  subject:
+    kind: measured_outcome
+    label: incidence of seizure-like behavior
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Ctnnb1 mosaic cohort
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 28fc23b8f79078fd4c8097e1020b216e864b0a6f00e2dc67e4a389429e15b91e
+    short_anchor: seizure-like behaviors
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No events apparent in either group. No exact P value is shown.
+- claim_id: PMC13043737.c10
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Ctnnb1 mosaic cohort
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: f123868a626c3455dfa9636d83d0d68506bc0d6ae99c911b1a8518af8ccd4684
+    short_anchor: leakage across the BBB
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0011
+- claim_id: PMC13043737.c11
+  subject:
+    kind: measured_outcome
+    label: incidence of seizure-like behavior
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Mmp25 mosaic cohort
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 28fc23b8f79078fd4c8097e1020b216e864b0a6f00e2dc67e4a389429e15b91e
+    short_anchor: seizure-like behaviors
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No events apparent in either group. No exact P value is shown.
+- claim_id: PMC13043737.c12
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Mmp25 mosaic cohort
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: f123868a626c3455dfa9636d83d0d68506bc0d6ae99c911b1a8518af8ccd4684
+    short_anchor: leakage across the BBB
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No overt leakage reported. No specific P value is shown.
+- claim_id: PMC13043737.c13
+  subject:
+    kind: measured_outcome
+    label: incidence of seizure-like behavior
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Ikbkg mosaic cohort
+  direction: 'null'
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: e5c1e68bc72b1e610fc17e481e4b7fac6a6203085574d6362706b85c8a801ec3
+    short_anchor: did not display epileptic seizures
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No events apparent in either group. No exact P value is shown.
+- claim_id: PMC13043737.c14
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Ikbkg mosaic cohort
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: b91baa48b754de2db271d488749558b586cec703c74060c96f89b76d90c435fc
+    short_anchor: role in protecting the BBB
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13043737.c15
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Mmp25 heterozygotes
+  direction: 'null'
+  context_id: constitutive
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No evidence of excess leakage. No reported pairwise test.
+- claim_id: PMC13043737.c16
+  subject:
+    kind: measured_outcome
+    label: blood-brain barrier permeability
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Mmp25 homozygous nulls
+  direction: 'null'
+  context_id: constitutive
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 13463816d12e1412d2e4f7b8b6c89cc71f712c15d8594600d88799e3c50e093c
+    short_anchor: absence of BBB leakage
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No evidence of excess leakage. No reported pairwise test.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC13043737.c05
+  statements:
+  - sentence_sha256: 28fc23b8f79078fd4c8097e1020b216e864b0a6f00e2dc67e4a389429e15b91e
+    short_anchor: seizure-like behaviors
+    locator:
+      section: Results
+  - sentence_sha256: 8de954400d808595356e041502197542e19cbd69204afcf51fb4cd4259b700f6
+    short_anchor: 6Mice BBB dysfunction-related seizures and
+    locator:
+      section: Results
+      figure_or_table: Figure 6A

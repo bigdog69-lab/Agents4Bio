@@ -1,0 +1,109 @@
+schema_version: '0.4'
+paper_id: PMC12914055
+models: []
+contexts:
+- context_id: db
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Regenerating liver
+- context_id: organ
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+experiments:
+- experiment_id: sp
+  locator: Figure 5F,I
+  assay: EFO:0008994
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Spatial mouse liver time series from the CNGB atlas
+    use: reused
+    source_kind: atlas
+    locatable: false
+- experiment_id: iron
+  locator: Supplementary Figure 9B
+  assay: EFO:0008994
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Spatial mouse liver time series from the CNGB atlas
+    use: reused
+    source_kind: atlas
+    locatable: false
+- experiment_id: lip
+  locator: Figure 5H
+  assay: OBI:0001271
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: Three per group at each time
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Circadian mouse liver recovery profiles
+    use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE180012
+    locatable: true
+- experiment_id: confirm
+  locator: Supplementary Figure 9C
+  assay: OBI:0001271
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Circadian mouse liver recovery profiles
+    use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE180012
+    locatable: true
+- experiment_id: fat
+  locator: Figure 5G
+  assay: OBI:0600020
+  context_id: organ
+  design: cross_sectional
+  reported_n: Repeated in multiple independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: uptake
+  locator: Supplementary Figure 9F-G
+  assay: OBI:0001271
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

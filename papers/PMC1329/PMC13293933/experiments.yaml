@@ -1,0 +1,1423 @@
+schema_version: '0.4'
+paper_id: PMC13293933
+models:
+- model_id: het
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: expression studies
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: cortex
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: cortical phenotyping
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: hip
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: brain phenotyping
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: surv
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: through postnatal day 150
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: eeg
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: prefrontal cortex
+    id: UBERON:0000451
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adults
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: sz
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adults, seizure cohort
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: post21F
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: postnatal day 21
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: post21G
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: postnatal day 21
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: post60F
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: postnatal day 60
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: post60G
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: postnatal day 60
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: main
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2–3 months, main behavioral cohort
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: mainhet
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2–3 months, main behavioral cohort, mutant
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: mainwt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2–3 months, main behavioral cohort, wild type
+  strain_or_population: C57BL/6J
+- context_id: replication
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2–3 months, replication behavioral cohort
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: replicationhet
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2–3 months, replication behavioral cohort, mutant
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: replicationwt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2–3 months, replication behavioral cohort, wild type
+  strain_or_population: C57BL/6J
+- context_id: refpfc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: prefrontal cortex
+    id: UBERON:0000451
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult spectral analysis, matched reference arms
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: refctx
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: structural cohort, matched reference arms
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: refbeh
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: behavior and survival cohort, matched reference arms
+  model_id: het
+  strain_or_population: C57BL/6J
+- context_id: refsz
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: seizure cohort, matched reference arms
+  model_id: het
+  strain_or_population: C57BL/6J
+experiments:
+- experiment_id: e01
+  locator: Figure S1C
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e02
+  locator: Figure S1E
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e03
+  locator: Figure S1F
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: post21F
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e04
+  locator: Figure S1G
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: post21G
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e05
+  locator: Figure S1F
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: post60F
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e06
+  locator: Figure S1G
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: post60G
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e07
+  locator: Figure 1E
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: surv
+  reported_n: 20
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e08
+  locator: Figure 1K
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: main
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e09
+  locator: Figure 1L
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: main
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e10
+  locator: Figure 1N
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: main
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e11
+  locator: Figure 1O
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: main
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e12
+  locator: Figure 1P
+  assay: UNRESOLVED:Barnes maze
+  design: controlled_laboratory_experiment
+  context_id: main
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e13
+  locator: Figure 1I
+  assay: UNRESOLVED:three-chamber social interaction test
+  design: controlled_laboratory_experiment
+  context_id: mainhet
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 1G
+  assay: UNRESOLVED:three-chamber social interaction test
+  design: controlled_laboratory_experiment
+  context_id: mainhet
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure S1I
+  assay: UNRESOLVED:novel object recognition test
+  design: controlled_laboratory_experiment
+  context_id: mainhet
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure S1K
+  assay: UNRESOLVED:novel object recognition test
+  design: controlled_laboratory_experiment
+  context_id: mainhet
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure S1M
+  assay: UNRESOLVED:novel object recognition test
+  design: controlled_laboratory_experiment
+  context_id: mainhet
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 1I
+  assay: UNRESOLVED:three-chamber social interaction test
+  design: controlled_laboratory_experiment
+  context_id: mainwt
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 1G
+  assay: UNRESOLVED:three-chamber social interaction test
+  design: controlled_laboratory_experiment
+  context_id: mainwt
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure S1I
+  assay: UNRESOLVED:novel object recognition test
+  design: controlled_laboratory_experiment
+  context_id: mainwt
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure S1K
+  assay: UNRESOLVED:novel object recognition test
+  design: controlled_laboratory_experiment
+  context_id: mainwt
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure S1M
+  assay: UNRESOLVED:novel object recognition test
+  design: controlled_laboratory_experiment
+  context_id: mainwt
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure S2D
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: replication
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e24
+  locator: Figure S2E
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: replication
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e25
+  locator: Figure S2G
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: replication
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e26
+  locator: Figure S2H
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: replication
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e27
+  locator: Figure S2I
+  assay: UNRESOLVED:Barnes maze
+  design: controlled_laboratory_experiment
+  context_id: replication
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e28
+  locator: Figure S2B
+  assay: UNRESOLVED:three-chamber social interaction test
+  design: controlled_laboratory_experiment
+  context_id: replicationhet
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure S2B
+  assay: UNRESOLVED:three-chamber social interaction test
+  design: controlled_laboratory_experiment
+  context_id: replicationwt
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 1R
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: sz
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e31
+  locator: Figure 1S
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: sz
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 1T
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: sz
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 1D
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e34
+  locator: Figure 2B
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e35
+  locator: Figure 2D
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e36
+  locator: Figure 2F
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e37
+  locator: Figure 2H
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e38
+  locator: Figure 2J
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e39
+  locator: Figure S3C-E
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e40
+  locator: Figure 2J
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e41
+  locator: Figure S3C-E
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e42
+  locator: Figure 2J
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e43
+  locator: Figure S3C-E
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e44
+  locator: Figure 2J
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e45
+  locator: Figure S3C-E
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e46
+  locator: Figure 2K
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: hip
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e47
+  locator: Figure S3C-E
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: hip
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e48
+  locator: Figure 2M
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: eeg
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e49
+  locator: Figure 2N
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: eeg
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e50
+  locator: Figure 2O
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: eeg
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e51
+  locator: Figure 2Q
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: eeg
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e52
+  locator: Figure 2R
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: eeg
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e53
+  locator: Figure 3D
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: refbeh
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e54
+  locator: Figure 3I
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3 stated and 4 plotted per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e55
+  locator: Figure 3J
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: refbeh
+  reported_n: 20
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e56
+  locator: Figure 4D
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e57
+  locator: Figure 4F
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e58
+  locator: Figure 6D
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: refbeh
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e59
+  locator: Figure 6E
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: refbeh
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e60
+  locator: Figure 6F
+  assay: UNRESOLVED:Barnes maze
+  design: controlled_laboratory_experiment
+  context_id: refbeh
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e61
+  locator: Figure 6F
+  assay: UNRESOLVED:Barnes maze
+  design: controlled_laboratory_experiment
+  context_id: refbeh
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e62
+  locator: Figure 6G
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refsz
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e63
+  locator: Figure 4H
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e64
+  locator: Figure 4H
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e65
+  locator: Figure 4H
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e66
+  locator: Figure 4H
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: refctx
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e67
+  locator: Figure 5B
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e68
+  locator: Figure 5H
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e69
+  locator: Figure 5B
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e70
+  locator: Figure 5H
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e71
+  locator: Figure 5B
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e72
+  locator: Figure 5H
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e73
+  locator: Figure 5B
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e74
+  locator: Figure 5H
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e75
+  locator: Figure 5B
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e76
+  locator: Figure 5H
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e77
+  locator: Figure 5C
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e78
+  locator: Figure 5D
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e79
+  locator: Figure 5E
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e80
+  locator: Figure 5F
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function
+- experiment_id: e81
+  locator: Figure 5J
+  assay: UNRESOLVED:electrocorticography
+  design: controlled_laboratory_experiment
+  context_id: refpfc
+  reported_n: 6–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Csnk2b
+      id: ENSMUSG00000024387
+    detail: heterozygous loss of function

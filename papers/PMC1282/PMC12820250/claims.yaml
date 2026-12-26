@@ -1,0 +1,2243 @@
+schema_version: '0.4'
+paper_id: PMC12820250
+claims:
+- claim_id: PMC12820250.c01
+  subject:
+    kind: measured_outcome
+    label: myogenic differentiation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD
+  direction: 'null'
+  context_id: flat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3A
+    short_anchor: The myogenic differentiation ability of
+    sentence_sha256: 543f122168287906b5a0444401ba99fff3231acd85ea8f474803f3afb2335ec7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+- claim_id: PMC12820250.c02
+  subject:
+    kind: protein
+    label: DMD
+    id: ENSG00000198947
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: DMD muscle organoids
+  direction: absent
+  context_id: org
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Histological characterization in MYOrganoids confirmed
+    sentence_sha256: 8dbe0c015769fc6a7c83a10707b89ff942d6125d4c3e5a650dcd1de2e407e0cd
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC12820250.c03
+  subject:
+    kind: measured_outcome
+    label: isometric tetanic force
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4A
+    short_anchor: Tetanic force analysis after just
+    sentence_sha256: 62a023d686cad12b5a33165659bba06447341c471ef77fe12944df878c937784
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+- claim_id: PMC12820250.c04
+  subject:
+    kind: measured_outcome
+    label: membrane damage by dye uptake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Histological staining and relative quantification
+    sentence_sha256: f63699f88a23b9f5cd110f543abc1ff2595812b6c8287469ce0afb81ef466897
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control after eccentric contraction
+  reported_stats:
+    percent_affected: 12
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c05
+  subject:
+    kind: measured_outcome
+    label: membrane damage by dye uptake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Histological staining and relative quantification
+    sentence_sha256: f63699f88a23b9f5cd110f543abc1ff2595812b6c8287469ce0afb81ef466897
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: resting DMD
+  reported_stats:
+    percent_affected: 12
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12820250.c06
+  subject:
+    kind: measured_outcome
+    label: contractile force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4C
+    short_anchor: DMD MYOrganoids incorporating DMD fibroblasts
+    sentence_sha256: 8c0aea4205ce58c487d5948acc4e6e8e592668c3cb2216240ee814bd7d49d839
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: from fourth eccentric contraction
+- claim_id: PMC12820250.c07
+  subject:
+    kind: measured_outcome
+    label: substantial force recovery
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: one hour after fatigue
+  direction: present
+  context_id: org
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4D
+    short_anchor: Importantly, Myorganoids recovered most of
+    sentence_sha256: 03b08f9a622226dcf18e167a43aff79072d694f968c99df277deb14e08cbc348
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC12820250.c08
+  subject:
+    kind: measured_outcome
+    label: fractional force loss
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: D Muscle force loss calculated
+    sentence_sha256: 0da66578d18c77b0375bdd0fb77a4fc67a8f9655430b35c29862cab1ce6bfc00
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+- claim_id: PMC12820250.c09
+  subject:
+    kind: measured_outcome
+    label: fractional force loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: The analysis showed a significantly
+    sentence_sha256: 7ba6e70ce0903688a1e0cc191b05976c7ce070912db631dd0b0f0b01bb49b374
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c10
+  subject:
+    kind: measured_outcome
+    label: fractional force loss
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: D Muscle force loss calculated
+    sentence_sha256: 0da66578d18c77b0375bdd0fb77a4fc67a8f9655430b35c29862cab1ce6bfc00
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+- claim_id: PMC12820250.c11
+  subject:
+    kind: measured_outcome
+    label: fractional force loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: The analysis showed a significantly
+    sentence_sha256: 7ba6e70ce0903688a1e0cc191b05976c7ce070912db631dd0b0f0b01bb49b374
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c12
+  subject:
+    kind: measured_outcome
+    label: half-relaxation time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: E Half relaxation time (Time
+    sentence_sha256: 9aa08a3354d8c340ce11151fb372cdcb525eada7ebb21ad904dd4afe41cfd292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+- claim_id: PMC12820250.c13
+  subject:
+    kind: measured_outcome
+    label: half-relaxation time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: Our results demonstrate that DMD
+    sentence_sha256: 5d04b87e57875c498ee363e929069e364d6a7cb4f8d7d6cde411ffdc85d5c915
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12820250.c14
+  subject:
+    kind: measured_outcome
+    label: half-relaxation time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: E Half relaxation time (Time
+    sentence_sha256: 9aa08a3354d8c340ce11151fb372cdcb525eada7ebb21ad904dd4afe41cfd292
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+- claim_id: PMC12820250.c15
+  subject:
+    kind: measured_outcome
+    label: half-relaxation time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: Our results demonstrate that DMD
+    sentence_sha256: 5d04b87e57875c498ee363e929069e364d6a7cb4f8d7d6cde411ffdc85d5c915
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12820250.c16
+  subject:
+    kind: measured_outcome
+    label: FN1 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: H Relative gene expression of
+    sentence_sha256: edcbdec3f71cadb449bf90c8e386a294d86ebae23c57ab9395e534ecc6830c92
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+- claim_id: PMC12820250.c17
+  subject:
+    kind: measured_outcome
+    label: FN1 transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: The increased profibrotic signature in
+    sentence_sha256: 7dfe25ea514897cc2c59722f3bca8d23e84c56cfd96cd1e317b4ee795fb6aa91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c18
+  subject:
+    kind: measured_outcome
+    label: FN1 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: H Relative gene expression of
+    sentence_sha256: edcbdec3f71cadb449bf90c8e386a294d86ebae23c57ab9395e534ecc6830c92
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+- claim_id: PMC12820250.c19
+  subject:
+    kind: measured_outcome
+    label: FN1 transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: The increased profibrotic signature in
+    sentence_sha256: 7dfe25ea514897cc2c59722f3bca8d23e84c56cfd96cd1e317b4ee795fb6aa91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12820250.c20
+  subject:
+    kind: measured_outcome
+    label: COL1A1 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: H Relative gene expression of
+    sentence_sha256: edcbdec3f71cadb449bf90c8e386a294d86ebae23c57ab9395e534ecc6830c92
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+- claim_id: PMC12820250.c21
+  subject:
+    kind: measured_outcome
+    label: COL1A1 transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: The increased profibrotic signature in
+    sentence_sha256: 7dfe25ea514897cc2c59722f3bca8d23e84c56cfd96cd1e317b4ee795fb6aa91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c22
+  subject:
+    kind: measured_outcome
+    label: COL1A1 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: H Relative gene expression of
+    sentence_sha256: edcbdec3f71cadb449bf90c8e386a294d86ebae23c57ab9395e534ecc6830c92
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+- claim_id: PMC12820250.c23
+  subject:
+    kind: measured_outcome
+    label: COL1A1 transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: The increased profibrotic signature in
+    sentence_sha256: 7dfe25ea514897cc2c59722f3bca8d23e84c56cfd96cd1e317b4ee795fb6aa91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12820250.c24
+  subject:
+    kind: measured_outcome
+    label: POSTN transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: H Relative gene expression of
+    sentence_sha256: edcbdec3f71cadb449bf90c8e386a294d86ebae23c57ab9395e534ecc6830c92
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+- claim_id: PMC12820250.c25
+  subject:
+    kind: measured_outcome
+    label: POSTN transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: The increased profibrotic signature in
+    sentence_sha256: 7dfe25ea514897cc2c59722f3bca8d23e84c56cfd96cd1e317b4ee795fb6aa91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c26
+  subject:
+    kind: measured_outcome
+    label: POSTN transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: H Relative gene expression of
+    sentence_sha256: edcbdec3f71cadb449bf90c8e386a294d86ebae23c57ab9395e534ecc6830c92
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+- claim_id: PMC12820250.c27
+  subject:
+    kind: measured_outcome
+    label: POSTN transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: nonisogenic DMD lines
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: The increased profibrotic signature in
+    sentence_sha256: 7dfe25ea514897cc2c59722f3bca8d23e84c56cfd96cd1e317b4ee795fb6aa91
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control lines
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12820250.c28
+  subject:
+    kind: measured_outcome
+    label: phosphorylated SMAD immunoreactivity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    short_anchor: Capillary western blot quantification showed
+    sentence_sha256: 2aedd10e0f911ccedc661061f241af3c6d8651d66a4941703d35631151f80b3f
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: The panel labels multiple SMAD species while Results mentions SMAD3.
+- claim_id: PMC12820250.c29
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    short_anchor: Notably, DMDdEx8-9-derived MYOrganoids showed increased
+    sentence_sha256: 9e6d6c26ae3ab65afd1d1f5130ef47c1d47a051792d1d1787a923fbd3b233baa
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    percent_positive: 37
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c30
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    short_anchor: Notably, DMDdEx8-9-derived MYOrganoids showed increased
+    sentence_sha256: 9e6d6c26ae3ab65afd1d1f5130ef47c1d47a051792d1d1787a923fbd3b233baa
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    percent_positive: 25
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c31
+  subject:
+    kind: measured_outcome
+    label: secreted TGF-beta
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Analysis of culture media on
+    sentence_sha256: a20ddbac69f67bbfdb0f8ba3a7289a5e06861e6e347f8a5f63a5a387dff31999
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c32
+  subject:
+    kind: measured_outcome
+    label: secreted TGF-beta
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: No significant differences in TGF-β
+    sentence_sha256: b8140b01746d8741e4ec9a36894141b9df47c085799397097c04831d8a5eda9c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+- claim_id: PMC12820250.c33
+  subject:
+    kind: measured_outcome
+    label: secreted TGF-beta
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD
+  direction: 'null'
+  context_id: fib
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: No significant differences in TGF-β
+    sentence_sha256: b8140b01746d8741e4ec9a36894141b9df47c085799397097c04831d8a5eda9c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+- claim_id: PMC12820250.c34
+  subject:
+    kind: measured_outcome
+    label: secreted fibronectin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Analysis of culture media on
+    sentence_sha256: a20ddbac69f67bbfdb0f8ba3a7289a5e06861e6e347f8a5f63a5a387dff31999
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c35
+  subject:
+    kind: measured_outcome
+    label: secreted fibronectin
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: No significant differences in TGF-β
+    sentence_sha256: b8140b01746d8741e4ec9a36894141b9df47c085799397097c04831d8a5eda9c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+- claim_id: PMC12820250.c36
+  subject:
+    kind: measured_outcome
+    label: secreted fibronectin
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD
+  direction: 'null'
+  context_id: fib
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: No significant differences in TGF-β
+    sentence_sha256: b8140b01746d8741e4ec9a36894141b9df47c085799397097c04831d8a5eda9c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+- claim_id: PMC12820250.c37
+  subject:
+    kind: measured_outcome
+    label: secreted collagen IV
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Analysis of culture media on
+    sentence_sha256: a20ddbac69f67bbfdb0f8ba3a7289a5e06861e6e347f8a5f63a5a387dff31999
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c38
+  subject:
+    kind: measured_outcome
+    label: secreted collagen IV
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: DMD
+  direction: 'null'
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: 4Fibroblast role in the modeling
+    sentence_sha256: cf05889d72f43d4b4a9d6190b48dbe7c1ec533437cfe470648b608bd4a705df3
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+- claim_id: PMC12820250.c39
+  subject:
+    kind: measured_outcome
+    label: secreted collagen IV
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: fib
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: 4A), while higher secretion of
+    sentence_sha256: afc8278c40a187d1f57b9e2ac1e1389725c2fde81242b187f8c4e09b00b8233e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+    time:
+      label: day 14
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c40
+  subject:
+    kind: measured_outcome
+    label: TGF-beta expression
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A
+    short_anchor: Gene expression analysis paralleled secretome
+    sentence_sha256: 783899123ff5b4321d188f6422940a4164383588f7673bbe87523760e75e3959
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+- claim_id: PMC12820250.c41
+  subject:
+    kind: measured_outcome
+    label: FN1 expression
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD
+  direction: increase
+  context_id: myo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A
+    short_anchor: Gene expression analysis paralleled secretome
+    sentence_sha256: 783899123ff5b4321d188f6422940a4164383588f7673bbe87523760e75e3959
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+- claim_id: PMC12820250.c42
+  subject:
+    kind: measured_outcome
+    label: muscle system processes gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: muscle system process, muscle contraction,
+    sentence_sha256: ca76a6885ec7233ceaceda9b7b80ca4ac3f7afa4e1158ecb5cc43934c2526028
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c43
+  subject:
+    kind: measured_outcome
+    label: muscle contraction gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: muscle system process, muscle contraction,
+    sentence_sha256: ca76a6885ec7233ceaceda9b7b80ca4ac3f7afa4e1158ecb5cc43934c2526028
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c44
+  subject:
+    kind: measured_outcome
+    label: oxidative phosphorylation gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: oxidative phosphorylation, mitochondrial respiratory chain
+    sentence_sha256: f51d9789cac330b75c3daa1731b034b8550b745c103afb25547e5baa5fff950b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c45
+  subject:
+    kind: measured_outcome
+    label: respiratory chain assembly gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: oxidative phosphorylation, mitochondrial respiratory chain
+    sentence_sha256: f51d9789cac330b75c3daa1731b034b8550b745c103afb25547e5baa5fff950b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c46
+  subject:
+    kind: measured_outcome
+    label: electron transport coupled to ATP synthesis gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: oxidative phosphorylation, mitochondrial respiratory chain
+    sentence_sha256: f51d9789cac330b75c3daa1731b034b8550b745c103afb25547e5baa5fff950b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c47
+  subject:
+    kind: measured_outcome
+    label: collagen fibril organization gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e47
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: Remarkably, among the upregulated pathways
+    sentence_sha256: cdaaddd31b37cd79853e313a6eafb7a66d83c324a7cda7fc7d9a365814c6ec12
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+  reported_stats:
+    enrichment_score: 0.6
+- claim_id: PMC12820250.c48
+  subject:
+    kind: measured_outcome
+    label: sarcoplasmic reticulum calcium transport gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e48
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: muscle system process, muscle contraction,
+    sentence_sha256: ca76a6885ec7233ceaceda9b7b80ca4ac3f7afa4e1158ecb5cc43934c2526028
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c49
+  subject:
+    kind: measured_outcome
+    label: actomyosin sliding gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e49
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: muscle system process, muscle contraction,
+    sentence_sha256: ca76a6885ec7233ceaceda9b7b80ca4ac3f7afa4e1158ecb5cc43934c2526028
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+    time:
+      label: one day after exercise
+- claim_id: PMC12820250.c50
+  subject:
+    kind: measured_outcome
+    label: differential transcripts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e50
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5A-B
+    short_anchor: Analysis of significant (p.adj <
+    sentence_sha256: 3ce4170273d932ad69280632560d15ad32165454999a72a72d6bf90d5778162e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    gene_count: 2181
+    p_adjust_at_most: 0.05
+- claim_id: PMC12820250.c51
+  subject:
+    kind: measured_outcome
+    label: differential transcripts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e51
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5A-B
+    short_anchor: Analysis of significant (p.adj <
+    sentence_sha256: 3ce4170273d932ad69280632560d15ad32165454999a72a72d6bf90d5778162e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    gene_count: 2429
+    p_adjust_at_most: 0.05
+- claim_id: PMC12820250.c52
+  subject:
+    kind: measured_outcome
+    label: fractional force loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e52
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: Our analysis shows a dose-dependent
+    sentence_sha256: 8f3f63a69567b11935bbc2be3897339846a189542bb7ec59f45f40475d1d08e5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  notes: Only two of three lines showed significant improvement.
+- claim_id: PMC12820250.c53
+  subject:
+    kind: measured_outcome
+    label: half-relaxation time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e53
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Analysis of half relaxation time
+    sentence_sha256: 4803d56be9f033b6db7fb3c00f2b8c3e26d7ec1c9ad2203316feadeb24e7214b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c54
+  subject:
+    kind: measured_outcome
+    label: beta-dystroglycan staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e54
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Immunostaining on transversal MYOrganoids showed
+    sentence_sha256: 383201dd3b25003e48cf508d2f94bf5380baa504768db5e7a6f5a90a769524d5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  notes: Partial restoration.
+- claim_id: PMC12820250.c55
+  subject:
+    kind: measured_outcome
+    label: alpha-dystroglycan staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e55
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Interestingly, even high doses ensuring
+    sentence_sha256: 54d6d9aea34ff66982c373f40e4c0d4efc572fc1fb89b1ad116fee7db5fcda1d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c56
+  subject:
+    kind: measured_outcome
+    label: differential transcripts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e56
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Particularly, µDys-treated DMD organoids showed
+    sentence_sha256: bcd2687b775ed32ef12948a6b7dbd06eb85c1b58f8ee69b799e83156bf2f66f9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    gene_count: 154
+    p_adjust_at_most: 0.05
+- claim_id: PMC12820250.c57
+  subject:
+    kind: measured_outcome
+    label: differential transcripts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e57
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Particularly, µDys-treated DMD organoids showed
+    sentence_sha256: bcd2687b775ed32ef12948a6b7dbd06eb85c1b58f8ee69b799e83156bf2f66f9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    gene_count: 173
+    p_adjust_at_most: 0.05
+- claim_id: PMC12820250.c58
+  subject:
+    kind: measured_outcome
+    label: differential transcripts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e58
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Particularly, µDys-treated organoids present 7818
+    sentence_sha256: b7fd9d691b696674ac973d8fff434ab98aa0db10403e5921ccb173c1139681d5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    gene_count: 4004
+    p_adjust_at_most: 0.05
+- claim_id: PMC12820250.c59
+  subject:
+    kind: measured_outcome
+    label: differential transcripts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e59
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Particularly, µDys-treated organoids present 7818
+    sentence_sha256: b7fd9d691b696674ac973d8fff434ab98aa0db10403e5921ccb173c1139681d5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    gene_count: 3814
+    p_adjust_at_most: 0.05
+- claim_id: PMC12820250.c60
+  subject:
+    kind: measured_outcome
+    label: microtubule organizing center organization gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e60
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: This analysis, where gene sets
+    sentence_sha256: 316446c84bdfb0a9c87aa874574fad00541db48e8ace70cf50e5b8c6cef057ea
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    normalized_enrichment_score: 2.31
+    p_adjust: 1.35e-08
+    read_from_figure: true
+- claim_id: PMC12820250.c61
+  subject:
+    kind: measured_outcome
+    label: protein localization to cytoskeleton gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e61
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: This analysis, where gene sets
+    sentence_sha256: 316446c84bdfb0a9c87aa874574fad00541db48e8ace70cf50e5b8c6cef057ea
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    normalized_enrichment_score: 1.99
+    p_adjust: 0.0045
+    read_from_figure: true
+- claim_id: PMC12820250.c62
+  subject:
+    kind: measured_outcome
+    label: sarcoplasmic reticulum calcium transport gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e62
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Particularly, treated organoids showed persistent
+    sentence_sha256: 85ab02d1a2e859202be29e6c85e6febb4ab06ee0aadaaef446916a55530637c4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    normalized_enrichment_score: -2.15
+    p_adjust: 0.0008
+    read_from_figure: true
+- claim_id: PMC12820250.c63
+  subject:
+    kind: measured_outcome
+    label: oxidative phosphorylation gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e63
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Particularly, treated organoids showed persistent
+    sentence_sha256: 85ab02d1a2e859202be29e6c85e6febb4ab06ee0aadaaef446916a55530637c4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    normalized_enrichment_score: -2.29
+    p_adjust: 1.05e-06
+    read_from_figure: true
+- claim_id: PMC12820250.c64
+  subject:
+    kind: measured_outcome
+    label: TGF-beta signaling gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e64
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Particularly, treated organoids showed persistent
+    sentence_sha256: 85ab02d1a2e859202be29e6c85e6febb4ab06ee0aadaaef446916a55530637c4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: isogenic control
+  reported_stats:
+    normalized_enrichment_score: 1.57
+    p_adjust: 0.0451
+    read_from_figure: true
+- claim_id: PMC12820250.c65
+  subject:
+    kind: measured_outcome
+    label: TGF-beta transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e65
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Our analysis revealed that uDys
+    sentence_sha256: ad39d56f1980186e0094f2c8adc3570b0f8ecdc10934e259a282e2cdafca6716
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c66
+  subject:
+    kind: measured_outcome
+    label: COL1A1 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e66
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Our analysis revealed that uDys
+    sentence_sha256: ad39d56f1980186e0094f2c8adc3570b0f8ecdc10934e259a282e2cdafca6716
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c67
+  subject:
+    kind: measured_outcome
+    label: FN1 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e67
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Our analysis revealed that uDys
+    sentence_sha256: ad39d56f1980186e0094f2c8adc3570b0f8ecdc10934e259a282e2cdafca6716
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c68
+  subject:
+    kind: measured_outcome
+    label: ITGA10 transcript level
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e68
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Our analysis revealed that uDys
+    sentence_sha256: ad39d56f1980186e0094f2c8adc3570b0f8ecdc10934e259a282e2cdafca6716
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c69
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in isogenic series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e69
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Histological staining revealed a significant
+    sentence_sha256: 0418bc0c4f8d4c0a30303e82f4278ad83d8291f2834560b96d47aa24886495a0
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12820250.c70
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e70
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: However, in both DMD myotube
+    sentence_sha256: f3860a5463e6fb7785a572fdd6b6db5efca78d57369a2f3cbffe2892369b6ced
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c71
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in isogenic series
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e71
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Histological staining revealed a significant
+    sentence_sha256: 0418bc0c4f8d4c0a30303e82f4278ad83d8291f2834560b96d47aa24886495a0
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c72
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in isogenic series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e72
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: However, in both DMD myotube
+    sentence_sha256: f3860a5463e6fb7785a572fdd6b6db5efca78d57369a2f3cbffe2892369b6ced
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC12820250.c73
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in first unrelated series
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e73
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Histological staining revealed a significant
+    sentence_sha256: 0418bc0c4f8d4c0a30303e82f4278ad83d8291f2834560b96d47aa24886495a0
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c74
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in first unrelated series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e74
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: However, in both DMD myotube
+    sentence_sha256: f3860a5463e6fb7785a572fdd6b6db5efca78d57369a2f3cbffe2892369b6ced
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c75
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in first unrelated series
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e75
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Histological staining revealed a significant
+    sentence_sha256: 0418bc0c4f8d4c0a30303e82f4278ad83d8291f2834560b96d47aa24886495a0
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c76
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in first unrelated series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e76
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: However, in both DMD myotube
+    sentence_sha256: f3860a5463e6fb7785a572fdd6b6db5efca78d57369a2f3cbffe2892369b6ced
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12820250.c77
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in second unrelated series
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e77
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Histological staining revealed a significant
+    sentence_sha256: 0418bc0c4f8d4c0a30303e82f4278ad83d8291f2834560b96d47aa24886495a0
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c78
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in myotubes
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in second unrelated series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e78
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: However, in both DMD myotube
+    sentence_sha256: f3860a5463e6fb7785a572fdd6b6db5efca78d57369a2f3cbffe2892369b6ced
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC12820250.c79
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in second unrelated series
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e79
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Histological staining revealed a significant
+    sentence_sha256: 0418bc0c4f8d4c0a30303e82f4278ad83d8291f2834560b96d47aa24886495a0
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated DMD
+- claim_id: PMC12820250.c80
+  subject:
+    kind: measured_outcome
+    label: phospho-SMAD-positive nuclei in fibroblasts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: microdystrophin-treated DMD in second unrelated series
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e80
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: However, in both DMD myotube
+    sentence_sha256: f3860a5463e6fb7785a572fdd6b6db5efca78d57369a2f3cbffe2892369b6ced
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control
+  reported_stats:
+    stars: 1
+    read_from_figure: true

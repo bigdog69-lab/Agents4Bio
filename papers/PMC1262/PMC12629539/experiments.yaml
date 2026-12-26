@@ -1,0 +1,163 @@
+schema_version: '0.4'
+paper_id: PMC12629539
+models: []
+contexts:
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiac fibroblast-like cell
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Differentiated BION-10C derivatives
+- context_id: w
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiac fibroblast-like cell
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Differentiated WTB6 derivatives
+- context_id: primary
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Heart
+    id: UBERON:0000948
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast of cardiac tissue
+    id: CL:0002548
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: panel
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Cardiac fibroblasts and both differentiated cell populations
+experiments:
+- experiment_id: bm
+  locator: Figure 1C
+  assay: OBI:0003854
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bpl
+  locator: Supplementary Figure 1
+  assay: UNRESOLVED:pluripotency marker analysis
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bq
+  locator: Figure 1D
+  assay: OBI:0000893
+  context_id: b
+  design: cross_sectional
+  reported_n: Three per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bif
+  locator: Figure 1F
+  assay: EFO:0022944
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: brna
+  locator: Figure 2C
+  assay: OBI:0001271
+  context_id: b
+  design: cross_sectional
+  reported_n: Two per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wm
+  locator: Figure 1C
+  assay: OBI:0003854
+  context_id: w
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wpl
+  locator: Supplementary Figure 1
+  assay: UNRESOLVED:pluripotency marker analysis
+  context_id: w
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wq
+  locator: Figure 1E
+  assay: OBI:0000893
+  context_id: w
+  design: cross_sectional
+  reported_n: Three per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wif
+  locator: Figure 1F
+  assay: EFO:0022944
+  context_id: w
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wrna
+  locator: Figure 2C
+  assay: OBI:0001271
+  context_id: w
+  design: cross_sectional
+  reported_n: Two per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ptr
+  locator: Figure 2C
+  assay: OBI:0001271
+  context_id: primary
+  design: cross_sectional
+  reported_n: Two per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: set
+  locator: Figure 2A-B
+  assay: OBI:0001271
+  context_id: panel
+  design: cross_sectional
+  reported_n: Two per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
