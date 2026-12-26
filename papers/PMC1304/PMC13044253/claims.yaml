@@ -1,0 +1,567 @@
+schema_version: '0.4'
+paper_id: PMC13044253
+claims:
+- claim_id: PMC13044253.c01
+  subject:
+    kind: measured_outcome
+    label: p16-positive fraction of all lung cells
+  predicate: differs_between
+  object:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  direction: increase
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+    sentence_sha256: 128e3ccdfb6fae0ac1eec4314c500494b2b3806d77af0fadbe9266f936e1f874
+    short_anchor: accumulation of senescent macrophages
+  comparison:
+    type: two_group
+    comparator:
+      label: control lung samples
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0425
+- claim_id: PMC13044253.c02
+  subject:
+    kind: measured_outcome
+    label: p16-positive fraction of lung macrophages
+  predicate: differs_between
+  object:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  direction: increase
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8I
+    sentence_sha256: 128e3ccdfb6fae0ac1eec4314c500494b2b3806d77af0fadbe9266f936e1f874
+    short_anchor: accumulation of senescent macrophages
+  comparison:
+    type: two_group
+    comparator:
+      label: control lung samples
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0283
+- claim_id: PMC13044253.c03
+  subject:
+    kind: measured_outcome
+    label: ratio of Ser817-phosphorylated to total STAT6
+  predicate: differs_between
+  object:
+    kind: disease
+    label: chronic obstructive pulmonary disease
+    id: MONDO:0005002
+  direction: decrease
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8K
+    sentence_sha256: b1a15734a49497c108fe0e39766fe29cc04706f8047ba7143a6e6f60d2c8fd11
+    short_anchor: marked reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: control lung samples
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13044253.c04
+  subject:
+    kind: measured_outcome
+    label: ratio of Ser817-phosphorylated to total STAT6
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: smokers without COPD
+  direction: 'null'
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8K
+  comparison:
+    type: two_group
+    comparator:
+      label: control lung samples
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3689
+- claim_id: PMC13044253.c05
+  subject:
+    kind: measured_outcome
+    label: ratio of Ser817-phosphorylated to total STAT6
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: γH2AX intensity
+  direction: decrease
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8L
+    sentence_sha256: 0574f5f40cd006bd66e7ce4770e10285c34667866761b984239c88ccb2c02179
+    short_anchor: strong negative correlations
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: Pooled lung samples across all three groups. Spearman coefficient -0.698.
+- claim_id: PMC13044253.c06
+  subject:
+    kind: measured_outcome
+    label: ratio of Ser817-phosphorylated to total STAT6
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: p16 intensity
+  direction: decrease
+  context_id: lung
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8M
+    sentence_sha256: 0574f5f40cd006bd66e7ce4770e10285c34667866761b984239c88ccb2c02179
+    short_anchor: strong negative correlations
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0263
+  notes: Pooled lung samples across all three groups. Spearman coefficient -0.4527.
+- claim_id: PMC13044253.c07
+  subject:
+    kind: measured_outcome
+    label: rotarod retention time
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: a7b8a5d23e846a7bf206c6ad09766b1378b9a5cd5fa6daeea43dd3f00058daba
+    short_anchor: profound aging phenotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0286
+  notes: Aging phenotype relative to wild type. The text also compares a separate variant.
+- claim_id: PMC13044253.c08
+  subject:
+    kind: measured_outcome
+    label: weight-adjusted hanging endurance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: a7b8a5d23e846a7bf206c6ad09766b1378b9a5cd5fa6daeea43dd3f00058daba
+    short_anchor: profound aging phenotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0373
+  notes: Aging phenotype relative to wild type. The text also compares a separate variant.
+- claim_id: PMC13044253.c09
+  subject:
+    kind: measured_outcome
+    label: running endurance time
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: a7b8a5d23e846a7bf206c6ad09766b1378b9a5cd5fa6daeea43dd3f00058daba
+    short_anchor: profound aging phenotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0288
+  notes: Aging phenotype relative to wild type. The text also compares a separate variant.
+- claim_id: PMC13044253.c10
+  subject:
+    kind: measured_outcome
+    label: running endurance distance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: a7b8a5d23e846a7bf206c6ad09766b1378b9a5cd5fa6daeea43dd3f00058daba
+    short_anchor: profound aging phenotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0347
+  notes: Aging phenotype relative to wild type. The text also compares a separate variant.
+- claim_id: PMC13044253.c11
+  subject:
+    kind: measured_outcome
+    label: correct selection rate
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: a7b8a5d23e846a7bf206c6ad09766b1378b9a5cd5fa6daeea43dd3f00058daba
+    short_anchor: profound aging phenotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0265
+  notes: Aging phenotype relative to wild type. The text also compares a separate variant.
+- claim_id: PMC13044253.c12
+  subject:
+    kind: measured_outcome
+    label: bone mineral density
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: a7b8a5d23e846a7bf206c6ad09766b1378b9a5cd5fa6daeea43dd3f00058daba
+    short_anchor: profound aging phenotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0331
+  notes: Aging phenotype relative to wild type. The text also compares a separate variant.
+- claim_id: PMC13044253.c13
+  subject:
+    kind: measured_outcome
+    label: p16-Ink4a mRNA
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: adipose
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 1421158ea00e07fb1a3dbba472d2fbbcf0233e95e1d3b36cc774d516abefacd2
+    short_anchor: expression of senescence markers
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.0e-06
+  notes: Wild-type comparison as labeled on the graph.
+- claim_id: PMC13044253.c14
+  subject:
+    kind: measured_outcome
+    label: p21-Cip1 mRNA
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: adipose
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 1421158ea00e07fb1a3dbba472d2fbbcf0233e95e1d3b36cc774d516abefacd2
+    short_anchor: expression of senescence markers
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0327
+  notes: Wild-type comparison as labeled on the graph.
+- claim_id: PMC13044253.c15
+  subject:
+    kind: measured_outcome
+    label: p16-Ink4a mRNA
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: liver
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 1421158ea00e07fb1a3dbba472d2fbbcf0233e95e1d3b36cc774d516abefacd2
+    short_anchor: expression of senescence markers
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.0e-06
+  notes: Wild-type comparison as labeled on the graph.
+- claim_id: PMC13044253.c16
+  subject:
+    kind: measured_outcome
+    label: p21-Cip1 mRNA
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: liver
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 1421158ea00e07fb1a3dbba472d2fbbcf0233e95e1d3b36cc774d516abefacd2
+    short_anchor: expression of senescence markers
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0009
+  notes: Wild-type comparison as labeled on the graph.
+- claim_id: PMC13044253.c17
+  subject:
+    kind: measured_outcome
+    label: p16-Ink4a mRNA
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: pulmonary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 1421158ea00e07fb1a3dbba472d2fbbcf0233e95e1d3b36cc774d516abefacd2
+    short_anchor: expression of senescence markers
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0003
+  notes: Wild-type comparison as labeled on the graph.
+- claim_id: PMC13044253.c18
+  subject:
+    kind: measured_outcome
+    label: p21-Cip1 mRNA
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: pulmonary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 1421158ea00e07fb1a3dbba472d2fbbcf0233e95e1d3b36cc774d516abefacd2
+    short_anchor: expression of senescence markers
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0005
+  notes: Wild-type comparison as labeled on the graph.
+- claim_id: PMC13044253.c19
+  subject:
+    kind: measured_outcome
+    label: senescence-associated β-galactosidase activity
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Stat6 S807A
+  direction: increase
+  context_id: adipose
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    sentence_sha256: 7abcff2fa66f8084317f97b0f9c335ee07df38354b3cb7f073f7c2944f8b4d74
+    short_anchor: enhanced SA-β Gal activity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0093

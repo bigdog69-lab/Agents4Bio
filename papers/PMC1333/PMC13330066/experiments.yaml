@@ -1,0 +1,212 @@
+schema_version: '0.4'
+paper_id: PMC13330066
+models: []
+contexts:
+- context_id: sma
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: early-onset spinal muscular atrophy
+- context_id: rat
+  taxon: NCBITaxon:10116
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult Wistar Han rats
+- context_id: ratserum
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult Wistar Han rats
+- context_id: ratcord
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: spinal cord
+    id: UBERON:0002240
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult Wistar Han rats
+- context_id: ratdrg
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: dorsal root ganglion
+    id: UBERON:0000044
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult Wistar Han rats
+- context_id: monkey
+  taxon: NCBITaxon:9541
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: juvenile cynomolgus macaques
+- context_id: mserum
+  taxon: NCBITaxon:9541
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: juvenile cynomolgus macaques
+- context_id: mcsf
+  taxon: NCBITaxon:9541
+  anatomy:
+  - kind: anatomy
+    label: cerebrospinal fluid
+    id: UBERON:0001359
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: juvenile cynomolgus macaques
+- context_id: mdrg
+  taxon: NCBITaxon:9541
+  anatomy:
+  - kind: anatomy
+    label: dorsal root ganglion
+    id: UBERON:0000044
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: juvenile cynomolgus macaques
+experiments:
+- experiment_id: e01
+  locator: Figure 3B
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: sma
+  reported_n: Study 4 allocations of 7, 14, 17 and 16 treated mice and 8 controls. Numbers varied during follow-up.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3C
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: sma
+  reported_n: Study 4 allocations of 7, 14, 17 and 16 treated mice and 8 controls. Numbers varied during follow-up.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3D
+  assay: UNRESOLVED:righting reflex test
+  design: controlled_laboratory_experiment
+  context_id: sma
+  reported_n: Study 4 allocations of 7, 14, 17 and 16 treated mice and 8 controls. Numbers varied during follow-up.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3E
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: sma
+  reported_n: Study 4 allocations of 7, 14, 17 and 16 treated mice and 8 controls. Numbers varied during follow-up.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: sma
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Results, rat safety assessment
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: rat
+  reported_n: 17 rats, 7 vehicle controls and treated groups of 4 and 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4A
+  assay: UNRESOLVED:neurofilament light assay
+  design: controlled_laboratory_experiment
+  context_id: ratserum
+  reported_n: 17 rats, 7 vehicle controls and treated groups of 4 and 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4E–F
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: ratcord
+  reported_n: 17 rats, 7 vehicle controls and treated groups of 4 and 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4E–F
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: ratdrg
+  reported_n: 17 rats, 7 vehicle controls and treated groups of 4 and 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Results, general tolerability in macaques
+  assay: UNRESOLVED:functional observation battery
+  design: controlled_laboratory_experiment
+  context_id: monkey
+  reported_n: 32 animals allocated, 10 controls and treated groups of 10 and 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 5A
+  assay: UNRESOLVED:neurofilament light assay
+  design: controlled_laboratory_experiment
+  context_id: mcsf
+  reported_n: 32 animals allocated, 10 controls and treated groups of 10 and 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 5A
+  assay: UNRESOLVED:neurofilament light assay
+  design: controlled_laboratory_experiment
+  context_id: mserum
+  reported_n: 32 animals allocated, 10 controls and treated groups of 10 and 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5B–C
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: mdrg
+  reported_n: 4 controls and treated groups of 4 and 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure S2C
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: mdrg
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

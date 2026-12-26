@@ -1,0 +1,105 @@
+schema_version: '0.4'
+paper_id: PMC4393360
+models: []
+contexts:
+- context_id: p
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  sex: male
+  age_or_stage: 5 to 6 weeks at baseline
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6
+- context_id: a
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  sex: male
+  age_or_stage: 8 weeks at baseline
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6
+experiments:
+- experiment_id: x4c
+  locator: Figure 4c
+  assay: UNRESOLVED:serum protein assay
+  context_id: p
+  design: controlled_laboratory_experiment
+  reported_n: 3 animals reported per condition and time
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+    delivery:
+      mode: not_stated
+- experiment_id: x4d
+  locator: Figure 4d
+  assay: UNRESOLVED:serum lipid assay
+  context_id: p
+  design: controlled_laboratory_experiment
+  reported_n: 3 animals reported per condition and time
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+    delivery:
+      mode: not_stated
+- experiment_id: gross
+  locator: Results, liver examination at one week
+  assay: UNRESOLVED:gross pathology
+  context_id: p
+  design: case_series
+  reported_n: not specified separately
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sections
+  locator: Figure 5a
+  assay: OBI:0600020
+  context_id: p
+  design: case_series
+  reported_n: three representative histology fields
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: chem
+  locator: Figure 5b
+  assay: UNRESOLVED:serum chemistry
+  context_id: p
+  design: prospective_cohort
+  reported_n: at least 4 study mice, 3 reporter controls, 5 untreated mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lipid
+  locator: Extended Data Figure 10d
+  assay: UNRESOLVED:lipid staining
+  context_id: a
+  design: controlled_laboratory_experiment
+  reported_n: not specified separately for histology
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: separate Apob study cohort
+    delivery:
+      mode: not_stated
