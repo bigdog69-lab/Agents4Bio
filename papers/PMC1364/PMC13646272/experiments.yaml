@@ -1,0 +1,110 @@
+schema_version: '0.4'
+paper_id: PMC13646272
+models: []
+contexts:
+- context_id: t
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+- context_id: s
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Hepatic fibrosis
+    id: MONDO:0100430
+- context_id: ref
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+experiments:
+- experiment_id: ref
+  locator: Figure 5G
+  assay: EFO:0009809
+  context_id: ref
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - dataset_id: GSE174748
+    described_as: Liver nuclei from cirrhotic and healthy tissue
+    repository: GEO
+    source_kind: repository
+    locatable: true
+    use: reused
+- experiment_id: scar
+  locator: Figure 8A-B
+  assay: OBI:0600020
+  context_id: t
+  design: case_control
+  reported_n: Six per group
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: if
+  locator: Figure 8A-B
+  assay: EFO:0022944
+  context_id: t
+  design: case_control
+  reported_n: Six per group
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: disc
+  locator: Figure 8C
+  assay: OBI:0000366
+  context_id: s
+  design: case_control
+  reported_n: Five per group according to the legend
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: val
+  locator: Figure 8E
+  assay: OBI:0000366
+  context_id: s
+  design: case_control
+  reported_n: 65 with fibrosis and 60 healthy controls
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: corr
+  locator: Figure 8E
+  assay: OBI:0000366
+  context_id: s
+  design: cross_sectional
+  reported_n: 65
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

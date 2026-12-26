@@ -1,0 +1,762 @@
+schema_version: '0.4'
+paper_id: PMC12870427
+claims:
+- claim_id: PMC12870427.c01
+  subject:
+    kind: measured_outcome
+    label: integrin αVβ3 fluorescence
+  predicate: differs_between
+  object:
+    kind: disease
+    label: postmenopausal osteoporosis
+    id: MONDO:0008159
+  direction: decrease
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: 83bd33e4daebc8d8d867e7f2400052b5edd0676424c5859945020c060702e914
+    short_anchor: human trabecular bone sections
+  comparison:
+    type: two_group
+    comparator:
+      label: premenopausal controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Menopausal status also differs between the groups.
+- claim_id: PMC12870427.c02
+  subject:
+    kind: measured_outcome
+    label: integrin αV protein
+  predicate: differs_between
+  object:
+    kind: disease
+    label: postmenopausal osteoporosis
+    id: MONDO:0008159
+  direction: decrease
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 49294d516bd30b3eb7edf85b56f5afac3f80fc5f618f54dc9e3e4361bb256239
+    short_anchor: both αV and β3
+  comparison:
+    type: two_group
+    comparator:
+      label: premenopausal controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12870427.c03
+  subject:
+    kind: measured_outcome
+    label: integrin β3 protein
+  predicate: differs_between
+  object:
+    kind: disease
+    label: postmenopausal osteoporosis
+    id: MONDO:0008159
+  direction: decrease
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 49294d516bd30b3eb7edf85b56f5afac3f80fc5f618f54dc9e3e4361bb256239
+    short_anchor: both αV and β3
+  comparison:
+    type: two_group
+    comparator:
+      label: premenopausal controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c04
+  subject:
+    kind: measured_outcome
+    label: bone mineral density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: e590d5d871edc4ff4a63597dd81461ae82e27d8a29e3eaf66d745bb8296133d3
+    short_anchor: reduced bone mineral density
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12870427.c05
+  subject:
+    kind: measured_outcome
+    label: trabecular bone volume fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: e590d5d871edc4ff4a63597dd81461ae82e27d8a29e3eaf66d745bb8296133d3
+    short_anchor: reduced bone mineral density
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12870427.c06
+  subject:
+    kind: measured_outcome
+    label: trabecular number
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: e590d5d871edc4ff4a63597dd81461ae82e27d8a29e3eaf66d745bb8296133d3
+    short_anchor: reduced bone mineral density
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12870427.c07
+  subject:
+    kind: measured_outcome
+    label: trabecular separation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: e590d5d871edc4ff4a63597dd81461ae82e27d8a29e3eaf66d745bb8296133d3
+    short_anchor: reduced bone mineral density
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12870427.c08
+  subject:
+    kind: measured_outcome
+    label: marrow adiposity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: 3569dcb2fd767c5ed063d124cb86fe9368dcf4cc63395ffb86c0e9b5ca604e40
+    short_anchor: hyperplasia of bone marrow
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC12870427.c09
+  subject:
+    kind: measured_outcome
+    label: integrin αVβ3 fluorescence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: 66e48b40fef8efdd2e017f19439c10ad348dd26cb68b467c6c52c372737994b0
+    short_anchor: significantly decreased
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c10
+  subject:
+    kind: measured_outcome
+    label: integrin αV protein
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 5a4c2ed44b7697c351ae6d387999b8e1e71dbe91f4b7f3c37841684ef0ef3554
+    short_anchor: downregulation of αV
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c11
+  subject:
+    kind: measured_outcome
+    label: integrin β3 protein
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 5a4c2ed44b7697c351ae6d387999b8e1e71dbe91f4b7f3c37841684ef0ef3554
+    short_anchor: downregulation of αV
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c12
+  subject:
+    kind: measured_outcome
+    label: collagen fiber deposition
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 1b1ffd445070dfb3b3bb8c6c0f3b77c98bf3842a91280215d3dab5f761a55edf
+    short_anchor: reduction in collagen fiber deposition
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC12870427.c13
+  subject:
+    kind: measured_outcome
+    label: osteoclast number
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: ea63b9ac239c1dc86b3eca98f38140fa354d8cbcf25924c868949ac904677336
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: The text specifies cell number while the caption refers more broadly to osteoclast activity.
+- claim_id: PMC12870427.c14
+  subject:
+    kind: measured_outcome
+    label: cortical bone mineral apposition rate
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen-deficient OVX mice
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 6d89cbb08183de181f0403c48b8b80083ec36580fae4c7789630bffd03e80ed9
+    short_anchor: mineral apposition rate
+  comparison:
+    type: two_group
+    comparator:
+      label: sham controls
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12870427.c15
+  subject:
+    kind: measured_outcome
+    label: Itgav mRNA
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 085ecd584409c927972b6767ef64e764ce2ce347fbff5fbf9c4944382f215093
+    short_anchor: mRNA levels of integrin subunits
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Panel C shows two stars here despite the broader textual bound.
+- claim_id: PMC12870427.c16
+  subject:
+    kind: measured_outcome
+    label: Itgb3 mRNA
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 085ecd584409c927972b6767ef64e764ce2ce347fbff5fbf9c4944382f215093
+    short_anchor: mRNA levels of integrin subunits
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c17
+  subject:
+    kind: measured_outcome
+    label: integrin αV protein
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 6f5cc3ee7c47ccdae816dafd667d99da3dfdd819d8cd6ac5866570cec5934909
+    short_anchor: markedly downregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c18
+  subject:
+    kind: measured_outcome
+    label: integrin β3 protein
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 6f5cc3ee7c47ccdae816dafd667d99da3dfdd819d8cd6ac5866570cec5934909
+    short_anchor: markedly downregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c19
+  subject:
+    kind: measured_outcome
+    label: integrin αVβ3 fluorescence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: 6f5cc3ee7c47ccdae816dafd667d99da3dfdd819d8cd6ac5866570cec5934909
+    short_anchor: markedly downregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c20
+  subject:
+    kind: measured_outcome
+    label: Itgav mRNA
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 085ecd584409c927972b6767ef64e764ce2ce347fbff5fbf9c4944382f215093
+    short_anchor: mRNA levels of integrin subunits
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c21
+  subject:
+    kind: measured_outcome
+    label: Itgb3 mRNA
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 085ecd584409c927972b6767ef64e764ce2ce347fbff5fbf9c4944382f215093
+    short_anchor: mRNA levels of integrin subunits
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c22
+  subject:
+    kind: measured_outcome
+    label: integrin αV protein
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 6f5cc3ee7c47ccdae816dafd667d99da3dfdd819d8cd6ac5866570cec5934909
+    short_anchor: markedly downregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c23
+  subject:
+    kind: measured_outcome
+    label: integrin β3 protein
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 6f5cc3ee7c47ccdae816dafd667d99da3dfdd819d8cd6ac5866570cec5934909
+    short_anchor: markedly downregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC12870427.c24
+  subject:
+    kind: measured_outcome
+    label: integrin αVβ3 fluorescence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: estrogen withdrawal
+  direction: decrease
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: 6f5cc3ee7c47ccdae816dafd667d99da3dfdd819d8cd6ac5866570cec5934909
+    short_anchor: markedly downregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: estradiol present
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below

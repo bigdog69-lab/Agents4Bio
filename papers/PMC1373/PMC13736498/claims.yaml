@@ -1,0 +1,265 @@
+schema_version: '0.4'
+paper_id: PMC13736498
+claims:
+- claim_id: PMC13736498.c01
+  subject:
+    kind: measured_outcome
+    label: absence of tumor-cell PHGDH staining
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: pancreatic ductal adenocarcinoma
+    id: MONDO:0005184
+  direction: present
+  context_id: histology
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: dc2848584504dd4df10433e325b12671c259371bc76c4b2f9e6caceeaec4a885
+    short_anchor: 32 cases
+  significance: not_tested
+  notes: Ten of 32 liver metastases were negative (31.3%).
+- claim_id: PMC13736498.c02
+  subject:
+    kind: measured_outcome
+    label: frequency of strong hepatocyte PHGDH staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver metastases with strong tumor-cell PHGDH staining
+  direction: increase
+  context_id: histology
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 4cfc69405b80b3289c3612c9e42e489520d354a6155da039e01f383b76c96559
+    short_anchor: hepatocytes adjacent to metastatic lesions
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0155
+  notes: Strong hepatocyte signal in 3 of 10 cases versus 0 of 32 controls. Exact test probability as printed above the group.
+- claim_id: PMC13736498.c03
+  subject:
+    kind: measured_outcome
+    label: frequency of strong hepatocyte PHGDH staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver metastases with weak tumor-cell PHGDH staining
+  direction: increase
+  context_id: histology
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 4cfc69405b80b3289c3612c9e42e489520d354a6155da039e01f383b76c96559
+    short_anchor: hepatocytes adjacent to metastatic lesions
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0007
+  notes: Strong hepatocyte signal in 5 of 12 cases versus 0 of 32 controls. Exact test probability as printed above the group.
+- claim_id: PMC13736498.c04
+  subject:
+    kind: measured_outcome
+    label: frequency of strong hepatocyte PHGDH staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver metastases with negative tumor-cell PHGDH staining
+  direction: increase
+  context_id: histology
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 4cfc69405b80b3289c3612c9e42e489520d354a6155da039e01f383b76c96559
+    short_anchor: hepatocytes adjacent to metastatic lesions
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0007
+  notes: Strong hepatocyte signal in 8 of 10 cases versus 0 of 32 controls. Exact test probability as printed above the group.
+- claim_id: PMC13736498.c05
+  subject:
+    kind: measured_outcome
+    label: PHGDH intensity in albumin-positive hepatocytes
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adjacency to PHGDH-negative metastases
+  direction: increase
+  context_id: histology
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: b62a6754ac447baedc9241f5443bbe4c4d9accee8df42684128ace6387a0204d
+    short_anchor: reciprocal pattern
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacency to PHGDH-strong metastases
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative spatial pattern in the images.
+- claim_id: PMC13736498.c06
+  subject:
+    kind: measured_outcome
+    label: tissue CXCL5 concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: metastasis with strong PHGDH staining
+  direction: 'null'
+  context_id: protein
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 4efbe03d957c5a5904811632dcf56660d628a9df18fb336b05b84544bdebf36e
+    short_anchor: human liver-metastasis samples
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver tissue
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.6481
+  notes: The strong versus normal comparison was nonsignificant despite the numerical ordering in the text.
+- claim_id: PMC13736498.c07
+  subject:
+    kind: measured_outcome
+    label: tissue CXCL5 concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: metastasis with weak or absent PHGDH staining
+  direction: increase
+  context_id: protein
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 4efbe03d957c5a5904811632dcf56660d628a9df18fb336b05b84544bdebf36e
+    short_anchor: human liver-metastasis samples
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13736498.c08
+  subject:
+    kind: measured_outcome
+    label: tissue CXCL5 concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: metastasis with weak or absent PHGDH staining
+  direction: increase
+  context_id: protein
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 4efbe03d957c5a5904811632dcf56660d628a9df18fb336b05b84544bdebf36e
+    short_anchor: human liver-metastasis samples
+  comparison:
+    type: two_group
+    comparator:
+      label: metastasis with strong PHGDH staining
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0006
+- claim_id: PMC13736498.c09
+  subject:
+    kind: measured_outcome
+    label: nuclear localization of hepatocyte FOXO3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: strong hepatocyte PHGDH staining
+  direction: decrease
+  context_id: histology
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5H
+    sentence_sha256: 0c26d69cbe9f24f5558686e226614536f32a047e4420c27bb636954207db40fe
+    short_anchor: predominantly non-nuclear FOXO3
+  comparison:
+    type: two_group
+    comparator:
+      label: weak or absent hepatocyte PHGDH staining
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative localization in representative human tissue images.

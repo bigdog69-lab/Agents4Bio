@@ -1,0 +1,648 @@
+schema_version: '0.4'
+paper_id: PMC3413495
+claims:
+- claim_id: PMC3413495.c01
+  subject:
+    kind: measured_outcome
+    label: coincident beta2/3 and gamma2 puncta
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: wild type cortical neurons
+  direction: present
+  context_id: wt
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: A, the γ2 and β2/3
+    sentence_sha256: cc99f48c77b4ca329a4a2ec589cd17ab3c6c924c2fa8c3b69dae19d7368bb3d1
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3413495.c02
+  subject:
+    kind: protein
+    label: Gabrg2
+    id: ENSMUSG00000020436
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: gamma2-deficient cortical neurons
+  direction: absent
+  context_id: culture
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Immunolabelling for the γ2 subunit
+    sentence_sha256: 42643aa9a128f5890ad9a9968b5b8643f00877b9e380176703a71aa973890e7b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3413495.c03
+  subject:
+    kind: measured_outcome
+    label: beta2/3 dendritic clustering
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: gamma2-deficient cortical neurons
+  direction: decrease
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: B, in γ2−/− cultures, immunolabelling
+    sentence_sha256: 3c8762bf2671c71c3941bfa7d0f2a1d0bcc49d707d0344babff000ade9e454f6
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+- claim_id: PMC3413495.c04
+  subject:
+    kind: measured_outcome
+    label: beta2/3 dendritic clustering
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: gamma2-restored cells
+  direction: increase
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: The immunopositive cells showed a
+    sentence_sha256: a6282ca99d23bfa8ca4d280afcb8c0152e5c8826dd468b1f1b259ac0efd68630
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: gamma2-deficient cortical neurons
+- claim_id: PMC3413495.c05
+  subject:
+    kind: measured_outcome
+    label: gamma2 dendritic clustering
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: gamma2-restored cells
+  direction: increase
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: The immunopositive cells showed a
+    sentence_sha256: a6282ca99d23bfa8ca4d280afcb8c0152e5c8826dd468b1f1b259ac0efd68630
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: gamma2-deficient cortical neurons
+- claim_id: PMC3413495.c06
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current peak amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: gamma2-deficient cortical neurons
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Compared to mIPSCs recorded in
+    sentence_sha256: 04edf5c84384c0d3a9124262b9324984dffc9189d9bc9ab5bc06caa35316c93e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+- claim_id: PMC3413495.c07
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current peak amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: gamma2-restored cells
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4D) subunits, the amplitude and
+    sentence_sha256: 279db3309a55999cbf3edc85bac351e424e502fecadea6d88b7b873df400b3a2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+- claim_id: PMC3413495.c08
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current rise time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: gamma2-deficient cortical neurons
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Compared to mIPSCs recorded in
+    sentence_sha256: 04edf5c84384c0d3a9124262b9324984dffc9189d9bc9ab5bc06caa35316c93e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+- claim_id: PMC3413495.c09
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current rise time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: gamma2-restored cells
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4D) subunits, the amplitude and
+    sentence_sha256: 279db3309a55999cbf3edc85bac351e424e502fecadea6d88b7b873df400b3a2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+- claim_id: PMC3413495.c10
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: gamma2-deficient cortical neurons
+  direction: increase
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Compared to mIPSCs recorded in
+    sentence_sha256: 04edf5c84384c0d3a9124262b9324984dffc9189d9bc9ab5bc06caa35316c93e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+  reported_stats:
+    mean_ms: 35.7
+    spread_ms: 3.8
+    control_ms: 16.6
+    control_spread_ms: 0.9
+    stars: 1
+    read_from_figure: true
+  notes: Timing values from Results.
+- claim_id: PMC3413495.c11
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: gamma2-restored cells
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4D) subunits, the amplitude and
+    sentence_sha256: 279db3309a55999cbf3edc85bac351e424e502fecadea6d88b7b873df400b3a2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type cortical neurons
+- claim_id: PMC3413495.c12
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current peak amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: zolpidem exposure in wild type cortical neurons
+  direction: increase
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4E, zolpidem increased the amplitude
+    sentence_sha256: bcacd53bf3843a856cf65e6d33fa5ee56536cc2e88f788ab029afcc67c5d1163
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC3413495.c13
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: zolpidem exposure in wild type cortical neurons
+  direction: increase
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4E, zolpidem increased the amplitude
+    sentence_sha256: bcacd53bf3843a856cf65e6d33fa5ee56536cc2e88f788ab029afcc67c5d1163
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC3413495.c14
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current peak amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem exposure in gamma2-deficient cortical neurons
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4E, zolpidem increased the amplitude
+    sentence_sha256: bcacd53bf3843a856cf65e6d33fa5ee56536cc2e88f788ab029afcc67c5d1163
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+- claim_id: PMC3413495.c15
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem exposure in gamma2-deficient cortical neurons
+  direction: 'null'
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4E, zolpidem increased the amplitude
+    sentence_sha256: bcacd53bf3843a856cf65e6d33fa5ee56536cc2e88f788ab029afcc67c5d1163
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+- claim_id: PMC3413495.c16
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current peak amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: zolpidem exposure in gamma2-restored cells
+  direction: increase
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: The effect of zolpidem on
+    sentence_sha256: 1aa5c2eb00b4c016c51501e79366076a1536d2b3333dae7aa1d9f7d676e7082b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC3413495.c17
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: zolpidem exposure in gamma2-restored cells
+  direction: increase
+  context_id: culture
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: The effect of zolpidem on
+    sentence_sha256: 1aa5c2eb00b4c016c51501e79366076a1536d2b3333dae7aa1d9f7d676e7082b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC3413495.c18
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current frequency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem-sensitive cortical population
+  direction: 'null'
+  context_id: slices
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: When the recorded cells were
+    sentence_sha256: a9818b4a37fa596e85a16100879c27227c1a1d57fb1379791565f8536bf06820
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: zolpidem-insensitive cortical population
+  reported_stats:
+    Hz: 4.1
+    spread_Hz: 2.7
+    reference_Hz: 3.6
+    reference_spread_Hz: 2.4
+- claim_id: PMC3413495.c19
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current peak amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem-sensitive cortical population
+  direction: 'null'
+  context_id: slices
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: 4.1 ± 2.7 Hz, n=
+    sentence_sha256: b35ed8026c60ac630239ebe3fb1be0c739c9be950dee6b907c74dbb8432a70e1
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: zolpidem-insensitive cortical population
+  reported_stats:
+    pA: 11.1
+    spread_pA: 4
+    reference_pA: 11.2
+    reference_spread_pA: 3
+- claim_id: PMC3413495.c20
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current rise time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem-sensitive cortical population
+  direction: 'null'
+  context_id: slices
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: 11.1 ± 4.0 pA), 10-90%
+    sentence_sha256: 5ccac8ffcaebf5586c426f98ee0cfce9f82d4ca5f5fba7a98a55a380ed011765
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: zolpidem-insensitive cortical population
+  reported_stats:
+    ms: 0.55
+    spread_ms: 0.13
+    reference_ms: 0.49
+    reference_spread_ms: 0.11
+- claim_id: PMC3413495.c21
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem-sensitive cortical population
+  direction: 'null'
+  context_id: slices
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: 0.55 ± 0.13 ms) and
+    sentence_sha256: 014007fe75449065cd5fc36e686bc82a5c9b649dcefdc9efccb5ed1566033726
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: zolpidem-insensitive cortical population
+  reported_stats:
+    ms: 6.7
+    spread_ms: 0.8
+    reference_ms: 6.3
+    reference_spread_ms: 2.3
+- claim_id: PMC3413495.c22
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: zolpidem exposure in zolpidem-insensitive cortical population
+  direction: 'null'
+  context_id: slices
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: However, when the effect of
+    sentence_sha256: c13b5b905da89d0dd450c3efdb3b25fe65af1d0d8b959d24f6c0a20151d8b794
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+  reported_stats:
+    ms: 7.3
+    spread_ms: 4
+    control_ms: 6.3
+    control_spread_ms: 2.3
+    p_value: 0.25
+- claim_id: PMC3413495.c23
+  subject:
+    kind: measured_outcome
+    label: miniature inhibitory current decay time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: zolpidem exposure in zolpidem-sensitive cortical population
+  direction: increase
+  context_id: slices
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: 'drug: 7.3 ± 4.0 ms),'
+    sentence_sha256: 926e16dcda2141402ba0f79a2d2271c93481688db542615a21c6bb132cbf8a9b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: paired baseline
+  reported_stats:
+    ms: 11.8
+    spread_ms: 2.8
+    control_ms: 6.7
+    control_spread_ms: 0.8
+    p_value:
+      relation: below
+      value: 0.05

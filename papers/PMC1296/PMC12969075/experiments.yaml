@@ -1,0 +1,69 @@
+schema_version: '0.4'
+paper_id: PMC12969075
+models: []
+contexts:
+- context_id: dam
+  taxon: NCBITaxon:9483
+  anatomy: []
+  cell_type: []
+  age_or_stage: adult
+  sex: female
+  model_system: animal_in_vivo
+  strain_or_population: common marmosets
+- context_id: brain
+  taxon: NCBITaxon:9483
+  anatomy: []
+  cell_type: []
+  age_or_stage: newborn
+  sex: mixed
+  model_system: animal_in_vivo
+  strain_or_population: common marmosets
+- context_id: late
+  taxon: NCBITaxon:9483
+  anatomy: []
+  cell_type: []
+  age_or_stage: adult
+  sex: not_reported
+  model_system: animal_in_vivo
+  strain_or_population: common marmosets
+experiments:
+- experiment_id: preg
+  locator: colony reproductive outcomes
+  assay: UNRESOLVED:colony reproductive outcomes
+  context_id: dam
+  design: retrospective_cohort
+  reported_n: 16 exposed dams in the colony description, pregnancy counts by group unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rec
+  locator: reproductive history across consecutive pregnancies
+  assay: UNRESOLVED:reproductive history across consecutive pregnancies
+  context_id: dam
+  design: case_series
+  reported_n: number with repeat pregnancies not provided
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adult
+  locator: clinical observations in adult follow-up
+  assay: UNRESOLVED:clinical observations in adult follow-up
+  context_id: late
+  design: case_series
+  reported_n: adult sample size not given separately
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: shape
+  locator: Figure S3A
+  assay: UNRESOLVED:brain histology
+  context_id: brain
+  design: case_series
+  reported_n: three newborns illustrated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
