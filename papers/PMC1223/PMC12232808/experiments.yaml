@@ -1,0 +1,141 @@
+schema_version: '0.4'
+paper_id: PMC12232808
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Children
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Multicenter retrospective SMA series. Risdiplam followed onasemnogene abeparvovec, with prior
+    nusinersen in some children.
+- context_id: severe
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Children
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Severe dysphagia at baseline and after onasemnogene abeparvovec
+- context_id: independent
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Children
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: No alternative nutritional support at baseline
+experiments:
+- experiment_id: history
+  locator: Table 1 and Figure 1
+  assay: UNRESOLVED:medical history and treatment sequence
+  design: case_series
+  context_id: study
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: swallow
+  locator: Dysphagia changes and Table 1
+  assay: UNRESOLVED:clinical swallowing assessment
+  design: case_series
+  context_id: study
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: severe
+  locator: Dysphagia changes
+  assay: UNRESOLVED:clinical oral intake assessment
+  design: case_series
+  context_id: severe
+  reported_n: 8
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: independent
+  locator: Dysphagia changes
+  assay: UNRESOLVED:nutritional support history
+  design: case_series
+  context_id: independent
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: breathing
+  locator: Respiratory changes and Table 1
+  assay: UNRESOLVED:clinical assessment of ventilatory support
+  design: case_series
+  context_id: study
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: base
+  locator: Table 1
+  assay: UNRESOLVED:CHOP INTEND
+  design: case_series
+  context_id: study
+  reported_n: 15
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motor
+  locator: Motor function, Figure 2
+  assay: UNRESOLVED:CHOP INTEND or HFMSE
+  design: case_series
+  context_id: study
+  reported_n: 13
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: chop
+  locator: Figure 2A
+  assay: UNRESOLVED:CHOP INTEND
+  design: case_series
+  context_id: study
+  reported_n: 10
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: hfmse
+  locator: Figure 2B
+  assay: UNRESOLVED:HFMSE
+  design: case_series
+  context_id: study
+  reported_n: 9
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: safety
+  locator: Adverse events after risdiplam initiation
+  assay: UNRESOLVED:adverse event review
+  design: case_series
+  context_id: study
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: trends
+  locator: Discussion
+  assay: UNRESOLVED:clinical review of response patterns
+  design: case_series
+  context_id: study
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

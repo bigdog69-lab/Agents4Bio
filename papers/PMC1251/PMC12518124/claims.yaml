@@ -1,0 +1,909 @@
+schema_version: '0.4'
+paper_id: PMC12518124
+claims:
+- claim_id: PMC12518124.c001
+  subject:
+    kind: measured_outcome
+    label: Continuous invasive ventilation before treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - clinical
+  rests_on: both
+  locator:
+    section: Results
+    quote: Prior to treatment, all SMA type 1 patients required a tracheostomy for permanent continuous 24-h respiratory support and non-oral feeding support via either gastrostomy or a nasogastric
+      tube.
+    figure_or_table: Figure 1
+  reported_stats:
+    numerator: 5
+    denominator: 5
+  notes: The timeline documents respiratory failure before treatment. The text specifies continuous ventilation.
+- claim_id: PMC12518124.c002
+  subject:
+    kind: measured_outcome
+    label: Non-oral feeding support before treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - clinical
+  rests_on: both
+  locator:
+    section: Results
+    quote: Prior to treatment, all SMA type 1 patients required a tracheostomy for permanent continuous 24-h respiratory support and non-oral feeding support via either gastrostomy or a nasogastric
+      tube.
+    figure_or_table: Figure 1
+  reported_stats:
+    numerator: 5
+    denominator: 5
+- claim_id: PMC12518124.c003
+  subject:
+    kind: measured_outcome
+    label: Baseline CHOP-INTEND score
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - clinical
+  rests_on: both
+  locator:
+    section: Results
+    quote: The median CHOP-INTEND score at the baseline visit was 5 (range 1-10).
+    figure_or_table: Table 1
+  reported_stats:
+    median: 5
+    minimum: 1
+    maximum: 10
+- claim_id: PMC12518124.c004
+  subject:
+    kind: measured_outcome
+    label: Increase in CHOP-INTEND score at any follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor1
+  rests_on: both
+  locator:
+    section: Results
+    quote: Three out of five SMA type 1 patients showed an increase in CHOP-INTEND score (Fig.
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 3
+    denominator: 5
+  notes: Follow-up was unequal and a higher score was not equivalent to reaching a new motor milestone.
+- claim_id: PMC12518124.c005
+  subject:
+    kind: measured_outcome
+    label: Acquisition of a new motor milestone
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor1
+  rests_on: text
+  locator:
+    section: Abstract
+    quote: Post-treatment, Three of five showed gradual improvement in motor scores, but none achieved new motor milestones.
+  reported_stats:
+    numerator: 0
+    denominator: 5
+- claim_id: PMC12518124.c006
+  subject:
+    kind: measured_outcome
+    label: All-cause mortality during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - deaths
+  rests_on: both
+  locator:
+    section: Results
+    quote: Tragically, all patients with SMA type 1 died during the follow-up.
+    figure_or_table: Figure 1
+  reported_stats:
+    numerator: 5
+    denominator: 5
+  notes: Death during observation does not establish causation by treatment.
+- claim_id: PMC12518124.c007
+  subject:
+    kind: measured_outcome
+    label: Age at death in months
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: type1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - deaths
+  rests_on: both
+  locator:
+    section: Results
+    quote: The median age at death was 24.7 months (range 16.4-28.1 months).
+    figure_or_table: Figure 3
+  reported_stats:
+    median: 24.7
+    minimum: 16.4
+    maximum: 28.1
+  notes: Age at death, distinct from time since therapy.
+- claim_id: PMC12518124.c008
+  subject:
+    kind: measured_outcome
+    label: Survival to age in months
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Onasemnogene abeparvovec cohort
+  direction: 'null'
+  context_id: survival
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - km
+  rests_on: both
+  locator:
+    section: Results
+    quote: This duration did not significantly differ from that of the historical comparators group (n = 21, median 13.5 months, range 3.6-65 months, p = 0.87).Fig.
+    figure_or_table: Figure 3
+  reported_stats:
+    p_value: 0.87
+    treated_n: 5
+    historical_n: 21
+    treated_median_months: 24.7
+    historical_median_months: 13.5
+    historical_minimum_months: 3.6
+    historical_maximum_months: 65
+  notes: Nonrandom historical comparison. Age is the time axis. The nonsignificant result cannot establish equivalent survival.
+  comparison:
+    type: survival
+    comparator:
+      label: Historical untreated type 1 cohort
+- claim_id: PMC12518124.c009
+  subject:
+    kind: measured_outcome
+    label: CHOP-INTEND score improvement during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  direction: present
+  context_id: type2
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor2
+  rests_on: both
+  locator:
+    section: Results
+    quote: For patients with SMA type 2, there was a gradual increase in motor scores (CHOP-INTEND, HFMSE, MFM32, and RULM) during the follow-up period (Fig.
+    figure_or_table: Figure 4A
+  notes: Overall trend described by the authors. Follow-up lengths varied and some trajectories fluctuated. No group test or individual scores extracted.
+- claim_id: PMC12518124.c010
+  subject:
+    kind: measured_outcome
+    label: HFMSE score improvement during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  direction: present
+  context_id: type2
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor2
+  rests_on: both
+  locator:
+    section: Results
+    quote: For patients with SMA type 2, there was a gradual increase in motor scores (CHOP-INTEND, HFMSE, MFM32, and RULM) during the follow-up period (Fig.
+    figure_or_table: Figure 4B
+  notes: Overall trend described by the authors. Follow-up lengths varied and some trajectories fluctuated. No group test or individual scores extracted.
+- claim_id: PMC12518124.c011
+  subject:
+    kind: measured_outcome
+    label: MFM32 score improvement during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  direction: present
+  context_id: type2
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor2
+  rests_on: both
+  locator:
+    section: Results
+    quote: For patients with SMA type 2, there was a gradual increase in motor scores (CHOP-INTEND, HFMSE, MFM32, and RULM) during the follow-up period (Fig.
+    figure_or_table: Figure 4C
+  notes: Overall trend described by the authors. Follow-up lengths varied and some trajectories fluctuated. No group test or individual scores extracted.
+- claim_id: PMC12518124.c012
+  subject:
+    kind: measured_outcome
+    label: RULM score improvement during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  direction: present
+  context_id: type2
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor2
+  rests_on: both
+  locator:
+    section: Results
+    quote: For patients with SMA type 2, there was a gradual increase in motor scores (CHOP-INTEND, HFMSE, MFM32, and RULM) during the follow-up period (Fig.
+    figure_or_table: Figure 4D
+  notes: Overall trend described by the authors. Follow-up lengths varied and some trajectories fluctuated. No group test or individual scores extracted.
+- claim_id: PMC12518124.c013
+  subject:
+    kind: measured_outcome
+    label: Retention of independent sitting
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  direction: present
+  context_id: type2
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor2
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients retained the ability to sit independently
+  reported_stats:
+    numerator: 3
+    denominator: 3
+- claim_id: PMC12518124.c014
+  subject:
+    kind: measured_outcome
+    label: Preserved oral and swallowing function
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  direction: present
+  context_id: type2
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor2
+  rests_on: text
+  locator:
+    section: Results
+    quote: Furthermore, all patients maintained normal oral and swallowing abilities.
+  reported_stats:
+    numerator: 3
+    denominator: 3
+- claim_id: PMC12518124.c015
+  subject:
+    kind: measured_outcome
+    label: Any adverse event
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients experienced adverse events, with serious adverse events occurring in five patients (all SMA type 1).
+  reported_stats:
+    numerator: 8
+    denominator: 8
+  notes: All serious events occurred in the type 1 group.
+- claim_id: PMC12518124.c016
+  subject:
+    kind: measured_outcome
+    label: Serious adverse event
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients experienced adverse events, with serious adverse events occurring in five patients (all SMA type 1).
+  reported_stats:
+    numerator: 5
+    denominator: 8
+  notes: All serious events occurred in the type 1 group.
+- claim_id: PMC12518124.c017
+  subject:
+    kind: measured_outcome
+    label: Pneumonia
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: Additionally, three patients (37.5%) developed pneumonia and were treated with intravenous antibiotics.
+  reported_stats:
+    numerator: 3
+    denominator: 8
+- claim_id: PMC12518124.c018
+  subject:
+    kind: measured_outcome
+    label: Emesis in the first three days
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: Another two patients (25%) experienced emesis within the first 3 days following treatment.
+  reported_stats:
+    numerator: 2
+    denominator: 8
+- claim_id: PMC12518124.c019
+  subject:
+    kind: measured_outcome
+    label: Transaminitis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: The most frequent adverse event observed was transaminitis, which affected every participant.
+  reported_stats:
+    numerator: 8
+    denominator: 8
+- claim_id: PMC12518124.c020
+  subject:
+    kind: measured_outcome
+    label: Peaks in liver enzyme elevation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Two distinct peaks of liver enzyme elevation were identified.
+  reported_stats:
+    peaks: 2
+- claim_id: PMC12518124.c021
+  subject:
+    kind: measured_outcome
+    label: Aspartate aminotransferase activity
+    unit: U/L
+    id: EFO:0004736
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: The initial peak occurred between day 7 and day 14 posttreatment (Aspartate aminotransferase (AST) median 90 U/L, range 50-319 U/L; Alanine aminotransferase (ALT) median 64 U/L, range
+      23-598 U/L).
+  reported_stats:
+    median: 90
+    minimum: 50
+    maximum: 319
+  notes: Days 7–14 after therapy.
+- claim_id: PMC12518124.c022
+  subject:
+    kind: measured_outcome
+    label: Alanine aminotransferase activity
+    unit: U/L
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: The initial peak occurred between day 7 and day 14 posttreatment (Aspartate aminotransferase (AST) median 90 U/L, range 50-319 U/L; Alanine aminotransferase (ALT) median 64 U/L, range
+      23-598 U/L).
+  reported_stats:
+    median: 64
+    minimum: 23
+    maximum: 598
+  notes: Days 7–14 after therapy.
+- claim_id: PMC12518124.c023
+  subject:
+    kind: measured_outcome
+    label: Aspartate aminotransferase activity
+    unit: U/L
+    id: EFO:0004736
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: The second peak occurred at approximately 6 weeks posttreatment (AST median 90 U/L, range 34-301 U/L; ALT median 70 U/L, range 32-445 U/L).
+  reported_stats:
+    median: 90
+    minimum: 34
+    maximum: 301
+  notes: Around week 6 after therapy.
+- claim_id: PMC12518124.c024
+  subject:
+    kind: measured_outcome
+    label: Alanine aminotransferase activity
+    unit: U/L
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: The second peak occurred at approximately 6 weeks posttreatment (AST median 90 U/L, range 34-301 U/L; ALT median 70 U/L, range 32-445 U/L).
+  reported_stats:
+    median: 70
+    minimum: 32
+    maximum: 445
+  notes: Around week 6 after therapy.
+- claim_id: PMC12518124.c025
+  subject:
+    kind: measured_outcome
+    label: Gamma-glutamyltransferase elevation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Follow-up after onasemnogene abeparvovec
+  direction: 'null'
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant increases in Gamma-glutamyltransferase (GGT) or bilirubin were observed.
+  notes: Authors reported no significant increase. No test or estimate given.
+  comparison:
+    type: time_course
+    time:
+      label: Baseline through safety follow-up
+- claim_id: PMC12518124.c026
+  subject:
+    kind: measured_outcome
+    label: Bilirubin elevation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Follow-up after onasemnogene abeparvovec
+  direction: 'null'
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: No significant increases in Gamma-glutamyltransferase (GGT) or bilirubin were observed.
+  notes: Authors reported no significant increase. No test or estimate given.
+  comparison:
+    type: time_course
+    time:
+      label: Baseline through safety follow-up
+- claim_id: PMC12518124.c027
+  subject:
+    kind: measured_outcome
+    label: Coagulopathy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Importantly, no cases of coagulopathy, hepatic encephalopathy, severe hepatitis, or hepatic failure were reported in this cohort.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c028
+  subject:
+    kind: measured_outcome
+    label: Hepatic encephalopathy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Importantly, no cases of coagulopathy, hepatic encephalopathy, severe hepatitis, or hepatic failure were reported in this cohort.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c029
+  subject:
+    kind: measured_outcome
+    label: Severe hepatitis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Importantly, no cases of coagulopathy, hepatic encephalopathy, severe hepatitis, or hepatic failure were reported in this cohort.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c030
+  subject:
+    kind: measured_outcome
+    label: Hepatic failure
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Importantly, no cases of coagulopathy, hepatic encephalopathy, severe hepatitis, or hepatic failure were reported in this cohort.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c031
+  subject:
+    kind: measured_outcome
+    label: Clinical bleeding with the platelet fall
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: The decrease occurred without clinical bleeding, and the values returned to baseline by week 3.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c032
+  subject:
+    kind: measured_outcome
+    label: Thrombocytopenia
+    id: MP:0003179
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: No instances of thrombocytopenia or thrombotic microangiopathy were observed in this study.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c033
+  subject:
+    kind: measured_outcome
+    label: Thrombotic microangiopathy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: No instances of thrombocytopenia or thrombotic microangiopathy were observed in this study.
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No observed cases in this small group. No formal comparison.
+- claim_id: PMC12518124.c034
+  subject:
+    kind: measured_outcome
+    label: Asymptomatic cardiac enzyme fluctuations during the first three months
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Throughout the three-month follow-up, fluctuations in cardiac enzyme levels were noted, albeit without accompanying clinical symptoms.
+- claim_id: PMC12518124.c035
+  subject:
+    kind: measured_outcome
+    label: Transient decrease in platelet count
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: Additionally, all patients experienced a transient decrease in platelet counts approximately 7 days after dosing (median nadir platelet count 209 × 103/L, range 129-252 × 103/L).
+  reported_stats:
+    numerator: 8
+    denominator: 8
+  notes: Platelet counts fell transiently. The study reported no thrombocytopenia. The printed platelet units are not interpreted here.
+- claim_id: PMC12518124.c036
+  subject:
+    kind: measured_outcome
+    label: Return of platelet counts to baseline by week 3
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - labs
+  rests_on: text
+  locator:
+    section: Results
+    quote: The decrease occurred without clinical bleeding, and the values returned to baseline by week 3.

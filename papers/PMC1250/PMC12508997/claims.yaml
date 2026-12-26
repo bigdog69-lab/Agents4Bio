@@ -1,0 +1,873 @@
+schema_version: '0.4'
+paper_id: PMC12508997
+claims:
+- claim_id: PMC12508997.c001
+  subject:
+    kind: measured_outcome
+    label: Follow-up duration in months
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - follow
+  rests_on: both
+  locator:
+    section: Results
+    quote: Mean follow-up was longer in the nusinersen group than in the gene therapy group, reflecting the earlier availability
+      of nusinersen in France.
+    figure_or_table: Table
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_mean: 61.8
+    gene_therapy_mean: 39.9
+  notes: Mean follow-up differed by first-line therapy. The nusinersen standard deviation was malformed in the table.
+- claim_id: PMC12508997.c002
+  subject:
+    kind: measured_outcome
+    label: Absence of mechanical ventilation at treatment initiation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - resp
+  rests_on: text
+  locator:
+    section: Results
+    quote: At baseline, no patients required mechanical ventilation; 1 patient (8%) in each group required feeding support.
+  reported_stats:
+    children_requiring_mechanical_ventilation: 0
+  notes: The baseline table uses broader wording for ventilatory support and shows 100% for both groups. The text and
+    table are retained as separate statements.
+- claim_id: PMC12508997.c003
+  subject:
+    kind: measured_outcome
+    label: Death within the first year
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - follow
+  rests_on: text
+  locator:
+    section: Results
+    quote: Three patients (1 receiving gene therapy [8%], 2 receiving nusinersen [17%]) died within the first year of
+      treatment.
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 2
+    nusinersen_n: 12
+    gene_therapy_count: 1
+    gene_therapy_n: 12
+  notes: All deaths were attributed to respiratory complications. No death was attributed to treatment toxicity.
+- claim_id: PMC12508997.c004
+  subject:
+    kind: measured_outcome
+    label: Respiratory deaths during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - follow
+  rests_on: text
+  locator:
+    section: Results
+    quote: Three patients (1 [8%] in the gene therapy group, 2 [17%] in the nusinersen group) died from respiratory complications
+      within 12 months
+  reported_stats:
+    numerator: 3
+    denominator: 24
+- claim_id: PMC12508997.c005
+  subject:
+    kind: measured_outcome
+    label: Absence of deaths attributed to therapy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - follow
+  rests_on: text
+  locator:
+    section: Results
+    quote: None of the deaths were attributed to DMT-related adverse effects.
+  reported_stats:
+    treatment_attributed_deaths: 0
+- claim_id: PMC12508997.c006
+  subject:
+    kind: measured_outcome
+    label: Addition of therapy due to insufficient motor improvement
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line gene therapy group
+    description: Children with symptomatic SMA type 1 who started onasemnogene abeparvovec
+  direction: present
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - tx
+  rests_on: text
+  locator:
+    section: Results
+    quote: Two of the 11 surviving patients treated with gene therapy (18%) received an add-on therapy because of insufficient
+      motor improvement
+  reported_stats:
+    numerator: 2
+    denominator: 11
+    percent: 18
+- claim_id: PMC12508997.c007
+  subject:
+    kind: measured_outcome
+    label: Switch to risdiplam
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: present
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - tx
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the nusinersen group, 5 of the 10 surviving patients (50%) switched to risdiplam after a median treatment
+      duration of 38 months (range, 23-69 months)
+  reported_stats:
+    numerator: 5
+    denominator: 10
+    percent: 50
+    median_months: 38
+    minimum_months: 23
+    maximum_months: 69
+- claim_id: PMC12508997.c008
+  subject:
+    kind: measured_outcome
+    label: Bulbar deterioration or poor motor response prompting a switch
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: present
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - tx
+  rests_on: text
+  locator:
+    section: Results
+    quote: In the nusinersen group, 5 of the 10 surviving patients (50%) switched to risdiplam after a median treatment
+      duration of 38 months (range, 23-69 months), 4 (80%) due to bulbar deterioration or lack of motor improvement
+  reported_stats:
+    numerator: 4
+    denominator: 5
+    percent: 80
+  notes: Among survivors switching from nusinersen to risdiplam.
+- claim_id: PMC12508997.c009
+  subject:
+    kind: measured_outcome
+    label: Onset of most ventilatory support needs during the first year
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: study
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - resp
+  rests_on: both
+  locator:
+    section: Results
+    quote: In both groups, most ventilatory support needs arose within the first year of treatment (Figure 1A and eTable
+      3 in Supplement 1).
+    figure_or_table: Figure 1A
+- claim_id: PMC12508997.c010
+  subject:
+    kind: measured_outcome
+    label: Need for sleep-only ventilatory support at two years
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - night
+  rests_on: text
+  locator:
+    section: Results
+    quote: At 2 years posttreatment, 5 of the 11 surviving patients in the gene therapy group (45%) and 8 of the 10 surviving
+      patients in the nusinersen group (80%) required ventilatory support, all limited to sleep.
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 8
+    nusinersen_n: 10
+    gene_therapy_count: 5
+    gene_therapy_n: 11
+  notes: Cross-sectional proportions among survivors. The event curves in Figure 1 describe time to initiation.
+- claim_id: PMC12508997.c011
+  subject:
+    kind: measured_outcome
+    label: Weaning from nocturnal ventilatory support
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: decrease
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - night
+  rests_on: text
+  locator:
+    section: Results
+    quote: At 2 years posttreatment, 5 of the 11 surviving patients in the gene therapy group (45%) and 8 of the 10 surviving
+      patients in the nusinersen group (80%) required ventilatory support, all limited to sleep. Two of those children
+      in the gene therapy group (40%) were weaned off nocturnal ventilation; none in the nusinersen group improved.
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 0
+    nusinersen_n: 8
+    gene_therapy_count: 2
+    gene_therapy_n: 5
+  notes: Among children who required nocturnal support.
+- claim_id: PMC12508997.c012
+  subject:
+    kind: measured_outcome
+    label: New requirement for nutritional support
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: unsupported
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - nut
+  rests_on: both
+  locator:
+    section: Results
+    quote: At baseline, 11 patients in each group did not require nutritional support. During follow-up, none of those
+      11 patients in the gene therapy group required new nutritional support. In contrast, in the nusinersen group, 5
+      of the 11 patients (45%) who did not require support at baseline subsequently needed nutritional support after
+      treatment initiation.
+    figure_or_table: Figure 1B
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 5
+    nusinersen_n: 11
+    gene_therapy_count: 0
+    gene_therapy_n: 11
+  notes: Excludes one child per group who already needed feeding support at initiation. No statistical test of the survival
+    curves was performed.
+- claim_id: PMC12508997.c013
+  subject:
+    kind: measured_outcome
+    label: Nutritional support at two years
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - feeding
+  rests_on: text
+  locator:
+    section: Results
+    quote: At 2 years posttreatment, 1 of the 11 surviving patients treated with gene therapy (9%) required nutritional
+      support vs 5 of 10 (50%) treated with nusinersen.
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 5
+    nusinersen_n: 10
+    gene_therapy_count: 1
+    gene_therapy_n: 11
+- claim_id: PMC12508997.c014
+  subject:
+    kind: measured_outcome
+    label: Severe bulbar dysfunction precluding oral feeding and saliva swallowing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: present
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - bulbar
+  rests_on: text
+  locator:
+    section: Results
+    quote: Two of the 10 surviving patients in the nusinersen group (20%) developed severe bulbar dysfunction, rendering
+      them unable to eat orally or swallow saliva.
+  reported_stats:
+    numerator: 2
+    denominator: 10
+    percent: 20
+- claim_id: PMC12508997.c015
+  subject:
+    kind: measured_outcome
+    label: Preservation of acquired motor skills
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - change
+  rests_on: text
+  locator:
+    section: Results
+    quote: No motor skill regression occurred.
+  reported_stats:
+    motor_regressions: 0
+- claim_id: PMC12508997.c016
+  subject:
+    kind: measured_outcome
+    label: CHOP INTEND improvement of at least four points
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: alive
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - change
+  rests_on: text
+  locator:
+    section: Results
+    quote: All surviving patients in both cohorts achieved a minimal clinically important difference of 4 or more points
+      in CHOP INTEND score from baseline.
+  notes: All survivors in both groups reached the reported threshold.
+- claim_id: PMC12508997.c017
+  subject:
+    kind: measured_outcome
+    label: Monthly CHOP INTEND increase in points
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line gene therapy group
+    description: Children with symptomatic SMA type 1 who started onasemnogene abeparvovec
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor
+  rests_on: text
+  locator:
+    section: Results
+    quote: The estimated monthly increase in CHOP-INTEND scores was 0.82 points (95% CI, 0.56-1.1 points) in the gene
+      therapy group and 1.15 points (95% CI, 0.71-1.65 points) in the nusinersen group.
+  reported_stats:
+    points_per_month: 0.82
+    ci:
+      level: 95
+      low: 0.56
+      high: 1.1
+  notes: Estimated from the mixed model using months since treatment initiation.
+- claim_id: PMC12508997.c018
+  subject:
+    kind: measured_outcome
+    label: Monthly CHOP INTEND increase in points
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - motor
+  rests_on: text
+  locator:
+    section: Results
+    quote: The estimated monthly increase in CHOP-INTEND scores was 0.82 points (95% CI, 0.56-1.1 points) in the gene
+      therapy group and 1.15 points (95% CI, 0.71-1.65 points) in the nusinersen group.
+  reported_stats:
+    points_per_month: 1.15
+    ci:
+      level: 95
+      low: 0.71
+      high: 1.65
+  notes: Estimated from the mixed model using months since treatment initiation.
+- claim_id: PMC12508997.c019
+  subject:
+    kind: measured_outcome
+    label: CHOP INTEND change over time
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: 'null'
+  context_id: study
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - motor
+  rests_on: both
+  locator:
+    section: Results
+    quote: No significant differences were observed in mean (SE) CHOP INTEND score change from the index date between
+      the gene therapy and nusinersen groups.
+    figure_or_table: Figure 2A
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  notes: Longitudinal trajectories were modeled with patient and pair effects. The panel shows trajectories and the text
+    gives the statistical conclusion.
+- claim_id: PMC12508997.c020
+  subject:
+    kind: measured_outcome
+    label: Within-pair CHOP INTEND score change
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: 'null'
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - motor
+  rests_on: both
+  locator:
+    section: Results
+    quote: In the paired analysis, no significant difference was observed in the mean change from baseline between patients
+      treated with nusinersen and those treated with gene therapy (mean [SE] paired difference, −1.69 [1.24] points;
+      P = .17).
+    figure_or_table: Figure 2B
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    mean_paired_difference: -1.69
+    standard_error: 1.24
+    p_value: 0.17
+  notes: Signed difference as reported for the matched comparison. Figure 2B displays paired trajectories.
+- claim_id: PMC12508997.c021
+  subject:
+    kind: measured_outcome
+    label: Motor milestone attainment patterns
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: 'null'
+  context_id: study
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - km
+  rests_on: both
+  locator:
+    section: Results
+    quote: Kaplan-Meier curves showed similar patterns of motor milestone achievements.
+    figure_or_table: Figure 3
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  notes: A descriptive similarity of Kaplan–Meier curves. The authors explicitly did not test differences between these
+    curves.
+- claim_id: PMC12508997.c022
+  subject:
+    kind: measured_outcome
+    label: Sitting with support by two years
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: alive
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - sit
+  rests_on: both
+  locator:
+    section: Results
+    quote: At 2 years after DMT initiation, all surviving patients could sit with support.
+    figure_or_table: Figure 3A
+  notes: All survivors. Children already sitting with support were excluded from the time-to-event curves.
+- claim_id: PMC12508997.c023
+  subject:
+    kind: measured_outcome
+    label: Independent sitting during follow-up
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: decrease
+  context_id: alive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - sit
+  rests_on: both
+  locator:
+    section: Results
+    quote: Independent sitting was achieved by all patients treated with gene therapy and 9 of 10 patients treated with
+      nusinersen (90%).
+    figure_or_table: Figure 3B
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 9
+    nusinersen_n: 10
+    nusinersen_percent: 90
+    gene_therapy_count: 11
+    gene_therapy_n: 11
+  notes: The Results and cumulative counts show nine nusinersen recipients reaching this milestone. The Discussion describes
+    all survivors as having reached it.
+- claim_id: PMC12508997.c024
+  subject:
+    kind: measured_outcome
+    label: Cumulative supported standing events by 60 months
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - km
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_events: 5
+    gene_therapy_events: 3
+  notes: Event counts below the Kaplan–Meier plot. Censoring and unequal follow-up limit comparison of counts.
+- claim_id: PMC12508997.c025
+  subject:
+    kind: measured_outcome
+    label: Unsatisfactory clinical response
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - ucr
+  rests_on: text
+  locator:
+    section: Results
+    quote: The UCR rate was higher in the nusinersen (8 of 12 patients [67%]) than in the gene therapy (3 of 12 patients
+      [25%]) group, with a crude matched odds ratio (OR) of 2.67 (95% CI, 0.71-10.05) (exact McNemar test OR, 6.00; 95%
+      CI, 0.73-275.64).
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    nusinersen_count: 8
+    nusinersen_n: 12
+    gene_therapy_count: 3
+    gene_therapy_n: 12
+    matched_odds_ratio: 2.67
+    ci:
+      level: 95
+      low: 0.71
+      high: 10.05
+  notes: The composite included death, treatment change for inadequate response, sustained nutritional support or failure
+    to sit independently. Ventilation was excluded. The interval includes unity.
+- claim_id: PMC12508997.c026
+  subject:
+    kind: measured_outcome
+    label: Unsatisfactory clinical response in exact sensitivity analysis
+  predicate: differs_between
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - exact
+  rests_on: text
+  locator:
+    section: Results
+    quote: The UCR rate was higher in the nusinersen (8 of 12 patients [67%]) than in the gene therapy (3 of 12 patients
+      [25%]) group, with a crude matched odds ratio (OR) of 2.67 (95% CI, 0.71-10.05) (exact McNemar test OR, 6.00; 95%
+      CI, 0.73-275.64).
+  comparison:
+    type: two_group
+    comparator:
+      label: first-line gene therapy group
+  reported_stats:
+    exact_odds_ratio: 6
+    ci:
+      level: 95
+      low: 0.73
+      high: 275.64
+  notes: Exact McNemar analysis of the same pairs. The wide interval spans unity. No p value is printed.
+- claim_id: PMC12508997.c027
+  subject:
+    kind: measured_outcome
+    label: Death counted in the composite response endpoint
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - ucr
+  rests_on: text
+  locator:
+    section: Results
+    quote: UCR events included death (1 patient [8%] in each group), need for nutritional support (7 [58%] in the nusinersen
+      group), and add-on therapy (2 [17%] in the gene therapy group) (eTable 5 in Supplement 1).
+  reported_stats:
+    nusinersen_deaths: 1
+    gene_therapy_deaths: 1
+  notes: The stated component count differs from the number of deaths in the full follow-up section.
+- claim_id: PMC12508997.c028
+  subject:
+    kind: measured_outcome
+    label: Nutritional support counted in the composite response endpoint
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line nusinersen group
+    description: Children with symptomatic SMA type 1 who started nusinersen
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - ucr
+  rests_on: text
+  locator:
+    section: Results
+    quote: UCR events included death (1 patient [8%] in each group), need for nutritional support (7 [58%] in the nusinersen
+      group), and add-on therapy (2 [17%] in the gene therapy group) (eTable 5 in Supplement 1).
+  reported_stats:
+    numerator: 7
+    denominator: 12
+    percent: 58
+- claim_id: PMC12508997.c029
+  subject:
+    kind: measured_outcome
+    label: Add-on therapy counted in the composite response endpoint
+  predicate: occurs_in
+  object:
+    kind: other
+    label: first-line gene therapy group
+    description: Children with symptomatic SMA type 1 who started onasemnogene abeparvovec
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - ucr
+  rests_on: text
+  locator:
+    section: Results
+    quote: UCR events included death (1 patient [8%] in each group), need for nutritional support (7 [58%] in the nusinersen
+      group), and add-on therapy (2 [17%] in the gene therapy group) (eTable 5 in Supplement 1).
+  reported_stats:
+    numerator: 2
+    denominator: 12
+    percent: 17
+discrepancies:
+- discrepancy_id: PMC12508997.d01
+  kind: within_paper
+  statements:
+  - quote: At baseline, no patients required mechanical ventilation; 1 patient (8%) in each group required feeding support.
+    locator:
+      section: Results
+  - quote: Ventilatory support of any type at treatment initiationb 12 (100) 12 (100)
+    locator:
+      section: Results
+      figure_or_table: Table
+  claim_ids:
+  - PMC12508997.c002
+- discrepancy_id: PMC12508997.d02
+  kind: within_paper
+  statements:
+  - quote: Independent sitting was achieved by all patients treated with gene therapy and 9 of 10 patients treated with
+      nusinersen (90%).
+    locator:
+      section: Results
+  - quote: All surviving patients in both cohorts achieved a minimal clinically important difference of 4 or more points
+      in CHOP INTEND score and reached the ability to sit independently.
+    locator:
+      section: Discussion
+  claim_ids:
+  - PMC12508997.c023
+- discrepancy_id: PMC12508997.d03
+  kind: within_paper
+  statements:
+  - quote: Three patients (1 receiving gene therapy [8%], 2 receiving nusinersen [17%]) died within the first year of
+      treatment.
+    locator:
+      section: Abstract
+  - quote: UCR events included death (1 patient [8%] in each group), need for nutritional support (7 [58%] in the nusinersen
+      group), and add-on therapy (2 [17%] in the gene therapy group) (eTable 5 in Supplement 1).
+    locator:
+      section: Results
+  claim_ids:
+  - PMC12508997.c027

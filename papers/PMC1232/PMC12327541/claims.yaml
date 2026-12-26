@@ -1,0 +1,179 @@
+schema_version: '0.4'
+paper_id: PMC12327541
+claims:
+- claim_id: PMC12327541.c001
+  subject:
+    kind: measured_outcome
+    label: Clinical deterioration during pretreatment observation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: subset
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - course
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Both cases showed clear worsening over time, and in the face of progression it was decided to treat.
+  reported_stats:
+    numerator: 2
+    denominator: 2
+  notes: Both children at the German center had evidence of worsening before treatment.
+- claim_id: PMC12327541.c002
+  subject:
+    kind: measured_outcome
+    label: Recovery of rod function
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - visual
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: All patients showed rod functional rescue with stable best-corrected visual acuity.
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 4
+    denominator: 4
+  notes: Patient-level count reported by the authors. Different testing approaches across centers limit direct comparison
+    of threshold values.
+- claim_id: PMC12327541.c003
+  subject:
+    kind: measured_outcome
+    label: Stable best-corrected visual acuity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - visual
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: All patients showed rod functional rescue with stable best-corrected visual acuity.
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 4
+    denominator: 4
+  notes: Stability is the authors’ clinical assessment. No statistical equivalence test was reported.
+- claim_id: PMC12327541.c004
+  subject:
+    kind: measured_outcome
+    label: Subretinal adhesions during surgery
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: All four children benefited from the treatment and none of them experienced relevant surgical complications,
+      despite issues due to subretinal adhesions in the German cases.
+  notes: The authors describe this challenge in the German subgroup.
+- claim_id: PMC12327541.c005
+  subject:
+    kind: measured_outcome
+    label: Freedom from clinically relevant surgical complications
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: All four children benefited from the treatment and none of them experienced relevant surgical complications,
+      despite issues due to subretinal adhesions in the German cases.
+  reported_stats:
+    children_assessed: 4
+    relevant_complications: 0
+- claim_id: PMC12327541.c006
+  subject:
+    kind: measured_outcome
+    label: Nonprogressive chorioretinal atrophy at the retinotomy site
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - retina
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: Only non-progressive CRA was detected at the retinotomy sites in three cases.
+  reported_stats:
+    numerator: 3
+    denominator: 4
+- claim_id: PMC12327541.c007
+  subject:
+    kind: measured_outcome
+    label: Follow-up without rapidly progressive chorioretinal atrophy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - retina
+  rests_on: text
+  locator:
+    section: Abstract
+    quote: Three patients suffered chorioretinal atrophy at the retinotomy site but none developed signs of fast-growing
+      CRA.
+  reported_stats:
+    children_assessed: 4
+    children_with_rapid_atrophy: 0
+  notes: The observation period was approximately six months. Longer-term risk remains unresolved.

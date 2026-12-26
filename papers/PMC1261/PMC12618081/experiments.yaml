@@ -1,0 +1,543 @@
+schema_version: '0.4'
+paper_id: PMC12618081
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Up to 36 months at entry
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: RESPOND, safety set. Children with suboptimal clinical status after onasemnogene abeparvovec
+    who received nusinersen in a single-arm trial.
+- context_id: all
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Up to 36 months at entry
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: RESPOND, interim efficacy set. Children with suboptimal clinical status after onasemnogene abeparvovec
+    who received nusinersen in a single-arm trial.
+- context_id: two
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 3–33 months at entry
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: RESPOND, two SMN2 copies. Children with suboptimal clinical status after onasemnogene abeparvovec
+    who received nusinersen in a single-arm trial.
+- context_id: three
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 31–36 months at entry
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: RESPOND, three SMN2 copies. Children with suboptimal clinical status after onasemnogene abeparvovec
+    who received nusinersen in a single-arm trial.
+- context_id: young
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 9 months or younger at initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: RESPOND, two SMN2 copies, younger stratum. Children with suboptimal clinical status after onasemnogene
+    abeparvovec who received nusinersen in a single-arm trial.
+- context_id: older
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Older than 9 months at initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: RESPOND, two SMN2 copies, older stratum. Children with suboptimal clinical status after onasemnogene
+    abeparvovec who received nusinersen in a single-arm trial.
+experiments:
+- experiment_id: sets
+  locator: Figure 1
+  assay: UNRESOLVED:interim follow-up availability
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 46
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: history
+  locator: Table 1
+  assay: UNRESOLVED:clinical record review
+  design: non_randomised_intervention
+  context_id: all
+  reported_n: 37
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: swallow
+  locator: Table 1
+  assay: UNRESOLVED:videofluoroscopic swallowing assessment
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 27
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: hine
+  locator: Figure 2
+  assay: UNRESOLVED:HINE-2
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: chop
+  locator: Figure 3
+  assay: UNRESOLVED:CHOP-INTEND
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 33
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: sit
+  locator: Figure 4
+  assay: UNRESOLVED:WHO independent sitting milestone
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 27
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: labs
+  locator: Figure 5
+  assay: UNRESOLVED:plasma neurofilament light levels at baseline
+  design: non_randomised_intervention
+  context_id: all
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: plasma
+  locator: Figure 6
+  assay: UNRESOLVED:plasma neurofilament light levels
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: csf
+  locator: Changes in biomarkers
+  assay: UNRESOLVED:cerebrospinal fluid neurofilament light levels
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: not reported
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: ulnar
+  locator: Figure 7A and 7C
+  assay: UNRESOLVED:ulnar compound muscle action potential
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: peroneal
+  locator: Figure 7B and 7D
+  assay: UNRESOLVED:peroneal compound muscle action potential
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 31
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: basetwo
+  locator: Table 1
+  assay: UNRESOLVED:baseline clinical assessment
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: invtwo
+  locator: Figure 8A
+  assay: UNRESOLVED:investigator rating of clinical status
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: caretwo
+  locator: Figure 8B
+  assay: UNRESOLVED:caregiver rating of clinical status
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 34
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: cgitwo
+  locator: Figure 9
+  assay: UNRESOLVED:Clinical Global Impression of Change
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 33
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: basethree
+  locator: Table 1
+  assay: UNRESOLVED:baseline clinical assessment
+  design: non_randomised_intervention
+  context_id: three
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: invthree
+  locator: Figure 8A
+  assay: UNRESOLVED:investigator rating of clinical status
+  design: non_randomised_intervention
+  context_id: three
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: carethree
+  locator: Figure 8B
+  assay: UNRESOLVED:caregiver rating of clinical status
+  design: non_randomised_intervention
+  context_id: three
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: cgithree
+  locator: Figure 9
+  assay: UNRESOLVED:Clinical Global Impression of Change
+  design: non_randomised_intervention
+  context_id: three
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: three_hine
+  locator: Figure 2
+  assay: UNRESOLVED:HINE-2
+  design: non_randomised_intervention
+  context_id: three
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: young
+  locator: Changes in motor function and motor milestones
+  assay: UNRESOLVED:motor assessments by age stratum
+  design: non_randomised_intervention
+  context_id: young
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: older
+  locator: Changes in motor function and motor milestones
+  assay: UNRESOLVED:motor assessments by age stratum
+  design: non_randomised_intervention
+  context_id: older
+  reported_n: 13
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
+- experiment_id: safety
+  locator: Table 2
+  assay: UNRESOLVED:adverse event surveillance
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 46
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: nusinersen
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: cerebrospinal fluid
+        id: UBERON:0001359
