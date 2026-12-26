@@ -1,0 +1,515 @@
+schema_version: '0.4'
+paper_id: PMC7244548
+claims:
+- claim_id: PMC7244548.c01
+  subject:
+    kind: measured_outcome
+    label: rotarod latency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: d177 genotype
+  direction: 'null'
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 1e
+    sentence_sha256: e4426a0fed271f2f4032133ffe205d8e646e7ac19cae848ffa375b3d7a4323f3
+    short_anchor: balance beam
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9272
+  notes: Reported overall genotype result.
+- claim_id: PMC7244548.c02
+  subject:
+    kind: measured_outcome
+    label: balance beam time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: d177 genotype
+  direction: 'null'
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 1e
+    sentence_sha256: e4426a0fed271f2f4032133ffe205d8e646e7ac19cae848ffa375b3d7a4323f3
+    short_anchor: balance beam
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8602
+  notes: Reported overall genotype result.
+- claim_id: PMC7244548.c03
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: d177 genotype
+  direction: 'null'
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 1e
+    sentence_sha256: e4426a0fed271f2f4032133ffe205d8e646e7ac19cae848ffa375b3d7a4323f3
+    short_anchor: balance beam
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8996
+  notes: Reported overall genotype result.
+- claim_id: PMC7244548.c04
+  subject:
+    kind: measured_outcome
+    label: density of huntingtin-positive nuclei in KI-96 mice
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: striatum
+  direction: increase
+  context_id: regional
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 9f5d3535995a6ebb41ed5e8b69ed39a66bfba214afc7ee967404b2d584e6fcf0
+    short_anchor: selectively accumulated in the striatum
+  comparison:
+    type: two_group
+    comparator:
+      label: cerebral cortex
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Six fields per region were nested within each mouse.
+- claim_id: PMC7244548.c05
+  subject:
+    kind: measured_outcome
+    label: density of huntingtin-positive nuclei in KI-571 mice
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: striatum
+  direction: increase
+  context_id: regional
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 9f5d3535995a6ebb41ed5e8b69ed39a66bfba214afc7ee967404b2d584e6fcf0
+    short_anchor: selectively accumulated in the striatum
+  comparison:
+    type: two_group
+    comparator:
+      label: cerebral cortex
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Six fields per region were nested within each mouse.
+- claim_id: PMC7244548.c06
+  subject:
+    kind: measured_outcome
+    label: density of huntingtin-positive nuclei in KI-FL mice
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: striatum
+  direction: increase
+  context_id: regional
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 9f5d3535995a6ebb41ed5e8b69ed39a66bfba214afc7ee967404b2d584e6fcf0
+    short_anchor: selectively accumulated in the striatum
+  comparison:
+    type: two_group
+    comparator:
+      label: cerebral cortex
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Six fields per region were nested within each mouse.
+- claim_id: PMC7244548.c07
+  subject:
+    kind: measured_outcome
+    label: latency to fall from rotarod
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Huntington disease mouse groups
+  direction: decrease
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    sentence_sha256: e20b5bf5f4bd3c899a3e4b0c669ad0502dc0b7e9dcc0559402460a161c467daa
+    short_anchor: Reduced rotarod performance
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Direction across disease groups. Timing and magnitude varied by genotype. The text places onset at eight months, while the clearest separation
+    is later in the plot.
+- claim_id: PMC7244548.c08
+  subject:
+    kind: measured_outcome
+    label: latency to fall from rotarod
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four study genotypes
+  direction: not_stated
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6a
+    sentence_sha256: 5c9405925c40ba1abc4b6e0e4dce88c96e9ca48118a1808fbee6929c241f9e5f
+    short_anchor: body weight analysis
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reported omnibus test across groups.
+- claim_id: PMC7244548.c09
+  subject:
+    kind: measured_outcome
+    label: grip force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Huntington disease mouse groups
+  direction: decrease
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    sentence_sha256: e20b5bf5f4bd3c899a3e4b0c669ad0502dc0b7e9dcc0559402460a161c467daa
+    short_anchor: Reduced rotarod performance
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Direction across disease groups. Timing and magnitude varied by genotype.
+- claim_id: PMC7244548.c10
+  subject:
+    kind: measured_outcome
+    label: grip force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four study genotypes
+  direction: not_stated
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6a
+    sentence_sha256: 5c9405925c40ba1abc4b6e0e4dce88c96e9ca48118a1808fbee6929c241f9e5f
+    short_anchor: body weight analysis
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Reported omnibus test across groups.
+- claim_id: PMC7244548.c11
+  subject:
+    kind: measured_outcome
+    label: time to traverse balance beam
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Huntington disease mouse groups
+  direction: increase
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    sentence_sha256: 990529aac8adbd310445796fdecd38588f89b91bec04de7cdedb04cf9321e892
+    short_anchor: poor balance beam performance
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Direction across disease groups. Timing and magnitude varied by genotype.
+- claim_id: PMC7244548.c12
+  subject:
+    kind: measured_outcome
+    label: time to traverse balance beam
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four study genotypes
+  direction: not_stated
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6a
+    sentence_sha256: 5c9405925c40ba1abc4b6e0e4dce88c96e9ca48118a1808fbee6929c241f9e5f
+    short_anchor: body weight analysis
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Reported omnibus test across groups.
+- claim_id: PMC7244548.c13
+  subject:
+    kind: measured_outcome
+    label: body weight before eleven months
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: heterozygous Huntington disease mouse groups
+  direction: 'null'
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    sentence_sha256: 27f1f70a0223d3c6109a7462d3d7a28ce3236f4043876e583ca8529a7577b83a
+    short_anchor: similar body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The authors describe similar growth before eleven months. The omnibus test across the full series was significant.
+- claim_id: PMC7244548.c14
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: four study genotypes
+  direction: not_stated
+  context_id: course
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6a
+    sentence_sha256: 5c9405925c40ba1abc4b6e0e4dce88c96e9ca48118a1808fbee6929c241f9e5f
+    short_anchor: body weight analysis
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0029
+  notes: Overall result for the full series.
+- claim_id: PMC7244548.c15
+  subject:
+    kind: measured_outcome
+    label: striatal GFAP intensity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: KI-FL mice
+  direction: increase
+  context_id: gliosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    sentence_sha256: 6c68a417e4e96d0be7d176e0dff3965072a2c1805117e5dc48df224ce91fc009
+    short_anchor: more reactive astrocytes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC7244548.c16
+  subject:
+    kind: measured_outcome
+    label: striatal GFAP intensity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: KI-571 mice
+  direction: increase
+  context_id: gliosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    sentence_sha256: 6c68a417e4e96d0be7d176e0dff3965072a2c1805117e5dc48df224ce91fc009
+    short_anchor: more reactive astrocytes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC7244548.c17
+  subject:
+    kind: measured_outcome
+    label: striatal GFAP intensity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: KI-571 mice
+  direction: 'null'
+  context_id: gliosis
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    sentence_sha256: 6c68a417e4e96d0be7d176e0dff3965072a2c1805117e5dc48df224ce91fc009
+    short_anchor: more reactive astrocytes
+  comparison:
+    type: two_group
+    comparator:
+      label: KI-FL mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true

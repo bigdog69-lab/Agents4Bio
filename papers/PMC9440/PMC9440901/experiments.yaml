@@ -1,0 +1,192 @@
+schema_version: '0.4'
+paper_id: PMC9440901
+models: []
+contexts:
+- context_id: mps
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Untreated panel of four Coriell fibroblast lines and wild-type reference
+- context_id: undetected
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Coriell fibroblasts GM00958 and wild-type reference
+- context_id: low
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Coriell fibroblasts GM00593 and wild-type reference
+- context_id: mid
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Coriell fibroblasts GM01361 and wild-type reference
+- context_id: residual
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Coriell fibroblasts GM01259 and wild-type reference
+- context_id: high
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Coriell lines GM01361 and wild-type fibroblasts
+- context_id: other
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Coriell lines GM00593, GM00958 and GM01259 and wild-type fibroblasts
+experiments:
+- experiment_id: rna
+  locator: Figure 2
+  assay: OBI:0000893
+  context_id: mps
+  design: cross_sectional
+  reported_n: Four repository lines, exact baseline replicate counts unclear
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: storage
+  locator: Figure 4A
+  assay: UNRESOLVED:glycosaminoglycan quantification
+  context_id: mps
+  design: cross_sectional
+  reported_n: Four repository lines. Figure reports n = 4.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lys
+  locator: Figure 4B
+  assay: OBI:0000916
+  context_id: mps
+  design: cross_sectional
+  reported_n: Four repository lines. Figure reports n = 4.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hex
+  locator: Figure 5A
+  assay: EFO:0022947
+  context_id: mps
+  design: cross_sectional
+  reported_n: Four repository lines, exact baseline replicate counts unclear
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ros
+  locator: Figure 5B
+  assay: OBI:0000916
+  context_id: mps
+  design: cross_sectional
+  reported_n: Four repository lines. Figure reports n = 4.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: undetectedenzyme
+  locator: Figure 3
+  assay: EFO:0022947
+  context_id: undetected
+  design: cross_sectional
+  reported_n: Untreated baseline replicate counts unclear
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lowenzyme
+  locator: Figure 3
+  assay: EFO:0022947
+  context_id: low
+  design: cross_sectional
+  reported_n: Untreated baseline replicate counts unclear
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: midenzyme
+  locator: Figure 3
+  assay: EFO:0022947
+  context_id: mid
+  design: cross_sectional
+  reported_n: Untreated baseline replicate counts unclear
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: residualenzyme
+  locator: Figure 3
+  assay: EFO:0022947
+  context_id: residual
+  design: cross_sectional
+  reported_n: Untreated baseline replicate counts unclear
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: highnit
+  locator: Figure 6
+  assay: UNRESOLVED:Griess assay
+  context_id: high
+  design: cross_sectional
+  reported_n: Four experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: othernit
+  locator: Supplementary Figure 5
+  assay: UNRESOLVED:Griess assay
+  context_id: other
+  design: cross_sectional
+  reported_n: Three repository lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

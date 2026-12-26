@@ -1,0 +1,129 @@
+schema_version: '0.4'
+paper_id: PMC7244548
+models: []
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 4 to 8 months
+- context_id: regional
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: course
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 5 to 11 months
+- context_id: gliosis
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: striatum
+    id: UBERON:0002435
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 6 and 11 months
+experiments:
+- experiment_id: e01
+  locator: Figure 1e
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 8 wild types, 8 heterozygotes and 10 homozygotes
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e02
+  locator: Figure 1e
+  assay: UNRESOLVED:balance beam test
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 8 wild types, 8 heterozygotes and 10 homozygotes
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e03
+  locator: Figure 1e
+  assay: OBI:0003839
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 8 wild types, 8 heterozygotes and 10 homozygotes
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e04
+  locator: Figure 3b
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: regional
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e05
+  locator: Figure 6a
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 14
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e06
+  locator: Figure 6a
+  assay: OBI:0003711
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 14
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e07
+  locator: Figure 6a
+  assay: UNRESOLVED:balance beam test
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 14
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e08
+  locator: Figure 6a
+  assay: OBI:0003839
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 14
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e09
+  locator: Figure 6c
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: gliosis
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

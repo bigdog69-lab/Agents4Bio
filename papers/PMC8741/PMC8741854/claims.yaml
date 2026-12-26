@@ -1,0 +1,189 @@
+schema_version: '0.4'
+paper_id: PMC8741854
+claims:
+- claim_id: PMC8741854.c01
+  subject:
+    kind: measured_outcome
+    label: PLVAP staining in affected brain endothelial cells
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: increase
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 87397242ea402d7e1ae790962b9cc34aad5dd7ae6412acc7281d8a0863324de8
+    short_anchor: PLVAP was upregulated
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8741854.c02
+  subject:
+    kind: measured_outcome
+    label: undetectable PLVAP signal in preserved endothelial cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 491c57e75d813d3376fa0c17ec1160f9f5b20b742b2be6a2500ea3802992a4cb
+    short_anchor: was not detected
+  significance: not_tested
+- claim_id: PMC8741854.c03
+  subject:
+    kind: measured_outcome
+    label: brain endothelial claudin-5 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: decrease
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1756f1ae9e14d1bbe00dacb5d2c4f0924bc1f7b176890da175e5c34c045a8ff3
+    short_anchor: markedly lower levels
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  significance: not_reported
+- claim_id: PMC8741854.c04
+  subject:
+    kind: measured_outcome
+    label: evidence of vascular leakage in olfactory bulb, cerebral cortex and cerebellum
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: c6b9aa7013d7a11611c07c75b03a6a1d2f9514cf441f63649c6dbc27cd6546e0
+    short_anchor: widespread BBB leakage
+  significance: not_tested
+- claim_id: PMC8741854.c05
+  subject:
+    kind: measured_outcome
+    label: evidence of vascular leakage in retina
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: present
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: c6b9aa7013d7a11611c07c75b03a6a1d2f9514cf441f63649c6dbc27cd6546e0
+    short_anchor: widespread BBB leakage
+  significance: not_tested
+- claim_id: PMC8741854.c06
+  subject:
+    kind: measured_outcome
+    label: local PLVAP elevation in affected regions
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 738e138442b5581edc75145ebb86daed3f79b175f4355d9a840e8ba5d62d7100
+    short_anchor: significant upregulation
+  significance: not_tested
+  notes: The images show regional association without an effect estimate.
+- claim_id: PMC8741854.c07
+  subject:
+    kind: measured_outcome
+    label: absence of petechial hemorrhage
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Discussion
+    sentence_sha256: 49636214fbd2e5a22b6e64e7e2c7974ae309a82437d848f6caf24d38810c86c3
+    short_anchor: did not develop
+  significance: not_tested
+  notes: Data not displayed.
+- claim_id: PMC8741854.c08
+  subject:
+    kind: measured_outcome
+    label: absence of ataxia
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with vascular barrier dysfunction
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Discussion
+    sentence_sha256: 49636214fbd2e5a22b6e64e7e2c7974ae309a82437d848f6caf24d38810c86c3
+    short_anchor: did not develop
+  significance: not_tested
+  notes: Data not displayed.

@@ -1,0 +1,656 @@
+schema_version: '0.4'
+paper_id: PMC7872200
+claims:
+- claim_id: PMC7872200.c01
+  subject:
+    kind: measured_outcome
+    label: fraction of morphologically abnormal nuclei
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria fibroblasts
+  direction: decrease
+  context_id: fib
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1f
+    short_anchor: Nuclear morphology improved among ABE-treated
+    sentence_sha256: 152c39d789fb06c07ad7de1789ea4ef532268f920fa89894d38ee8c5b2dfbc2f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated progeria fibroblasts
+  reported_stats:
+    fold_reduction: 1.8
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC7872200.c02
+  subject:
+    kind: measured_outcome
+    label: aortic medial smooth muscle cell density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: increase
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Aortas from 6-month-old P3-injected ABE-treated
+    sentence_sha256: 1b4e735617a49bbec37003c79eeaae4fba4a5e9995ffdf8eccc5ffba17c236aa
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in first cohort
+  reported_stats:
+    fold_increase: 3.3
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7872200.c03
+  subject:
+    kind: measured_outcome
+    label: adventitial area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: decrease
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Aortas from 6-month-old P3-injected ABE-treated
+    sentence_sha256: 1b4e735617a49bbec37003c79eeaae4fba4a5e9995ffdf8eccc5ffba17c236aa
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in first cohort
+  reported_stats:
+    fold_reduction: 1.2
+  notes: Text reports thickness, but the measured endpoint is area. The first cohort is described as similar despite
+    a numerical decrease.
+- claim_id: PMC7872200.c04
+  subject:
+    kind: measured_outcome
+    label: aortic medial smooth muscle cell density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: decrease
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: (b) Quantification of VSMC nuclei
+    sentence_sha256: a1ec2ef2ba9a9c4877923d3ef7ffd2d8a404b93f2b9a17a6f1a8b0be1ddd07bd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  notes: The same wild-type group appears in both graphs.
+- claim_id: PMC7872200.c05
+  subject:
+    kind: measured_outcome
+    label: adventitial area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: increase
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: (b) Quantification of VSMC nuclei
+    sentence_sha256: a1ec2ef2ba9a9c4877923d3ef7ffd2d8a404b93f2b9a17a6f1a8b0be1ddd07bd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: The same wild-type group appears in both graphs.
+- claim_id: PMC7872200.c06
+  subject:
+    kind: measured_outcome
+    label: subcutaneous fat preservation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: increase
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 9
+    short_anchor: Lipodystrophy (reduced subcutaneous body fat)
+    sentence_sha256: 0bafa5743c9217c69d6503f92b8eeb79622ffc8f45bbf58b2239b45ddccf4e27
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in first cohort
+  notes: Modest histological difference.
+- claim_id: PMC7872200.c07
+  subject:
+    kind: measured_outcome
+    label: dermal development
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 9
+    short_anchor: Both ABE-treated and saline-injected mice
+    sentence_sha256: 2074904c2c5998fd8ad15f7d689cbc21980a9f05c2466d327a1b6f3b0a7add1d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Moderate hypoplasia in the representative sections.
+- claim_id: PMC7872200.c08
+  subject:
+    kind: measured_outcome
+    label: dermal development
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline progeria mice in first cohort
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 9
+    short_anchor: Both ABE-treated and saline-injected mice
+    sentence_sha256: 2074904c2c5998fd8ad15f7d689cbc21980a9f05c2466d327a1b6f3b0a7add1d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Moderate hypoplasia in the representative sections.
+- claim_id: PMC7872200.c09
+  subject:
+    kind: measured_outcome
+    label: lifespan
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: Median survival of P3 saline-injected
+    sentence_sha256: 32440cf596abd5954af39c27ed4976b2e9ce4d89cf05a3d0c9a3221298385ede
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in first cohort
+  reported_stats:
+    median_days: 337
+    reference_median_days: 189
+    fold_difference: 1.8
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Mantel-Cox analysis.
+- claim_id: PMC7872200.c10
+  subject:
+    kind: measured_outcome
+    label: maintenance of body weight
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated progeria mice in first cohort
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 11
+    short_anchor: Body weights were maintained in
+    sentence_sha256: 7c23e4dcb97247d5780dc5483bf6c2d770bfaae950e449ed3fdd440c4a6d2aae
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Qualitative pattern in both sexes. Cohort composition varies over time.
+- claim_id: PMC7872200.c11
+  subject:
+    kind: measured_outcome
+    label: aortic medial smooth muscle cell density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: increase
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Remarkably, P14 injection of ABE
+    sentence_sha256: 37b3800b0790864baa2f6f1318eeef4ec4e5793aac8734be01dfb81808281218
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in second cohort
+  reported_stats:
+    fold_increase: 11
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC7872200.c12
+  subject:
+    kind: measured_outcome
+    label: adventitial area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: decrease
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Remarkably, P14 injection of ABE
+    sentence_sha256: 37b3800b0790864baa2f6f1318eeef4ec4e5793aac8734be01dfb81808281218
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in second cohort
+  reported_stats:
+    fold_reduction: 5.5
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Panel quantifies adventitial area, termed thickness in the prose.
+- claim_id: PMC7872200.c13
+  subject:
+    kind: measured_outcome
+    label: aortic medial smooth muscle cell density
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: 'null'
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Remarkably, P14 injection of ABE
+    sentence_sha256: 37b3800b0790864baa2f6f1318eeef4ec4e5793aac8734be01dfb81808281218
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The same wild-type group appears in both graphs.
+- claim_id: PMC7872200.c14
+  subject:
+    kind: measured_outcome
+    label: adventitial area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: 'null'
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Remarkably, P14 injection of ABE
+    sentence_sha256: 37b3800b0790864baa2f6f1318eeef4ec4e5793aac8734be01dfb81808281218
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: The same wild-type group appears in both graphs.
+- claim_id: PMC7872200.c15
+  subject:
+    kind: measured_outcome
+    label: subcutaneous fat preservation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: increase
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 10
+    short_anchor: Lipodystrophy (reduced subcutaneous body fat)
+    sentence_sha256: 0bafa5743c9217c69d6503f92b8eeb79622ffc8f45bbf58b2239b45ddccf4e27
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in second cohort
+  notes: Modest histological difference.
+- claim_id: PMC7872200.c16
+  subject:
+    kind: measured_outcome
+    label: dermal development
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 10
+    short_anchor: Both ABE-treated and saline-injected mice
+    sentence_sha256: 2074904c2c5998fd8ad15f7d689cbc21980a9f05c2466d327a1b6f3b0a7add1d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Moderate hypoplasia in the representative sections.
+- claim_id: PMC7872200.c17
+  subject:
+    kind: measured_outcome
+    label: dermal development
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline progeria mice in second cohort
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 10
+    short_anchor: Both ABE-treated and saline-injected mice
+    sentence_sha256: 2074904c2c5998fd8ad15f7d689cbc21980a9f05c2466d327a1b6f3b0a7add1d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Moderate hypoplasia in the representative sections.
+- claim_id: PMC7872200.c18
+  subject:
+    kind: measured_outcome
+    label: lifespan
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Median survival for P14 saline-injected
+    sentence_sha256: 8015045924da2c04aa600f99d4b5db6247a59e68f4b8d4570b3ea66b9af519f5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline progeria mice in second cohort
+  reported_stats:
+    median_days: 510
+    reference_median_days: 215
+    fold_difference: 2.4
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Mantel-Cox analysis.
+- claim_id: PMC7872200.c19
+  subject:
+    kind: measured_outcome
+    label: maintenance of body weight
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 11
+    short_anchor: Body weights were maintained in
+    sentence_sha256: 7c23e4dcb97247d5780dc5483bf6c2d770bfaae950e449ed3fdd440c4a6d2aae
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Qualitative pattern in both sexes. Cohort composition varies over time.
+- claim_id: PMC7872200.c20
+  subject:
+    kind: measured_outcome
+    label: preserved late-life activity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated progeria mice in second cohort
+  direction: present
+  context_id: body
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Videos 1–5
+    short_anchor: P14-injected mice exhibit remarkably normal
+    sentence_sha256: 3035c72741c2a38a7ab8c4d19d9d1e136a1068e004292d90f8f8b3c69f3ebc25
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7872200.c21
+  subject:
+    kind: measured_outcome
+    label: gastrointestinal necrosis
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: deceased mice from the second treated cohort
+  direction: present
+  context_id: nec
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    short_anchor: Among the nine deceased P14-injected
+    sentence_sha256: 940dc5e6e3177cc42e999e27b0482066fe1c9567e5b894a8a6e5ceb9b32fe06d
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 1
+    denominator: 9
+  notes: Restricted to decedents at reporting. No attribution of cause.
+- claim_id: PMC7872200.c22
+  subject:
+    kind: measured_outcome
+    label: hepatic tumors
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: deceased mice from the second treated cohort
+  direction: present
+  context_id: nec
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    short_anchor: Among the nine deceased P14-injected
+    sentence_sha256: 940dc5e6e3177cc42e999e27b0482066fe1c9567e5b894a8a6e5ceb9b32fe06d
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 5
+    denominator: 9
+  notes: Restricted to decedents at reporting. No attribution of cause.
+- claim_id: PMC7872200.c23
+  subject:
+    kind: measured_outcome
+    label: unremarkable necropsy
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: deceased mice from the second treated cohort
+  direction: present
+  context_id: nec
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    short_anchor: Among the nine deceased P14-injected
+    sentence_sha256: 940dc5e6e3177cc42e999e27b0482066fe1c9567e5b894a8a6e5ceb9b32fe06d
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 3
+    denominator: 9
+  notes: Restricted to decedents at reporting. No attribution of cause.

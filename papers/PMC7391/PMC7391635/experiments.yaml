@@ -1,0 +1,59 @@
+schema_version: '0.4'
+paper_id: PMC7391635
+models: []
+contexts:
+- context_id: wd
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Wolman disease
+    id: MONDO:0019148
+experiments:
+- experiment_id: antigen
+  locator: Figure 4i
+  assay: OBI:0000854
+  context_id: wd
+  design: cross_sectional
+  reported_n: n = 2
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: enzyme
+  locator: Figure 4i
+  assay: EFO:0022947
+  context_id: wd
+  design: cross_sectional
+  reported_n: n = 2
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: chol
+  locator: Figure 4j
+  assay: OBI:2100031
+  context_id: wd
+  design: cross_sectional
+  reported_n: n = 4
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lipid
+  locator: Figure 4k
+  assay: OBI:0003855
+  context_id: wd
+  design: cross_sectional
+  reported_n: 114 WD-UT, 88 WD-LAL and 79 WT fibroblasts
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

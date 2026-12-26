@@ -1,0 +1,284 @@
+schema_version: '0.4'
+paper_id: PMC7545986
+models: []
+contexts:
+- context_id: p
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: PANC-1
+    id: CVCL_0480
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: H6c7
+    id: CVCL_0P38
+- context_id: a
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: AsPC-1
+    id: CVCL_0152
+- context_id: m
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: MIA PaCa-2
+    id: CVCL_0428
+- context_id: sub
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 8 weeks at baseline
+  strain_or_population: BALB/c nude mice with PANC-1 xenografts
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported
+  strain_or_population: BALB/c nude mice with orthotopic AsPC-1 tumors
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: age not reported
+  strain_or_population: BALB/c nude mice with orthotopic AsPC-1 tumors
+- context_id: pan
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported
+  strain_or_population: BALB/c nude mice with orthotopic AsPC-1 tumors
+- context_id: pdx
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported
+  strain_or_population: NOD SCID mice with pancreatic tumor xenografts
+experiments:
+- experiment_id: e01
+  locator: Figure 3B
+  assay: OBI:0000891
+  design: cross_sectional
+  context_id: p
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3D
+  assay: UNRESOLVED:colony formation assay
+  design: cross_sectional
+  context_id: p
+  reported_n: three independent assays
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3F
+  assay: OBI:0003583
+  design: cross_sectional
+  context_id: p
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3A
+  assay: OBI:0000891
+  design: cross_sectional
+  context_id: h
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3D
+  assay: UNRESOLVED:colony formation assay
+  design: cross_sectional
+  context_id: h
+  reported_n: three independent assays
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3E
+  assay: OBI:0003583
+  design: cross_sectional
+  context_id: h
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure S4C–E
+  assay: OBI:0000891
+  design: cross_sectional
+  context_id: a
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Figure S4C–E
+  assay: OBI:0003583
+  design: cross_sectional
+  context_id: a
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Supplementary Figure S3C–D
+  assay: OBI:0000891
+  design: cross_sectional
+  context_id: m
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Figure S3E
+  assay: OBI:0003583
+  design: cross_sectional
+  context_id: m
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure S5D
+  assay: UNRESOLVED:spheroid growth assay
+  design: cross_sectional
+  context_id: p
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3H
+  assay: UNRESOLVED:tumor volume measurement
+  design: prospective_cohort
+  context_id: sub
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5C
+  assay: UNRESOLVED:tumor volume measurement
+  design: cross_sectional
+  context_id: pdx
+  reported_n: three points per arm
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 5C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: pdx
+  reported_n: three points per arm
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 3H
+  assay: UNRESOLVED:tumor volume measurement
+  design: prospective_cohort
+  context_id: sub
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 5C
+  assay: UNRESOLVED:tumor volume measurement
+  design: cross_sectional
+  context_id: pdx
+  reported_n: three points per arm
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 5C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: pdx
+  reported_n: three points per arm
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: body
+  reported_n: 5 reported in legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4D
+  assay: OBI:0002987
+  design: cross_sectional
+  context_id: pan
+  reported_n: 5 reported in legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 4E
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: body
+  reported_n: 5 reported in legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 4F
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liv
+  reported_n: 5 reported in legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,326 @@
+schema_version: '0.4'
+paper_id: PMC9440901
+claims:
+- claim_id: PMC9440901.c01
+  subject:
+    kind: rna
+    label: GALNS
+    id: ENSG00000141012
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: decrease
+  context_id: mps
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: 'Fold-change corresponds to comparison between untreated cells in which a reduced mRNA levels were found respect to wild-type
+      (established as 1) as follows: GM00593: 0.47 ± 0.035, GM01361: 0.25 ± 0.052, GM00958: 0.29 ± 0.002, GM01259: 0.3892 ± 0.038.'
+  significance: not_reported
+  reported_stats:
+    minimum_relative_expression: 0.25
+    maximum_relative_expression: 0.47
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: Range of line means relative to a reference of one.
+- claim_id: PMC9440901.c02
+  subject:
+    kind: measured_outcome
+    label: GALNS enzyme activity
+    measures:
+      kind: protein
+      label: GALNS
+      id: ENSG00000141012
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: decrease
+  context_id: undetected
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - undetectedenzyme
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: Both untreated values are marked below detection.
+- claim_id: PMC9440901.c03
+  subject:
+    kind: measured_outcome
+    label: GALNS enzyme activity
+    measures:
+      kind: protein
+      label: GALNS
+      id: ENSG00000141012
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: decrease
+  context_id: low
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lowenzyme
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: One untreated value is close to zero and the other is marked below detection.
+- claim_id: PMC9440901.c04
+  subject:
+    kind: measured_outcome
+    label: GALNS enzyme activity
+    measures:
+      kind: protein
+      label: GALNS
+      id: ENSG00000141012
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: decrease
+  context_id: mid
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - midenzyme
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: Untreated bars are close to the origin and one result is marked below detection.
+- claim_id: PMC9440901.c05
+  subject:
+    kind: measured_outcome
+    label: GALNS enzyme activity
+    measures:
+      kind: protein
+      label: GALNS
+      id: ENSG00000141012
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: decrease
+  context_id: residual
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - residualenzyme
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: Substantial residual activity remains, although both untreated bars are below the wild-type reference.
+- claim_id: PMC9440901.c06
+  subject:
+    kind: measured_outcome
+    label: Glycosaminoglycan accumulation
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: increase
+  context_id: mps
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - storage
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: All untreated samples have a higher value on the color scale than the wild-type reference.
+- claim_id: PMC9440901.c07
+  subject:
+    kind: measured_outcome
+    label: Lysosomal mass
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: increase
+  context_id: mps
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lys
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: In line with these findings, compared to wild-type, we found a significant lysosomal mass increase in all the untreated fibroblasts
+      (Fig.
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: Text specifies significance in all four lines. Stars on the panels refer to other comparisons.
+- claim_id: PMC9440901.c08
+  subject:
+    kind: measured_outcome
+    label: Total beta-hexosaminidase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: decrease
+  context_id: mps
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hex
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    quote: 'In this sense, we observed a lower total Hex activity in all the untreated MPS IVA fibroblasts (fold change: 0.44-0.84) compared
+      to WT levels (4089 ± 648 U/mg) (Fig.'
+  significance: not_reported
+  reported_stats:
+    minimum_fold: 0.44
+    maximum_fold: 0.84
+    reference_activity_U_per_mg: 4089
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+- claim_id: PMC9440901.c09
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial reactive oxygen species
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: increase
+  context_id: mps
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ros
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: All untreated baselines are above the wild-type reference. No significance for those contrasts inferred from other brackets.
+- claim_id: PMC9440901.c10
+  subject:
+    kind: measured_outcome
+    label: Nitrite concentration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: increase
+  context_id: high
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - highnit
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    quote: However, untreated GM01361 fibroblasts showed a significant NO2 increase compared to wild-type cells (0.481 ± 0.11 vs.
+  significance: significant
+  reported_stats:
+    p_value: 0.038
+    concentration_uM: 0.481
+    reference_uM: 0.084
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: The numerical comparison continues in the next sentence. This contrast applies to one public cell line.
+- claim_id: PMC9440901.c11
+  subject:
+    kind: measured_outcome
+    label: Nitrite concentration
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Mucopolysaccharidosis type 4A
+    id: MONDO:0009659
+  direction: 'null'
+  context_id: other
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - othernit
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    quote: Interestingly, we did not find any substantial difference between wild-type and GM00593, GM00958, and GM01259 fibroblasts
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type fibroblasts
+  notes: The authors report no substantial difference for the other three untreated lines without giving a test statistic.

@@ -1,0 +1,73 @@
+schema_version: '0.4'
+paper_id: PMC7335164
+models: []
+contexts:
+- context_id: precursor
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  - kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Hematopoietic precursor-derived macrophages and CD34-positive precursor reference
+- context_id: monocyte
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  - kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Monocyte-derived macrophages and CD34-positive precursor reference
+experiments:
+- experiment_id: precursormarkers
+  locator: Figure 2b
+  assay: OBI:0000916
+  context_id: precursor
+  design: cross_sectional
+  reported_n: Two independent donor samples
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: monocytemarkers
+  locator: Figure 2b
+  assay: OBI:0000916
+  context_id: monocyte
+  design: cross_sectional
+  reported_n: Two independent donor samples
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: morph
+  locator: Figure 2a
+  assay: OBI:0003854
+  context_id: precursor
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: paired
+  locator: Figure 2d–e
+  assay: OBI:0000916
+  context_id: precursor
+  design: cross_sectional
+  reported_n: Three independent donor samples in panel d, representative plots in e
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

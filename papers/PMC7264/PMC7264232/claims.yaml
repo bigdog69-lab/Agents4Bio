@@ -1,0 +1,611 @@
+schema_version: '0.4'
+paper_id: PMC7264232
+claims:
+- claim_id: PMC7264232.c01
+  subject:
+    kind: measured_outcome
+    label: Melanoma susceptibility from genetic association data
+  predicate: negatively_associated_with
+  object:
+    kind: rna
+    label: CTSS
+    id: ENSG00000163131
+  direction: decrease
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - risk
+  rests_on: text
+  locator:
+    section: Results
+    quote: Namely, two MPRA-significant variants (rs2864871 and rs6700022) from the locus on chromosome band 1q21.3 were significant eQTLs
+      for CTSS in melanocytes, where lower CTSS levels were correlated with melanoma risk.
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Direction inferred from the melanoma risk alleles and their expression associations. No individual outcome prediction.
+- claim_id: PMC7264232.c02
+  subject:
+    kind: measured_outcome
+    label: Melanoma susceptibility from genetic association data
+  predicate: negatively_associated_with
+  object:
+    kind: rna
+    label: CASP8
+    id: ENSG00000064012
+  direction: decrease
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - risk
+  rests_on: text
+  locator:
+    section: Results
+    quote: Similarly, two to three variants each (rs2349075, rs529458487, rs398206, rs408825, rs4383, rs4384, and rs6001033) from three other
+      loci (2q33-q34, 21q22.3, and 22q13.1) also overlapped with melanocyte eQTLs, where lower CASP8, higher MX2, and higher MAFF levels
+      were correlated with melanoma risk, respectively (Supplementary Table 7).
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Direction inferred from the melanoma risk alleles and their expression associations. No individual outcome prediction.
+- claim_id: PMC7264232.c03
+  subject:
+    kind: measured_outcome
+    label: Melanoma susceptibility from genetic association data
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+  direction: increase
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - risk
+  rests_on: text
+  locator:
+    section: Results
+    quote: Similarly, two to three variants each (rs2349075, rs529458487, rs398206, rs408825, rs4383, rs4384, and rs6001033) from three other
+      loci (2q33-q34, 21q22.3, and 22q13.1) also overlapped with melanocyte eQTLs, where lower CASP8, higher MX2, and higher MAFF levels
+      were correlated with melanoma risk, respectively (Supplementary Table 7).
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Direction inferred from the melanoma risk alleles and their expression associations. No individual outcome prediction.
+- claim_id: PMC7264232.c04
+  subject:
+    kind: measured_outcome
+    label: Melanoma susceptibility from genetic association data
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: MAFF
+    id: ENSG00000185022
+  direction: increase
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - risk
+  rests_on: text
+  locator:
+    section: Results
+    quote: Similarly, two to three variants each (rs2349075, rs529458487, rs398206, rs408825, rs4383, rs4384, and rs6001033) from three other
+      loci (2q33-q34, 21q22.3, and 22q13.1) also overlapped with melanocyte eQTLs, where lower CASP8, higher MX2, and higher MAFF levels
+      were correlated with melanoma risk, respectively (Supplementary Table 7).
+  significance: not_reported
+  comparison:
+    type: continuous
+  notes: Direction inferred from the melanoma risk alleles and their expression associations. No individual outcome prediction.
+- claim_id: PMC7264232.c05
+  subject:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+  predicate: positively_associated_with
+  object:
+    kind: variant
+    label: rs398206 A allele
+  direction: increase
+  context_id: mel
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - eqtl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    quote: rs398206 was also a significant eQTL for levels of MX2 gene expression in primary melanocytes, where the melanoma risk-associated
+      A allele is correlated with higher MX2 expression (Slope = 0.70, P = 6.6e−15; linear regression; Fig.
+  significance: significant
+  reported_stats:
+    slope: 0.7
+    p_value: 6.6e-15
+  comparison:
+    type: continuous
+  notes: Uncorrected linear regression. The three genotype groups contain 32 AA, 44 AC and 30 CC samples.
+- claim_id: PMC7264232.c06
+  subject:
+    kind: measured_outcome
+    label: Expression of other genes in the same chromatin domain
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: rs398206 A allele
+  direction: 'null'
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tad
+  rests_on: text
+  locator:
+    section: Results
+    quote: The results demonstrated that MX2 displayed the most significant eQTL with rs398206 (P = 6.6e−15; linear regression), while none
+      of the other genes in the TAD displayed even a marginally significant eQTL after adjusting for multiple testing (Bonferroni-corrected
+      cutoff at P < 0.0024 for 21 genes; Supplementary Table 9).
+  significance: not_significant
+  comparison:
+    type: continuous
+  notes: None of the other expressed genes passed the corrected threshold of 0.0024 in the 21-gene analysis.
+- claim_id: PMC7264232.c07
+  subject:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+    form:
+      isoform: ENST00000330714
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+    form:
+      isoform: ENST00000543692
+  direction: increase
+  context_id: mel
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - iso
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11
+    quote: 10a), the expression levels of which are correlated with the most abundant full-length transcript in melanocytes (ENST00000330714;
+      Pearson r = 0.69, P = 1.63e−16; Supplementary Fig.
+  significance: significant
+  reported_stats:
+    pearson_r: 0.69
+    p_value: 1.63e-16
+  comparison:
+    type: continuous
+- claim_id: PMC7264232.c08
+  subject:
+    kind: measured_outcome
+    label: Proportion of MX2 transcripts bearing the A allele
+  predicate: differs_between
+  object:
+    kind: variant
+    label: rs398206 A allele
+  direction: increase
+  context_id: mel
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - balance
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S12
+    quote: The results demonstrated an over-representation of A allele-bearing transcripts in 27 heterozygous individuals, when the allelic
+      ratio in cDNA was normalized to those in genomic DNA (One-sample Wilcoxon test, P = 2.49e−5; Supplementary Fig.
+  significance: significant
+  reported_stats:
+    p_value: 2.49e-05
+  comparison:
+    type: two_group
+    comparator:
+      label: Allele fraction in genomic DNA from the same heterozygotes
+  notes: One-sample Wilcoxon test of the normalized allelic ratio.
+- claim_id: PMC7264232.c09
+  subject:
+    kind: measured_outcome
+    label: Methylation at the promoter-proximal CpG probe of MX2
+  predicate: negatively_associated_with
+  object:
+    kind: variant
+    label: rs398026 A allele as printed
+  direction: decrease
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - meth
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S13
+    quote: meQTL analysis, on the other hand, identified a significant meQTL for rs398026 at a CpG probe near the MX2 canonical promoter,
+      where the melanoma risk-associated A allele is correlated with lower CpG methylation, which is consistent with higher expression of
+      the full-length isoform (Supplementary Fig.
+  significance: significant
+  comparison:
+    type: continuous
+  notes: This sentence prints a different identifier from the intronic probes. Left as published.
+- claim_id: PMC7264232.c10
+  subject:
+    kind: measured_outcome
+    label: Methylation at two CpG probes in the first intron of MX2
+  predicate: positively_associated_with
+  object:
+    kind: variant
+    label: rs398206 A allele
+  direction: increase
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - meth
+  rests_on: text
+  locator:
+    section: Results
+    quote: Two other CpG probes in the first intron of MX2 (closer to rs398206) also displayed significant meQTLs for rs398206 in melanocytes,
+      where higher CpG methylation is correlated with the risk A allele.
+  significance: significant
+  comparison:
+    type: continuous
+- claim_id: PMC7264232.c11
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Osteoarthritis pathway
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c12
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: GP6 signaling
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c13
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Coagulation system
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c14
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Colorectal cancer metastasis signaling
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c15
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Integrin-linked kinase signaling
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c16
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Ovarian cancer signaling
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c17
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: TGF-beta signaling
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c18
+  subject:
+    kind: gene_set
+    label: Melanocyte expression differences by MX2 quartile
+    defined_as: Transcripts differing by greater than twofold at FDR below 1% between the upper and lower expression groups
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Endocannabinoid cancer inhibition pathway
+  direction: present
+  context_id: mel
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - path
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower MX2 expression quartile
+  notes: Unadjusted Fisher test, enrichment only. This does not establish pathway activation or disease occurrence.
+- claim_id: PMC7264232.c19
+  subject:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+  predicate: associated_with
+  object:
+    kind: variant
+    label: rs398206
+  direction: not_stated
+  context_id: testis
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - testis
+  rests_on: text
+  locator:
+    section: Results
+    quote: When we inspected eQTL data from 44 GTEx tissue types, rs398206 was a significant eQTL for MX2 in five other tissue types (testis,
+      transformed skin fibroblasts, ovary, tibial nerve, and whole blood) but no other gene displayed a genome-wide significant eQTL with
+      rs398206 (using a nominal P-value threshold set for each gene based on a genome-wide empirical P-value as defined by GTEx V6p; GTEx
+      portal; https://gtexportal.org).
+  significance: significant
+  comparison:
+    type: continuous
+  notes: The paper reports significance but gives no tissue-specific slope.
+- claim_id: PMC7264232.c20
+  subject:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+  predicate: associated_with
+  object:
+    kind: variant
+    label: rs398206
+  direction: not_stated
+  context_id: ovary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ovary
+  rests_on: text
+  locator:
+    section: Results
+    quote: When we inspected eQTL data from 44 GTEx tissue types, rs398206 was a significant eQTL for MX2 in five other tissue types (testis,
+      transformed skin fibroblasts, ovary, tibial nerve, and whole blood) but no other gene displayed a genome-wide significant eQTL with
+      rs398206 (using a nominal P-value threshold set for each gene based on a genome-wide empirical P-value as defined by GTEx V6p; GTEx
+      portal; https://gtexportal.org).
+  significance: significant
+  comparison:
+    type: continuous
+  notes: The paper reports significance but gives no tissue-specific slope.
+- claim_id: PMC7264232.c21
+  subject:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+  predicate: associated_with
+  object:
+    kind: variant
+    label: rs398206
+  direction: not_stated
+  context_id: nerve
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - nerve
+  rests_on: text
+  locator:
+    section: Results
+    quote: When we inspected eQTL data from 44 GTEx tissue types, rs398206 was a significant eQTL for MX2 in five other tissue types (testis,
+      transformed skin fibroblasts, ovary, tibial nerve, and whole blood) but no other gene displayed a genome-wide significant eQTL with
+      rs398206 (using a nominal P-value threshold set for each gene based on a genome-wide empirical P-value as defined by GTEx V6p; GTEx
+      portal; https://gtexportal.org).
+  significance: significant
+  comparison:
+    type: continuous
+  notes: The paper reports significance but gives no tissue-specific slope.
+- claim_id: PMC7264232.c22
+  subject:
+    kind: rna
+    label: MX2
+    id: ENSG00000183486
+  predicate: associated_with
+  object:
+    kind: variant
+    label: rs398206
+  direction: not_stated
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: text
+  locator:
+    section: Results
+    quote: When we inspected eQTL data from 44 GTEx tissue types, rs398206 was a significant eQTL for MX2 in five other tissue types (testis,
+      transformed skin fibroblasts, ovary, tibial nerve, and whole blood) but no other gene displayed a genome-wide significant eQTL with
+      rs398206 (using a nominal P-value threshold set for each gene based on a genome-wide empirical P-value as defined by GTEx V6p; GTEx
+      portal; https://gtexportal.org).
+  significance: significant
+  comparison:
+    type: continuous
+  notes: The paper reports significance but gives no tissue-specific slope.
+discrepancies:
+- discrepancy_id: PMC7264232.d01
+  kind: within_paper
+  statements:
+  - quote: We identified 253 differentially expressed genes in MX2-high melanocytes (FDR < 0.01 and |log2 fold difference| >1; Supplementary
+      Data 2), which include many of the top correlated immune-response genes based on pairwise comparisons of all expressed genes in the
+      full melanocyte set (Supplementary Data 3; Supplementary Table 10).
+    locator:
+      section: Results
+      figure_or_table: Figure 6a
+  - quote: 252 differentially expressed genes (FDR < 1% and >2-fold change) between MX2-high and MX2-low melanocytes (top and bottom quantile
+      based on MX2 levels; n = 28 each) from 106 individuals were used as input for the analysis.
+    locator:
+      section: Results
+      figure_or_table: Figure 6a
+  claim_ids:
+  - PMC7264232.c11
+  - PMC7264232.c12
+  - PMC7264232.c13
+  - PMC7264232.c14
+  - PMC7264232.c15
+  - PMC7264232.c16
+  - PMC7264232.c17
+  - PMC7264232.c18

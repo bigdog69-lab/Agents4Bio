@@ -1,0 +1,294 @@
+schema_version: '0.4'
+paper_id: PMC7872200
+models:
+- model_id: hg
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: LMNA
+      taxon: NCBITaxon:9606
+      id: ENSG00000160789
+    detail: homozygous human G608G transgenic line
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Hutchinson-Gilford progeria syndrome
+      id: MONDO:0008310
+    short_anchor: We used C57BL/6 mice homozygous
+    sentence_sha256: 1a9eae333685bb2529a50dc41c5f2e6a41ffa13429f82123339ec54921604b9b
+contexts:
+- context_id: aorta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: aorta
+    id: UBERON:0000947
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 months
+  model_id: hg
+  strain_or_population: C57BL/6
+- context_id: skin
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: zone of skin
+    id: UBERON:0000014
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 months
+  model_id: hg
+  strain_or_population: C57BL/6
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: lifespan
+  model_id: hg
+  strain_or_population: C57BL/6
+- context_id: nec
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: at necropsy
+  model_id: hg
+  strain_or_population: C57BL/6
+- context_id: fib
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: primary culture
+  disease_state:
+    kind: disease
+    label: Hutchinson-Gilford progeria syndrome
+    id: MONDO:0008310
+experiments:
+- experiment_id: e01
+  locator: Figure 1f
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: fib
+  reported_n: three images from one experiment
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 versus 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 versus 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Extended Data Figure 9
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Extended Data Figure 9
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Extended Data Figure 9
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4d
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: body
+  reported_n: 11 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 1
+- experiment_id: e10
+  locator: Extended Data Figure 11
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: body
+  reported_n: surviving mice at each time point
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Supplementary Data 5
+- experiment_id: e11
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 versus 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 4b
+  assay: UNRESOLVED:aortic histomorphometry
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 10 versus 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Extended Data Figure 10
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Extended Data Figure 10
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Extended Data Figure 10
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4e
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: body
+  reported_n: 10 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 1
+- experiment_id: e19
+  locator: Extended Data Figure 11
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: body
+  reported_n: surviving mice at each time point
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Supplementary Data 5
+- experiment_id: e20
+  locator: Supplementary Videos 1–5
+  assay: UNRESOLVED:behavioral observation
+  design: prospective_cohort
+  context_id: body
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Supplementary Table 1
+  assay: UNRESOLVED:necropsy
+  design: cross_sectional
+  context_id: nec
+  reported_n: 9
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 1
+- experiment_id: e22
+  locator: Supplementary Table 1
+  assay: UNRESOLVED:necropsy
+  design: cross_sectional
+  context_id: nec
+  reported_n: 9
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 1
+- experiment_id: e23
+  locator: Supplementary Table 1
+  assay: UNRESOLVED:necropsy
+  design: cross_sectional
+  context_id: nec
+  reported_n: 9
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 1

@@ -1,0 +1,86 @@
+schema_version: '0.4'
+paper_id: PMC5948953
+models: []
+contexts:
+- context_id: x
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not reported
+  strain_or_population: mouse hosts of HeLa xenografts
+- context_id: tum
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: age not reported
+  strain_or_population: tumor tissue from HeLa xenografts in mice
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: HeLa
+    id: CVCL_0030
+experiments:
+- experiment_id: e01
+  locator: Figure 5B
+  assay: OBI:0003583
+  design: cross_sectional
+  context_id: h
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure S7C
+  assay: UNRESOLVED:apoptosis assay
+  design: cross_sectional
+  context_id: h
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5C
+  assay: UNRESOLVED:tumor volume measurement
+  design: prospective_cohort
+  context_id: x
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5D
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: x
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Figure S7D
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: x
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure S7E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: tum
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

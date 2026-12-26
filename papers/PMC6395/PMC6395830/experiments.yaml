@@ -1,0 +1,374 @@
+schema_version: '0.4'
+paper_id: PMC6395830
+models:
+- model_id: gsd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: G6pc1
+      id: ENSMUSG00000078650
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: glycogen storage disease type Ia
+      id: MONDO:0009287
+    short_anchor: We hypothesized that the efficiency
+    sentence_sha256: 818bde54725bed0bf261c7444402e80e743844ed73f97a34a22cafce9538cf38
+contexts:
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 3 months
+  model_id: gsd
+- context_id: neonate
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 10–14 days
+  model_id: gsd
+- context_id: all
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: postnatal follow-up through 12 weeks
+  model_id: gsd
+- context_id: kid
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 months
+  model_id: gsd
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 months
+  model_id: gsd
+experiments:
+- experiment_id: e01
+  locator: Figure 1B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: all
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2B
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2E
+  assay: UNRESOLVED:blood glucose measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 6 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5B
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5C
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2B
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2E
+  assay: UNRESOLVED:blood glucose measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 5B
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 5C
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 2A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: liv
+  reported_n: 4 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2B
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: liv
+  reported_n: 4 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 2E
+  assay: UNRESOLVED:blood glucose measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 2A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: liv
+  reported_n: 3 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 2B
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: liv
+  reported_n: 3 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 2E
+  assay: UNRESOLVED:blood glucose measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 3 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 2A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 2B
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 2E
+  assay: UNRESOLVED:blood glucose measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 2C
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: liv
+  reported_n: 4, 3, 6 and 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 2D
+  assay: OBI:0000721
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4, 3 and 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Supplementary Figure S1A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: kid
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Supplementary Figure S1B
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: kid
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 2F
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: neonate
+  reported_n: 5 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 2F
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: neonate
+  reported_n: 10 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 2F
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 3, 1 and 5 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 2G
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: neonate
+  reported_n: 5 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 2G
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: neonate
+  reported_n: 10 versus 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 2G
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 3, 1 and 5 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 2G
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: neonate
+  reported_n: 4 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 2G
+  assay: UNRESOLVED:biochemical measurement
+  design: cross_sectional
+  context_id: neonate
+  reported_n: 4 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Supplementary Figure S2A–C
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Supplementary Figure S2A–C
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
