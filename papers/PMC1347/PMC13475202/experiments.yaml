@@ -1,0 +1,65 @@
+schema_version: '0.4'
+paper_id: PMC13475202
+models: []
+contexts:
+- context_id: rp
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  taxon: NCBITaxon:9606
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Adults aged 26 to 84 years
+  disease_state:
+    kind: disease
+    label: retinitis pigmentosa
+    id: MONDO:0019200
+  strain_or_population: Open-label cohort with advanced retinitis pigmentosa
+experiments:
+- experiment_id: cohort
+  locator: Disposition and Demographics, Table 1
+  assay: UNRESOLVED:Disposition and clinical characteristics
+  design: non_randomised_intervention
+  context_id: rp
+  reported_n: 14
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: safety
+  locator: Safety, Tables 2 and 3
+  assay: UNRESOLVED:Clinical safety surveillance
+  design: non_randomised_intervention
+  context_id: rp
+  reported_n: 14
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: threshold
+  locator: Full-Field Sensitivity, Figures 1 and 2 and Table 4
+  assay: UNRESOLVED:Full-field visual sensitivity
+  design: non_randomised_intervention
+  context_id: rp
+  reported_n: 14 enrolled, 5 to 12 at individual visits
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: agreement
+  locator: Full-Field Sensitivity, Figures 3 and 4
+  assay: UNRESOLVED:Visual threshold agreement across visits
+  design: non_randomised_intervention
+  context_id: rp
+  reported_n: Up to 14 participants, varies by stimulus
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: vision
+  locator: Other Efficacy Parameters
+  assay: UNRESOLVED:Visual function and quality of life
+  design: non_randomised_intervention
+  context_id: rp
+  reported_n: 14 enrolled, 11 completed the core study
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
