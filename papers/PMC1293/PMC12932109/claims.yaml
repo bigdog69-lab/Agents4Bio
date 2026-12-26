@@ -1,0 +1,1001 @@
+schema_version: '0.4'
+paper_id: PMC12932109
+claims:
+- claim_id: PMC12932109.c001
+  subject:
+    kind: measured_outcome
+    label: Nonambulatory status
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Two of the eight patients are non-ambulatory, making the assessments an invalid outcome measure for this group of DMD patients.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 2
+    denominator: 8
+  notes: These children were not evaluable by the ambulatory scale.
+- claim_id: PMC12932109.c002
+  subject:
+    kind: measured_outcome
+    label: Serial functional assessment available
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: Additionally, one international patient returned home after infusion, and one was lost to follow-up, leaving only four patients with valuable serial assessments.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 4
+    denominator: 8
+- claim_id: PMC12932109.c003
+  subject:
+    kind: measured_outcome
+    label: blood alanine transaminase amount
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: other
+    label: Week one
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: decrease
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    quote: ALT and AST levels showed a decrease in the first week, followed by slight fluctuations and a minor increase around Weeks 2-3, after which a stabilization trend was observed from Week 4 onward.
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Before therapy
+  notes: Overall descriptive direction. The two age strata show different patterns in the plot.
+- claim_id: PMC12932109.c004
+  subject:
+    kind: measured_outcome
+    label: blood alanine transaminase amount
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: other
+    label: Weeks two to three
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    quote: ALT and AST levels showed a decrease in the first week, followed by slight fluctuations and a minor increase around Weeks 2-3, after which a stabilization trend was observed from Week 4 onward.
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: First week
+  notes: Described as a minor, transient increase in the cohort.
+- claim_id: PMC12932109.c005
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: other
+    label: Week one
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: decrease
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    quote: ALT and AST levels showed a decrease in the first week, followed by slight fluctuations and a minor increase around Weeks 2-3, after which a stabilization trend was observed from Week 4 onward.
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Before therapy
+  notes: Overall descriptive direction. The two age strata show different patterns in the plot.
+- claim_id: PMC12932109.c006
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: other
+    label: Weeks two to three
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    quote: ALT and AST levels showed a decrease in the first week, followed by slight fluctuations and a minor increase around Weeks 2-3, after which a stabilization trend was observed from Week 4 onward.
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: First week
+  notes: Described as a minor, transient increase in the cohort.
+- claim_id: PMC12932109.c007
+  subject:
+    kind: measured_outcome
+    label: creatine kinase measurement
+    id: EFO:0004534
+  predicate: differs_between
+  object:
+    kind: other
+    label: Week one
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: decrease
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, CK
+    quote: During the follow-ups, CK demonstrated the most significant initial response, showing a sharp decrease of 44.1% in the first week.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    percent_decrease: 44.1
+  comparison:
+    type: two_group
+    comparator:
+      label: Before therapy
+  notes: The percentage is from the prose. The figure plots age groups separately and no test is given.
+- claim_id: PMC12932109.c008
+  subject:
+    kind: measured_outcome
+    label: creatine kinase measurement
+    id: EFO:0004534
+  predicate: differs_between
+  object:
+    kind: other
+    label: By week seven
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    quote: Levels continued to decline, reaching their lowest point around Week 4. However, CK levels significantly increased by 84.2% by Week 7.
+  rests_on: text
+  significance: asserted_without_test
+  reported_stats:
+    percent_increase: 84.2
+  comparison:
+    type: two_group
+    comparator:
+      label: Earlier low during follow-up
+  notes: The reference value and test for the rebound are unclear. The age-stratified figure does not show a pooled curve.
+- claim_id: PMC12932109.c009
+  subject:
+    kind: measured_outcome
+    label: blood alanine transaminase amount
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: other
+    label: Children aged six years or younger
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, ALT
+    quote: However, younger patients tend to have marginally higher ALT levels over the weeks, particularly prominent in Week 24-26.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Children older than six years
+  notes: Higher levels in the younger group were most evident around weeks 24 to 26.
+- claim_id: PMC12932109.c010
+  subject:
+    kind: measured_outcome
+    label: Early AST variability
+  predicate: differs_between
+  object:
+    kind: other
+    label: Children aged six years or younger
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Discussion
+    figure_or_table: Figure 1, AST
+    quote: Younger patients (≤6 years) appeared to have greater variability in AST, ALT, and CK levels in the early weeks post-infusion, while older patients showed transient elevations in Troponin I and a gradual rise in GGT.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Children older than six years
+  notes: The younger group had greater early variability in the Discussion and in the plot.
+- claim_id: PMC12932109.c011
+  subject:
+    kind: measured_outcome
+    label: blood alanine transaminase amount
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: other
+    label: Younger children near week 26
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, ALT
+    quote: ALT and AST levels showed a decrease in the first week, followed by slight fluctuations and a minor increase around Weeks 2-3, after which a stabilization trend was observed from Week 4 onward. From Week 14, younger patients exhibited a gradual rise, peaking close to week 26 before returning to the initial post-infusion levels achieved around the second week. In contrast, older children experienced a steady decline in ALT over time, suggesting that younger children may have a longer adjustment phase following therapy (Supplementary Tables 1, 2).
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Younger children at week 14
+  notes: Late rise followed by a decrease in the younger group.
+- claim_id: PMC12932109.c012
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: other
+    label: Younger children near week 26
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, AST
+    quote: ALT and AST levels showed a decrease in the first week, followed by slight fluctuations and a minor increase around Weeks 2-3, after which a stabilization trend was observed from Week 4 onward. From Week 14, younger patients exhibited a gradual rise, peaking close to week 26 before returning to the initial post-infusion levels achieved around the second week.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Younger children at week 14
+  notes: The late increase was transient.
+- claim_id: PMC12932109.c013
+  subject:
+    kind: measured_outcome
+    label: blood alanine transaminase amount
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: other
+    label: Older children late in follow-up
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: decrease
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, ALT
+    quote: In contrast, older children experienced a steady decline in ALT over time, suggesting that younger children may have a longer adjustment phase following therapy (Supplementary Tables 1, 2).
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Older children before therapy
+  notes: Overall direction only. Individual visits varied.
+- claim_id: PMC12932109.c014
+  subject:
+    kind: measured_outcome
+    label: serum gamma-glutamyl transferase measurement
+    id: EFO:0004532
+  predicate: differs_between
+  object:
+    kind: other
+    label: Children older than six years
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, GGT
+    quote: GGT levels are consistently higher in the older cohort, showing a steady increase over the weeks, with a pronounced spike by Week 7 and week 14. Younger patients demonstrate a more stable hepatic response, with a less marked increase in GGT levels.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Children aged six years or younger
+  notes: A general age-group pattern. The ordering reverses at the last plotted visit.
+- claim_id: PMC12932109.c015
+  subject:
+    kind: measured_outcome
+    label: creatine kinase measurement
+    id: EFO:0004534
+  predicate: differs_between
+  object:
+    kind: other
+    label: Children aged six years or younger
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, CK
+    quote: Younger patients presented markedly elevated pre-infusion CK levels, which decline substantially by Week 2 but continue to fluctuate with noticeable peaks at Weeks 5, 7 and 26. In contrast, older patients have lower initial CK levels, following a similar declining trend but with less variability.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Children older than six years
+    time:
+      label: Before therapy
+  notes: Descriptive difference in pretreatment values.
+- claim_id: PMC12932109.c016
+  subject:
+    kind: measured_outcome
+    label: creatine kinase measurement
+    id: EFO:0004534
+  predicate: differs_between
+  object:
+    kind: other
+    label: Younger group at week two
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: decrease
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, CK
+    quote: Younger patients presented markedly elevated pre-infusion CK levels, which decline substantially by Week 2 but continue to fluctuate with noticeable peaks at Weeks 5, 7 and 26.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Younger group before therapy
+  notes: Early decline followed by fluctuations.
+- claim_id: PMC12932109.c017
+  subject:
+    kind: measured_outcome
+    label: CK variability
+  predicate: differs_between
+  object:
+    kind: other
+    label: Children older than six years
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: decrease
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, CK
+    quote: Younger patients presented markedly elevated pre-infusion CK levels, which decline substantially by Week 2 but continue to fluctuate with noticeable peaks at Weeks 5, 7 and 26. In contrast, older patients have lower initial CK levels, following a similar declining trend but with less variability.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Children aged six years or younger
+  notes: Descriptive comparison of fluctuating curves.
+- claim_id: PMC12932109.c018
+  subject:
+    kind: measured_outcome
+    label: cardiac troponin I measurement
+    id: EFO:0010071
+  predicate: differs_between
+  object:
+    kind: other
+    label: Children older than six years
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: increase
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - labs
+  locator:
+    section: Results
+    figure_or_table: Figure 1, Troponin I
+    quote: Troponin I levels remain relatively low and stable in patients aged 6 years or below, indicating minimal cardiac stress. In older patients, Troponin I levels are relatively higher with observed peaks at Weeks 1 and 3, suggesting age-related differences in cardiac response to therapy.
+  rests_on: both
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Children aged six years or younger
+  notes: Generally higher in the older group. Exact timing of peaks differs between the plot and the text.
+- claim_id: PMC12932109.c019
+  subject:
+    kind: disease
+    label: myocarditis
+    id: MONDO:0004496
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: After receiving gene therapy, none of the patients showed signs of myocarditis. This was confirmed by the absence of cardiac symptoms (such as chest pain, palpitations, or shortness of breath), normal cardiac examinations, and no significant changes in electrocardiograms.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No clinical signs reported during follow-up. This series cannot estimate comparative risk.
+- claim_id: PMC12932109.c020
+  subject:
+    kind: measured_outcome
+    label: Cardiac symptoms
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: This was confirmed by the absence of cardiac symptoms (such as chest pain, palpitations, or shortness of breath), normal cardiac examinations, and no significant changes in electrocardiograms.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 8
+- claim_id: PMC12932109.c021
+  subject:
+    kind: measured_outcome
+    label: electrocardiography
+    id: EFO:0004327
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: After therapy
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: 'null'
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: This was confirmed by the absence of cardiac symptoms (such as chest pain, palpitations, or shortness of breath), normal cardiac examinations, and no significant changes in electrocardiograms.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Before therapy
+  notes: No numerical test result supplied.
+- claim_id: PMC12932109.c022
+  subject:
+    kind: measured_outcome
+    label: Normal cardiac dimensions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: Additionally, cardiac dimensions, left ventricular ejection fraction (LVEF), valve morphology, and tissue Doppler imaging of mitral and tricuspid annular velocities all remained within normal limits.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC12932109.c023
+  subject:
+    kind: measured_outcome
+    label: Normal left ventricular ejection fraction
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: Additionally, cardiac dimensions, left ventricular ejection fraction (LVEF), valve morphology, and tissue Doppler imaging of mitral and tricuspid annular velocities all remained within normal limits.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC12932109.c024
+  subject:
+    kind: measured_outcome
+    label: Normal valve morphology
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: Additionally, cardiac dimensions, left ventricular ejection fraction (LVEF), valve morphology, and tissue Doppler imaging of mitral and tricuspid annular velocities all remained within normal limits.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC12932109.c025
+  subject:
+    kind: measured_outcome
+    label: Normal mitral and tricuspid annular velocities
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: Additionally, cardiac dimensions, left ventricular ejection fraction (LVEF), valve morphology, and tissue Doppler imaging of mitral and tricuspid annular velocities all remained within normal limits.
+  rests_on: text
+  significance: not_tested
+- claim_id: PMC12932109.c026
+  subject:
+    kind: measured_outcome
+    label: cardiac troponin I measurement
+    id: EFO:0010071
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Follow-up in children with normal baseline troponin I
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: 'null'
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  locator:
+    section: Results
+    quote: Troponin I levels did not show significant rise for patients who had normal baseline levels
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment values in the same subgroup
+  notes: Authors specifically describe no significant rise in the normal-baseline subgroup.
+- claim_id: PMC12932109.c027
+  subject:
+    kind: measured_outcome
+    label: Improved North Star Ambulatory Assessment score
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Four boys with serial functional assessments
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - motor
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: Additionally, one international patient returned home after infusion, and one was lost to follow-up, leaving only four patients with valuable serial assessments. Among these, two demonstrated improvement, one remained unchanged, and one showed a decline in NSAA over two months.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 2
+    denominator: 4
+  notes: Two-month change from pretreatment. No untreated comparison.
+- claim_id: PMC12932109.c028
+  subject:
+    kind: measured_outcome
+    label: Unchanged North Star Ambulatory Assessment score
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Four boys with serial functional assessments
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - motor
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: Additionally, one international patient returned home after infusion, and one was lost to follow-up, leaving only four patients with valuable serial assessments. Among these, two demonstrated improvement, one remained unchanged, and one showed a decline in NSAA over two months.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 1
+    denominator: 4
+  notes: Two-month change from pretreatment. No untreated comparison.
+- claim_id: PMC12932109.c029
+  subject:
+    kind: measured_outcome
+    label: Lower North Star Ambulatory Assessment score
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Four boys with serial functional assessments
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - motor
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: Additionally, one international patient returned home after infusion, and one was lost to follow-up, leaving only four patients with valuable serial assessments. Among these, two demonstrated improvement, one remained unchanged, and one showed a decline in NSAA over two months.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 1
+    denominator: 4
+  notes: Two-month change from pretreatment. No untreated comparison.
+- claim_id: PMC12932109.c030
+  subject:
+    kind: measured_outcome
+    label: Improvement in ten-meter walking speed
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Four boys with serial functional assessments
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - motor
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: One patient remained non-ambulatory and could not be timed for the 10MWT or perform a floor rise, while among the others, one demonstrated progressive improvement in the 10MWT speed over two months, two showed a decline, and one remained unchanged.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 1
+    denominator: 4
+  notes: Two-month descriptive result. One measurement series involved external support.
+- claim_id: PMC12932109.c031
+  subject:
+    kind: measured_outcome
+    label: Decline in ten-meter walking speed
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Four boys with serial functional assessments
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - motor
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: One patient remained non-ambulatory and could not be timed for the 10MWT or perform a floor rise, while among the others, one demonstrated progressive improvement in the 10MWT speed over two months, two showed a decline, and one remained unchanged.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 2
+    denominator: 4
+  notes: Two-month descriptive result. One measurement series involved external support.
+- claim_id: PMC12932109.c032
+  subject:
+    kind: measured_outcome
+    label: Unchanged ten-meter walking speed
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Four boys with serial functional assessments
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - motor
+  locator:
+    section: Discussion
+    figure_or_table: Table 2
+    quote: One patient remained non-ambulatory and could not be timed for the 10MWT or perform a floor rise, while among the others, one demonstrated progressive improvement in the 10MWT speed over two months, two showed a decline, and one remained unchanged.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 1
+    denominator: 4
+  notes: Two-month descriptive result. One measurement series involved external support.
+- claim_id: PMC12932109.c033
+  subject:
+    kind: measured_outcome
+    label: Severe adverse events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - safety
+  locator:
+    section: Results
+    quote: No severe adverse effects were reported.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: No severe adverse effects reported in this small, short observational series.
+- claim_id: PMC12932109.c034
+  subject:
+    kind: measured_outcome
+    label: body weight gain
+    id: EFO:0004566
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: present
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - safety
+  locator:
+    section: Results
+    quote: The most common side effect observed was corticosteroid-induced weight gain, which was managed with dietary adjustments and monitoring.
+  rests_on: text
+  significance: not_tested
+  notes: Reported as the most common adverse effect and attributed by the authors to corticosteroids.
+- claim_id: PMC12932109.c035
+  subject:
+    kind: measured_outcome
+    label: Parent-reported functional improvement within two months
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Families providing feedback
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feedback
+  locator:
+    section: Discussion
+    quote: All parents reported positive functional changes within two months of receiving gene therapy, though four out of five expressed concerns about weight gain following treatment.
+  rests_on: text
+  significance: not_tested
+  notes: All respondents reported improvement. The authors do not give a separate denominator for this question.
+- claim_id: PMC12932109.c036
+  subject:
+    kind: measured_outcome
+    label: Parental concern about weight gain
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Families providing feedback
+    description: Subgroup of the Qatar cohort after gene therapy for Duchenne muscular dystrophy
+  direction: present
+  context_id: qatar
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - feedback
+  locator:
+    section: Discussion
+    quote: All parents reported positive functional changes within two months of receiving gene therapy, though four out of five expressed concerns about weight gain following treatment.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 4
+    denominator: 5
+discrepancies:
+- discrepancy_id: PMC12932109.d01
+  kind: within_paper
+  statements:
+  - quote: Serum CK levels decreased by an average of 44% within two weeks post-therapy and stabilized thereafter.
+    locator:
+      section: Results
+  - quote: Levels continued to decline, reaching their lowest point around Week 4. However, CK levels significantly increased by 84.2% by Week 7.
+    locator:
+      section: Results
+  claim_ids:
+  - PMC12932109.c008
+- discrepancy_id: PMC12932109.d02
+  kind: within_paper
+  statements:
+  - quote: GGT levels are consistently higher in the older cohort, showing a steady increase over the weeks, with a pronounced spike by Week 7 and week 14.
+    locator:
+      section: Results
+  - quote: The older group reaches its highest plotted value at week 18. The younger group is higher by week 30.
+    locator:
+      section: Results
+      figure_or_table: Figure 1, GGT
+    read_from_figure: true
+  claim_ids:
+  - PMC12932109.c014
+- discrepancy_id: PMC12932109.d03
+  kind: within_paper
+  statements:
+  - quote: Younger patients presented markedly elevated pre-infusion CK levels, which decline substantially by Week 2 but continue to fluctuate with noticeable peaks at Weeks 5, 7 and 26.
+    locator:
+      section: Results
+  - quote: The younger-group peaks in the first eight weeks are near weeks three and six. The plot does not have a week-five tick.
+    locator:
+      section: Results
+      figure_or_table: Figure 1, CK
+    read_from_figure: true
+  claim_ids:
+  - PMC12932109.c016
+- discrepancy_id: PMC12932109.d04
+  kind: within_paper
+  statements:
+  - quote: In older patients, Troponin I levels are relatively higher with observed peaks at Weeks 1 and 3, suggesting age-related differences in cardiac response to therapy.
+    locator:
+      section: Results
+  - quote: The older-group line has early local maxima at weeks two and four and its largest plotted value near week 26.
+    locator:
+      section: Results
+      figure_or_table: Figure 1, Troponin I
+    read_from_figure: true
+  claim_ids:
+  - PMC12932109.c018
+- discrepancy_id: PMC12932109.d05
+  kind: within_paper
+  statements:
+  - quote: Additionally, two patients from our cohort had returned to their home country after gene therapy, limiting our follow-up data.
+    locator:
+      section: Results
+  - quote: Additionally, one international patient returned home after infusion, and one was lost to follow-up, leaving only four patients with valuable serial assessments.
+    locator:
+      section: Discussion
+  claim_ids:
+  - PMC12932109.c002

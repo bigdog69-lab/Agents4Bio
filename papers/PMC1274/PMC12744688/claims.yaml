@@ -1,0 +1,2244 @@
+schema_version: '0.4'
+paper_id: PMC12744688
+claims:
+- claim_id: PMC12744688.c001
+  subject:
+    kind: measured_outcome
+    label: Duration of metformin use
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: The duration of MTF use varied from 3 to 24 months, with a median treatment persistence of 21 months.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    min_months: 3
+    max_months: 24
+    median_months: 21
+  notes: Only five participants completed two years. No concurrent untreated comparator.
+- claim_id: PMC12744688.c002
+  subject:
+    kind: measured_outcome
+    label: Diarrhea
+    id: MP:0005036
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: 'Diarrhea was the most common adverse event observed (5 out of 10 patients): three patients had resolution of the symptoms after reducing the dose to 1500 mg per day and two of them had spontaneous remission of the symptoms without dose modification.'
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    numerator: 5
+    denominator: 10
+- claim_id: PMC12744688.c003
+  subject:
+    kind: measured_outcome
+    label: Resolution of diarrhea after dose reduction
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Patients reporting diarrhea
+    description: Subgroup of the FIBROMET trial
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    quote: 'Diarrhea was the most common adverse event observed (5 out of 10 patients): three patients had resolution of the symptoms after reducing the dose to 1500 mg per day and two of them had spontaneous remission of the symptoms without dose modification.'
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 3
+    denominator: 5
+- claim_id: PMC12744688.c004
+  subject:
+    kind: measured_outcome
+    label: Spontaneous resolution of diarrhea
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Patients reporting diarrhea
+    description: Subgroup of the FIBROMET trial
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    quote: 'Diarrhea was the most common adverse event observed (5 out of 10 patients): three patients had resolution of the symptoms after reducing the dose to 1500 mg per day and two of them had spontaneous remission of the symptoms without dose modification.'
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 2
+    denominator: 5
+- claim_id: PMC12744688.c005
+  subject:
+    kind: measured_outcome
+    label: Hypoglycemia
+    id: MP:0000189
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    quote: No episodes of hypoglycemia were noted.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 10
+- claim_id: PMC12744688.c006
+  subject:
+    kind: measured_outcome
+    label: Inability to tolerate planned escalation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Discussion
+    quote: MTF was generally well tolerated without unmanageable adverse effects; however, three of 10 patients were unable to tolerate the planned dose escalation.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    numerator: 3
+    denominator: 10
+- claim_id: PMC12744688.c007
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Collagen type I fiber density
+    measures:
+      kind: protein
+      label: collagen type I
+      id: FPLX:COL1
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - shg
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: For both collagen types I and III, a statistically significant decrease in density was observed (p = 0.0313), indicating a reduction in the total amount of fibers.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0313
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Paired comparison in the five completers. The conventional stain gave a different result.
+- claim_id: PMC12744688.c008
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Collagen type I fiber coherence
+    measures:
+      kind: protein
+      label: collagen type I
+      id: FPLX:COL1
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - shg
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: In parallel, the coherence of the fibers, which reflects their organization and alignment, also presented a significant change for both collagen types (p = 0.0313); specifically, post‐treatment samples presented less organized fibers (Figure 1B).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0313
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Paired comparison in the five completers. The conventional stain gave a different result.
+- claim_id: PMC12744688.c009
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Collagen type III fiber density
+    measures:
+      kind: protein
+      label: collagen type III
+      id: CPX-1714
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - shg
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: For both collagen types I and III, a statistically significant decrease in density was observed (p = 0.0313), indicating a reduction in the total amount of fibers.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0313
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Paired comparison in the five completers. The conventional stain gave a different result.
+- claim_id: PMC12744688.c010
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Collagen type III fiber coherence
+    measures:
+      kind: protein
+      label: collagen type III
+      id: CPX-1714
+  direction: decrease
+  context_id: marrow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - shg
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: In parallel, the coherence of the fibers, which reflects their organization and alignment, also presented a significant change for both collagen types (p = 0.0313); specifically, post‐treatment samples presented less organized fibers (Figure 1B).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0313
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Paired comparison in the five completers. The conventional stain gave a different result.
+- claim_id: PMC12744688.c011
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Marrow collagen deposits by trichrome staining
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  locator:
+    section: Results
+    quote: No changes in BM collagen deposits were observed during MTF treatment as assessed by Masson's trichrome staining across the different time points (samples were compared at time points 0 and 3 months, for one patient; 0, 3 and 6 months, for one patient; 0, 3, 6 and 12 months for one patient; 0, 3, 6, 12 and 18 months for two patients; and 0, 3, 6, 12, 18 and 24 months and for five patients).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: No change described for this assessment. Follow-up varied by patient, and the authors give no test for this readout.
+- claim_id: PMC12744688.c012
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Splenomegaly
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    quote: No significant differences were detected over time in splenomegaly, constitutional symptoms, or blood counts.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Reported across visits with variable follow-up. No numerical p value given.
+- claim_id: PMC12744688.c013
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Constitutional symptoms
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    quote: No significant differences were detected over time in splenomegaly, constitutional symptoms, or blood counts.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Reported across visits with variable follow-up. No numerical p value given.
+- claim_id: PMC12744688.c014
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Blood counts
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - clinical
+  locator:
+    section: Results
+    quote: No significant differences were detected over time in splenomegaly, constitutional symptoms, or blood counts.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Reported across visits with variable follow-up. No numerical p value given.
+- claim_id: PMC12744688.c015
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: In the five cases that were fully assessed, STAT3 phosphorylation exhibited a gradual decline over the course of the study. Statistical analysis using two‐way repeated measures ANOVA revealed a significant temporal effect (F (5,18) = 3.601; p = 0.0197), which explained 43.63% of the total variance.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    F: 3.601
+    df1: 5
+    df2: 18
+    p_value: 0.0197
+    variance_explained_percent: 43.63
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Omnibus time test of phosphorylation in five evaluable patients. The direction reflects the reported trend rather than a monotonic decrease.
+- claim_id: PMC12744688.c016
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT5
+    id: FPLX:STAT5
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Phosphorylation of STAT5 followed a similar pattern. Significant effects were observed for both time (F (5,18) = 6.090; p = 0.0018) and inter‐patient variability (F (4,18) = 3.258; p = 0.0355), accounting for 50.46% and 21.59% of the variance, respectively.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    F: 6.09
+    df1: 5
+    df2: 18
+    p_value: 0.0018
+    variance_explained_percent: 50.46
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Omnibus time test of phosphorylation in five evaluable patients. The direction reflects the reported trend rather than a monotonic decrease.
+- claim_id: PMC12744688.c017
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0188
+    screening_MFI: 12.01
+    screening_plus_minus: 2.58
+    follow_up_MFI: 4.4
+    follow_up_plus_minus: 0.24
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Paired post hoc contrast. The paper does not identify the dispersion statistic in the Results.
+- claim_id: PMC12744688.c018
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0409
+    screening_MFI: 12.01
+    screening_plus_minus: 2.58
+    follow_up_MFI: 6.31
+    follow_up_plus_minus: 0.47
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 12
+      unit: months
+  notes: Paired post hoc contrast. The paper does not identify the dispersion statistic in the Results.
+- claim_id: PMC12744688.c019
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT5
+    id: FPLX:STAT5
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: 'Post‐hoc comparisons revealed significant decreases from baseline (15.32 ± 3.59) to nearly all subsequent time points: 6 months (4.67 ± 0.45; p = 0.0188), 12 months (6.25 ± 0.58; p = 0.0230), 18 months (6.24 ± 0.81; p = 0.0393), and 24 months (4.98 ± 0.72; p = 0.0227) (Figure 1C).'
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0188
+    screening_MFI: 15.32
+    screening_plus_minus: 3.59
+    follow_up_MFI: 4.67
+    follow_up_plus_minus: 0.45
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Paired post hoc contrast. The paper does not identify the dispersion statistic in the Results.
+- claim_id: PMC12744688.c020
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT5
+    id: FPLX:STAT5
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: 'Post‐hoc comparisons revealed significant decreases from baseline (15.32 ± 3.59) to nearly all subsequent time points: 6 months (4.67 ± 0.45; p = 0.0188), 12 months (6.25 ± 0.58; p = 0.0230), 18 months (6.24 ± 0.81; p = 0.0393), and 24 months (4.98 ± 0.72; p = 0.0227) (Figure 1C).'
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.023
+    screening_MFI: 15.32
+    screening_plus_minus: 3.59
+    follow_up_MFI: 6.25
+    follow_up_plus_minus: 0.58
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 12
+      unit: months
+  notes: Paired post hoc contrast. The paper does not identify the dispersion statistic in the Results.
+- claim_id: PMC12744688.c021
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT5
+    id: FPLX:STAT5
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: 'Post‐hoc comparisons revealed significant decreases from baseline (15.32 ± 3.59) to nearly all subsequent time points: 6 months (4.67 ± 0.45; p = 0.0188), 12 months (6.25 ± 0.58; p = 0.0230), 18 months (6.24 ± 0.81; p = 0.0393), and 24 months (4.98 ± 0.72; p = 0.0227) (Figure 1C).'
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0393
+    screening_MFI: 15.32
+    screening_plus_minus: 3.59
+    follow_up_MFI: 6.24
+    follow_up_plus_minus: 0.81
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 18
+      unit: months
+  notes: Paired post hoc contrast. The paper does not identify the dispersion statistic in the Results.
+- claim_id: PMC12744688.c022
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: protein
+    label: STAT5
+    id: FPLX:STAT5
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: 'Post‐hoc comparisons revealed significant decreases from baseline (15.32 ± 3.59) to nearly all subsequent time points: 6 months (4.67 ± 0.45; p = 0.0188), 12 months (6.25 ± 0.58; p = 0.0230), 18 months (6.24 ± 0.81; p = 0.0393), and 24 months (4.98 ± 0.72; p = 0.0227) (Figure 1C).'
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value: 0.0227
+    screening_MFI: 15.32
+    screening_plus_minus: 3.59
+    follow_up_MFI: 4.98
+    follow_up_plus_minus: 0.72
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Paired post hoc contrast. The paper does not identify the dispersion statistic in the Results.
+- claim_id: PMC12744688.c023
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    quote: Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58). No significant differences were observed at 3, 18, or 24 months.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 3
+      unit: months
+  notes: No significant difference from screening. Exact p value not given.
+- claim_id: PMC12744688.c024
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    quote: Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58). No significant differences were observed at 3, 18, or 24 months.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 18
+      unit: months
+  notes: No significant difference from screening. Exact p value not given.
+- claim_id: PMC12744688.c025
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    quote: Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58). No significant differences were observed at 3, 18, or 24 months.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: No significant difference from screening. Exact p value not given.
+- claim_id: PMC12744688.c026
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Patient identity
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    quote: In the five cases that were fully assessed, STAT3 phosphorylation exhibited a gradual decline over the course of the study. Statistical analysis using two‐way repeated measures ANOVA revealed a significant temporal effect (F (5,18) = 3.601; p = 0.0197), which explained 43.63% of the total variance. Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58). No significant differences were observed at 3, 18, or 24 months. The patient factor and the interaction term (time × patient) were not significant, suggesting a consistent trend across subjects.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: multi_level
+  notes: Repeated-measures analysis of patient variability.
+- claim_id: PMC12744688.c027
+  subject:
+    kind: protein
+    label: STAT3
+    id: ENSG00000168610
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Time by patient interaction
+  direction: 'null'
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    quote: In the five cases that were fully assessed, STAT3 phosphorylation exhibited a gradual decline over the course of the study. Statistical analysis using two‐way repeated measures ANOVA revealed a significant temporal effect (F (5,18) = 3.601; p = 0.0197), which explained 43.63% of the total variance. Post‐hoc testing confirmed marked reductions in phosphorylation levels at 6 months (4.40 ± 0.24; p = 0.0188) and 12 months (6.31 ± 0.47; p = 0.0409), when compared to screening values (12.01 ± 2.58). No significant differences were observed at 3, 18, or 24 months. The patient factor and the interaction term (time × patient) were not significant, suggesting a consistent trend across subjects.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: multi_level
+  notes: Repeated-measures analysis of patient variability.
+- claim_id: PMC12744688.c028
+  subject:
+    kind: protein
+    label: STAT5
+    id: FPLX:STAT5
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Patient identity
+  direction: not_stated
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  locator:
+    section: Results
+    quote: Phosphorylation of STAT5 followed a similar pattern. Significant effects were observed for both time (F (5,18) = 6.090; p = 0.0018) and inter‐patient variability (F (4,18) = 3.258; p = 0.0355), accounting for 50.46% and 21.59% of the variance, respectively.
+  rests_on: text
+  significance: significant
+  reported_stats:
+    F: 3.258
+    df1: 4
+    df2: 18
+    p_value: 0.0355
+    variance_explained_percent: 21.59
+  comparison:
+    type: multi_level
+  notes: Repeated-measures analysis of patient variability.
+- claim_id: PMC12744688.c029
+  subject:
+    kind: measured_outcome
+    label: JAK2 mutation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: As expected, driver mutations in JAK2 (50%) and CALR (50%) were the most frequently found.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    reported_percent: 50
+  notes: The mutation matrix has eight patient columns. No conversion to a fraction of the ten enrolled participants.
+- claim_id: PMC12744688.c030
+  subject:
+    kind: measured_outcome
+    label: CALR mutation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: As expected, driver mutations in JAK2 (50%) and CALR (50%) were the most frequently found.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    reported_percent: 50
+  notes: The mutation matrix has eight patient columns. No conversion to a fraction of the ten enrolled participants.
+- claim_id: PMC12744688.c031
+  subject:
+    kind: measured_outcome
+    label: TET2 mutation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: All patients presented additional driver mutations, with the most common being TET2 (25%) and ZRSR2 (25%).
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    reported_percent: 25
+  notes: The mutation matrix has eight patient columns. No conversion to a fraction of the ten enrolled participants.
+- claim_id: PMC12744688.c032
+  subject:
+    kind: measured_outcome
+    label: ZRSR2 mutation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: All patients presented additional driver mutations, with the most common being TET2 (25%) and ZRSR2 (25%).
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    reported_percent: 25
+  notes: The mutation matrix has eight patient columns. No conversion to a fraction of the ten enrolled participants.
+- claim_id: PMC12744688.c033
+  subject:
+    kind: measured_outcome
+    label: MPL mutation
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Results
+    quote: No mutations in MPL were identified.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    reported_percent: 0
+  notes: The mutation matrix has eight patient columns. No conversion to a fraction of the ten enrolled participants.
+- claim_id: PMC12744688.c034
+  subject:
+    kind: measured_outcome
+    label: Nonsynonymous single nucleotide variants
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Figure 2A legend
+    quote: We detected, overall, 66 non‐synonymous single‐nucleotide variants (SNVs), 64 mutations in 5′UTR regions, 35 insertions/deletions (17 frameshift indels) and 6 splicing mutations.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    variant_count: 66
+  notes: Aggregate variant count, not a patient count.
+- claim_id: PMC12744688.c035
+  subject:
+    kind: measured_outcome
+    label: Mutations in 5-prime untranslated regions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Figure 2A legend
+    quote: We detected, overall, 66 non‐synonymous single‐nucleotide variants (SNVs), 64 mutations in 5′UTR regions, 35 insertions/deletions (17 frameshift indels) and 6 splicing mutations.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    variant_count: 64
+  notes: Aggregate variant count, not a patient count.
+- claim_id: PMC12744688.c036
+  subject:
+    kind: measured_outcome
+    label: Insertions and deletions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Figure 2A legend
+    quote: We detected, overall, 66 non‐synonymous single‐nucleotide variants (SNVs), 64 mutations in 5′UTR regions, 35 insertions/deletions (17 frameshift indels) and 6 splicing mutations.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    variant_count: 35
+  notes: Aggregate variant count, not a patient count.
+- claim_id: PMC12744688.c037
+  subject:
+    kind: measured_outcome
+    label: Frameshift insertions and deletions
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Figure 2A legend
+    quote: We detected, overall, 66 non‐synonymous single‐nucleotide variants (SNVs), 64 mutations in 5′UTR regions, 35 insertions/deletions (17 frameshift indels) and 6 splicing mutations.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    variant_count: 17
+  notes: Aggregate variant count, not a patient count.
+- claim_id: PMC12744688.c038
+  subject:
+    kind: measured_outcome
+    label: Splicing mutations
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - variants
+  locator:
+    section: Figure 2A legend
+    quote: We detected, overall, 66 non‐synonymous single‐nucleotide variants (SNVs), 64 mutations in 5′UTR regions, 35 insertions/deletions (17 frameshift indels) and 6 splicing mutations.
+  rests_on: text
+  significance: not_tested
+  reported_stats:
+    variant_count: 6
+  notes: Aggregate variant count, not a patient count.
+- claim_id: PMC12744688.c039
+  subject:
+    kind: measured_outcome
+    label: Modest reduction in clone burden at three months
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: primary myelofibrosis
+    id: MONDO:0009692
+  direction: present
+  context_id: trial
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - clones
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: A modest reduction in clone burden was observed in two of the patients after 3 months of MTF treatment, however, most clones were stable over time.
+  rests_on: both
+  significance: not_tested
+  reported_stats:
+    patient_count: 2
+  notes: Most clones were stable. The authors did not link the changes to clinical parameters.
+- claim_id: PMC12744688.c040
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: IRS2
+    id: ENSG00000185950
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Among differentially expressed genes in the insulin‐related pathway, two insulin receptor substrates (IRS2 and IRS4), the insulin gene (INS), and VEGFA were all upregulated after 6 months of treatment.
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c041
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: IRS4
+    id: ENSG00000133124
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Among differentially expressed genes in the insulin‐related pathway, two insulin receptor substrates (IRS2 and IRS4), the insulin gene (INS), and VEGFA were all upregulated after 6 months of treatment.
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c042
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: INS
+    id: ENSG00000254647
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Among differentially expressed genes in the insulin‐related pathway, two insulin receptor substrates (IRS2 and IRS4), the insulin gene (INS), and VEGFA were all upregulated after 6 months of treatment.
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c043
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: VEGFA
+    id: ENSG00000112715
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Among differentially expressed genes in the insulin‐related pathway, two insulin receptor substrates (IRS2 and IRS4), the insulin gene (INS), and VEGFA were all upregulated after 6 months of treatment.
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c044
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: rna
+    label: SLC2A4
+    id: ENSG00000181856
+  direction: decrease
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Of note, downregulated genes were the glucose transporter (SLC2A4), the p85 subunit of PI3K enzymatic complex (PIK3R2), and the C‐Cbl associated protein related to insulin cellular stimulation (SORBS1).
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c045
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: rna
+    label: PIK3R2
+    id: ENSG00000105647
+  direction: decrease
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Of note, downregulated genes were the glucose transporter (SLC2A4), the p85 subunit of PI3K enzymatic complex (PIK3R2), and the C‐Cbl associated protein related to insulin cellular stimulation (SORBS1).
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c046
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: decreases
+  object:
+    kind: rna
+    label: SORBS1
+    id: ENSG00000095637
+  direction: decrease
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Of note, downregulated genes were the glucose transporter (SLC2A4), the p85 subunit of PI3K enzymatic complex (PIK3R2), and the C‐Cbl associated protein related to insulin cellular stimulation (SORBS1).
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c047
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: CEBPB
+    id: ENSG00000172216
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c048
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: G6PC
+    id: ENSG00000131482
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c049
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: ADRB3
+    id: ENSG00000188778
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c050
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: NOS2
+    id: ENSG00000007171
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c051
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: GCK
+    id: ENSG00000106633
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c052
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: UCP1
+    id: ENSG00000109424
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c053
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: IGFBP1
+    id: ENSG00000146678
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c054
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: TG
+    id: ENSG00000042832
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c055
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: PRL
+    id: ENSG00000172179
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c056
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: increases
+  object:
+    kind: rna
+    label: NPY
+    id: ENSG00000122585
+  direction: increase
+  context_id: trial
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  rests_on: figure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 6
+      unit: months
+  notes: Exploratory expression comparison. Color denotes fold change. No exact transcript p value is printed.
+- claim_id: PMC12744688.c057
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: CCL2
+    id: ENSG00000108691
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The analysis of plasma cytokines expression showed a slight reduction in MCP‐1, IL‐5 and IL‐8 levels, and an increase trend in TGF‐beta levels in 3 of 6 patients after 24 months of treatment, though not statistically significant (Figure 2C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Small downward trend reported, without statistical significance.
+- claim_id: PMC12744688.c058
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: IL5
+    id: ENSG00000113525
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The analysis of plasma cytokines expression showed a slight reduction in MCP‐1, IL‐5 and IL‐8 levels, and an increase trend in TGF‐beta levels in 3 of 6 patients after 24 months of treatment, though not statistically significant (Figure 2C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Small downward trend reported, without statistical significance.
+- claim_id: PMC12744688.c059
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: CXCL8
+    id: ENSG00000169429
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The analysis of plasma cytokines expression showed a slight reduction in MCP‐1, IL‐5 and IL‐8 levels, and an increase trend in TGF‐beta levels in 3 of 6 patients after 24 months of treatment, though not statistically significant (Figure 2C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Small downward trend reported, without statistical significance.
+- claim_id: PMC12744688.c060
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: TGFB
+    id: FPLX:TGFB
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The analysis of plasma cytokines expression showed a slight reduction in MCP‐1, IL‐5 and IL‐8 levels, and an increase trend in TGF‐beta levels in 3 of 6 patients after 24 months of treatment, though not statistically significant (Figure 2C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment screening
+    time:
+      value: 24
+      unit: months
+  notes: Nonsignificant upward trend reported for three of six patients.
+- claim_id: PMC12744688.c061
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: PF4
+    id: ENSG00000163737
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c062
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: IL2RA
+    id: ENSG00000134460
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c063
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: IL15
+    id: ENSG00000164136
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c064
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: IL18
+    id: ENSG00000150782
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c065
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: VEGF
+    id: FPLX:VEGF
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c066
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: CCL3
+    id: ENSG00000277632
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c067
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: CXCL9
+    id: ENSG00000138755
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c068
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: IL1RN
+    id: ENSG00000136689
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c069
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: IL6
+    id: ENSG00000136244
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c070
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: TNF
+    id: ENSG00000232810
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.
+- claim_id: PMC12744688.c071
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: metformin
+      id: CHEBI:6801
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: CXCL10
+    id: ENSG00000169245
+  direction: 'null'
+  context_id: marrow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cytokines
+  locator:
+    section: Results
+    quote: No differences were observed in the levels of CXCL4, sIL‐2RA, IL‐15, IL‐18, VEGF, MIP‐1alpha, MIG, IL‐1RA, IL‐6, TNF‐alpha, and IP‐10 (data not shown).
+  rests_on: text
+  significance: not_tested
+  comparison:
+    type: time_course
+    time:
+      min: 0
+      max: 24
+      unit: months
+  notes: Authors reported no difference without showing the data. The number contributing to this specific assay is unclear.

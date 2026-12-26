@@ -1,0 +1,1812 @@
+schema_version: '0.4'
+paper_id: PMC12925825
+claims:
+- claim_id: PMC12925825.c001
+  subject:
+    kind: measured_outcome
+    label: CSF homovanillic acid concentration
+    unit: nmol/L
+    measures:
+      kind: chemical
+      label: homovanillic acid
+      id: CHEBI:545959
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 8 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'At 8 weeks after gene therapy, mean CSF HVA levels were significantly increased to 53.9 (SD: 44.4) nmol/L (mean
+      change from baseline: 29.5 [95% CI: 21.3-37.8] nmol/L; p < 0.0001; n = 12); these increases were sustained 48 weeks
+      after gene therapy, with mean levels of 55.3 (SD: 45.6) nmol/L (mean change from baseline: 28.3 [95% CI: 17.8-38.8]
+      nmol/L; p = 0.0003; n = 9; Figure 1).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 8
+      unit: weeks
+  reported_stats:
+    baseline_n: 13
+    baseline_mean: 22.5
+    baseline_sd: 32.3
+    follow_up_n: 12
+    follow_up_mean: 53.9
+    follow_up_sd: 44.4
+    mean_change: 29.5
+    ci:
+      low: 21.3
+      high: 37.8
+      level: 95
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The CI refers to the reported change. The available samples and concurrent medication use differed across visits.
+    No untreated control group was included.
+- claim_id: PMC12925825.c002
+  subject:
+    kind: measured_outcome
+    label: CSF homovanillic acid concentration
+    unit: nmol/L
+    measures:
+      kind: chemical
+      label: homovanillic acid
+      id: CHEBI:545959
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: 'At 8 weeks after gene therapy, mean CSF HVA levels were significantly increased to 53.9 (SD: 44.4) nmol/L (mean
+      change from baseline: 29.5 [95% CI: 21.3-37.8] nmol/L; p < 0.0001; n = 12); these increases were sustained 48 weeks
+      after gene therapy, with mean levels of 55.3 (SD: 45.6) nmol/L (mean change from baseline: 28.3 [95% CI: 17.8-38.8]
+      nmol/L; p = 0.0003; n = 9; Figure 1).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+  reported_stats:
+    baseline_n: 13
+    baseline_mean: 22.5
+    baseline_sd: 32.3
+    follow_up_n: 9
+    follow_up_mean: 55.3
+    follow_up_sd: 45.6
+    mean_change: 28.3
+    ci:
+      low: 17.8
+      high: 38.8
+      level: 95
+    p_value: 0.0003
+  notes: The CI refers to the reported change. The available samples and concurrent medication use differed across visits.
+    No untreated control group was included.
+- claim_id: PMC12925825.c003
+  subject:
+    kind: measured_outcome
+    label: CSF 5-hydroxyindoleacetic acid concentration
+    measures:
+      kind: chemical
+      label: 5-hydroxyindoleacetic acid
+      id: CHEBI:27823
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: GT-002 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: CSF 5‐HIAA and 3‐OMD levels were not significantly changed throughout the study (Appendix S1, Figure S4B,C).
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+  notes: The Results report no significant change over follow-up.
+- claim_id: PMC12925825.c004
+  subject:
+    kind: measured_outcome
+    label: CSF 3-O-methyldopa concentration
+    measures:
+      kind: chemical
+      label: 3-O-methyldopa
+      id: CHEBI:82913
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: GT-002 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: text
+  locator:
+    section: Results
+    quote: CSF 5‐HIAA and 3‐OMD levels were not significantly changed throughout the study (Appendix S1, Figure S4B,C).
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+  notes: The Results report no significant change over follow-up. The Discussion describes a numerical decline with individual
+    variation.
+- claim_id: PMC12925825.c005
+  subject:
+    kind: measured_outcome
+    label: Full head control
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at baseline in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 0
+    denominator: 13
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c006
+  subject:
+    kind: measured_outcome
+    label: Full head control
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 24 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 4
+    denominator: 11
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c007
+  subject:
+    kind: measured_outcome
+    label: Full head control
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 48 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 12 patients who reached week 48, nine achieved full head control, four could sit unassisted, two could
+      stand with support, and two could walk independently to a toy (Figure 2).
+  reported_stats:
+    numerator: 9
+    denominator: 12
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c008
+  subject:
+    kind: measured_outcome
+    label: Unassisted sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at baseline in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 0
+    denominator: 13
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c009
+  subject:
+    kind: measured_outcome
+    label: Unassisted sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 24 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 3
+    denominator: 11
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c010
+  subject:
+    kind: measured_outcome
+    label: Unassisted sitting
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 48 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 12 patients who reached week 48, nine achieved full head control, four could sit unassisted, two could
+      stand with support, and two could walk independently to a toy (Figure 2).
+  reported_stats:
+    numerator: 4
+    denominator: 12
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c011
+  subject:
+    kind: measured_outcome
+    label: Supported standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at baseline in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 0
+    denominator: 13
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c012
+  subject:
+    kind: measured_outcome
+    label: Supported standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 24 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 2
+    denominator: 11
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c013
+  subject:
+    kind: measured_outcome
+    label: Supported standing
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 48 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 12 patients who reached week 48, nine achieved full head control, four could sit unassisted, two could
+      stand with support, and two could walk independently to a toy (Figure 2).
+  reported_stats:
+    numerator: 2
+    denominator: 12
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c014
+  subject:
+    kind: measured_outcome
+    label: Independent walking to a toy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at baseline in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 0
+    denominator: 13
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c015
+  subject:
+    kind: measured_outcome
+    label: Independent walking to a toy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 24 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 0
+    denominator: 11
+    read_from_figure: true
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c016
+  subject:
+    kind: measured_outcome
+    label: Independent walking to a toy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 48 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Among the 12 patients who reached week 48, nine achieved full head control, four could sit unassisted, two could
+      stand with support, and two could walk independently to a toy (Figure 2).
+  reported_stats:
+    numerator: 2
+    denominator: 12
+  notes: Cumulative PDMS-2 milestone count. The analysis includes emerging skills as well as mastery and uses the number assessed
+    at this visit.
+- claim_id: PMC12925825.c017
+  subject:
+    kind: measured_outcome
+    label: PDMS-2 total raw score
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: 'At 48 weeks (n = 12), the mean had increased to 84.1 (SD: 75.5), corresponding to an increase of 69.5 (95% CI:
+      26.4-112.6) and a LS mean for change from baseline of 68.4 (95% CI: 38.6-98.1; p = 0.0004).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+  reported_stats:
+    baseline_n: 13
+    baseline_mean: 14.5
+    baseline_sd: 11.7
+    follow_up_n: 12
+    follow_up_mean: 84.1
+    follow_up_sd: 75.5
+    mean_change: 69.5
+    ci:
+      low: 26.4
+      high: 112.6
+      level: 95
+  notes: The reported change has its own confidence interval. The paper attaches the p-value to the adjusted estimate. Figure
+    3 illustrates trajectories. Aggregate estimates come from the Results.
+- claim_id: PMC12925825.c018
+  subject:
+    kind: measured_outcome
+    label: PDMS-2 total raw score
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'At 48 weeks (n = 12), the mean had increased to 84.1 (SD: 75.5), corresponding to an increase of 69.5 (95% CI:
+      26.4-112.6) and a LS mean for change from baseline of 68.4 (95% CI: 38.6-98.1; p = 0.0004).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+    adjusted_for:
+    - label: Baseline score
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+  reported_stats:
+    least_squares_mean_change: 68.4
+    ci:
+      low: 38.6
+      high: 98.1
+      level: 95
+    p_value: 0.0004
+  notes: Repeated-measures estimate with baseline score and age as covariates. There is no comparison arm to distinguish treatment
+    from development over time.
+- claim_id: PMC12925825.c019
+  subject:
+    kind: measured_outcome
+    label: Bayley-III combined cognitive and language raw score
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: 'At baseline (n = 11), the mean Bayley‐III combined score was 29.5 (SD: 10.1) and at 48 weeks (n = 12), the mean
+      was 47.1 (SD: 20.4), corresponding to an increase of 19.6 (95% CI: 7.4-31.8) and an LS mean for change from baseline
+      of 18.9 (95% CI: 8.2-29.5; p = 0.003).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+  reported_stats:
+    baseline_n: 11
+    baseline_mean: 29.5
+    baseline_sd: 10.1
+    follow_up_n: 12
+    follow_up_mean: 47.1
+    follow_up_sd: 20.4
+    mean_change: 19.6
+    ci:
+      low: 7.4
+      high: 31.8
+      level: 95
+  notes: The reported change has its own confidence interval. The paper attaches the p-value to the adjusted estimate. Figure
+    3 illustrates trajectories. Aggregate estimates come from the Results.
+- claim_id: PMC12925825.c020
+  subject:
+    kind: measured_outcome
+    label: Bayley-III combined cognitive and language raw score
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'At baseline (n = 11), the mean Bayley‐III combined score was 29.5 (SD: 10.1) and at 48 weeks (n = 12), the mean
+      was 47.1 (SD: 20.4), corresponding to an increase of 19.6 (95% CI: 7.4-31.8) and an LS mean for change from baseline
+      of 18.9 (95% CI: 8.2-29.5; p = 0.003).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+    adjusted_for:
+    - label: Baseline score
+    - kind: phenotype
+      label: age
+      id: EFO:0000246
+  reported_stats:
+    least_squares_mean_change: 18.9
+    ci:
+      low: 8.2
+      high: 29.5
+      level: 95
+    p_value: 0.003
+  notes: Repeated-measures estimate with baseline score and age as covariates. There is no comparison arm to distinguish treatment
+    from development over time.
+- claim_id: PMC12925825.c021
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Mean body weight increased from baseline to week 48 (Figure 3C, Appendix S1).
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+  notes: The observed mean rose during follow-up, with variable individual trajectories. Growth is expected in childhood.
+- claim_id: PMC12925825.c022
+  subject:
+    kind: phenotype
+    label: hypotonia
+    id: MP:0004144
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 baseline cohort
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients (n = 13/13) had hypotonia at baseline; at week 48, 16.7% of patients (n = 2/12) had no symptoms of
+      hypotonia.
+  reported_stats:
+    numerator: 13
+    denominator: 13
+- claim_id: PMC12925825.c023
+  subject:
+    kind: measured_outcome
+    label: Absence of hypotonia
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 48 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: All patients (n = 13/13) had hypotonia at baseline; at week 48, 16.7% of patients (n = 2/12) had no symptoms of
+      hypotonia.
+  reported_stats:
+    numerator: 2
+    denominator: 12
+- claim_id: PMC12925825.c024
+  subject:
+    kind: measured_outcome
+    label: Severe hypotonia
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at baseline in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The severity of hypotonia also improved following eladocagene exuparvovec: 69.2% of patients (n = 9/13) had severe
+      hypotonia at baseline, whereas 9.1% of patients (n = 1/11) and 8.3% of patients (n = 1/12) had severe hypotonia at week
+      8 and week 48, respectively (Figure S3).'
+  reported_stats:
+    numerator: 9
+    denominator: 13
+  notes: Descriptive severity category at the stated visit. Denominators vary across assessments.
+- claim_id: PMC12925825.c025
+  subject:
+    kind: measured_outcome
+    label: Severe hypotonia
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 8 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The severity of hypotonia also improved following eladocagene exuparvovec: 69.2% of patients (n = 9/13) had severe
+      hypotonia at baseline, whereas 9.1% of patients (n = 1/11) and 8.3% of patients (n = 1/12) had severe hypotonia at week
+      8 and week 48, respectively (Figure S3).'
+  reported_stats:
+    numerator: 1
+    denominator: 11
+  notes: Descriptive severity category at the stated visit. Denominators vary across assessments.
+- claim_id: PMC12925825.c026
+  subject:
+    kind: measured_outcome
+    label: Severe hypotonia
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children assessed at week 48 in GT-002
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e6
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The severity of hypotonia also improved following eladocagene exuparvovec: 69.2% of patients (n = 9/13) had severe
+      hypotonia at baseline, whereas 9.1% of patients (n = 1/11) and 8.3% of patients (n = 1/12) had severe hypotonia at week
+      8 and week 48, respectively (Figure S3).'
+  reported_stats:
+    numerator: 1
+    denominator: 12
+  notes: Descriptive severity category at the stated visit. Denominators vary across assessments.
+- claim_id: PMC12925825.c027
+  subject:
+    kind: measured_outcome
+    label: Mean bilateral putaminal 18F-DOPA uptake
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 8 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: 'At 8 weeks after gene therapy, the mean bilateral putaminal‐specific uptake of 18F‐DOPA was 0.343 (SD: 0.040),
+      representing a significant increase from baseline of 271% (mean change from baseline: 0.243 [95% CI: 0.190-0.297]; p
+      < 0.0001; n = 12; Figure S4A).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 8
+      unit: weeks
+  reported_stats:
+    baseline_n: 13
+    baseline_mean: 0.098
+    baseline_sd: 0.074
+    follow_up_n: 12
+    follow_up_mean: 0.343
+    follow_up_sd: 0.04
+    mean_change: 0.243
+    ci:
+      low: 0.19
+      high: 0.297
+      level: 95
+    reported_percent_increase: 271
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The figure illustrates the direction in representative scans. Group means and reported changes come from text. The
+    percentages are as published and are not recalculated from group means.
+- claim_id: PMC12925825.c028
+  subject:
+    kind: measured_outcome
+    label: Mean bilateral putaminal 18F-DOPA uptake
+  predicate: differs_between
+  object:
+    kind: other
+    label: GT-002 week 48 follow-up
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    quote: 'At 48 weeks after gene therapy, the mean bilateral putaminal‐specific 18F‐DOPA uptake was 0.343 (SD: 0.113), representing
+      a significant sustained increase from baseline of 296% (mean change from baseline: 0.253 [95% CI: 0.167-0.339]; p <
+      0.0001; n = 10).'
+  comparison:
+    type: two_group
+    comparator:
+      label: GT-002 pretreatment baseline
+    time:
+      value: 48
+      unit: weeks
+  reported_stats:
+    baseline_n: 13
+    baseline_mean: 0.098
+    baseline_sd: 0.074
+    follow_up_n: 10
+    follow_up_mean: 0.343
+    follow_up_sd: 0.113
+    mean_change: 0.253
+    ci:
+      low: 0.167
+      high: 0.339
+      level: 95
+    reported_percent_increase: 296
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The figure illustrates the direction in representative scans. Group means and reported changes come from text. The
+    percentages are as published and are not recalculated from group means.
+- claim_id: PMC12925825.c029
+  subject:
+    kind: measured_outcome
+    label: At least one treatment-emergent adverse event
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Patients with ≥ 1 TEAE, n (%) 13 (100)
+  reported_stats:
+    numerator: 13
+    denominator: 13
+    total_teae_events: 260
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c030
+  subject:
+    kind: measured_outcome
+    label: Pyrexia during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: TEAEs recorded in > 50% of patients were pyrexia (n = 11/13; 84.6%), dyskinesia (n = 10/13; 76.9%), and diarrhea
+      (n = 8/13; 61.5%).
+  reported_stats:
+    numerator: 11
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c031
+  subject:
+    kind: measured_outcome
+    label: Dyskinesia during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: TEAEs recorded in > 50% of patients were pyrexia (n = 11/13; 84.6%), dyskinesia (n = 10/13; 76.9%), and diarrhea
+      (n = 8/13; 61.5%).
+  reported_stats:
+    numerator: 10
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c032
+  subject:
+    kind: measured_outcome
+    label: Diarrhea during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: TEAEs recorded in > 50% of patients were pyrexia (n = 11/13; 84.6%), dyskinesia (n = 10/13; 76.9%), and diarrhea
+      (n = 8/13; 61.5%).
+  reported_stats:
+    numerator: 8
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c033
+  subject:
+    kind: measured_outcome
+    label: Cough during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Cough 6 (46.2)
+  reported_stats:
+    numerator: 6
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c034
+  subject:
+    kind: measured_outcome
+    label: Diaper dermatitis during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Dermatitis diaper 5 (38.5)
+  reported_stats:
+    numerator: 5
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c035
+  subject:
+    kind: measured_outcome
+    label: Pneumonia during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pneumonia 5 (38.5)
+  reported_stats:
+    numerator: 5
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c036
+  subject:
+    kind: measured_outcome
+    label: Anemia during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Anemia 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c037
+  subject:
+    kind: measured_outcome
+    label: COVID‐19 during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: COVID‐19 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c038
+  subject:
+    kind: measured_outcome
+    label: Hypotension during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Hypotension 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c039
+  subject:
+    kind: measured_outcome
+    label: Influenza during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Influenza 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c040
+  subject:
+    kind: measured_outcome
+    label: Nasopharyngitis during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Nasopharyngitis 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c041
+  subject:
+    kind: measured_outcome
+    label: Upper respiratory tract infection during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Upper respiratory tract infection 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c042
+  subject:
+    kind: measured_outcome
+    label: Vomiting during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Vomiting 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c043
+  subject:
+    kind: measured_outcome
+    label: Withdrawal due to a treatment-emergent adverse event
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: No TEAEs led to withdrawal from the study.
+  reported_stats:
+    numerator: 0
+    denominator: 13
+  notes: The recorded consent withdrawals had other reasons.
+- claim_id: PMC12925825.c044
+  subject:
+    kind: measured_outcome
+    label: Mild treatment-emergent adverse events
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Mild 13 (100)
+  reported_stats:
+    numerator: 13
+    denominator: 13
+  notes: The severity counts in Table 2 overlap across categories despite the wording of the heading. They should not be summed.
+- claim_id: PMC12925825.c045
+  subject:
+    kind: measured_outcome
+    label: Moderate treatment-emergent adverse events
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Moderate 12 (92.3)
+  reported_stats:
+    numerator: 12
+    denominator: 13
+  notes: The severity counts in Table 2 overlap across categories despite the wording of the heading. They should not be summed.
+- claim_id: PMC12925825.c046
+  subject:
+    kind: measured_outcome
+    label: Severe treatment-emergent adverse events
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Severe 9 (69.2)
+  reported_stats:
+    numerator: 9
+    denominator: 13
+  notes: The severity counts in Table 2 overlap across categories despite the wording of the heading. They should not be summed.
+- claim_id: PMC12925825.c047
+  subject:
+    kind: measured_outcome
+    label: Life‐threatening treatment-emergent adverse events
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Life‐threatening 6 (46.2)
+  reported_stats:
+    numerator: 6
+    denominator: 13
+  notes: The severity counts in Table 2 overlap across categories despite the wording of the heading. They should not be summed.
+- claim_id: PMC12925825.c048
+  subject:
+    kind: measured_outcome
+    label: At least one serious treatment-emergent adverse event
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In total, 21 serious TEAEs were recorded in nine patients; only two events (both dyskinesia) experienced by one
+      patient were considered related to eladocagene exuparvovec.
+  reported_stats:
+    numerator: 9
+    denominator: 13
+    serious_events: 21
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c049
+  subject:
+    kind: measured_outcome
+    label: Serious pneumonia during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: Pneumonia 4 (30.8)
+  reported_stats:
+    numerator: 4
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c050
+  subject:
+    kind: measured_outcome
+    label: Serious COVID-19 during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: COVID‐19 2 (15.4)
+  reported_stats:
+    numerator: 2
+    denominator: 13
+  notes: Treatment-emergent describes timing. Causality cannot be inferred. Mean safety follow-up was 72.7 weeks, extending
+    beyond the 48-week efficacy window.
+- claim_id: PMC12925825.c051
+  subject:
+    kind: measured_outcome
+    label: Death during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: No deleterious immune responses were observed, and there were no deaths during the study.
+  reported_stats:
+    numerator: 0
+    denominator: 13
+  notes: No deaths were recorded through the safety data cutoff.
+- claim_id: PMC12925825.c052
+  subject:
+    kind: measured_outcome
+    label: Possibly or probably therapy-related adverse event
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: Forty‐eight TEAEs in 10 patients were considered possibly or probably related to eladocagene exuparvovec; dyskinesia
+      was the most common event, and the majority were mild or moderate, with one severe event.
+  reported_stats:
+    numerator: 10
+    denominator: 13
+    possibly_or_probably_related_events: 48
+  notes: Attribution reflects investigator assessment. Affected participants may have experienced multiple events.
+- claim_id: PMC12925825.c053
+  subject:
+    kind: measured_outcome
+    label: Serious dyskinesia considered related to therapy
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    quote: In total, 21 serious TEAEs were recorded in nine patients; only two events (both dyskinesia) experienced by one
+      patient were considered related to eladocagene exuparvovec.
+  reported_stats:
+    numerator: 1
+    denominator: 13
+    related_serious_events: 2
+  notes: The authors attribute the two serious events to therapy. Table 2 gives one participant with probable relatedness.
+- claim_id: PMC12925825.c054
+  subject:
+    kind: measured_outcome
+    label: Deleterious immune response during safety follow-up
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: No deleterious immune responses were observed, and there were no deaths during the study.
+  reported_stats:
+    numerator: 0
+    denominator: 13
+  notes: The authors report no deleterious immune responses within the safety follow-up.
+- claim_id: PMC12925825.c055
+  subject:
+    kind: measured_outcome
+    label: Cerebrospinal fluid leakage
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e8
+  rests_on: text
+  locator:
+    section: Results
+    quote: No CSF leaks were reported, and no evidence of leaks was found on brain imaging assessments.
+  reported_stats:
+    numerator: 0
+    denominator: 13
+  notes: Clinical and imaging assessments found no evidence of leaks.
+- claim_id: PMC12925825.c056
+  subject:
+    kind: measured_outcome
+    label: Dyskinesia events
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e9
+  rests_on: text
+  locator:
+    section: Results
+    quote: Ten of the 13 patients experienced dyskinesia following eladocagene exuparvovec (16 events in total).
+  reported_stats:
+    events: 16
+    patients_affected: 10
+  notes: The authors summarize 16 dyskinesia episodes in ten patients. The onset measure refers to the first episode.
+- claim_id: PMC12925825.c057
+  subject:
+    kind: measured_outcome
+    label: Time to first dyskinesia episode
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e9
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median time to onset of the first episode of dyskinesia was 27.5 days after administration and the median (minimum,
+      maximum) duration of dyskinesia was 104.5 (11, 363) days; at data cut‐off, 12/16 events have resolved.
+  reported_stats:
+    median_days: 27.5
+  notes: The authors summarize 16 dyskinesia episodes in ten patients. The onset measure refers to the first episode.
+- claim_id: PMC12925825.c058
+  subject:
+    kind: measured_outcome
+    label: Dyskinesia episode duration
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e9
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median time to onset of the first episode of dyskinesia was 27.5 days after administration and the median (minimum,
+      maximum) duration of dyskinesia was 104.5 (11, 363) days; at data cut‐off, 12/16 events have resolved.
+  reported_stats:
+    median_days: 104.5
+    minimum_days: 11
+    maximum_days: 363
+  notes: The authors summarize 16 dyskinesia episodes in ten patients. The onset measure refers to the first episode.
+- claim_id: PMC12925825.c059
+  subject:
+    kind: measured_outcome
+    label: Dyskinesia resolution by the data cutoff
+  predicate: occurs_in
+  object:
+    kind: other
+    label: GT-002 safety population through March 1, 2024
+    description: Children with severe motor developmental delay in the single-arm GT-002 eladocagene exuparvovec trial.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e9
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median time to onset of the first episode of dyskinesia was 27.5 days after administration and the median (minimum,
+      maximum) duration of dyskinesia was 104.5 (11, 363) days; at data cut‐off, 12/16 events have resolved.
+  reported_stats:
+    numerator: 12
+    denominator: 16
+  notes: The authors summarize 16 dyskinesia episodes in ten patients. The onset measure refers to the first episode.
+- claim_id: PMC12925825.c060
+  subject:
+    kind: measured_outcome
+    label: Dyskinesia severity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Improvement in motor development
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: However, it should be noted that there was no indication that the severity or length of dyskinesia following gene
+      therapy was associated with the level of improvement in motor development outcomes in this study.
+  comparison:
+    type: continuous
+  notes: Descriptive observation in a small, uncontrolled trial. The authors report no formal estimate of this association.
+- claim_id: PMC12925825.c061
+  subject:
+    kind: measured_outcome
+    label: Dyskinesia duration
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Improvement in motor development
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: However, it should be noted that there was no indication that the severity or length of dyskinesia following gene
+      therapy was associated with the level of improvement in motor development outcomes in this study.
+  comparison:
+    type: continuous
+  notes: Descriptive observation in a small, uncontrolled trial. The authors report no formal estimate of this association.

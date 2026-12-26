@@ -1,0 +1,107 @@
+schema_version: '0.4'
+paper_id: PMC12906305
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 18 to 42 years at baseline across the interview sample
+  disease_state:
+    kind: disease
+    label: glycogen storage disease type Ia
+    id: MONDO:0009287
+  strain_or_population: Adult interview subset of the open-label DTX401 study, with no baseline interview
+- context_id: week24
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: 18 to 42 years at baseline across the interview sample
+  disease_state:
+    kind: disease
+    label: glycogen storage disease type Ia
+    id: MONDO:0009287
+  strain_or_population: Adult interview subset of the open-label DTX401 study, with no baseline interview, week 24 respondents
+- context_id: week52
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 18 to 42 years at baseline across the interview sample
+  disease_state:
+    kind: disease
+    label: glycogen storage disease type Ia
+    id: MONDO:0009287
+  strain_or_population: Adult interview subset of the open-label DTX401 study, with no baseline interview, week 52 respondents
+- context_id: week104
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 18 to 42 years at baseline across the interview sample
+  disease_state:
+    kind: disease
+    label: glycogen storage disease type Ia
+    id: MONDO:0009287
+  strain_or_population: Adult interview subset of the open-label DTX401 study, with no baseline interview, week 104 respondents
+experiments:
+- experiment_id: overall
+  locator: Results, aggregate experience across visits
+  assay: UNRESOLVED:semistructured patient experience interviews
+  design: prospective_cohort
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: week24
+  locator: Week 24 interviews, Figures 1 to 3 and Results
+  assay: UNRESOLVED:semistructured patient experience interviews
+  design: prospective_cohort
+  context_id: week24
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: week24diet
+  locator: Week 24, restricted diet preference question
+  assay: UNRESOLVED:semistructured patient experience interviews
+  design: prospective_cohort
+  context_id: week24
+  reported_n: 4
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: week52
+  locator: Week 52 interviews, Figures 1 to 3 and Results
+  assay: UNRESOLVED:semistructured patient experience interviews
+  design: prospective_cohort
+  context_id: week52
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: week52diet
+  locator: Week 52, restricted diet preference question
+  assay: UNRESOLVED:semistructured patient experience interviews
+  design: prospective_cohort
+  context_id: week52
+  reported_n: 6
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: week104
+  locator: Week 104 interviews, Figures 1 to 3 and Results
+  assay: UNRESOLVED:semistructured patient experience interviews
+  design: prospective_cohort
+  context_id: week104
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
