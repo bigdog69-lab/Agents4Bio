@@ -1,0 +1,777 @@
+schema_version: '0.4'
+paper_id: PMC3349427
+claims:
+- claim_id: PMC3349427.c01
+  subject:
+    kind: measured_outcome
+    label: percentage of centrally nucleated myofibers
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ta
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 23c2a35d65b9cae85470ca9c9e2134767bdab7b4cbf27e2e4a7d31e2b4d9a119
+    short_anchor: centrally nucleated myofibres
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Approximately 28% versus 89%. Reported counts are fibers.
+- claim_id: PMC3349427.c02
+  subject:
+    kind: measured_outcome
+    label: heterogeneity of myofiber size
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ta
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: 2f2dd74f3db2bf6e752718928779ba8ba8fa288c189bee7b7ce3b940f2f8f220
+    short_anchor: uniformity of the muscle fibres
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative histology. Group assignment follows the panel labels and results.
+- claim_id: PMC3349427.c03
+  subject:
+    kind: measured_outcome
+    label: body weight normalized grip strength
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: grip
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 556a8f884d6ecc1953b89e87cefe5e209d3267ac5cc0912575e07865d8f245f4
+    short_anchor: reduced grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: C57BL6 controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The comparison to normal controls was described without a probability.
+- claim_id: PMC3349427.c04
+  subject:
+    kind: measured_outcome
+    label: body weight normalized grip strength
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: grip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 8fea3e4348d9729f145327210d42081239fedd3e5b2009ff357630de03e68d74
+    short_anchor: improvement of their grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+  notes: The legend defines three stars as P < 0.005.
+- claim_id: PMC3349427.c05
+  subject:
+    kind: measured_outcome
+    label: specific muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: edl
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 336380bc3136355fb4d4b787a950496ff6d00ae5586a5e2599c1df059bf4e03d
+    short_anchor: specific force appeared reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: C57BL6 controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The comparison to normal controls was described without a probability.
+- claim_id: PMC3349427.c06
+  subject:
+    kind: measured_outcome
+    label: specific muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: edl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 6a0cf677bf7f83bce2182f2b88815b30e305e7a2bb7b06749c24653befba9347
+    short_anchor: improved dKO muscle function
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+  notes: The legend defines three stars as P < 0.005.
+- claim_id: PMC3349427.c07
+  subject:
+    kind: measured_outcome
+    label: specific muscle force
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: 'null'
+  context_id: edl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4B
+    sentence_sha256: e52097e51c605f8272a158f21d994a228bbd6c114d9e5f90212d73ecf01cb70e
+    short_anchor: Specific force is not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: C57BL6 controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.09
+      relation: above
+- claim_id: PMC3349427.c08
+  subject:
+    kind: measured_outcome
+    label: contraction-associated force loss
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: edl
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: beaceb73261694b7f6dafb7b1e8147a5348f350c7448265e3f9b4900a236efb0
+    short_anchor: reduction in initial muscle contractile force
+  comparison:
+    type: two_group
+    comparator:
+      label: C57BL6 controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The comparison to normal controls was described without a probability.
+- claim_id: PMC3349427.c09
+  subject:
+    kind: measured_outcome
+    label: contraction-associated force loss
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: edl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: e81eaaa1d30272963f18744bf3311ef160c3a83e38ff7e0b1c5ca09b3e079deb
+    short_anchor: percentage of force drop
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Approximately 30% versus 46% force loss.
+- claim_id: PMC3349427.c10
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: surv
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B–C
+    sentence_sha256: 3c272ed8abf901cb9e4e0239ec0ba2ab2ab6fbfba8c1bb3d2d678b21d8b1736f
+    short_anchor: average lifespan of 50.2 weeks
+  comparison:
+    type: survival
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Average lifespans of 50.2 versus 10.2 weeks. The text gives six for the longer-lived treated subset.
+- claim_id: PMC3349427.c11
+  subject:
+    kind: measured_outcome
+    label: total open-field activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 0a9cabec44a7604ed2f25bd7f82d2723cf9860ec6a680f0a7e35af7f60322d76
+    short_anchor: more active
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Panel A reports 832.8 versus 271.8 beam breaks.
+- claim_id: PMC3349427.c12
+  subject:
+    kind: measured_outcome
+    label: active time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: 0a9cabec44a7604ed2f25bd7f82d2723cf9860ec6a680f0a7e35af7f60322d76
+    short_anchor: more active
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Panel A reports 447.1 versus 177.2 seconds.
+- claim_id: PMC3349427.c13
+  subject:
+    kind: measured_outcome
+    label: rearing time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: 0a9cabec44a7604ed2f25bd7f82d2723cf9860ec6a680f0a7e35af7f60322d76
+    short_anchor: more active
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Panel A reports 92.7 versus 17.9 seconds.
+- claim_id: PMC3349427.c14
+  subject:
+    kind: measured_outcome
+    label: distance traveled
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: 0a9cabec44a7604ed2f25bd7f82d2723cf9860ec6a680f0a7e35af7f60322d76
+    short_anchor: more active
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Panel A reports 23.3 versus 6.5 meters.
+- claim_id: PMC3349427.c15
+  subject:
+    kind: measured_outcome
+    label: time inactive
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Panel A reports 3152.9 versus 3365.6 seconds.
+- claim_id: PMC3349427.c16
+  subject:
+    kind: measured_outcome
+    label: fast activity counts
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Panel A reports 175.8 versus 39.0.
+- claim_id: PMC3349427.c17
+  subject:
+    kind: measured_outcome
+    label: slow activity counts
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+  notes: Panel A reports 657.0 versus 232.9.
+- claim_id: PMC3349427.c18
+  subject:
+    kind: measured_outcome
+    label: front-to-back crossings
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Panel A reports 10.4 versus 3.4.
+- claim_id: PMC3349427.c19
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: ser
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    sentence_sha256: 98c45789e2fa26c41831021993567bc729f246c3d0c69382ac4f1adb39cc3107
+    short_anchor: higher levels of miR-1
+  comparison:
+    type: two_group
+    comparator:
+      label: C57BL6 controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC3349427.c20
+  subject:
+    kind: measured_outcome
+    label: serum miR-1 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ser
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    sentence_sha256: 142508fe9dc008537d693f0170047fa1f6bc13f21b76cac6d6d09880d80d1383
+    short_anchor: remarkable reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Treated samples were obtained late in life. Age matching to untreated animals is unclear.
+- claim_id: PMC3349427.c21
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated dystrophin and utrophin deficient mice
+  direction: increase
+  context_id: ser
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    sentence_sha256: 98c45789e2fa26c41831021993567bc729f246c3d0c69382ac4f1adb39cc3107
+    short_anchor: higher levels of miR-1
+  comparison:
+    type: two_group
+    comparator:
+      label: C57BL6 controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC3349427.c22
+  subject:
+    kind: measured_outcome
+    label: serum miR-206 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ser
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    sentence_sha256: 142508fe9dc008537d693f0170047fa1f6bc13f21b76cac6d6d09880d80d1383
+    short_anchor: remarkable reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Treated samples were obtained late in life. Age matching to untreated animals is unclear.
+- claim_id: PMC3349427.c23
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ser
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8C
+    sentence_sha256: 2bf8ffc36ad94c895d08d6dc035abbe1a1dfe495542e247f8db7835c0cb41a2c
+    short_anchor: reduction in serum creatine kinase levels
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+  notes: Caption thresholds for the treated versus untreated comparison. Enzyme values do not establish tissue of origin.
+- claim_id: PMC3349427.c24
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ser
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    sentence_sha256: c54fddae14357353bf62fd7a7e317ac96e82c6d262e55a5ca110977efe8daf68
+    short_anchor: levels were significantly lower
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Caption thresholds for the treated versus untreated comparison. Enzyme values do not establish tissue of origin.
+- claim_id: PMC3349427.c25
+  subject:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated dystrophin and utrophin deficient mice
+  direction: decrease
+  context_id: ser
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    sentence_sha256: c54fddae14357353bf62fd7a7e317ac96e82c6d262e55a5ca110977efe8daf68
+    short_anchor: levels were significantly lower
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated dystrophin and utrophin deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Caption thresholds for the treated versus untreated comparison. Enzyme values do not establish tissue of origin.

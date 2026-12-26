@@ -1,0 +1,71 @@
+schema_version: '0.4'
+paper_id: PMC3112257
+models: []
+contexts:
+- context_id: serum
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: aggregate muscular dystrophy and reference groups
+- context_id: scores
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: ambulant Duchenne muscular dystrophy group
+- context_id: mouse
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mdx and wild-type groups
+experiments:
+- experiment_id: e01
+  locator: Figure 1A
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: serum
+  reported_n: 7 controls, 26 Duchenne and 5 Becker
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2B
+  assay: UNRESOLVED:Spearman correlation
+  design: cross_sectional
+  context_id: scores
+  reported_n: 10
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3D
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3D
+  assay: OBI:0003429
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

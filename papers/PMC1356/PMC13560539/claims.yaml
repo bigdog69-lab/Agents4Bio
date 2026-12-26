@@ -1,0 +1,643 @@
+schema_version: '0.4'
+paper_id: PMC13560539
+claims:
+- claim_id: PMC13560539.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: serum PCSK9 concentration
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5C
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The serum PCSK9 protein levels
+    sentence_sha256: ddde34b16a06044614319cb9ef0ec0e4bfccb5c19c8586ac405d5d2ce2ec1cbb
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.0658
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Mean near half the reference value, without a significant difference.
+- claim_id: PMC13560539.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: serum total cholesterol concentration
+  direction: decrease
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5D
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Consistent with PCSK9 protein depletion,
+    sentence_sha256: 8afae154980f15ae30f4ed1c252f31b2ab41bef86798f5a683f1351fefd1cb55
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0043
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Mean approximately 60% of the comparator.
+- claim_id: PMC13560539.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Fdft1
+    id: ENSMUSG00000021273
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.7868
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Hmgcr
+    id: ENSMUSG00000021670
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.9361
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Sec24a
+    id: ENSMUSG00000036391
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.9897
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Surf4
+    id: ENSMUSG00000014867
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.7829
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Acat2
+    id: ENSMUSG00000023832
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.8057
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Angptl3
+    id: ENSMUSG00000028553
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.6758
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Apob
+    id: ENSMUSG00000020609
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.7812
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Mttp
+    id: ENSMUSG00000028158
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.9602
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c11
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Abca1
+    id: ENSMUSG00000015243
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.6797
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c12
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Scarb1
+    id: ENSMUSG00000037936
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5E
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: To examine any unintended effects
+    sentence_sha256: a193032faad822f59ef0990e9f3ae149ef962271cc86bb423f4420ba43ab6016
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.1986
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c13
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Alb
+    id: ENSMUSG00000029368
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5F
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Genes related to the hepatic
+    sentence_sha256: 07d276737100358bf48d28c90f7619868f2f79b8a2aad62db3729304220df266
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.4126
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c14
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Gapdh
+    id: ENSMUSG00000057666
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5F
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Genes related to the hepatic
+    sentence_sha256: 07d276737100358bf48d28c90f7619868f2f79b8a2aad62db3729304220df266
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.3849
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c15
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Hnf4a
+    id: ENSMUSG00000017950
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5F
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Genes related to the hepatic
+    sentence_sha256: 07d276737100358bf48d28c90f7619868f2f79b8a2aad62db3729304220df266
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.8234
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: non-targeting control
+    time:
+      value: 11
+      unit: days
+  notes: Liver transcript abundance. The panel gives a separate two-group t test per gene.
+- claim_id: PMC13560539.c16
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study arm
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: serum alanine aminotransferase
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5G
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: Serum alanine aminotransferase (ALT) levels
+    sentence_sha256: 39bfbfcbf380b89b3f95b46af4e034f4b08f0748c62a513ef62ae1894d2fc241
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.0716
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: buffer control
+    time:
+      value: 11
+      unit: days
+  notes: Dunnett comparison to buffer. No head-to-head statistical test between the two active study groups.
+- claim_id: PMC13560539.c17
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: reference non-targeting arm
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: serum alanine aminotransferase
+  direction: 'null'
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - grp5Gref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.145
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: buffer control
+    time:
+      value: 11
+      unit: days
+  notes: Dunnett comparison to buffer. No head-to-head statistical test between the two active study groups.
