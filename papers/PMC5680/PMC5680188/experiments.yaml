@@ -1,0 +1,139 @@
+schema_version: '0.4'
+paper_id: PMC5680188
+models: []
+contexts:
+- context_id: papp
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Hereditary pulmonary alveolar proteinosis
+    id: MONDO:0012580
+  strain_or_population: Disease background parental line
+- context_id: papm
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Hereditary pulmonary alveolar proteinosis
+    id: MONDO:0012580
+  strain_or_population: Disease background parental line
+- context_id: refp
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state: healthy
+  strain_or_population: Healthy reference parental line
+- context_id: refm
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state: healthy
+  strain_or_population: Healthy reference parental line
+experiments:
+- experiment_id: papst
+  locator: Figure 2a
+  assay: OBI:0002174
+  context_id: papp
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: paprn
+  locator: Figure 2b
+  assay: OBI:0000893
+  context_id: papp
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: papsurf
+  locator: Figure 3b
+  assay: OBI:0000916
+  context_id: papm
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: papmorph
+  locator: Figure 3c
+  assay: OBI:0003854
+  context_id: papm
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: refst
+  locator: Figure 2a
+  assay: OBI:0002174
+  context_id: refp
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: refrn
+  locator: Figure 2b
+  assay: OBI:0000893
+  context_id: refp
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: refsurf
+  locator: Figure 3b
+  assay: OBI:0000916
+  context_id: refm
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: refmorph
+  locator: Figure 3c
+  assay: OBI:0003854
+  context_id: refm
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

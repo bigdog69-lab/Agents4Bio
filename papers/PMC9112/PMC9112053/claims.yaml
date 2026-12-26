@@ -1,0 +1,637 @@
+schema_version: '0.4'
+paper_id: PMC9112053
+claims:
+- claim_id: PMC9112053.c01
+  subject:
+    kind: measured_outcome
+    label: Casp3 transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: w4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 428a2a9c1569ccbb53a68ee9b3628c67193a5caef20db533678422bac4b0417a
+    short_anchor: Casp3 and
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9112053.c02
+  subject:
+    kind: measured_outcome
+    label: Casp9 transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: w4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 428a2a9c1569ccbb53a68ee9b3628c67193a5caef20db533678422bac4b0417a
+    short_anchor: Casp3 and
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9112053.c03
+  subject:
+    kind: measured_outcome
+    label: caspase-3 staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: injured cochlear explants
+  direction: increase
+  context_id: explant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: 7e1988c0fe686285fbcc80531bda9e2ae039a046ee9197a550b9774bcc58c528
+    short_anchor: elevated Caspase-3
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy explants
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9112053.c04
+  subject:
+    kind: measured_outcome
+    label: caspase-3 staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated injured cochlear explants
+  direction: decrease
+  context_id: explant
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: 10ad2c4476a7723953e12513d7081dea355c243fd5dc11926951c5ceef3f6b05
+    short_anchor: lower Caspase-3
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated injured explants
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Significance reported in the text. The panel shows representative images.
+- claim_id: PMC9112053.c05
+  subject:
+    kind: measured_outcome
+    label: ABR threshold
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated ears after ototoxic injury
+  direction: increase
+  context_id: w4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: fc99e9fc44691e981496809767e2638618eb32895fbad711fb9ae1a1c7c1f098
+    short_anchor: ABR thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: The overall comparison spans the frequency range.
+- claim_id: PMC9112053.c06
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at all five frequencies
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: w4
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: c93db9ec557a6b3b3d53607eaac74f97a4ec03303bf891a62db9f1aecacc31dd
+    short_anchor: significantly decreased
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: All frequencies through 32 kHz.
+- claim_id: PMC9112053.c07
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 8 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: w4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: abfb27786108781a5bd1fcdc3a263eb26195f4cc7c6f1713da5a018641c0d63f
+    short_anchor: DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Mean thresholds of 67 versus 77 dB.
+- claim_id: PMC9112053.c08
+  subject:
+    kind: measured_outcome
+    label: ABR threshold across low and middle frequencies
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: w6
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 42519ea2b128c12aa46974ca0e6153f7f1f99cd658574bb9d809d1ea396a4311
+    short_anchor: significant decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Four test frequencies through 24 kHz.
+- claim_id: PMC9112053.c09
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 8 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: w6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: abfb27786108781a5bd1fcdc3a263eb26195f4cc7c6f1713da5a018641c0d63f
+    short_anchor: DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean thresholds of 71 versus 79 dB.
+- claim_id: PMC9112053.c10
+  subject:
+    kind: measured_outcome
+    label: ABR threshold
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated ears in uninjured mice
+  direction: 'null'
+  context_id: healthy
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b31f1403617ab4104e9cae7351afc8fdea8b502f642c573f956f9d947100bdfc
+    short_anchor: between the
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears in uninjured mice
+  significance: not_significant
+- claim_id: PMC9112053.c11
+  subject:
+    kind: measured_outcome
+    label: first ABR wave amplitude at 4 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: increase
+  context_id: wave
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: aeb5fa517d246e87795d0af2c7bcd93268dd18679c24ed491fab478cd79f7418
+    short_anchor: evoked ABR
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: The panel groups observations by frequency without separating follow-up ages. Unpaired test.
+- claim_id: PMC9112053.c12
+  subject:
+    kind: measured_outcome
+    label: first ABR wave amplitude at 8 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: increase
+  context_id: wave
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: aeb5fa517d246e87795d0af2c7bcd93268dd18679c24ed491fab478cd79f7418
+    short_anchor: evoked ABR
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The panel groups observations by frequency without separating follow-up ages. Unpaired test.
+- claim_id: PMC9112053.c13
+  subject:
+    kind: measured_outcome
+    label: first ABR wave latency at 4 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: wave
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: c079b276081b072d986e54dfd9117bca90b334091828be471a430909499d499d
+    short_anchor: latencies of
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The panel groups observations by frequency without separating follow-up ages. Unpaired test.
+- claim_id: PMC9112053.c14
+  subject:
+    kind: measured_outcome
+    label: first ABR wave latency at 8 kHz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: decrease
+  context_id: wave
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: c079b276081b072d986e54dfd9117bca90b334091828be471a430909499d499d
+    short_anchor: latencies of
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The panel groups observations by frequency without separating follow-up ages. Unpaired test.
+- claim_id: PMC9112053.c15
+  subject:
+    kind: measured_outcome
+    label: inner and outer hair cells in all turns
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: wild-type ears
+  direction: present
+  context_id: w4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: eb33655ae4433c7a07b6b04cabb20325619dcc1c7770106311098771d902ae35
+    short_anchor: present in
+  significance: not_tested
+- claim_id: PMC9112053.c16
+  subject:
+    kind: measured_outcome
+    label: substantial apical and middle outer hair cell loss
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated ears after ototoxic injury
+  direction: present
+  context_id: w4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 05e288753f095341e61a6bfa02687751f660680c9fec618699baa221fa1f2638
+    short_anchor: a large
+  significance: not_tested
+- claim_id: PMC9112053.c17
+  subject:
+    kind: measured_outcome
+    label: surviving hair cells per 100 µm of apical cochlea
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: increase
+  context_id: w4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: df7d8609bd858fc3366ad6cb01c591d0260571cc72b231c77682be4185f0ac71
+    short_anchor: significantly reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Combined hair cell count. Paired analysis.
+- claim_id: PMC9112053.c18
+  subject:
+    kind: measured_outcome
+    label: surviving hair cells per 100 µm of middle cochlea
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: increase
+  context_id: w4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: df7d8609bd858fc3366ad6cb01c591d0260571cc72b231c77682be4185f0ac71
+    short_anchor: significantly reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated ears after ototoxic injury
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Combined hair cell count. Paired analysis.
+- claim_id: PMC9112053.c19
+  subject:
+    kind: measured_outcome
+    label: basal inner hair cell survival with outer hair cell loss
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: present
+  context_id: w4
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 2f5453fbab2d95082e4c284ed86c0090a574b5c479061503f64580f742ab1f9f
+    short_anchor: IHCs survived
+  significance: not_tested
+- claim_id: PMC9112053.c20
+  subject:
+    kind: measured_outcome
+    label: staircase hair bundle architecture
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: healthy ears
+  direction: present
+  context_id: w6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: c4c09094997788cde00c6ccfd2c1e42a9717f855132a3a2bcbeb402ffcc2c18a
+    short_anchor: classical staircase
+  significance: not_tested
+- claim_id: PMC9112053.c21
+  subject:
+    kind: measured_outcome
+    label: middle-turn bundle disarray
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated ears after ototoxic injury
+  direction: present
+  context_id: w6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: ecaee5d258cbc6273b09348b91bcf328df8de3cefdbcbba21bde6ffac9dabf2f
+    short_anchor: disorganized hair
+  significance: not_tested
+- claim_id: PMC9112053.c22
+  subject:
+    kind: measured_outcome
+    label: better preserved inner and outer hair cell organization
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated ears after ototoxic injury
+  direction: present
+  context_id: w6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 8e3ba343f44120bddea6f7dfa5cd1ea4d80ba2c9ee266cb861fe29d0ed0ae29c
+    short_anchor: improved organization
+  significance: not_tested
+  notes: Descriptive comparison with the injured controls.

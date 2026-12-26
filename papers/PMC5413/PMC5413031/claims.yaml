@@ -1,0 +1,253 @@
+schema_version: '0.4'
+paper_id: PMC5413031
+claims:
+- claim_id: PMC5413031.c01
+  subject:
+    kind: protein
+    label: PTEN
+    id: ENSG00000171862
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: 42-MG-BA
+    id: CVCL_1798
+  direction: absent
+  context_id: mg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbmg
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: not_tested
+  notes: Baseline parental lane.
+- claim_id: PMC5413031.c02
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: 42-MG-BA
+    id: CVCL_1798
+  direction: present
+  context_id: mg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbmg
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: not_tested
+  notes: Pan-AKT immunoreactivity in the native line.
+- claim_id: PMC5413031.c03
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+        residue: S
+        position: 473
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: 42-MG-BA
+    id: CVCL_1798
+  direction: present
+  context_id: mg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbmg
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: not_tested
+  notes: Detectable phosphospecific signal in the parental line.
+- claim_id: PMC5413031.c04
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+        residue: T
+        position: 308
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: 42-MG-BA
+    id: CVCL_1798
+  direction: present
+  context_id: mg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbmg
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: not_tested
+  notes: Signal at the arrowed band in the parental lane.
+- claim_id: PMC5413031.c05
+  subject:
+    kind: protein
+    label: PTEN
+    id: ENSG00000171862
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: T98G
+    id: CVCL_0556
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbt
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  significance: not_tested
+  notes: Baseline parental lane.
+- claim_id: PMC5413031.c06
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: T98G
+    id: CVCL_0556
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbt
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  significance: not_tested
+  notes: Pan-AKT immunoreactivity in the native line.
+- claim_id: PMC5413031.c07
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+        residue: S
+        position: 473
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: T98G
+    id: CVCL_0556
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbt
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  significance: not_tested
+  notes: Detectable phosphospecific signal in the parental line.
+- claim_id: PMC5413031.c08
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+        residue: T
+        position: 308
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: T98G
+    id: CVCL_0556
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbt
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  significance: not_tested
+  notes: Signal at the arrowed band in the parental lane.
+- claim_id: PMC5413031.c09
+  subject:
+    kind: protein
+    label: PTEN
+    id: ENSG00000171862
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: LN-229
+    id: CVCL_0393
+  direction: present
+  context_id: ref
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: not_tested
+  notes: Reference lane. Label follows the blot and Figure 1 caption.
+- claim_id: PMC5413031.c10
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: LN-229
+    id: CVCL_0393
+  direction: present
+  context_id: ref
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: not_tested
+  notes: Pan-AKT immunoreactivity in the native line.

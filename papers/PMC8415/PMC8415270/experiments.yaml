@@ -1,0 +1,265 @@
+schema_version: '0.4'
+paper_id: PMC8415270
+models:
+- model_id: ha
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: F8
+      id: ENSMUSG00000031196
+    detail: exon 1 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia A
+      id: MONDO:0010602
+    short_anchor: To test this strategy in
+    sentence_sha256: 20039281fdcb2298162e26f6e2cfd90ad00dd9ef68cbbe7eedd04e93e01381e1
+contexts:
+- context_id: hfs
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: hfp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: hfl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: hms
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: hmp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: hml
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: cfs
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: cfp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: cfl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: 2 months
+  model_id: ha
+  strain_or_population: C57BL/6J
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 2 months
+- context_id: tp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8–10 weeks at baseline
+  model_id: ha
+- context_id: ts
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8–10 weeks at baseline
+  model_id: ha
+experiments:
+- experiment_id: e01
+  locator: Figure 2B
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: hfl
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2C
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: hfp
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2D
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: hfs
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2B
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: hml
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2C
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: hmp
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2D
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: hms
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2B
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: cfl
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2C
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: cfp
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2D
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: cfs
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2D
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 6C
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: tp
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 6C
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: tp
+  reported_n: not reported for this assay
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 7A–B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ts
+  reported_n: 5 per treated group, 10 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

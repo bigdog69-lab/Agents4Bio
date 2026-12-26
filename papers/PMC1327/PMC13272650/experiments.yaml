@@ -1,0 +1,430 @@
+schema_version: '0.4'
+paper_id: PMC13272650
+models: []
+contexts:
+- context_id: embryo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: embryonic days 10.5 and 12.5
+- context_id: ga
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 32 weeks
+- context_id: gm
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 32 weeks
+- context_id: age
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 16 through 48 weeks
+- context_id: cbl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebellum
+    id: UBERON:0002037
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 3 and 12 months
+- context_id: sci
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: sciatic nerve
+    id: UBERON:0001322
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 12 months
+- context_id: nv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: sciatic nerve
+    id: UBERON:0001322
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: amplitude
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: sciatic nerve
+    id: UBERON:0001322
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: adult
+- context_id: activity
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 16 and 48 weeks
+- context_id: power
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 16 and 48 weeks
+- context_id: ck
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 30 weeks
+- context_id: damage
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 16 weeks
+- context_id: skeletal
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: recovery
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 20 and 28 weeks
+- context_id: force
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: cord
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spinal cord
+    id: UBERON:0002240
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: neuro
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: behavioral follow-up
+- context_id: sat
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type:
+  - kind: cell_type
+    label: skeletal muscle satellite cell
+    id: CL:0000594
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: primary muscle satellite cells
+experiments:
+- experiment_id: e01
+  locator: Figure 1e
+  assay: UNRESOLVED:embryonic morphology assessment
+  design: controlled_laboratory_experiment
+  context_id: embryo
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e02
+  locator: Figure 1g
+  assay: UNRESOLVED:embryonic morphology assessment
+  design: controlled_laboratory_experiment
+  context_id: embryo
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e03
+  locator: Figure 2a
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: ga
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e04
+  locator: Figure 2c
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: ga
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e05
+  locator: Figure 2d
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: gm
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e06
+  locator: Figure 2e
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: age
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e07
+  locator: Figure 3a
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: cbl
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e08
+  locator: Figure 3b
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: sci
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e09
+  locator: Figure 3e
+  assay: UNRESOLVED:electromyography
+  design: controlled_laboratory_experiment
+  context_id: nv
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e10
+  locator: Figure 3f
+  assay: UNRESOLVED:electromyography
+  design: controlled_laboratory_experiment
+  context_id: amplitude
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e11
+  locator: Figure 3g
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: activity
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e12
+  locator: Figure 3h
+  assay: UNRESOLVED:grip strength test
+  design: controlled_laboratory_experiment
+  context_id: power
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e13
+  locator: Supplementary Figure 4e-g
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: cord
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 3i
+  assay: UNRESOLVED:muscle contractility assessment
+  design: controlled_laboratory_experiment
+  context_id: force
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e15
+  locator: Figure 3j
+  assay: UNRESOLVED:serum biochemistry
+  design: controlled_laboratory_experiment
+  context_id: ck
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e16
+  locator: Supplementary Figure 5
+  assay: UNRESOLVED:serum biochemistry
+  design: controlled_laboratory_experiment
+  context_id: damage
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure 3
+  assay: UNRESOLVED:Morris water maze
+  design: controlled_laboratory_experiment
+  context_id: neuro
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4b
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: skeletal
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e19
+  locator: Figure 4c
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: skeletal
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e20
+  locator: Figure 4d
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: skeletal
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e21
+  locator: Figure 7d
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: sat
+  reported_n: 3 cultures per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e22
+  locator: Figure 7e
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: sat
+  reported_n: 3 cultures per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e23
+  locator: Figure 7g
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: sat
+  reported_n: 3 independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e24
+  locator: Figure 7h
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: sat
+  reported_n: 3 independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e25
+  locator: Figure 10g
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: recovery
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e26
+  locator: Figure 10h
+  assay: UNRESOLVED:grip strength test
+  design: controlled_laboratory_experiment
+  context_id: recovery
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

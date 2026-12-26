@@ -1,0 +1,373 @@
+schema_version: '0.4'
+paper_id: PMC8415270
+claims:
+- claim_id: PMC8415270.c01
+  subject:
+    kind: rna
+    label: F8
+    id: ENSMUSG00000031196
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  direction: absent
+  context_id: hfl
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: F8 mRNA was undetectable in
+    sentence_sha256: 99a0b337f62e77e940377a5afd9164a7617b9e1678c1fb0289d2f92ccdc7a253
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Homozygous females.
+- claim_id: PMC8415270.c02
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: homozygous females
+  direction: increase
+  context_id: hfp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: The activated partial thromboplastin times
+    sentence_sha256: a16f3d6125f1e1f3e2135b5c797b7ead63eefdfdb87784fce0796c89a9da9a0e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type males
+  reported_stats:
+    mean_seconds: 44.88
+    dispersion: 3.81
+    reference_seconds: 24.08
+    reference_dispersion: 0.57
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8415270.c03
+  subject:
+    kind: measured_outcome
+    label: survival after bleeding
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: homozygous females
+  direction: present
+  context_id: hfs
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: All of the homozygous and
+    sentence_sha256: 4d4e54c1bda6e2f0708b1a268243fb67df09e6004079ac60cfd65da4879422d9
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 0
+    denominator: 8
+  notes: All deaths in this group occurred within the first day.
+- claim_id: PMC8415270.c04
+  subject:
+    kind: rna
+    label: F8
+    id: ENSMUSG00000031196
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  direction: absent
+  context_id: hml
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: F8 mRNA was undetectable in
+    sentence_sha256: 99a0b337f62e77e940377a5afd9164a7617b9e1678c1fb0289d2f92ccdc7a253
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Hemizygous males.
+- claim_id: PMC8415270.c05
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: hemizygous males
+  direction: increase
+  context_id: hmp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: The activated partial thromboplastin times
+    sentence_sha256: a16f3d6125f1e1f3e2135b5c797b7ead63eefdfdb87784fce0796c89a9da9a0e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type males
+  reported_stats:
+    mean_seconds: 49.46
+    dispersion: 3.19
+    reference_seconds: 24.08
+    reference_dispersion: 0.57
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8415270.c06
+  subject:
+    kind: measured_outcome
+    label: survival after bleeding
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: hemizygous males
+  direction: present
+  context_id: hms
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: All of the homozygous and
+    sentence_sha256: 4d4e54c1bda6e2f0708b1a268243fb67df09e6004079ac60cfd65da4879422d9
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 0
+    denominator: 6
+  notes: All deaths in this group occurred within the first day.
+- claim_id: PMC8415270.c07
+  subject:
+    kind: rna
+    label: F8
+    id: ENSMUSG00000031196
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  direction: present
+  context_id: cfl
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: (B) Expression levels of F8
+    sentence_sha256: bcc3ca3819bb5925ed5c991943f9f1435a3eeadf98389c7cda9308ea9c32b376
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Heterozygous carriers.
+- claim_id: PMC8415270.c08
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: heterozygous carriers
+  direction: 'null'
+  context_id: cfp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: The aPTTs of heterozygous-deleted female
+    sentence_sha256: be5a5d06fe3aa3b1ded9ee6c9dc65d6fe3bc04e0071a18e41fbdf41b703b99c3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type males
+- claim_id: PMC8415270.c09
+  subject:
+    kind: measured_outcome
+    label: survival after bleeding
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: heterozygous carriers
+  direction: present
+  context_id: cfs
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: All of the homozygous and
+    sentence_sha256: 4d4e54c1bda6e2f0708b1a268243fb67df09e6004079ac60cfd65da4879422d9
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 10
+    denominator: 10
+  notes: Survival through 48 hours.
+- claim_id: PMC8415270.c10
+  subject:
+    kind: measured_outcome
+    label: survival after bleeding
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: wild-type males
+  direction: present
+  context_id: wt
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: All of the homozygous and
+    sentence_sha256: 4d4e54c1bda6e2f0708b1a268243fb67df09e6004079ac60cfd65da4879422d9
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 10
+    denominator: 10
+- claim_id: PMC8415270.c11
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated hemophilia A males
+  direction: increase
+  context_id: tp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: The average aPTTs for WT
+    sentence_sha256: 4f6c709ef114cd6e83d8b4a67ae8bb998242684c3b6b78b4f2ee2b6c4ca9be0e
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type males
+    time:
+      label: one month
+  reported_stats:
+    mean_seconds: 51.02
+    reference_seconds: 24.08
+- claim_id: PMC8415270.c12
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilia A groups
+  direction: decrease
+  context_id: tp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: (C) Measurement of coagulation activity
+    sentence_sha256: 5d6ef9db0ef241bb2d751052a429758416b3993fb1122a5c557ee345a1c35bcf
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A males
+    time:
+      label: one month
+  reported_stats:
+    mean_range_low_seconds: 30.33
+    mean_range_high_seconds: 40.13
+    reference_seconds: 51.02
+    read_from_figure: true
+  notes: Cohort means were lower across groups. One comparison was nonsignificant.
+- claim_id: PMC8415270.c13
+  subject:
+    kind: measured_outcome
+    label: survival after bleeding
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilia A groups
+  direction: increase
+  context_id: ts
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A–B
+    short_anchor: However, the survival was significantly
+    sentence_sha256: f7c1e773c07b572146782b7df5b2c78d1d2e08e46e02471b10c8ca6428f914ab
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A males
+    time:
+      label: 48 hours
+  notes: All combined-treatment groups showed the same direction by log-rank test.

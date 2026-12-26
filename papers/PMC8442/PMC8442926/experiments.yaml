@@ -1,0 +1,127 @@
+schema_version: '0.4'
+paper_id: PMC8442926
+models: []
+contexts:
+- context_id: stem
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Pluripotent cells
+  disease_state:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  strain_or_population: Dystrophin-deficient cells
+- context_id: body
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Embryoid bodies
+  disease_state:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  strain_or_population: Dystrophin-deficient cells
+- context_id: muscle
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Skeletal muscle myoblast
+    id: CL:0000515
+  - kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Myogenic differentiation through 120 hours
+  disease_state:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  strain_or_population: Dystrophin-deficient cells
+experiments:
+- experiment_id: stemst
+  locator: Figure 1B
+  assay: OBI:0002174
+  context_id: stem
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: kary
+  locator: Figure 1D
+  assay: UNRESOLVED:karyotyping
+  context_id: stem
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: layer
+  locator: Figure 1C
+  assay: OBI:0002174
+  context_id: body
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: my
+  locator: Figure 2C
+  assay: OBI:0002174
+  context_id: muscle
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wb
+  locator: Figure 2D
+  assay: OBI:0000854
+  context_id: muscle
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: course
+  locator: Figure 2E
+  assay: OBI:0002174
+  context_id: muscle
+  design: cross_sectional
+  reported_n: n = 6
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rn
+  locator: Figure 2F
+  assay: OBI:0001271
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Three groups of three samples in Figure 2G
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE159273
+  datasets:
+  - dataset_id: GSE159273
+    repository: GEO
+    use: deposited
+    described_as: Myogenic transcriptomes during differentiation
+    source_kind: repository
+    locatable: true

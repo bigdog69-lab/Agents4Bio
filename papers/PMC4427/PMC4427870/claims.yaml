@@ -1,0 +1,215 @@
+schema_version: '0.4'
+paper_id: PMC4427870
+claims:
+- claim_id: PMC4427870.c01
+  subject:
+    kind: measured_outcome
+    label: intracellular retention of rhodopsin
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: RHO P23H
+  direction: present
+  context_id: cell
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: d45555f8ad2544292444a195f709c093f669b3f9309f152ab88f784cf53ae750
+    short_anchor: retention of the protein
+  significance: not_tested
+- claim_id: PMC4427870.c02
+  subject:
+    kind: measured_outcome
+    label: intracellular retention of rhodopsin
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: RHO R135W
+  direction: present
+  context_id: cell
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: d45555f8ad2544292444a195f709c093f669b3f9309f152ab88f784cf53ae750
+    short_anchor: retention of the protein
+  significance: not_tested
+- claim_id: PMC4427870.c03
+  subject:
+    kind: measured_outcome
+    label: rhodopsin at the plasma membrane
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: RHO P347L
+  direction: present
+  context_id: cell
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    sentence_sha256: 4e2e9f064dc6c70dd625e13dbc5be91b4a62471a862e1d0cf45f3f481b3fe3a8
+    short_anchor: present at the plasma membrane
+  significance: not_tested
+- claim_id: PMC4427870.c04
+  subject:
+    kind: measured_outcome
+    label: rhodopsin internalization score
+  predicate: differs_between
+  object:
+    kind: variant
+    label: RHO P23H
+  direction: increase
+  context_id: cell
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    sentence_sha256: 453add9d93a1caa9bc61d6b72da249c1dfb7b6460940ade5b3581f17c7204411
+    short_anchor: internalization scores
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type rhodopsin
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Mean score 2.26 versus 0.41.
+- claim_id: PMC4427870.c05
+  subject:
+    kind: measured_outcome
+    label: rhodopsin internalization score
+  predicate: differs_between
+  object:
+    kind: variant
+    label: RHO R135W
+  direction: increase
+  context_id: cell
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    sentence_sha256: 453add9d93a1caa9bc61d6b72da249c1dfb7b6460940ade5b3581f17c7204411
+    short_anchor: internalization scores
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type rhodopsin
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Mean score 2.25 versus 0.41.
+- claim_id: PMC4427870.c06
+  subject:
+    kind: measured_outcome
+    label: rhodopsin internalization score
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: RHO P347L
+  direction: 'null'
+  context_id: cell
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    sentence_sha256: 453add9d93a1caa9bc61d6b72da249c1dfb7b6460940ade5b3581f17c7204411
+    short_anchor: internalization scores
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type rhodopsin
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Mean score 0.34 versus 0.41.
+- claim_id: PMC4427870.c07
+  subject:
+    kind: measured_outcome
+    label: near-total loss of the outer nuclear layer
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: RHO P347S disease model
+  direction: present
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8b-c
+    sentence_sha256: db5094d970867102083cc3b9dbb00bedc34f9a3fee50c257075d715a526b029a
+    short_anchor: almost total ONL
+  significance: not_tested
+- claim_id: PMC4427870.c08
+  subject:
+    kind: measured_outcome
+    label: retinal thickness at day 60
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated RHO P347S mice
+  direction: 'null'
+  context_id: retina
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8d
+    sentence_sha256: 3a8462506140e19bfb23d57ede842e1ebb3b67451d2dd36ec7e1b7b5364204fd
+    short_anchor: did not stop or slow
+  comparison:
+    type: two_group
+    comparator:
+      label: disease control eyes
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: The authors observed no slowing of photoreceptor loss.

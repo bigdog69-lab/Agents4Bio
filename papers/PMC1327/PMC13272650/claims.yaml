@@ -1,0 +1,1407 @@
+schema_version: '0.4'
+paper_id: PMC13272650
+claims:
+- claim_id: PMC13272650.c01
+  subject:
+    kind: measured_outcome
+    label: severely abnormal development
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous loss of Gmppb
+  direction: present
+  context_id: embryo
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    sentence_sha256: c91282deccbaabf20c6154fc4fa2a1791783cd05dfa200fca1fbcdb55ddf5dd1
+    short_anchor: remarkable developmental failure
+  significance: not_tested
+  notes: Appearance in embryonic comparisons. The authors infer earlier developmental arrest.
+- claim_id: PMC13272650.c02
+  subject:
+    kind: measured_outcome
+    label: severely abnormal development
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous Gmppb P32L
+  direction: present
+  context_id: embryo
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1g
+    sentence_sha256: c91282deccbaabf20c6154fc4fa2a1791783cd05dfa200fca1fbcdb55ddf5dd1
+    short_anchor: remarkable developmental failure
+  significance: not_tested
+  notes: Appearance in embryonic comparisons. The authors infer earlier developmental arrest.
+- claim_id: PMC13272650.c03
+  subject:
+    kind: measured_outcome
+    label: muscle GDP-mannose content
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: ga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    sentence_sha256: 6863526e8dbbee839fb945d8d9985083f9f0785af6f1ee6f782c3e532b63412a
+    short_anchor: reduced GDP-mannose content
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC13272650.c04
+  subject:
+    kind: measured_outcome
+    label: muscle GDP-mannose content
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: 'null'
+  context_id: ga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c05
+  subject:
+    kind: measured_outcome
+    label: muscle GDP-mannose content
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: 'null'
+  context_id: ga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c06
+  subject:
+    kind: measured_outcome
+    label: muscle fiber diameter
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: ga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    sentence_sha256: e00a3c48f341a1b1964741d866ce0a8321e6fe308817391353a6e0c0721e4e00
+    short_anchor: reduced muscle fiber size
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13272650.c07
+  subject:
+    kind: measured_outcome
+    label: muscle fiber diameter
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: 'null'
+  context_id: ga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c08
+  subject:
+    kind: measured_outcome
+    label: muscle fiber diameter
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: 'null'
+  context_id: ga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c09
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber proportion
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: increase
+  context_id: gm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    sentence_sha256: e00a3c48f341a1b1964741d866ce0a8321e6fe308817391353a6e0c0721e4e00
+    short_anchor: reduced muscle fiber size
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13272650.c10
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber proportion
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: 'null'
+  context_id: gm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c11
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber proportion
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: 'null'
+  context_id: gm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c12
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: percentage of centrally nucleated fibers
+  direction: increase
+  context_id: age
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    sentence_sha256: 60e57eb0090d10c31e7f88c8e60fb55405ab9032a248249a5f5b961cdebeef8b
+    short_anchor: as GmppbP32L/+ mice aged
+  comparison:
+    type: continuous
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive trend in P32L heterozygotes across age groups.
+- claim_id: PMC13272650.c13
+  subject:
+    kind: measured_outcome
+    label: Purkinje cell count at three months
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: cbl
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c14
+  subject:
+    kind: measured_outcome
+    label: Purkinje cell count at twelve months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: cbl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    sentence_sha256: 4fb9ec7a7ad18d2ad1b6102d8911f3d444e18a5fd6234ef34bafecb35b9d54d9
+    short_anchor: reduced population
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Ten fields contributed to the mean per mouse.
+- claim_id: PMC13272650.c15
+  subject:
+    kind: measured_outcome
+    label: sciatic nerve demyelination
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: present
+  context_id: sci
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 2e3e6b97d33f10480833777418cde2dbd4943f766a1dfb580d56cc2b1bae51df
+    short_anchor: marked demyelination
+  significance: not_tested
+- claim_id: PMC13272650.c16
+  subject:
+    kind: measured_outcome
+    label: sciatic nerve conduction velocity
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: nv
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    sentence_sha256: 570fc563da1a0f366a7f33a5a73e793eb997ddecd55f827d95e1ee9654c35db3
+    short_anchor: reduction in conduction velocity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c17
+  subject:
+    kind: measured_outcome
+    label: compound muscle action potential amplitude
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: amplitude
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    sentence_sha256: 570fc563da1a0f366a7f33a5a73e793eb997ddecd55f827d95e1ee9654c35db3
+    short_anchor: reduction in conduction velocity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c18
+  subject:
+    kind: measured_outcome
+    label: rotarod latency at 16 weeks
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: activity
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    sentence_sha256: c1619b3c04dd125220f030d9f2c6543e0ec1c8296ee3345b721b49710cd65aff
+    short_anchor: time spent on rotarod
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC13272650.c19
+  subject:
+    kind: measured_outcome
+    label: rotarod latency at 48 weeks
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: activity
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13272650.c20
+  subject:
+    kind: measured_outcome
+    label: forepaw grip strength at 16 weeks
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: power
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    sentence_sha256: f664ad6e7bde17e0d10cb71fbd075aa5de8cc15a34321de37edca35562a255f1
+    short_anchor: average grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC13272650.c21
+  subject:
+    kind: measured_outcome
+    label: forepaw grip strength at 48 weeks
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: power
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13272650.c22
+  subject:
+    kind: measured_outcome
+    label: spinal neuronal population
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: cord
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7632771277b7777f9c8aae3f51eb75a7a65fc4bb8163ad9db3357694a1779bcb
+    short_anchor: no significant changes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC13272650.c23
+  subject:
+    kind: measured_outcome
+    label: spinal nerve myelination
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: cord
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7632771277b7777f9c8aae3f51eb75a7a65fc4bb8163ad9db3357694a1779bcb
+    short_anchor: no significant changes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC13272650.c24
+  subject:
+    kind: measured_outcome
+    label: spinal nerve organization
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: cord
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7632771277b7777f9c8aae3f51eb75a7a65fc4bb8163ad9db3357694a1779bcb
+    short_anchor: no significant changes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC13272650.c25
+  subject:
+    kind: measured_outcome
+    label: maximum gastrocnemius contraction force
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: force
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13272650.c26
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: increase
+  context_id: ck
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    sentence_sha256: 69186fa8bd9d3861d3860556d4872200683d011f336557287d904bc7987bd1a9
+    short_anchor: serum CK levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13272650.c27
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: 'null'
+  context_id: ck
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    sentence_sha256: 69186fa8bd9d3861d3860556d4872200683d011f336557287d904bc7987bd1a9
+    short_anchor: serum CK levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c28
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: 'null'
+  context_id: ck
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    sentence_sha256: 69186fa8bd9d3861d3860556d4872200683d011f336557287d904bc7987bd1a9
+    short_anchor: serum CK levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c29
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: wild type and three Gmppb variant groups
+  direction: 'null'
+  context_id: damage
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 53caf0a7d42aaf2af2d48fa682a357decf7e64f6824ae03403f2faa8b35ac44e
+    short_anchor: did not differ significantly
+  comparison:
+    type: multi_level
+  significance: not_significant
+  notes: No group difference at 16 weeks.
+- claim_id: PMC13272650.c30
+  subject:
+    kind: measured_outcome
+    label: spatial learning and memory performance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: neuro
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 97702307e8d28ca64ffe1d0baa071189f92a4806ebf375b56b19f22f35d699f1
+    short_anchor: spatial learning and memory
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  notes: Swimming speed confounds interpretation of the cognitive result.
+- claim_id: PMC13272650.c31
+  subject:
+    kind: measured_outcome
+    label: average swimming speed
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: neuro
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 221ea0c133960f98451e087f98b672ad10ff5fc48357e701c46f0a2400490e2b
+    short_anchor: reduced average swimming speed
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+- claim_id: PMC13272650.c32
+  subject:
+    kind: measured_outcome
+    label: VIA4-1 glycosylation signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: a6b977773264614429eee05bdbafe71aa5a353e957d76e6058b23c834d9d5096
+    short_anchor: reduction in α-DG glycosylation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c33
+  subject:
+    kind: measured_outcome
+    label: VIA4-1 glycosylation signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: decrease
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: 988fe151284d8e96278ddf9ffb0ca553b2c5f7d27c7fd9262099cf28332b4333
+    short_anchor: specifically for VIA4-1
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c34
+  subject:
+    kind: measured_outcome
+    label: VIA4-1 glycosylation signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: decrease
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    sentence_sha256: 988fe151284d8e96278ddf9ffb0ca553b2c5f7d27c7fd9262099cf28332b4333
+    short_anchor: specifically for VIA4-1
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c35
+  subject:
+    kind: measured_outcome
+    label: IIH6C4 glycosylation signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    sentence_sha256: a6b977773264614429eee05bdbafe71aa5a353e957d76e6058b23c834d9d5096
+    short_anchor: reduction in α-DG glycosylation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c36
+  subject:
+    kind: measured_outcome
+    label: IIH6C4 glycosylation signal
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: 'null'
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c37
+  subject:
+    kind: measured_outcome
+    label: IIH6C4 glycosylation signal
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: 'null'
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c38
+  subject:
+    kind: measured_outcome
+    label: beta-dystroglycan abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    sentence_sha256: 618473cc91f7a4de6118160551a6b2439356e72308763db86a25157ed5356f6a
+    short_anchor: no notable changes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c39
+  subject:
+    kind: measured_outcome
+    label: beta-dystroglycan abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb loss
+  direction: 'null'
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    sentence_sha256: 618473cc91f7a4de6118160551a6b2439356e72308763db86a25157ed5356f6a
+    short_anchor: no notable changes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c40
+  subject:
+    kind: measured_outcome
+    label: beta-dystroglycan abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous Gmppb R287Q
+  direction: 'null'
+  context_id: skeletal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    sentence_sha256: 618473cc91f7a4de6118160551a6b2439356e72308763db86a25157ed5356f6a
+    short_anchor: no notable changes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c41
+  subject:
+    kind: measured_outcome
+    label: myotube fusion index
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: sat
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    sentence_sha256: 22dda80d4f67060541e422f40c7e1432dbda2f08cf2adf2dbd6461ddf3ebd22a
+    short_anchor: fusion index reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Approximately 30 percent lower.
+- claim_id: PMC13272650.c42
+  subject:
+    kind: measured_outcome
+    label: myogenin-positive cell proportion
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: sat
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7e
+    sentence_sha256: e33459821ec0583ed421f51f483a16eee2778d16c8745cbe3ef6dce0d26c0df0
+    short_anchor: expression of MyoG
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13272650.c43
+  subject:
+    kind: measured_outcome
+    label: myosin heavy chain abundance on day one
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: sat
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7g
+    sentence_sha256: 87999cf1b29199b6d2284142e3189aaf05aeeca6a39165256a533bfc95f3c66e
+    short_anchor: comparably low
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c44
+  subject:
+    kind: measured_outcome
+    label: myosin heavy chain abundance on day five
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: sat
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7g
+    sentence_sha256: bab04177bfb8c464787b64e399be4a09f4b4bb21f69624712d51713857d3b2fe
+    short_anchor: fifth day
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13272650.c45
+  subject:
+    kind: measured_outcome
+    label: myogenin abundance on day one
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: 'null'
+  context_id: sat
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7h
+    sentence_sha256: 87999cf1b29199b6d2284142e3189aaf05aeeca6a39165256a533bfc95f3c66e
+    short_anchor: comparably low
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13272650.c46
+  subject:
+    kind: measured_outcome
+    label: myogenin abundance on day five
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygous Gmppb P32L
+  direction: decrease
+  context_id: sat
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7h
+    sentence_sha256: bab04177bfb8c464787b64e399be4a09f4b4bb21f69624712d51713857d3b2fe
+    short_anchor: fifth day
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13272650.c47
+  subject:
+    kind: measured_outcome
+    label: rotarod latency at 20 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Gmppb P32L heterozygotes
+  direction: increase
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10g
+    sentence_sha256: 31a2412b3742efd19b55b23c9eaaea3f78c3a045b78292d40faf66d9d68fc12d
+    short_anchor: time spent on the rotarod
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated P32L heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0049
+- claim_id: PMC13272650.c48
+  subject:
+    kind: measured_outcome
+    label: rotarod latency at 28 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Gmppb P32L heterozygotes
+  direction: increase
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10g
+    sentence_sha256: 31a2412b3742efd19b55b23c9eaaea3f78c3a045b78292d40faf66d9d68fc12d
+    short_anchor: time spent on the rotarod
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated P32L heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0003
+- claim_id: PMC13272650.c49
+  subject:
+    kind: measured_outcome
+    label: grip strength at 20 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Gmppb P32L heterozygotes
+  direction: increase
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10h
+    sentence_sha256: 65e50945a405c6045abcc0928bf53572e2b5a06e0a001e43d819ec52f49a74aa
+    short_anchor: significant improvement
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated P32L heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0107
+- claim_id: PMC13272650.c50
+  subject:
+    kind: measured_outcome
+    label: grip strength at 28 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Gmppb P32L heterozygotes
+  direction: increase
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10h
+    sentence_sha256: 65e50945a405c6045abcc0928bf53572e2b5a06e0a001e43d819ec52f49a74aa
+    short_anchor: significant improvement
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated P32L heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0054

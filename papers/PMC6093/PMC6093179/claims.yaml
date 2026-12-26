@@ -1,0 +1,663 @@
+schema_version: '0.4'
+paper_id: PMC6093179
+claims:
+- claim_id: PMC6093179.c01
+  subject:
+    kind: measured_outcome
+    label: undetectable four-repeat tau transcript at day 80
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: control neurons
+  direction: present
+  context_id: series
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: de6aaffe417f546c5fa6c714fe2c4fcb6c72bbc4ad205ffd7b67d42b7bae1970
+    short_anchor: failed to detect
+  significance: not_tested
+- claim_id: PMC6093179.c02
+  subject:
+    kind: measured_outcome
+    label: detectable four-repeat tau transcript from precursor stage
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: present
+  context_id: series
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 123b4b6967db6944564586de681d17c5fc75478c250c878a9803ad8a459d9aa8
+    short_anchor: from the NPC stage
+  significance: not_tested
+- claim_id: PMC6093179.c03
+  subject:
+    kind: measured_outcome
+    label: four-repeat tau transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later stages of neuronal maturation in MAPT variant cultures
+  direction: increase
+  context_id: series
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 123b4b6967db6944564586de681d17c5fc75478c250c878a9803ad8a459d9aa8
+    short_anchor: from the NPC stage
+  comparison:
+    type: two_group
+    comparator:
+      label: precursor stage of the same lines
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive time course. The plotted tests use control precursors as the reference.
+- claim_id: PMC6093179.c04
+  subject:
+    kind: measured_outcome
+    label: three-repeat tau transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later stages of neuronal maturation in MAPT variant cultures
+  direction: increase
+  context_id: series
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: e00b1fe597f2e80417047c424fcd4ff6702a7521127ed34684c9e9cfc604c663
+    short_anchor: increases over time
+  comparison:
+    type: two_group
+    comparator:
+      label: precursor stage of the same lines
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive time course. The plotted tests use control precursors as the reference.
+- claim_id: PMC6093179.c05
+  subject:
+    kind: measured_outcome
+    label: total tau transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later stages of neuronal maturation in MAPT variant cultures
+  direction: increase
+  context_id: series
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: e00b1fe597f2e80417047c424fcd4ff6702a7521127ed34684c9e9cfc604c663
+    short_anchor: increases over time
+  comparison:
+    type: two_group
+    comparator:
+      label: precursor stage of the same lines
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive time course. The plotted tests use control precursors as the reference.
+- claim_id: PMC6093179.c06
+  subject:
+    kind: measured_outcome
+    label: day 80 tau protein abundance
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 860db62d194ab3eb4c2825e38625a853da6011bd92505ed16e4edcae47b983cd
+    short_anchor: shows no difference
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Omnibus test covering the variant cultures and controls.
+- claim_id: PMC6093179.c07
+  subject:
+    kind: measured_outcome
+    label: tau protein abundance on day 51
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f4e2e9e1a5d54eabc9cd2857b151ecf23ef07f3f7897ff3c824b1b833b1dde2c
+    short_anchor: more tau protein
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC6093179.c08
+  subject:
+    kind: measured_outcome
+    label: tau protein abundance on day 65
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f4e2e9e1a5d54eabc9cd2857b151ecf23ef07f3f7897ff3c824b1b833b1dde2c
+    short_anchor: more tau protein
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC6093179.c09
+  subject:
+    kind: measured_outcome
+    label: tau phosphorylation at Ser396 and Ser404 on days 65 and 80
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d37016f603765fe80f8bd78a9c82396d46d33ad473322a4c60923ec62eceb870
+    short_anchor: increased levels of phosphorylation
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC6093179.c10
+  subject:
+    kind: measured_outcome
+    label: tau phosphorylation at Thr181 on days 65 and 80
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d37016f603765fe80f8bd78a9c82396d46d33ad473322a4c60923ec62eceb870
+    short_anchor: increased levels of phosphorylation
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC6093179.c11
+  subject:
+    kind: measured_outcome
+    label: glutamatergic neuronal marker expression
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: decrease
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 19b6ff07c15281bbcbcb1d159b46e874012e321952640a5fcfef7af1e5479c7c
+    short_anchor: glutamatergic markers
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC6093179.c12
+  subject:
+    kind: measured_outcome
+    label: GABAergic neuronal marker expression
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 164339719d180563d039e3333e2e5254704038b3cf5f25f50d1970c986a0039d
+    short_anchor: basal ganglia markers
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC6093179.c13
+  subject:
+    kind: measured_outcome
+    label: relative NKX2-1 protein signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3E
+    sentence_sha256: 20e02ada03b67243d7ef545feb52a955a31df99fa8f31c42f3da16e247050522
+    short_anchor: an increase of NKX2-1
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC6093179.c14
+  subject:
+    kind: measured_outcome
+    label: relative ISL1 protein signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3E
+    sentence_sha256: 20e02ada03b67243d7ef545feb52a955a31df99fa8f31c42f3da16e247050522
+    short_anchor: an increase of NKX2-1
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC6093179.c15
+  subject:
+    kind: measured_outcome
+    label: relative TBR1 protein signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3E
+    sentence_sha256: 20e02ada03b67243d7ef545feb52a955a31df99fa8f31c42f3da16e247050522
+    short_anchor: an increase of NKX2-1
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0038
+- claim_id: PMC6093179.c16
+  subject:
+    kind: measured_outcome
+    label: relative VGlut2 protein signal
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3E
+    sentence_sha256: 20e02ada03b67243d7ef545feb52a955a31df99fa8f31c42f3da16e247050522
+    short_anchor: an increase of NKX2-1
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0026
+- claim_id: PMC6093179.c17
+  subject:
+    kind: measured_outcome
+    label: relative CTIP2 protein signal
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3E
+    sentence_sha256: 5b6c5b55fea1539581594f4b56fb8345207752b75989cf4d300dc7f38257acea
+    short_anchor: present similarly
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC6093179.c18
+  subject:
+    kind: measured_outcome
+    label: nuclei per field
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: 'null'
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 3e777ea64edfcac35f7ff0cf04a6a4d5cbc22bb8060b04e068e17323a7c2289c
+    short_anchor: no difference in the amount
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC6093179.c19
+  subject:
+    kind: measured_outcome
+    label: fraction of cells incorporating EdU
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: 'null'
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 3e777ea64edfcac35f7ff0cf04a6a4d5cbc22bb8060b04e068e17323a7c2289c
+    short_anchor: no difference in the amount
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC6093179.c20
+  subject:
+    kind: measured_outcome
+    label: day 51 nuclei per field
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 5998540cfb24a6630746de6a5bc4ffdb1359e9978185ab922ae077d93754f98f
+    short_anchor: DAPI counts
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The text gives this threshold. The figure shows separate significance levels for distinct variant lines.
+- claim_id: PMC6093179.c21
+  subject:
+    kind: measured_outcome
+    label: day 51 fraction of cells incorporating EdU
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 5998540cfb24a6630746de6a5bc4ffdb1359e9978185ab922ae077d93754f98f
+    short_anchor: DAPI counts
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The text gives this threshold. The figure shows separate significance levels for distinct variant lines.
+- claim_id: PMC6093179.c22
+  subject:
+    kind: measured_outcome
+    label: day 51 beta-III tubulin area normalized by cell count
+  predicate: differs_between
+  object:
+    kind: variant
+    label: MAPT IVS10+16
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 3e777ea64edfcac35f7ff0cf04a6a4d5cbc22bb8060b04e068e17323a7c2289c
+    short_anchor: no difference in the amount
+  comparison:
+    type: two_group
+    comparator:
+      label: control cultures at matching developmental stage
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0075
+- claim_id: PMC6093179.c23
+  subject:
+    kind: measured_outcome
+    label: spontaneous calcium burst frequency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: combined MAPT IVS10+16 and P301S
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    sentence_sha256: fa41f0bf6268e7a90452d8faec0b4fad2524991dd38607fba4457a14c0558325
+    short_anchor: burst frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: neurons with wild-type tau
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
