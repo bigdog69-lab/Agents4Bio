@@ -1,0 +1,727 @@
+schema_version: '0.4'
+paper_id: PMC13648078
+models:
+- model_id: mdx
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: mdx dystrophin deficiency
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: Thus, in this study, we
+    sentence_sha256: 16e991e5e689bbe126f5f439fe7da4210c89d3b26575f1af195017e354d729ce
+contexts:
+- context_id: diaph
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: diaphragm
+    id: UBERON:0001103
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 60 weeks
+  model_id: mdx
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 60 weeks
+  model_id: mdx
+- context_id: resp
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 through 60 weeks
+  model_id: mdx
+- context_id: limb
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 60 weeks
+  model_id: mdx
+experiments:
+- experiment_id: e01
+  locator: Figure 3D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 5 wild type, 7 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 5 wild type, 7 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 5 wild type, 7 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 5 wild type, 5 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 5 wild type, 5 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 5 wild type, 5 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 6 wild type, 6 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 3G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 6 wild type, 6 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: diaph
+  reported_n: 6 wild type, 6 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Supplementary Figure 2D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure 2D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figure 2E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Supplementary Figure 2E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure 2F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Supplementary Figure 2F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 7 wild type, 7 mdx controls, 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Supplementary Figure 2G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 6 wild type, 7 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Supplementary Figure 2G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 6 wild type, 7 mdx controls, 7 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Supplementary Figure 3A
+  assay: UNRESOLVED:forelimb grip strength test
+  design: cross_sectional
+  context_id: limb
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Supplementary Figure 3A
+  assay: UNRESOLVED:forelimb grip strength test
+  design: cross_sectional
+  context_id: limb
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Supplementary Figure 3A
+  assay: UNRESOLVED:forelimb grip strength test
+  design: cross_sectional
+  context_id: limb
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Supplementary Figure 3B
+  assay: UNRESOLVED:wire hang time test
+  design: cross_sectional
+  context_id: limb
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Supplementary Figure 3B
+  assay: UNRESOLVED:wire hang time test
+  design: cross_sectional
+  context_id: limb
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Supplementary Figure 3B
+  assay: UNRESOLVED:wire hang time test
+  design: cross_sectional
+  context_id: limb
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Results, baseline
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Supplementary Figure 4A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 4A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 4A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 4A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Supplementary Figure 5A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Supplementary Figure 5A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Supplementary Figure 5A
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Results, baseline
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Supplementary Figure 4B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 4B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 4B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 4B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Supplementary Figure 5B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Supplementary Figure 5B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Supplementary Figure 5B
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Results, baseline
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Supplementary Figure 4D
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 4C
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 4C
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e47
+  locator: Figure 4C
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e48
+  locator: Results, baseline
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e49
+  locator: Supplementary Figure 4C
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e50
+  locator: Figure 4D
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e51
+  locator: Figure 4D
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e52
+  locator: Figure 4D
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e53
+  locator: Results, baseline
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e54
+  locator: Supplementary Figure 4E
+  assay: UNRESOLVED:whole-body plethysmography
+  design: prospective_cohort
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e55
+  locator: Figure 4E
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e56
+  locator: Figure 4E
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e57
+  locator: Figure 4E
+  assay: UNRESOLVED:whole-body plethysmography
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e58
+  locator: Figure 5A
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e59
+  locator: Figure 5A
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e60
+  locator: Figure 5A
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e61
+  locator: Figure 5B
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e62
+  locator: Figure 5B
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e63
+  locator: Figure 5B
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e64
+  locator: Figure 5C
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e65
+  locator: Figure 5C
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e66
+  locator: Figure 5C
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e67
+  locator: Figure 5D
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e68
+  locator: Figure 5D
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e69
+  locator: Figure 5D
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e70
+  locator: Figure 5E
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e71
+  locator: Figure 5E
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e72
+  locator: Figure 5E
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e73
+  locator: Figure 5F
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e74
+  locator: Figure 5F
+  assay: UNRESOLVED:forced oscillation mechanics
+  design: cross_sectional
+  context_id: resp
+  reported_n: 7 wild type, 8 mdx controls and 8 treated mdx
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

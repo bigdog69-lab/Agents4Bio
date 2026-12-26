@@ -1,0 +1,73 @@
+schema_version: '0.4'
+paper_id: PMC13035813
+models: []
+contexts:
+- context_id: ref
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: tissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: near
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Hippocampal formation
+    id: UBERON:0002421
+  cell_type:
+  - kind: cell_type
+    label: Hippocampal neuron
+    id: CL:0002608
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+experiments:
+- experiment_id: atlas
+  locator: Supplementary Figure 12e
+  assay: EFO:0008994
+  context_id: ref
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Allen Brain Cell Atlas spatial expression
+    source_kind: atlas
+    use: reused
+    locatable: false
+- experiment_id: spatial
+  locator: Figure 3d-g
+  assay: EFO:0008994
+  context_id: tissue
+  design: cross_sectional
+  reported_n: Two slides shown
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adjacent
+  locator: Figure 2e-f
+  assay: EFO:0008994
+  context_id: near
+  design: cross_sectional
+  reported_n: Neighbor cell count not reported for each comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

@@ -1,0 +1,811 @@
+schema_version: '0.4'
+paper_id: PMC12689758
+claims:
+- claim_id: PMC12689758.c01
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSMUSG00000067629
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: Using the now-validated Dot Blot
+    sentence_sha256: 257d41ed3324416201fb95ff13c0dfb75588ef82ba831a3b7d5a06094513531f
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c02
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Total protein abundance
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - dot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c03
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSMUSG00000067629
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - series
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    short_anchor: Moreover, the compound stimulated a
+    sentence_sha256: 25ab96100c598ed75a90aa1b9cb2ae1b8fd38f1d142162da5486605b9de7ffba
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 7
+      unit: days
+- claim_id: PMC12689758.c04
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSMUSG00000067629
+    form:
+      isoform: alpha2
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - series
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    short_anchor: 5e), and an antibody that
+    sentence_sha256: 36d4cbc7840fccc200da79d160d1bedb32d0e7a76dd587235b97bec8cd6d71aa
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 7
+      unit: days
+- claim_id: PMC12689758.c05
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSRNOG00000000483
+  direction: increase
+  context_id: rat
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rat
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: The compound also stimulated SynGAP
+    sentence_sha256: a97f8939fc4073151485ea901a6956ed977c0f1e36aff901d4346b9fc9887904
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 7
+      unit: days
+- claim_id: PMC12689758.c06
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSMUSG00000067629
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: Pairing optimized assay conditions with
+    sentence_sha256: 420cdbf2e85dea5c9fa29bc6bb0fe905e13ee4c95fd90bc90dedac8fc54d2b09
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c07
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+  predicate: decreases
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSMUSG00000067629
+  direction: decrease
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - base
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type under vehicle
+- claim_id: PMC12689758.c08
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: Syngap1
+    id: ENSMUSG00000067629
+  direction: 'null'
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wb
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type under vehicle
+    time:
+      value: 14
+      unit: days
+  notes: No significant difference between treated heterozygous and vehicle wild-type cultures.
+- claim_id: PMC12689758.c09
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Integrated synaptic SynGAP staining
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5i
+    short_anchor: An integrated measure of isolated
+    sentence_sha256: d8c165f88c5c7404764cb80b6e7b161bfffcfc8a56bdaf687197903ffec9ce4a
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    fold_change: 4
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c10
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Integrated synaptic PSD95 staining
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5i
+    short_anchor: Consistent with this, a ~
+    sentence_sha256: ba2f534570ce8dda4989980909023eb99d8da073ea8e018b59e487be07026028
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    fold_change: 3
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c11
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Integrated synaptic SV2A staining
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5i
+    short_anchor: SV2A, a presynaptic marker, was
+    sentence_sha256: e230e98d7eb7e0acf72ed7f9dfc81aa729d5cff288d8149d4551daf902046709
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    fold_change: 1.3
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c12
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Somatic SynGAP intensity
+  direction: 'null'
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5j
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c13
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Dendritic SynGAP intensity
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5j
+    short_anchor: Dendritic SynGAP signal was also
+    sentence_sha256: 143963ad08ecbd4bceaae7b567e34d433a7f130c709ac5e0168e7b364b6ab731
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c14
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Mean synaptic SynGAP intensity
+  direction: increase
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5j
+    short_anchor: The average intensity of synaptic
+    sentence_sha256: 4edbd7d362a3d08cf3051cf93ef3318db9e5a61b1a6d118ff68d83535d92e3ea
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c15
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: SynGAP positive pixel count
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5j
+    short_anchor: Further, we observed a ~
+    sentence_sha256: fa6ddcff6549a865810bb4d2b415330cc7afd6dbf89fe99be8f4111e070f6ca5
+  significance: significant
+  reported_stats:
+    fold_change: 3.7
+    approximate: true
+    p_value:
+      value: 1.0e-05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c16
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Miniature excitatory postsynaptic current frequency
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - currentbase
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Post-hoc comparisons revealed that both
+    sentence_sha256: 1efadf3641a9daf2d3622f00c0a9ee8ce6a2d2b14e03c493838d9b53f3ea02fe
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.015
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type under vehicle
+- claim_id: PMC12689758.c17
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Miniature excitatory postsynaptic current frequency
+  direction: 'null'
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - currenthet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Thus, while the effect of
+    sentence_sha256: 1a435c917f5cd3b5eafb2338384552a8e664cf487cb869cf887f9deb80434a58
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Same genotype under vehicle
+  notes: Post hoc comparison was nonsignificant. A genotype by treatment interaction had P = 0.0035. Direction trended downward.
+- claim_id: PMC12689758.c18
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Miniature excitatory postsynaptic current frequency
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - currentwt
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Thus, while the effect of
+    sentence_sha256: 1a435c917f5cd3b5eafb2338384552a8e664cf487cb869cf887f9deb80434a58
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Same genotype under vehicle
+  notes: Post hoc comparison was nonsignificant. A genotype by treatment interaction had P = 0.0035. Direction trended upward.
+- claim_id: PMC12689758.c19
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Miniature excitatory postsynaptic current amplitude
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - currentbase
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Post-hoc comparisons revealed that both
+    sentence_sha256: 1efadf3641a9daf2d3622f00c0a9ee8ce6a2d2b14e03c493838d9b53f3ea02fe
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.017
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type under vehicle
+- claim_id: PMC12689758.c20
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Miniature excitatory postsynaptic current amplitude
+  direction: 'null'
+  context_id: het
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - currenthet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Thus, while the effect of
+    sentence_sha256: 1a435c917f5cd3b5eafb2338384552a8e664cf487cb869cf887f9deb80434a58
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Same genotype under vehicle
+  notes: Post hoc comparison was nonsignificant. A genotype by treatment interaction had P = 0.0086. Direction trended downward.
+- claim_id: PMC12689758.c21
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Miniature excitatory postsynaptic current amplitude
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - currentwt
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Thus, while the effect of
+    sentence_sha256: 1a435c917f5cd3b5eafb2338384552a8e664cf487cb869cf887f9deb80434a58
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Same genotype under vehicle
+  notes: Post hoc comparison was nonsignificant. A genotype by treatment interaction had P = 0.0086. Direction trended upward.
+- claim_id: PMC12689758.c22
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Calcium spike frequency
+  direction: increase
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - spikebase
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    short_anchor: For example, this analysis detected
+    sentence_sha256: c17f561e1c6a4dea053418e003fb8d685cfa2c971b7aee9092a8831436b6d165
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type under vehicle
+    time:
+      value: 14
+      unit: days
+- claim_id: PMC12689758.c23
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Calcium spike frequency
+  direction: decrease
+  context_id: het
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - spikehet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    short_anchor: WT-drug, mean diff= 0.0069, 95%
+    sentence_sha256: 0e7c376b68cce937dac043146a7e68542f8f2de99829e60c4e41c15dd787987a
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    mean_difference: -0.0189
+    ci:
+      low: -0.0223
+      high: -0.0155
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: Same genotype under vehicle
+    time:
+      value: 14
+      unit: days
+  notes: Spikes per second. Genotype by treatment interaction P below 0.001.
+- claim_id: PMC12689758.c24
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Calcium spike frequency
+  direction: increase
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - spikewt
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    short_anchor: Indeed, SR-1815 significantly increased activity
+    sentence_sha256: 18d3a52aab693d6400d9a5d6dbff60e271dc84698070710a3ecd304d75da2eb3
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    mean_difference: 0.0069
+    ci:
+      low: 0.0037
+      high: 0.0101
+      level: 95
+  comparison:
+    type: two_group
+    comparator:
+      label: Same genotype under vehicle
+    time:
+      value: 14
+      unit: days
+  notes: Spikes per second. Genotype by treatment interaction P below 0.001.

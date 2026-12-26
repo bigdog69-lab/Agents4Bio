@@ -1,0 +1,97 @@
+schema_version: '0.4'
+paper_id: PMC13668044
+models: []
+contexts:
+- context_id: mouse
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: baseline through day 28 after myocardial infarction
+- context_id: bundle
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: cardiomyocyte
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: human iPSC-derived cardiac tissue
+experiments:
+- experiment_id: e01
+  locator: Figure 4E
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 9 to 20
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4F
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5G
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 9
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5H
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 7B
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 7 to 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 7C
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 7E
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: bundle
+  reported_n: 4
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 7F
+  assay: UNRESOLVED:cardiac tissue force measurement
+  design: controlled_laboratory_experiment
+  context_id: bundle
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

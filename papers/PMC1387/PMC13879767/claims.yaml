@@ -1,0 +1,1195 @@
+schema_version: '0.4'
+paper_id: PMC13879767
+claims:
+- claim_id: PMC13879767.c01
+  subject:
+    kind: protein
+    label: RB1
+    id: ENSG00000139687
+  predicate: binds
+  object:
+    kind: protein
+    label: E2F1
+    id: ENSG00000101412
+  direction: present
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ybind
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Importantly, restored Rb protein showed
+    sentence_sha256: 637c5fb36199d0332ef91572d355babacd980690c27f87c5a51d4fe9f2e8a6ff
+  significance: not_tested
+  notes: Co-precipitation following Rb restoration supports an association but does not establish direct contact.
+- claim_id: PMC13879767.c02
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: G0/G1 phase fraction
+  direction: increase
+  context_id: y
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yphase
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Cell cycle distribution analysis revealed
+    sentence_sha256: 10a562cd30d7bbbab697e0584f9df2e161df81f42ee67c9d03225001db7f2df1
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated cells
+    time:
+      value: 1
+      unit: days
+- claim_id: PMC13879767.c03
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Annexin V and viability dye double-positive fraction
+  direction: increase
+  context_id: y
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ydeath
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: Cell cycle distribution analysis revealed
+    sentence_sha256: 10a562cd30d7bbbab697e0584f9df2e161df81f42ee67c9d03225001db7f2df1
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0219
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated cells
+    time:
+      value: 3
+      unit: days
+  notes: Direction based on group means. Only Y79 reaches significance.
+- claim_id: PMC13879767.c04
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Viable cell fraction
+  direction: decrease
+  context_id: y
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yviable
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Finally, retinoblastoma cell viability after
+    sentence_sha256: 337aec5160ecdc7e12e070c5f80fbe1c138507f39fc960e18e0ca70823f02236
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0018
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: During treatment
+  notes: End of treatment or recovery as indicated.
+- claim_id: PMC13879767.c05
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Viable cell fraction
+  direction: decrease
+  context_id: y
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yviable
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Finally, retinoblastoma cell viability after
+    sentence_sha256: 337aec5160ecdc7e12e070c5f80fbe1c138507f39fc960e18e0ca70823f02236
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0017
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: After recovery
+  notes: End of treatment or recovery as indicated.
+- claim_id: PMC13879767.c06
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: DHFR
+    id: ENSG00000228716
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c07
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: TYMS
+    id: ENSG00000176890
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c08
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: TK1
+    id: ENSG00000167900
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c09
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: CCNE1
+    id: ENSG00000105173
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c10
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: CCNE2
+    id: ENSG00000175305
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c11
+  subject:
+    kind: protein
+    label: RB1
+    id: ENSG00000139687
+  predicate: binds
+  object:
+    kind: protein
+    label: E2F1
+    id: ENSG00000101412
+  direction: present
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wbind
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Importantly, restored Rb protein showed
+    sentence_sha256: 637c5fb36199d0332ef91572d355babacd980690c27f87c5a51d4fe9f2e8a6ff
+  significance: not_tested
+  notes: Co-precipitation following Rb restoration supports an association but does not establish direct contact.
+- claim_id: PMC13879767.c12
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: G0/G1 phase fraction
+  direction: increase
+  context_id: w
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wphase
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Cell cycle distribution analysis revealed
+    sentence_sha256: 10a562cd30d7bbbab697e0584f9df2e161df81f42ee67c9d03225001db7f2df1
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated cells
+    time:
+      value: 1
+      unit: days
+- claim_id: PMC13879767.c13
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Annexin V and viability dye double-positive fraction
+  direction: increase
+  context_id: w
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wdeath
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: Cell cycle distribution analysis revealed
+    sentence_sha256: 10a562cd30d7bbbab697e0584f9df2e161df81f42ee67c9d03225001db7f2df1
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0512
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated cells
+    time:
+      value: 3
+      unit: days
+  notes: Direction based on group means. Only Y79 reaches significance.
+- claim_id: PMC13879767.c14
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Viable cell fraction
+  direction: decrease
+  context_id: w
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wviable
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Finally, retinoblastoma cell viability after
+    sentence_sha256: 337aec5160ecdc7e12e070c5f80fbe1c138507f39fc960e18e0ca70823f02236
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: During treatment
+  notes: End of treatment or recovery as indicated.
+- claim_id: PMC13879767.c15
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Viable cell fraction
+  direction: decrease
+  context_id: w
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wviable
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Finally, retinoblastoma cell viability after
+    sentence_sha256: 337aec5160ecdc7e12e070c5f80fbe1c138507f39fc960e18e0ca70823f02236
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: After recovery
+  notes: End of treatment or recovery as indicated.
+- claim_id: PMC13879767.c16
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: DHFR
+    id: ENSG00000228716
+  direction: decrease
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c17
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: TYMS
+    id: ENSG00000176890
+  direction: decrease
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c18
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: TK1
+    id: ENSG00000167900
+  direction: decrease
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c19
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: CCNE1
+    id: ENSG00000105173
+  direction: decrease
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c20
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: CCNE2
+    id: ENSG00000175305
+  direction: decrease
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In both cell lines, genes
+    sentence_sha256: 2111f8250da25adc98c43cf54558d3604e4506685931da7d4514be6d323e4bb5
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+  notes: Decrease reported at both early and sustained restoration. Significance from the text.
+- claim_id: PMC13879767.c21
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Cell cycle distribution
+  direction: 'null'
+  context_id: p
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pphase
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    short_anchor: Importantly, additional expression of Rb
+    sentence_sha256: d19550a9b190cdd6d7f02268ae03752331396acc98e3f72e18d76cded5ec12d4
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control retinal pigment epithelial cells
+- claim_id: PMC13879767.c22
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Apoptotic cell fraction
+  direction: 'null'
+  context_id: p
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pdeath
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3b
+    short_anchor: Importantly, additional expression of Rb
+    sentence_sha256: d19550a9b190cdd6d7f02268ae03752331396acc98e3f72e18d76cded5ec12d4
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control retinal pigment epithelial cells
+- claim_id: PMC13879767.c23
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Cell viability during treatment
+  direction: 'null'
+  context_id: p
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pviable
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Finally, retinoblastoma cell viability after
+    sentence_sha256: 337aec5160ecdc7e12e070c5f80fbe1c138507f39fc960e18e0ca70823f02236
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+- claim_id: PMC13879767.c24
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Cell viability after recovery
+  direction: increase
+  context_id: p
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pviable
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.043
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+- claim_id: PMC13879767.c25
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: rna
+    label: RARA
+    id: ENSG00000131759
+  direction: increase
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In WERI-1 cells, genes related
+    sentence_sha256: 516891fb229d5cd31a95aebbf31ce25c565131b3f802fc4b72a92254abd72961
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+  notes: Cone or neuronal phenotype transcript. Statistical enrichment reported at the set level.
+- claim_id: PMC13879767.c26
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: rna
+    label: GNAT2
+    id: ENSG00000134183
+  direction: increase
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In WERI-1 cells, genes related
+    sentence_sha256: 516891fb229d5cd31a95aebbf31ce25c565131b3f802fc4b72a92254abd72961
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+  notes: Cone or neuronal phenotype transcript. Statistical enrichment reported at the set level.
+- claim_id: PMC13879767.c27
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: rna
+    label: TUBB3
+    id: ENSG00000258947
+  direction: increase
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In WERI-1 cells, genes related
+    sentence_sha256: 516891fb229d5cd31a95aebbf31ce25c565131b3f802fc4b72a92254abd72961
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+  notes: Cone or neuronal phenotype transcript. Statistical enrichment reported at the set level.
+- claim_id: PMC13879767.c28
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: rna
+    label: STXBP1
+    id: ENSG00000136854
+  direction: increase
+  context_id: w
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - wrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: In WERI-1 cells, genes related
+    sentence_sha256: 516891fb229d5cd31a95aebbf31ce25c565131b3f802fc4b72a92254abd72961
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+  notes: Cone or neuronal phenotype transcript. Statistical enrichment reported at the set level.
+- claim_id: PMC13879767.c29
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: rna
+    label: MYCN
+    id: ENSG00000134323
+  direction: increase
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4a-b
+    short_anchor: Among them, we discovered the
+    sentence_sha256: e933d7634f770c71303f0d1ffd28750c33a6b5bb90f7d726b77a5fa3fd5a69a8
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+- claim_id: PMC13879767.c30
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: protein
+    label: MYCN
+    id: ENSG00000134323
+  direction: increase
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pro
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    short_anchor: In Y79 cells, which in
+    sentence_sha256: 1f79b5c319151ab0d01fb466fad13709ede0798981bc2e9f728413fb1db89d8a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+  notes: Protein varies over time. Direction relative to control on the final measurement.
+- claim_id: PMC13879767.c31
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: rna
+    label: CDKN2A
+    id: ENSG00000147889
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4a-b
+    short_anchor: Among them, we discovered the
+    sentence_sha256: e933d7634f770c71303f0d1ffd28750c33a6b5bb90f7d726b77a5fa3fd5a69a8
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+- claim_id: PMC13879767.c32
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: decreases
+  object:
+    kind: protein
+    label: CDKN2A
+    id: ENSG00000147889
+  direction: decrease
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pro
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    short_anchor: In Y79 cells, which in
+    sentence_sha256: 1f79b5c319151ab0d01fb466fad13709ede0798981bc2e9f728413fb1db89d8a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched negative control
+    time:
+      label: Sustained Rb restoration
+  notes: Protein varies over time. Direction relative to control on the final measurement.
+- claim_id: PMC13879767.c33
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: rna
+    label: TK1
+    id: ENSG00000167900
+  direction: increase
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - yrn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: Conversely, in Y79 cells, we
+    sentence_sha256: 0cb9c175ce731e9ae7bc68dbc2a6b8e856381891b1c601cb93a5976a5c704e66
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Early Rb restoration
+    time:
+      label: Sustained Rb restoration
+  notes: Temporal change within treated cultures. TK1 recovered partially and remained below the negative control.
+- claim_id: PMC13879767.c34
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: protein
+    label: TK1
+    id: ENSG00000167900
+  direction: increase
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pro
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    short_anchor: In Y79 cells, which in
+    sentence_sha256: 1f79b5c319151ab0d01fb466fad13709ede0798981bc2e9f728413fb1db89d8a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Early Rb restoration
+    time:
+      label: Sustained Rb restoration
+  notes: Temporal change within treated cultures. TK1 recovered partially and remained below the negative control.
+- claim_id: PMC13879767.c35
+  subject:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+  predicate: increases
+  object:
+    kind: protein
+    label: RB1
+    id: ENSG00000139687
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: increase
+  context_id: y
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pro
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    short_anchor: Development of therapeutic resistance mechanisms
+    sentence_sha256: fbc33ce834d129ff255245fbc68f96f56582f9b9fb6c82c2d0a0a0aa1267dd25
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Early Rb restoration
+    time:
+      label: Sustained Rb restoration
+  notes: Temporal change within treated cultures. TK1 recovered partially and remained below the negative control.
+discrepancies:
+- discrepancy_id: PMC13879767.d01
+  kind: within_paper
+  statements:
+  - short_anchor: Finally, retinoblastoma cell viability after
+    sentence_sha256: 337aec5160ecdc7e12e070c5f80fbe1c138507f39fc960e18e0ca70823f02236
+    locator:
+      section: Results
+      figure_or_table: Figure 3f
+  - quote: Retinal pigment epithelial viability was described as unchanged. The final recovery comparison carries a P value of 0.043 and
+      a higher treated mean.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 3f
+  claim_ids:
+  - PMC13879767.c23
+  - PMC13879767.c24

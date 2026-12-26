@@ -1,0 +1,594 @@
+schema_version: '0.4'
+paper_id: PMC13846236
+claims:
+- claim_id: PMC13846236.c01
+  subject:
+    kind: rna
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Higher expression of SIRPα, but
+    sentence_sha256: 8e24b512daf3da1d0c82fc529d9307548bdf3e13778985dc856a7e555a0dabe3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant basal cells
+- claim_id: PMC13846236.c02
+  subject:
+    kind: rna
+    label: PVR
+    id: ENSG00000073008
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: 'null'
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Higher expression of SIRPα, but
+    sentence_sha256: 8e24b512daf3da1d0c82fc529d9307548bdf3e13778985dc856a7e555a0dabe3
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant basal cells
+  notes: No reported elevation. No marker-specific test shown.
+- claim_id: PMC13846236.c03
+  subject:
+    kind: rna
+    label: TIGIT
+    id: ENSG00000181847
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: 'null'
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Higher expression of SIRPα, but
+    sentence_sha256: 8e24b512daf3da1d0c82fc529d9307548bdf3e13778985dc856a7e555a0dabe3
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant basal cells
+  notes: No reported elevation. No marker-specific test shown.
+- claim_id: PMC13846236.c04
+  subject:
+    kind: rna
+    label: IGSF11
+    id: ENSG00000144847
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: 'null'
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Higher expression of SIRPα, but
+    sentence_sha256: 8e24b512daf3da1d0c82fc529d9307548bdf3e13778985dc856a7e555a0dabe3
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant basal cells
+  notes: No reported elevation. No marker-specific test shown.
+- claim_id: PMC13846236.c05
+  subject:
+    kind: measured_outcome
+    label: SIRPA-positive cancer cells
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-treatment samples
+  direction: decrease
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+    short_anchor: Post-treatment, SIRPα + cancer cells
+    sentence_sha256: 6a119db9ef802d22da4b5c714901a783a076dc2ff3cca059a10c27f7ac8f8843
+  significance: significant
+  reported_stats:
+    numerator: 227
+    denominator: 4800
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment samples
+  notes: Cell counts after equal subsampling. Baseline count 1423 among 4800.
+- claim_id: PMC13846236.c06
+  subject:
+    kind: measured_outcome
+    label: SIRPA-positive macrophages
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-treatment samples
+  direction: decrease
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F-G
+    short_anchor: SIRPα + macrophages also significantly
+    sentence_sha256: 8a49a99ab484b6c429811891039a885a5777cd58c78564e21d52821a713abff7
+  significance: significant
+  reported_stats:
+    numerator: 1723
+    denominator: 10100
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment samples
+  notes: Cell counts after equal subsampling. Baseline count 2913 among 10100. The second group label in the prose is inconsistent with the
+    comparison.
+- claim_id: PMC13846236.c07
+  subject:
+    kind: protein
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal cancer
+    id: MONDO:0007576
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: These samples were evaluated using
+    sentence_sha256: 0f8699b257c8d4f74a099c938977e1341c8ceb2779a83c639bd522046f943742
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Adjacent esophagus
+- claim_id: PMC13846236.c08
+  subject:
+    kind: protein
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: PDCD1
+    id: ENSG00000188389
+  direction: increase
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: Furthermore, SIRPα positively correlated with
+    sentence_sha256: ef15eee382c749295bcfd8fecfb6ad9190b411dc30455c132731f41ff29e3721
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Staining scores, r = 0.618.
+- claim_id: PMC13846236.c09
+  subject:
+    kind: rna
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: associated_with
+  object:
+    kind: rna
+    label: PDCD1
+    id: ENSG00000188389
+  direction: not_stated
+  context_id: data
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - reuse
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1a-f
+    short_anchor: Consistently, bioinformatics analysis of publicly
+    sentence_sha256: aa7089941eea67de93cac7a90b548cd979fed161470a23007f11a365c9b7485d
+  significance: not_reported
+  comparison:
+    type: continuous
+- claim_id: PMC13846236.c10
+  subject:
+    kind: protein
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: CD274
+    id: ENSG00000120217
+  direction: increase
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: Furthermore, SIRPα positively correlated with
+    sentence_sha256: ef15eee382c749295bcfd8fecfb6ad9190b411dc30455c132731f41ff29e3721
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Staining scores, r = 0.4503.
+- claim_id: PMC13846236.c11
+  subject:
+    kind: rna
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: associated_with
+  object:
+    kind: rna
+    label: CD274
+    id: ENSG00000120217
+  direction: not_stated
+  context_id: data
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - reuse
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1a-f
+    short_anchor: Consistently, bioinformatics analysis of publicly
+    sentence_sha256: aa7089941eea67de93cac7a90b548cd979fed161470a23007f11a365c9b7485d
+  significance: not_reported
+  comparison:
+    type: continuous
+- claim_id: PMC13846236.c12
+  subject:
+    kind: measured_outcome
+    label: Major pathological response
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High SIRPA staining
+  direction: decrease
+  context_id: clin
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - response
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: Conversely, only two patients (2/7,
+    sentence_sha256: c5521618891e645f418993e5774b7936a9f803badce97b6a9135bea3cbbab82d
+  significance: significant
+  reported_stats:
+    numerator: 2
+    denominator: 7
+    p_value:
+      value: 0.0053
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Low SIRPA staining
+  notes: Higher expression group had two responses. Lower group reported as all responders, though a written fraction conflicts.
+- claim_id: PMC13846236.c13
+  subject:
+    kind: exposure
+    label: High SIRPA staining
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival probability
+  direction: decrease
+  context_id: clin
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - surv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: Additionally, patients with increased SIRPα
+    sentence_sha256: 8c8619cb1c922ce9efaf0a51820518839f0931bfcf875e07bf748af26e38d57e
+  significance: significant
+  reported_stats:
+    hazard_ratio: 5.109
+    ci:
+      low: 1.055
+      high: 24.74
+      level: 95
+    p_value:
+      value: 0.0273
+      relation: equal
+  comparison:
+    type: survival
+  notes: Compared to the low-expression group.
+- claim_id: PMC13846236.c14
+  subject:
+    kind: rna
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Survival probability
+  direction: decrease
+  context_id: data
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - reuse
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1a-f
+    short_anchor: Consistently, bioinformatics analysis of publicly
+    sentence_sha256: aa7089941eea67de93cac7a90b548cd979fed161470a23007f11a365c9b7485d
+  significance: not_reported
+  comparison:
+    type: survival
+- claim_id: PMC13846236.c15
+  subject:
+    kind: protein
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - co
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    short_anchor: This dual staining not only
+    sentence_sha256: 1c6f049ef8872c6bbff6ff146ecb13596b9c1ea89428b53731d47d09f1e789cd
+  significance: not_tested
+  notes: Observed in the epithelial tumor compartment.
+- claim_id: PMC13846236.c16
+  subject:
+    kind: protein
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: No major pathological response
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - co
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    short_anchor: This dual staining not only
+    sentence_sha256: 1c6f049ef8872c6bbff6ff146ecb13596b9c1ea89428b53731d47d09f1e789cd
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Major pathological response
+- claim_id: PMC13846236.c17
+  subject:
+    kind: rna
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Responders after therapy
+  direction: decrease
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1M
+    short_anchor: Strikingly, in patients who achieved
+    sentence_sha256: f319a3146d1f2dbfc04c3cd26821b27b32377f25803f9fa1fb532a709de1f925
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Responders before therapy
+  notes: Malignant cells only.
+- claim_id: PMC13846236.c18
+  subject:
+    kind: rna
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: No major pathological response
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1M
+    short_anchor: Strikingly, in patients who achieved
+    sentence_sha256: f319a3146d1f2dbfc04c3cd26821b27b32377f25803f9fa1fb532a709de1f925
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Major pathological response
+  notes: Post-treatment malignant cells only. Authors describe persisted elevation among nonresponders.
+- claim_id: PMC13846236.c19
+  subject:
+    kind: protein
+    label: SIRPA
+    id: ENSG00000198053
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: No major pathological response
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - inf
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: In non MPR group, higher
+    sentence_sha256: ccf6827a62ca9fca431d1106eb21be548edeb1d0a20ffdaba2433eb52cdf2fc9
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Major pathological response
+  notes: Pretreatment staining.
+- claim_id: PMC13846236.c20
+  subject:
+    kind: measured_outcome
+    label: Pretreatment immune infiltration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: No major pathological response
+  direction: decrease
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - inf
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: In non MPR group, higher
+    sentence_sha256: ccf6827a62ca9fca431d1106eb21be548edeb1d0a20ffdaba2433eb52cdf2fc9
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Major pathological response
+discrepancies:
+- discrepancy_id: PMC13846236.d01
+  kind: within_paper
+  statements:
+  - short_anchor: Compared with the high-expression group,
+    sentence_sha256: 5d7179cf0e233b568526c148af25796fd7154f30d409de6ddddf259b471e1aca
+    locator:
+      section: Results
+      figure_or_table: Figure 1J
+  - quote: Low-expression ring shows 100 percent response, inconsistent with the zero numerator in the text.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1J
+  claim_ids:
+  - PMC13846236.c12

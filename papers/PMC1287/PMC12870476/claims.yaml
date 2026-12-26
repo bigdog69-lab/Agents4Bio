@@ -1,0 +1,379 @@
+schema_version: '0.4'
+paper_id: PMC12870476
+claims:
+- claim_id: PMC12870476.c01
+  subject:
+    kind: measured_outcome
+    label: retinal structural disruption
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study eyes
+  direction: 'null'
+  context_id: ret
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5
+    short_anchor: OCT and FI revealed the
+    sentence_sha256: 4419e84347c697ba568ae656b08e8596c29a95d481ba369ba2e8ae46167a4b24
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: normal retinal appearance
+    time:
+      label: day 28
+  notes: Qualitative assessment including fundus images.
+- claim_id: PMC12870476.c02
+  subject:
+    kind: measured_outcome
+    label: visible retinal inflammation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study eyes
+  direction: 'null'
+  context_id: ret
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5
+    short_anchor: OCT and FI revealed the
+    sentence_sha256: 4419e84347c697ba568ae656b08e8596c29a95d481ba369ba2e8ae46167a4b24
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: normal retinal appearance
+    time:
+      label: day 28
+  notes: Qualitative assessment including fundus images.
+- claim_id: PMC12870476.c03
+  subject:
+    kind: measured_outcome
+    label: GS-IB4 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: combined antiangiogenic therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Quantification of GS-IB4 and CD31
+    sentence_sha256: 777495e92e62c1bad8040abaf01ce59b527979d87d6a06a665f4cbebe9d90cf7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes
+    time:
+      label: seven days after lesion induction
+  reported_stats:
+    median_reduction_percent: 45.6
+    interval_low_percent: 27.1
+    interval_high_percent: 59.4
+    p_value: 0.0001
+- claim_id: PMC12870476.c04
+  subject:
+    kind: measured_outcome
+    label: GS-IB4 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: VEGFA suppression
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The median GS-IB4 and CD31
+    sentence_sha256: 9749d47afbaf7d7f6719855a1468c3d4af4d8d6b8247dc800939b733142f8767
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes
+    time:
+      label: seven days after lesion induction
+  reported_stats:
+    median_reduction_percent: 27.2
+    interval_low_percent: 2.27
+    interval_high_percent: 45.9
+    p_value: 0.041
+- claim_id: PMC12870476.c05
+  subject:
+    kind: measured_outcome
+    label: GS-IB4 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PEDF therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The median GS-IB4 and CD31
+    sentence_sha256: 9749d47afbaf7d7f6719855a1468c3d4af4d8d6b8247dc800939b733142f8767
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes
+    time:
+      label: seven days after lesion induction
+  reported_stats:
+    median_reduction_percent: 29.1
+    interval_low_percent: 4.15
+    interval_high_percent: 47.6
+    p_value: 0.031
+- claim_id: PMC12870476.c06
+  subject:
+    kind: measured_outcome
+    label: GS-IB4 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: combined antiangiogenic therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: By combining dual Vegfa-targeting miR-agshRNA
+    sentence_sha256: 0a9b34ddc5fc69305fc809386f84891ba4ebcaff2008e1fcdf636414971cb4aa
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: VEGFA suppression
+    time:
+      label: seven days after lesion induction
+  notes: Smaller median lesion area without a significant additional reduction in the nested mixed model. The Discussion
+    also describes an analysis ignoring within-animal correlation.
+- claim_id: PMC12870476.c07
+  subject:
+    kind: measured_outcome
+    label: GS-IB4 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: combined antiangiogenic therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: By combining dual Vegfa-targeting miR-agshRNA
+    sentence_sha256: 0a9b34ddc5fc69305fc809386f84891ba4ebcaff2008e1fcdf636414971cb4aa
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PEDF therapy
+    time:
+      label: seven days after lesion induction
+  notes: Smaller median lesion area without a significant additional reduction in the nested mixed model. The Discussion
+    also describes an analysis ignoring within-animal correlation.
+- claim_id: PMC12870476.c08
+  subject:
+    kind: measured_outcome
+    label: CD31 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: combined antiangiogenic therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Quantification of GS-IB4 and CD31
+    sentence_sha256: 777495e92e62c1bad8040abaf01ce59b527979d87d6a06a665f4cbebe9d90cf7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes
+    time:
+      label: seven days after lesion induction
+  reported_stats:
+    median_reduction_percent: 45.1
+    interval_low_percent: 24.3
+    interval_high_percent: 60.2
+    p_value: 0.0006
+- claim_id: PMC12870476.c09
+  subject:
+    kind: measured_outcome
+    label: CD31 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: VEGFA suppression
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: The median GS-IB4 and CD31
+    sentence_sha256: 9749d47afbaf7d7f6719855a1468c3d4af4d8d6b8247dc800939b733142f8767
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes
+    time:
+      label: seven days after lesion induction
+  reported_stats:
+    median_reduction_percent: 29.8
+    interval_low_percent: 3.19
+    interval_high_percent: 49.1
+    p_value: 0.037
+- claim_id: PMC12870476.c10
+  subject:
+    kind: measured_outcome
+    label: CD31 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PEDF therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: The median GS-IB4 and CD31
+    sentence_sha256: 9749d47afbaf7d7f6719855a1468c3d4af4d8d6b8247dc800939b733142f8767
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes
+    time:
+      label: seven days after lesion induction
+  reported_stats:
+    median_reduction_percent: 29.2
+    interval_low_percent: 16.1
+    interval_high_percent: 49.1
+    p_value: 0.047
+- claim_id: PMC12870476.c11
+  subject:
+    kind: measured_outcome
+    label: CD31 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: combined antiangiogenic therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: By combining dual Vegfa-targeting miR-agshRNA
+    sentence_sha256: 0a9b34ddc5fc69305fc809386f84891ba4ebcaff2008e1fcdf636414971cb4aa
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: VEGFA suppression
+    time:
+      label: seven days after lesion induction
+  notes: Smaller median lesion area without a significant additional reduction in the nested mixed model. The Discussion
+    also describes an analysis ignoring within-animal correlation.
+- claim_id: PMC12870476.c12
+  subject:
+    kind: measured_outcome
+    label: CD31 positive neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: combined antiangiogenic therapy
+  direction: decrease
+  context_id: cnv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: By combining dual Vegfa-targeting miR-agshRNA
+    sentence_sha256: 0a9b34ddc5fc69305fc809386f84891ba4ebcaff2008e1fcdf636414971cb4aa
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PEDF therapy
+    time:
+      label: seven days after lesion induction
+  notes: Smaller median lesion area without a significant additional reduction in the nested mixed model. The Discussion
+    also describes an analysis ignoring within-animal correlation.

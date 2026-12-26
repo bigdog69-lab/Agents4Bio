@@ -1,0 +1,527 @@
+schema_version: '0.4'
+paper_id: PMC13668044
+claims:
+- claim_id: PMC13668044.c01
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first cardiac regeneration monotherapy
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 6467215602b58fc6480efe894f59b1a934c4d43441b334e5dd88076c8b700fa2
+    short_anchor: 15% relative increase
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0099
+  notes: Day 28. Relative increase of 15%.
+- claim_id: PMC13668044.c02
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: first cardiac regeneration monotherapy
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant group difference at days 7 and 14. Day 21 was also nonsignificant.
+- claim_id: PMC13668044.c03
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first cardiac regeneration monotherapy
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4E
+    sentence_sha256: 0109a48e999cf686be33315c2eadf2b4697a3421b09a456925bb937bb4594b75
+    short_anchor: showing cardiac function
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0081
+  notes: Day 28.
+- claim_id: PMC13668044.c04
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: first cardiac regeneration monotherapy
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant group difference at days 7 and 14. Day 21 was also nonsignificant.
+- claim_id: PMC13668044.c05
+  subject:
+    kind: measured_outcome
+    label: infarct size as a fraction of myocardium
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: first cardiac regeneration monotherapy
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 70f62f7f11c07dd894f0ebc6f6e14ae842753084063ee00fefc3ce1558f4dfa4
+    short_anchor: reduction in scar size
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.034
+  notes: Day 28. Scar fraction decreased from 41% to 32%.
+- claim_id: PMC13668044.c06
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: e7162b338e25e96c5f70be2ef3f4452ca538695aeab1a6bd01c76137fcc8c370
+    short_anchor: 19% relative increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0128
+  notes: Day 28. Relative increase of 19%.
+- claim_id: PMC13668044.c07
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant group difference through day 14.
+- claim_id: PMC13668044.c08
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0199
+  notes: Day 21.
+- claim_id: PMC13668044.c09
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5G
+    sentence_sha256: 4fc958f71268cd8a012907bed070069cca1967444e67e301bff561db70c04b3f
+    short_anchor: measurement of cardiac function
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.012
+  notes: Day 28.
+- claim_id: PMC13668044.c10
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant group difference through day 14.
+- claim_id: PMC13668044.c11
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0179
+  notes: Day 21.
+- claim_id: PMC13668044.c12
+  subject:
+    kind: measured_outcome
+    label: infarct size as a fraction of myocardium
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Cort108297
+  direction: decrease
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    sentence_sha256: a3bb4a9d46179987693a2f560b5534be19f7d6c1702d2bf685782f0b25e2e3c1
+    short_anchor: reduced infarct size
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0147
+  notes: Day 28. Infarct fraction decreased from 40% to 28%.
+- claim_id: PMC13668044.c13
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+    id: EFO:0008373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined cardiac regeneration therapy
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    sentence_sha256: 1104405c6f88a6b99d51e9cd07dac67c2d4c3971af528b5a48273051544665be
+    short_anchor: 37.6% relative increase
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Day 28. Relative increase of 37.6%. Exact probability omitted because the panel presents multiple contrasts.
+- claim_id: PMC13668044.c14
+  subject:
+    kind: measured_outcome
+    label: left ventricular fractional shortening
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined cardiac regeneration therapy
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    sentence_sha256: c49e96c3ff3e2b7e68147a32dcf6476273fba0adfc38177fc9675c8a51c3d2ed
+    short_anchor: fractional shortening
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Day 28. Exact probability omitted because the panel presents multiple contrasts.
+- claim_id: PMC13668044.c15
+  subject:
+    kind: measured_outcome
+    label: infarct size as a fraction of myocardium
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined cardiac regeneration therapy
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    sentence_sha256: 1104405c6f88a6b99d51e9cd07dac67c2d4c3971af528b5a48273051544665be
+    short_anchor: 37.6% relative increase
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Day 28. Authors report a 51.1% relative reduction. Panel C labels this measure as fibrotic area.
+- claim_id: PMC13668044.c16
+  subject:
+    kind: measured_outcome
+    label: Ki67-positive cardiomyocyte fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined treatment of human cardiac tissue
+  direction: increase
+  context_id: bundle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    sentence_sha256: 31ff5e8d05055dcd86bbec5a0a14ab31fa81ecc36d3cd972c8c1d9b38baf6e32
+    short_anchor: Ki67+ cardiomyocytes
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Authors report a 6.6-fold increase in marker positivity. The panel does not prove completed cell division.
+- claim_id: PMC13668044.c17
+  subject:
+    kind: measured_outcome
+    label: active force
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: combined treatment of human cardiac tissue
+  direction: 'null'
+  context_id: bundle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 4d5853763758e055b2726911896dbeacd3b839846a2bf097458b21a4e7290309
+    short_anchor: change in active force
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Two-week tissue bundles. The legend does not assign the sample count for panel E to this panel.
+- claim_id: PMC13668044.c18
+  subject:
+    kind: measured_outcome
+    label: passive force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: combined treatment of human cardiac tissue
+  direction: increase
+  context_id: bundle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 4d5853763758e055b2726911896dbeacd3b839846a2bf097458b21a4e7290309
+    short_anchor: change in active force
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Two-week tissue bundles. The legend does not assign the sample count for panel E to this panel.

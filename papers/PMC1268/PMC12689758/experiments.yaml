@@ -1,0 +1,263 @@
+schema_version: '0.4'
+paper_id: PMC12689758
+models:
+- model_id: haplo
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: SYNGAP1 haploinsufficiency disorder
+    short_anchor: It demonstrates that small molecules
+    sentence_sha256: 45466e711c1c53392b5f1a62dc314ab25db9684625214c06527d25ea435d7eb1
+contexts:
+- context_id: het
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  model_id: haplo
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: rat
+  taxon: NCBITaxon:10116
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+experiments:
+- experiment_id: dot
+  locator: Figure 5d
+  assay: OBI:0002171
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 154
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: series
+  locator: Figure 5e-f
+  assay: OBI:0002171
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 28 per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: rat
+  locator: Figure 5g
+  assay: OBI:0002171
+  context_id: rat
+  design: controlled_laboratory_experiment
+  reported_n: 28 per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: wb
+  locator: Figure 5h
+  assay: OBI:0000854
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 8
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: base
+  locator: Figure 5h
+  assay: OBI:0000854
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 8
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+- experiment_id: stain
+  locator: Figure 5i-j
+  assay: EFO:0022944
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: currenthet
+  locator: Figure 6a
+  assay: OBI:0002177
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 17 per genotype under vehicle, 16 wild type and 18 heterozygous with drug
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: currentwt
+  locator: Figure 6a
+  assay: OBI:0002177
+  context_id: wt
+  design: controlled_laboratory_experiment
+  reported_n: 17 per genotype under vehicle, 16 wild type and 18 heterozygous with drug
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: currentbase
+  locator: Figure 6a
+  assay: OBI:0002177
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 17 per genotype under vehicle, 16 wild type and 18 heterozygous with drug
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function
+- experiment_id: spikehet
+  locator: Figure 6b
+  assay: UNRESOLVED:calcium imaging
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: Vehicle groups of 1693 wild type and 2047 heterozygous neurons. Drug groups of 1803 and 1253 neurons.
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: spikewt
+  locator: Figure 6b
+  assay: UNRESOLVED:calcium imaging
+  context_id: wt
+  design: controlled_laboratory_experiment
+  reported_n: Vehicle groups of 1693 wild type and 2047 heterozygous neurons. Drug groups of 1803 and 1253 neurons.
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: spikebase
+  locator: Figure 6b
+  assay: UNRESOLVED:calcium imaging
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: Vehicle groups of 1693 wild type and 2047 heterozygous neurons. Drug groups of 1803 and 1253 neurons.
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive heterozygous loss of function

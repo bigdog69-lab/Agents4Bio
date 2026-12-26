@@ -1,0 +1,265 @@
+schema_version: '0.4'
+paper_id: PMC3107343
+models: []
+contexts:
+- context_id: hct
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: HCT 116
+    id: CVCL_0291
+  sex: not_reported
+  age_or_stage: not reported
+  model_system: human_cell_line
+- context_id: dld
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: DLD-1
+    id: CVCL_0248
+  sex: not_reported
+  age_or_stage: not reported
+  model_system: human_cell_line
+experiments:
+- experiment_id: hct
+  locator: Figure 1b
+  assay: UNRESOLVED:clonogenic survival assay
+  context_id: hct
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: p53-null HCT 116 cells with low ATR under cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: proteina
+  locator: Figure 2c
+  assay: OBI:0000854
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-proficient DLD-1 cells with functional p53
+    delivery:
+      mode: in_culture
+- experiment_id: colca
+  locator: Figure 3b
+  assay: UNRESOLVED:clonogenic survival assay
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-proficient DLD-1 cells with functional p53 under cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: colha
+  locator: Figure 3b
+  assay: UNRESOLVED:clonogenic survival assay
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-proficient DLD-1 cells with functional p53 under hydroxyurea
+    delivery:
+      mode: in_culture
+- experiment_id: proteinb
+  locator: Figure 2c
+  assay: OBI:0000854
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53
+    delivery:
+      mode: in_culture
+- experiment_id: colcb
+  locator: Figure 3b
+  assay: UNRESOLVED:clonogenic survival assay
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 under cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: colhb
+  locator: Figure 3b
+  assay: UNRESOLVED:clonogenic survival assay
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 under hydroxyurea
+    delivery:
+      mode: in_culture
+- experiment_id: g1
+  locator: Figure 2d
+  assay: OBI:0000916
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 following irradiation
+    delivery:
+      mode: in_culture
+- experiment_id: g2
+  locator: Figure 2e
+  assay: UNRESOLVED:fluorescence microscopy
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 following irradiation
+    delivery:
+      mode: in_culture
+- experiment_id: nuclei
+  locator: Figure 4a
+  assay: UNRESOLVED:fluorescence microscopy
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: 300 or more nuclei scored per plotted value
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 under cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: apop
+  locator: Figure 4b
+  assay: OBI:0000854
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 under cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: sigd
+  locator: Figure 5a
+  assay: OBI:0000854
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: functional p53 with intact ATR after cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: sigh
+  locator: Figure 5a
+  assay: OBI:0000854
+  context_id: hct
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: functional p53 with intact ATR after cisplatin
+    delivery:
+      mode: in_culture
+- experiment_id: map
+  locator: Figure 5b
+  assay: OBI:0000854
+  context_id: dld
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: variant
+      label: ATR-deficient DLD-1 cells with functional p53 under cisplatin
+    delivery:
+      mode: in_culture

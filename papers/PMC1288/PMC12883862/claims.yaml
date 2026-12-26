@@ -1,0 +1,303 @@
+schema_version: '0.4'
+paper_id: PMC12883862
+claims:
+- claim_id: PMC12883862.c01
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated cohort in supplemental figure 6
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: plasma APTT
+  direction: decrease
+  context_id: c0
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - c0
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice of the same genotype
+  notes: Two-sided unpaired comparison for wild-type human F9. No clinical bleeding endpoint was measured in this chart.
+- claim_id: PMC12883862.c02
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated cohort in supplemental figure 6
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: plasma APTT
+  direction: decrease
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - c1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    short_anchor: Increased plasma FIX activity and
+    sentence_sha256: 5172d2c827565521975ed834ce319631389e560e50d6f77ce3a8c53e8e34d1fe
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0048
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice of the same genotype
+  notes: Two-sided unpaired comparison for F9 c.1138G>A. No clinical bleeding endpoint was measured in this chart.
+- claim_id: PMC12883862.c03
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated cohort in supplemental figure 6
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: plasma APTT
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - c2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    short_anchor: Increased plasma FIX activity and
+    sentence_sha256: 5172d2c827565521975ed834ce319631389e560e50d6f77ce3a8c53e8e34d1fe
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0086
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice of the same genotype
+  notes: Two-sided unpaired comparison for F9 c.1300G>A. No clinical bleeding endpoint was measured in this chart.
+- claim_id: PMC12883862.c04
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated cohort in supplemental figure 6
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: plasma APTT
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - c3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    short_anchor: Increased plasma FIX activity and
+    sentence_sha256: 5172d2c827565521975ed834ce319631389e560e50d6f77ce3a8c53e8e34d1fe
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0103
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice of the same genotype
+  notes: Two-sided unpaired comparison for F9 c.280G>A. No clinical bleeding endpoint was measured in this chart.
+- claim_id: PMC12883862.c05
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated cohort in supplemental figure 6
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: plasma APTT
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - c4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S6
+    short_anchor: Increased plasma FIX activity and
+    sentence_sha256: 5172d2c827565521975ed834ce319631389e560e50d6f77ce3a8c53e8e34d1fe
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.006
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice of the same genotype
+  notes: Two-sided unpaired comparison for F9 c.364G>A. No clinical bleeding endpoint was measured in this chart.
+- claim_id: PMC12883862.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: wild-type safety cohort, supplemental figure 11
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: clinically abnormal serum aspartate aminotransferase
+  direction: 'null'
+  context_id: tox
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S11a
+    short_anchor: Liver function parameters remained within
+    sentence_sha256: 21cd68b7858adcb8d96fa42911f84b225ff710cd6a9d6dbf7dd95ce85ab918fb
+  significance: not_reported
+  comparison:
+    type: time_course
+    comparator:
+      label: pre-treatment measurements
+    time:
+      min: 0
+      max: 3
+      unit: weeks
+  notes: Values stayed in the stated normal range. Some individual measurements changed, and no statistical equivalence test is shown.
+- claim_id: PMC12883862.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: wild-type safety cohort, supplemental figure 11
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: clinically abnormal serum alanine aminotransferase
+  direction: 'null'
+  context_id: tox
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S11b
+    short_anchor: Liver function parameters remained within
+    sentence_sha256: 21cd68b7858adcb8d96fa42911f84b225ff710cd6a9d6dbf7dd95ce85ab918fb
+  significance: not_reported
+  comparison:
+    type: time_course
+    comparator:
+      label: pre-treatment measurements
+    time:
+      min: 0
+      max: 3
+      unit: weeks
+  notes: Values stayed in the stated normal range. Some individual measurements changed, and no statistical equivalence test is shown.
+- claim_id: PMC12883862.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: wild-type safety cohort, supplemental figure 11
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: clinically abnormal serum total protein
+  direction: 'null'
+  context_id: tox
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S11c
+    short_anchor: Liver function parameters remained within
+    sentence_sha256: 21cd68b7858adcb8d96fa42911f84b225ff710cd6a9d6dbf7dd95ce85ab918fb
+  significance: not_reported
+  comparison:
+    type: time_course
+    comparator:
+      label: pre-treatment measurements
+    time:
+      min: 0
+      max: 3
+      unit: weeks
+  notes: Values stayed in the stated normal range. Some individual measurements changed, and no statistical equivalence test is shown.
+- claim_id: PMC12883862.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: wild-type safety cohort, supplemental figure 11
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: clinically abnormal serum total bilirubin
+  direction: 'null'
+  context_id: tox
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S11d
+    short_anchor: Liver function parameters remained within
+    sentence_sha256: 21cd68b7858adcb8d96fa42911f84b225ff710cd6a9d6dbf7dd95ce85ab918fb
+  significance: not_reported
+  comparison:
+    type: time_course
+    comparator:
+      label: pre-treatment measurements
+    time:
+      min: 0
+      max: 3
+      unit: weeks
+  notes: Values stayed in the stated normal range. Some individual measurements changed, and no statistical equivalence test is shown.

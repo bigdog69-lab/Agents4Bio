@@ -1,0 +1,321 @@
+schema_version: '0.4'
+paper_id: PMC13879767
+models: []
+contexts:
+- context_id: y
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: Y79
+    id: CVCL_1893
+  disease_state:
+    kind: disease
+    label: Retinoblastoma
+    id: MONDO:0008380
+- context_id: w
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: WERI-Rb-1
+    id: CVCL_1792
+  disease_state:
+    kind: disease
+    label: Retinoblastoma
+    id: MONDO:0008380
+- context_id: p
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: RPE-1
+    id: CVCL_4388
+experiments:
+- experiment_id: yphase
+  locator: Figure 3d
+  assay: OBI:0000916
+  context_id: y
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: ydeath
+  locator: Figure 3e
+  assay: OBI:0000916
+  context_id: y
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: yviable
+  locator: Figure 3f
+  assay: OBI:0003583
+  context_id: y
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: ybind
+  locator: Figure 3b
+  assay: OBI:0001700
+  context_id: y
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: yrn
+  locator: Figure 4b-f
+  assay: OBI:0001271
+  context_id: y
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Data 2
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: wphase
+  locator: Figure 3d
+  assay: OBI:0000916
+  context_id: w
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: wdeath
+  locator: Figure 3e
+  assay: OBI:0000916
+  context_id: w
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: wviable
+  locator: Figure 3f
+  assay: OBI:0003583
+  context_id: w
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: wbind
+  locator: Figure 3b
+  assay: OBI:0001700
+  context_id: w
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: wrn
+  locator: Figure 4b-f
+  assay: OBI:0001271
+  context_id: w
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Data 2
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
+- experiment_id: pphase
+  locator: Supplementary Figure 3a-b
+  assay: OBI:0000916
+  context_id: p
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+    delivery:
+      mode: in_culture
+- experiment_id: pdeath
+  locator: Supplementary Figure 3a-b
+  assay: OBI:0000916
+  context_id: p
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+    delivery:
+      mode: in_culture
+- experiment_id: pviable
+  locator: Figure 3f
+  assay: OBI:0003583
+  context_id: p
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Additional Rb expression in Rb-positive cells
+    delivery:
+      mode: in_culture
+- experiment_id: pro
+  locator: Figure 4g
+  assay: OBI:0000854
+  context_id: y
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: RB1
+      id: ENSG00000139687
+    detail: Restoration of Rb expression in deficient tumor cells
+    delivery:
+      mode: in_culture
