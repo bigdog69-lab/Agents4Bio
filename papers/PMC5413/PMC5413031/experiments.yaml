@@ -1,0 +1,89 @@
+schema_version: '0.4'
+paper_id: PMC5413031
+models: []
+contexts:
+- context_id: mg
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: 42-MG-BA
+    id: CVCL_1798
+  disease_state:
+    kind: disease
+    label: Glioblastoma
+    id: MONDO:0018177
+- context_id: t
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: T98G
+    id: CVCL_0556
+  disease_state:
+    kind: disease
+    label: Glioblastoma
+    id: MONDO:0018177
+- context_id: ref
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: LN-229
+    id: CVCL_0393
+  disease_state:
+    kind: disease
+    label: Glioblastoma
+    id: MONDO:0018177
+experiments:
+- experiment_id: wbmg
+  locator: Figure 3a
+  assay: OBI:0000854
+  context_id: mg
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wbt
+  locator: Figure 3c
+  assay: OBI:0000854
+  context_id: t
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wbref
+  locator: Figure 3a
+  assay: OBI:0000854
+  context_id: ref
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

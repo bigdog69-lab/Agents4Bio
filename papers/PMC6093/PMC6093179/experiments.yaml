@@ -1,0 +1,110 @@
+schema_version: '0.4'
+paper_id: PMC6093179
+models: []
+contexts:
+- context_id: early
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: stem cell-derived neural precursors
+- context_id: cells
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: stem cell-derived neuronal cultures through day 80
+- context_id: series
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: precursors and differentiated neuronal cultures
+experiments:
+- experiment_id: e01
+  locator: Figure 2A-C
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: series
+  reported_n: 3 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2E
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: cells
+  reported_n: 4 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Supplementary Figure 1
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: cells
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3C-D
+  assay: UNRESOLVED:gene expression microarray
+  design: cross_sectional
+  context_id: cells
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: early
+  reported_n: 3 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: cells
+  reported_n: 3 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: early
+  reported_n: 3 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: cells
+  reported_n: 3 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 7A
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: cells
+  reported_n: 3 per group, replicate type unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

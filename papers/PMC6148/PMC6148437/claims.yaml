@@ -1,0 +1,475 @@
+schema_version: '0.4'
+paper_id: PMC6148437
+claims:
+- claim_id: PMC6148437.c01
+  subject:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: present
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1a
+    short_anchor: Using targeted exon sequencing of
+    sentence_sha256: c57ce62516ac77ed46ea590af57e1933d3e19802de995f6eff0a23c94598120d
+  significance: not_tested
+  reported_stats:
+    affected: 17
+    total: 109
+    percent: 16
+    variant_count: 20
+- claim_id: PMC6148437.c02
+  subject:
+    kind: measured_outcome
+    label: PTCH1 missense variants
+    measures:
+      kind: gene
+      label: PTCH1
+      id: ENSG00000185920
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: present
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1a-b
+    short_anchor: PTCH1 was the single most
+    sentence_sha256: 89d8a8ba304091faadcb6603a42493867754bc1cccc51bd5942ef184c8eddf3f
+  significance: not_tested
+  reported_stats:
+    affected: 9
+    percent: 8.3
+    read_from_figure: true
+- claim_id: PMC6148437.c03
+  subject:
+    kind: measured_outcome
+    label: Alterations across GLI1, GLI2 and GLI3
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: present
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1a
+  significance: not_tested
+  reported_stats:
+    percent: 8.3
+    read_from_figure: true
+- claim_id: PMC6148437.c04
+  subject:
+    kind: measured_outcome
+    label: SUFU variants
+    measures:
+      kind: gene
+      label: SUFU
+      id: ENSG00000107882
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: present
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1a
+  significance: not_tested
+  reported_stats:
+    percent: 0.9
+    read_from_figure: true
+- claim_id: PMC6148437.c05
+  subject:
+    kind: measured_outcome
+    label: Single heterozygous Hedgehog pathway alteration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: present
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - dna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 1
+    short_anchor: The remaining 14 T-ALL cases
+    sentence_sha256: 95b92c52097f8e7c996e6c88106f37364acf1b987052563451c096fd5768d9d8
+  significance: not_tested
+  reported_stats:
+    affected: 14
+  notes: Supplemental table 1 underlies this count.
+- claim_id: PMC6148437.c06
+  subject:
+    kind: measured_outcome
+    label: PTCH1 variants persisting at remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: T-cell acute lymphoblastic leukemia
+    id: MONDO:0004963
+  direction: present
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rem
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1b
+    short_anchor: Sequencing of remission specimens, which
+    sentence_sha256: d5e1c0b1570f83dd8eb5ed27c1629452cdaf7dfb1c5d9291bcf0c9ef73bd05d3
+  significance: not_tested
+  reported_stats:
+    present: 2
+    absent: 3
+  notes: The source of the two persistent variants was unresolved.
+- claim_id: PMC6148437.c07
+  subject:
+    kind: measured_outcome
+    label: Fraction positive for Hedgehog alterations
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Persistent disease following induction
+  direction: increase
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - response
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c
+    short_anchor: Hedgehog pathway mutations were associated
+    sentence_sha256: 5a289759dceba69f225464bbf6c36a256c8543efc10f06581134720e2ec00456
+  significance: significant
+  reported_stats:
+    p_value: 0.009
+    persistent_percent: 50
+    reference_percent: 12.5
+    read_from_figure: true
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Successful induction
+- claim_id: PMC6148437.c08
+  subject:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Relapse or induction failure
+  direction: 'null'
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - inc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1d
+    short_anchor: Hedgehog mutations were also associated
+    sentence_sha256: f958c5f5273326f835623e6acaf236bf7a7f92e2ce5175c9b7295ba7ce2845f5
+  significance: not_significant
+  reported_stats:
+    p_value: 0.11
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: Higher observed incidence in the mutation-positive group did not reach significance.
+- claim_id: PMC6148437.c09
+  subject:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: 'null'
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - os
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    short_anchor: Hedgehog mutations were also associated
+    sentence_sha256: f958c5f5273326f835623e6acaf236bf7a7f92e2ce5175c9b7295ba7ce2845f5
+  significance: not_significant
+  reported_stats:
+    p_value: 0.98
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: No survival difference detected.
+- claim_id: PMC6148437.c10
+  subject:
+    kind: measured_outcome
+    label: Early T-cell precursor phenotype
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: 'null'
+  context_id: leukemia
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panel
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: Hedgehog mutations were not significantly
+    sentence_sha256: 4d57a98e104879085ab2e7c972c77bc8eb7161fc38444ef85745a285fdc070e0
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+- claim_id: PMC6148437.c11
+  subject:
+    kind: measured_outcome
+    label: Absence of biallelic TCR gamma deletion
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: 'null'
+  context_id: leukemia
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panel
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2
+    short_anchor: Hedgehog mutations were not significantly
+    sentence_sha256: 4d57a98e104879085ab2e7c972c77bc8eb7161fc38444ef85745a285fdc070e0
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+- claim_id: PMC6148437.c12
+  subject:
+    kind: measured_outcome
+    label: NOTCH1 mutation frequency
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: 'null'
+  context_id: leukemia
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panel
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Hedgehog pathway mutations co-occurred with
+    sentence_sha256: cc8777c5ded20162c3e0ce5e08b8ca766885fa523e6db742b5d6464fb0c45ed5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+  notes: The authors describe similar frequencies across groups.
+- claim_id: PMC6148437.c13
+  subject:
+    kind: measured_outcome
+    label: PRC2 mutation frequency
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: 'null'
+  context_id: leukemia
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panel
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Hedgehog pathway mutations co-occurred with
+    sentence_sha256: cc8777c5ded20162c3e0ce5e08b8ca766885fa523e6db742b5d6464fb0c45ed5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+  notes: The authors describe similar frequencies across groups.
+- claim_id: PMC6148437.c14
+  subject:
+    kind: measured_outcome
+    label: CDKN2A deletion frequency
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: 'null'
+  context_id: leukemia
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panel
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Hedgehog pathway mutations co-occurred with
+    sentence_sha256: cc8777c5ded20162c3e0ce5e08b8ca766885fa523e6db742b5d6464fb0c45ed5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+  notes: The authors describe similar frequencies across groups.
+- claim_id: PMC6148437.c15
+  subject:
+    kind: measured_outcome
+    label: TAL1 deletion frequency
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: 'null'
+  context_id: leukemia
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panel
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Hedgehog pathway mutations co-occurred with
+    sentence_sha256: cc8777c5ded20162c3e0ce5e08b8ca766885fa523e6db742b5d6464fb0c45ed5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+  notes: The authors describe similar frequencies across groups.
+- claim_id: PMC6148437.c16
+  subject:
+    kind: rna
+    label: MYCN
+    id: ENSG00000134323
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Hedgehog pathway mutation status
+  direction: increase
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2j
+    short_anchor: Analysis of MYCN RNA expression
+    sentence_sha256: 4b79c3b3257a8cbb66581ce07c8ecd63452080ed4a48fd9a0c12edee1d895f44
+  significance: significant
+  reported_stats:
+    p_value: 0.028
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: T-ALL without a detected Hedgehog pathway mutation
+- claim_id: PMC6148437.c17
+  subject:
+    kind: rna
+    label: MYCN
+    id: ENSG00000134323
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Induction resistance
+  direction: 'null'
+  context_id: leukemia
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expr
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: Analysis of MYCN RNA expression
+    sentence_sha256: 4b79c3b3257a8cbb66581ce07c8ecd63452080ed4a48fd9a0c12edee1d895f44
+  significance: not_significant
+  reported_stats:
+    p_value: 1.0
+  comparison:
+    type: two_group
+    comparator:
+      label: Successful induction
+  notes: Text-only comparison by rank sum.

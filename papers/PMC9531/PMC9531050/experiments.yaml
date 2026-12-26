@@ -1,0 +1,140 @@
+schema_version: '0.4'
+paper_id: PMC9531050
+models:
+- model_id: r
+  taxon: NCBITaxon:9606
+  perturbations: []
+  delivery:
+    mode: not_stated
+  models_disease:
+  - disease:
+      kind: disease
+      label: Recessive dystrophic epidermolysis bullosa
+      id: MONDO:0009179
+    quote: (B) RDEB untreated skin.
+- model_id: h
+  taxon: NCBITaxon:9606
+  perturbations: []
+  delivery:
+    mode: not_stated
+  models_disease: []
+contexts:
+- context_id: r
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Skin epidermis
+    id: UBERON:0001003
+  - kind: anatomy
+    label: Dermis
+    id: UBERON:0002067
+  - kind: anatomy
+    label: Epidermal-dermal junction
+    id: UBERON:0008877
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  host_taxon: NCBITaxon:10090
+  model_id: r
+  strain_or_population: Untreated disease grafts
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Skin epidermis
+    id: UBERON:0001003
+  - kind: anatomy
+    label: Dermis
+    id: UBERON:0002067
+  - kind: anatomy
+    label: Epidermal-dermal junction
+    id: UBERON:0008877
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  host_taxon: NCBITaxon:10090
+  model_id: h
+  strain_or_population: Healthy reference grafts
+experiments:
+- experiment_id: rearly
+  locator: Figure 4F
+  assay: EFO:0022944
+  context_id: r
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rlate
+  locator: Figure 5B
+  assay: EFO:0022944
+  context_id: r
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rdouble
+  locator: Figure 5E
+  assay: EFO:0022944
+  context_id: r
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rdermal
+  locator: Figure 5H
+  assay: EFO:0022944
+  context_id: r
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hearly
+  locator: Figure 4G
+  assay: EFO:0022944
+  context_id: h
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hlate
+  locator: Figure 5C
+  assay: EFO:0022944
+  context_id: h
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hdouble
+  locator: Figure 5F
+  assay: EFO:0022944
+  context_id: h
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hdermal
+  locator: Figure 5I
+  assay: EFO:0022944
+  context_id: h
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

@@ -1,0 +1,165 @@
+schema_version: '0.4'
+paper_id: PMC8415563
+models: []
+contexts:
+- context_id: case
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Lower motor neuron
+    id: CL:0008039
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Day 7 motor neurons
+  disease_state:
+    kind: disease
+    label: Charcot-Marie-Tooth disease type 2E
+    id: MONDO:0011894
+- context_id: wt
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Lower motor neuron
+    id: CL:0008039
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Day 7 motor neurons
+  disease_state: healthy
+- context_id: both
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Lower motor neuron
+    id: CL:0008039
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Days 7 to 20
+  strain_or_population: Disease and healthy reference lines
+- context_id: late
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Lower motor neuron
+    id: CL:0008039
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Day 10 and day 14 neurons
+  disease_state:
+    kind: disease
+    label: Charcot-Marie-Tooth disease type 2E
+    id: MONDO:0011894
+experiments:
+- experiment_id: casemark
+  locator: Figure 1A
+  assay: EFO:0022944
+  context_id: case
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: caserna
+  locator: Figure 1B
+  assay: UNRESOLVED:droplet digital PCR
+  context_id: case
+  design: cross_sectional
+  reported_n: 3 plotted replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wtmark
+  locator: Figure 1A
+  assay: EFO:0022944
+  context_id: wt
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wtrna
+  locator: Figure 1B
+  assay: UNRESOLVED:droplet digital PCR
+  context_id: wt
+  design: cross_sectional
+  reported_n: 3 plotted replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mea
+  locator: Figure 1C
+  assay: OBI:0002176
+  context_id: both
+  design: cross_sectional
+  reported_n: Replicate wells measured serially
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: stain
+  locator: Figure 2A-D
+  assay: EFO:0022944
+  context_id: case
+  design: cross_sectional
+  reported_n: 4 biological replicates per group with more than 160 cells each
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tran
+  locator: Figure 4A
+  assay: UNRESOLVED:droplet digital PCR
+  context_id: case
+  design: cross_sectional
+  reported_n: 3 plotted replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: allele
+  locator: Figure 4C
+  assay: UNRESOLVED:droplet digital PCR
+  context_id: case
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: prot
+  locator: Figure 4B
+  assay: OBI:0000854
+  context_id: late
+  design: cross_sectional
+  reported_n: 3 plotted replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: image
+  locator: Figure 5C
+  assay: EFO:0022944
+  context_id: both
+  design: cross_sectional
+  reported_n: 6 independent differentiations per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: release
+  locator: Figure 5D
+  assay: OBI:0000661
+  context_id: late
+  design: cross_sectional
+  reported_n: 5 biological replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

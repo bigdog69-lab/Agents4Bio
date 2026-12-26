@@ -1,0 +1,583 @@
+schema_version: '0.4'
+paper_id: PMC5544428
+claims:
+- claim_id: PMC5544428.c01
+  subject:
+    kind: measured_outcome
+    label: endogenous APP intracellular domain abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tg2576 mouse brain
+  direction: increase
+  context_id: brain
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: 68e7c60de82ec0fcc18eb369526bec35eaa1dec9faf3a1664623cdbc1a8e1a49
+    short_anchor: approximately fivefold increase
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The authors estimate about a fivefold increase.
+- claim_id: PMC5544428.c02
+  subject:
+    kind: measured_outcome
+    label: AMPA to NMDA synaptic current ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: decrease
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: fd17230ee19fd19384492ea8396326daa911ebb12d7f02211527dc084795847b
+    short_anchor: ratio was significantly decreased
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC5544428.c03
+  subject:
+    kind: measured_outcome
+    label: miniature AMPA current frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 13122650c90fb2e727aa5a926bc5d121f70be82082b61d30c423046d17eda6ce
+    short_anchor: similar amplitude and frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c04
+  subject:
+    kind: measured_outcome
+    label: miniature AMPA current amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 13122650c90fb2e727aa5a926bc5d121f70be82082b61d30c423046d17eda6ce
+    short_anchor: similar amplitude and frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c05
+  subject:
+    kind: measured_outcome
+    label: AMPA current normalized to neighboring cell
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: f651b079817ed807e34735823a2752ec170a1560cf4e542ca3d2c109cb52fdb2
+    short_anchor: exhibited unchanged AMPAR EPSCs
+  comparison:
+    type: two_group
+    comparator:
+      label: normalized current in control cell pairs
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c06
+  subject:
+    kind: measured_outcome
+    label: NMDA current normalized to neighboring cell
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: increase
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: f651b079817ed807e34735823a2752ec170a1560cf4e542ca3d2c109cb52fdb2
+    short_anchor: exhibited unchanged AMPAR EPSCs
+  comparison:
+    type: two_group
+    comparator:
+      label: normalized current in control cell pairs
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC5544428.c07
+  subject:
+    kind: measured_outcome
+    label: fast NMDA current decay time constant
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: adca77d24fa4ea2a96b078c2de37ddcac2b2b97b2314f2f49168509f789916bb
+    short_anchor: slower deactivation time course
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c08
+  subject:
+    kind: measured_outcome
+    label: slow NMDA current decay time constant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: increase
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: adca77d24fa4ea2a96b078c2de37ddcac2b2b97b2314f2f49168509f789916bb
+    short_anchor: slower deactivation time course
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC5544428.c09
+  subject:
+    kind: measured_outcome
+    label: weighted NMDA current decay time constant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: increase
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: adca77d24fa4ea2a96b078c2de37ddcac2b2b97b2314f2f49168509f789916bb
+    short_anchor: slower deactivation time course
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC5544428.c10
+  subject:
+    kind: measured_outcome
+    label: fast NMDA current decay time constant
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons deficient in APP
+  direction: 'null'
+  context_id: juvenile
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 7b275530e1a0667eba9a17a51446f6ff623b958299819926a2d3e5be32b1a589
+    short_anchor: faster deactivation time course
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c11
+  subject:
+    kind: measured_outcome
+    label: slow NMDA current decay time constant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons deficient in APP
+  direction: decrease
+  context_id: juvenile
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 7b275530e1a0667eba9a17a51446f6ff623b958299819926a2d3e5be32b1a589
+    short_anchor: faster deactivation time course
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC5544428.c12
+  subject:
+    kind: measured_outcome
+    label: weighted NMDA current decay time constant
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons deficient in APP
+  direction: decrease
+  context_id: juvenile
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 7b275530e1a0667eba9a17a51446f6ff623b958299819926a2d3e5be32b1a589
+    short_anchor: faster deactivation time course
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC5544428.c13
+  subject:
+    kind: measured_outcome
+    label: GluN2B contribution to synaptic NMDA current
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons deficient in APP
+  direction: decrease
+  context_id: juvenile
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    sentence_sha256: ef5b277cd5878b7f0e411c908e4be6f3a7504ef202e84a18c96ac73551b7f84a
+    short_anchor: absence of synaptic
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Functional estimate fell to near zero.
+- claim_id: PMC5544428.c14
+  subject:
+    kind: measured_outcome
+    label: mean excitatory postsynaptic potential at the lowest input frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    sentence_sha256: 897355ed109e48d21d75519553cddc34d564f0d63e6134ed96b402e55950f035
+    short_anchor: similar mean EPSP amplitudes
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c15
+  subject:
+    kind: measured_outcome
+    label: mean excitatory postsynaptic potential at the second low frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated nuclear APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    sentence_sha256: 897355ed109e48d21d75519553cddc34d564f0d63e6134ed96b402e55950f035
+    short_anchor: similar mean EPSP amplitudes
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c16
+  subject:
+    kind: measured_outcome
+    label: mean late excitatory postsynaptic potential at intermediate frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: decrease
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    sentence_sha256: 013cab7c0ebe5f8f7453664cf58d6378d1ab9fd714635d8cc38b40eee658b0e6
+    short_anchor: decrease in mean EPSP amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The statistical markers apply to late responses.
+- claim_id: PMC5544428.c17
+  subject:
+    kind: measured_outcome
+    label: spiking probability at high input frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: decrease
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: 21076d2ad2c5591c6e8a0f5b516cd05d3ee8581b0b8200458ce2b513af0874fa
+    short_anchor: decrease in AP discharge probability
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The statistical markers apply to late responses.
+- claim_id: PMC5544428.c18
+  subject:
+    kind: measured_outcome
+    label: sustained synaptic depression
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: 'null'
+  context_id: mature
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    sentence_sha256: 69896f4838b6736dad61692f2fa99e0c58619800264eae65bb394a7e672bfa16
+    short_anchor: long-term depression
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5544428.c19
+  subject:
+    kind: measured_outcome
+    label: sustained synaptic potentiation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: neurons with elevated APP intracellular domain
+  direction: decrease
+  context_id: mature
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9D
+    sentence_sha256: 23cf935de8d68158dc794bbf4613f382581165693e1ff55ae53fa05995ba8596
+    short_anchor: could not maintain LTP
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below

@@ -1,0 +1,516 @@
+schema_version: '0.4'
+paper_id: PMC6776791
+claims:
+- claim_id: PMC6776791.c01
+  subject:
+    kind: measured_outcome
+    label: lever response count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reward-associated lever
+  direction: increase
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: e3cf8ce56692c4bce4399066c86cd68ab5e460fa1db73d5757bdd2fbb7b5931d
+    short_anchor: active lever responding
+  comparison:
+    type: two_group
+    comparator:
+      label: unrewarded lever
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC6776791.c02
+  subject:
+    kind: measured_outcome
+    label: lever response count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four groups defined by lineage and genotype
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 14c7b12e2d2b5c45d08e4a1f4ee509d439e5eee424f30e08651485ef6d142bf1
+    short_anchor: main effect of group
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.2545
+  notes: Overall group term.
+- claim_id: PMC6776791.c03
+  subject:
+    kind: measured_outcome
+    label: lever response count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: group by lever interaction
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 2cbf032b0f83ebf98b987aef4582e6e17c2be8d735d2496350a3513fe61375f9
+    short_anchor: group × lever interaction
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.747
+  notes: Interaction term only.
+- claim_id: PMC6776791.c04
+  subject:
+    kind: measured_outcome
+    label: time to acquisition criterion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lineage
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: af95173d90bc263cd638346b3e429a1bba733bd405d3385d6aabb52d8e0304a4
+    short_anchor: main effect of lineage
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1143
+  notes: Factorial analysis across the four groups.
+- claim_id: PMC6776791.c05
+  subject:
+    kind: measured_outcome
+    label: time to acquisition criterion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: genotype
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 4fea18062f9a3611dfde8f45133579cdf2b1a804973d92f17d50b08ed39f0878
+    short_anchor: main effect of genotype
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.2155
+  notes: Factorial analysis across the four groups.
+- claim_id: PMC6776791.c06
+  subject:
+    kind: measured_outcome
+    label: time to acquisition criterion
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: lineage by genotype interaction
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 79c4bba87a7bb3620c8fe011131cf54f0c6bdee2eefa08d6690db526e96401fd
+    short_anchor: lineage × genotype interaction
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.7433
+  notes: Factorial analysis across the four groups.
+- claim_id: PMC6776791.c07
+  subject:
+    kind: measured_outcome
+    label: learning block number
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: approach rate for the rewarded cue
+  direction: increase
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 5bfae057a672b085d1af3c059d23bd36627246365f6b419d162f46b26bc97b39
+    short_anchor: increased across training blocks
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direction from the plotted trajectory. The reported probability tests the block main effect.
+- claim_id: PMC6776791.c08
+  subject:
+    kind: measured_outcome
+    label: approach rate for the rewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four groups defined by lineage and genotype
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: f327d05711bffccb9c8fb1026584ab5b1bbd49383e031c7cbeadacd92f99f89b
+    short_anchor: main effect of group
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.6807
+  notes: Group main effect.
+- claim_id: PMC6776791.c09
+  subject:
+    kind: measured_outcome
+    label: approach rate for the rewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: group by learning block interaction
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: efab0a8d5f11f43f53d5f72e24504ee8b01edd5fcf8bf689a8d6a23e02aaf2ad
+    short_anchor: group × training block interaction
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.866
+  notes: Interaction term only.
+- claim_id: PMC6776791.c10
+  subject:
+    kind: measured_outcome
+    label: approach rate for the unrewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: learning block number
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 65707af911821c705a168fd6972e697ece21f2d25c49a5b29d818f12c6b8efde
+    short_anchor: main effect of training block
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1606
+  notes: No evidence for a block effect.
+- claim_id: PMC6776791.c11
+  subject:
+    kind: measured_outcome
+    label: approach rate for the unrewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four groups defined by lineage and genotype
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 74c8d1a5c074ada6039ccb29fba0d1b9fcef85a10e02f12ecbc3243bf2be1b1e
+    short_anchor: main effect of group
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9971
+  notes: Group main effect.
+- claim_id: PMC6776791.c12
+  subject:
+    kind: measured_outcome
+    label: approach rate for the unrewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: group by learning block interaction
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 33159c21625ffdd3f02e1659935dc87ea60f264f0487eb49101f4b4916267c17
+    short_anchor: group × training block interaction
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1155
+  notes: Interaction term only.
+- claim_id: PMC6776791.c13
+  subject:
+    kind: measured_outcome
+    label: learning block number
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: approach latency for the rewarded cue
+  direction: decrease
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: f52755fb0cad544f6cb9064f318eb38f9ed0a37597ba345a0394d417f5091910
+    short_anchor: decreased across training blocks
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direction from the plotted trajectory. The reported probability tests the block main effect.
+- claim_id: PMC6776791.c14
+  subject:
+    kind: measured_outcome
+    label: approach latency for the rewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four groups defined by lineage and genotype
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 4784477670db3e7783b487a37502b8ebee13499523f7c6cb06bcae475ffcb0c2
+    short_anchor: main effect of group
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.307
+  notes: Group main effect.
+- claim_id: PMC6776791.c15
+  subject:
+    kind: measured_outcome
+    label: approach latency for the rewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: group by learning block interaction
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: d662a4e7540b353757e90edc1bd9734e261a47677c177bde2cd5b66ff22256d7
+    short_anchor: group × training block interaction
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9791
+  notes: Interaction term only.
+- claim_id: PMC6776791.c16
+  subject:
+    kind: measured_outcome
+    label: learning block number
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: approach latency for the unrewarded cue
+  direction: increase
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: bed8ad28cfc9c2f259ec2eb1d98d41e208a68cfaddc4b10bbac3a7ca217a4084
+    short_anchor: increased across training blocks
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Direction from the plotted trajectory. The reported probability tests the block main effect.
+- claim_id: PMC6776791.c17
+  subject:
+    kind: measured_outcome
+    label: approach latency for the unrewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four groups defined by lineage and genotype
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 09aa430c485310cec81bf671beef1a40256676a7db7ffb31fbb2bf646a537ce7
+    short_anchor: main effect of group
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.578
+  notes: Group main effect.
+- claim_id: PMC6776791.c18
+  subject:
+    kind: measured_outcome
+    label: approach latency for the unrewarded cue
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: group by learning block interaction
+  direction: 'null'
+  context_id: learning
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 062cd13f771cb35be26770dd1eb18edc2234e83d4a52bf28edbc79c438c56a75
+    short_anchor: group × training block interaction
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9485
+  notes: Interaction term only.
