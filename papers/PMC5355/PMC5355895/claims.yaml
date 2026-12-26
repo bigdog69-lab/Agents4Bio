@@ -1,0 +1,587 @@
+schema_version: '0.4'
+paper_id: PMC5355895
+claims:
+- claim_id: PMC5355895.c01
+  subject:
+    kind: measured_outcome
+    label: photoreceptor nuclear size
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: f8f577eca9a16165a4ff94fb927f2429c2f34dc61f9b7dfbbf5117c354a6d0f9
+    short_anchor: larger nuclei
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5355895.c02
+  subject:
+    kind: measured_outcome
+    label: nuclear heterochromatin area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: decrease
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 2601e2d9c5414e1ba61f3f65c7ebc9b3a6df967f3621c3a3683c9d2dd98059a0
+    short_anchor: smaller heterochromatin regions
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Qualitative description of a subset of nuclei.
+- claim_id: PMC5355895.c03
+  subject:
+    kind: measured_outcome
+    label: bipolar cell and postphotoreceptor synapse appearance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a8328d9e598cfd4253dcb3d3bf52469d3b096d83a320784f7240aa9d8a180792
+    short_anchor: No obvious differences
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  notes: No visible alteration reported.
+- claim_id: PMC5355895.c04
+  subject:
+    kind: measured_outcome
+    label: Müller cell nuclear position
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 08876423846fa8a348bde737165d8ff0187f9c9d8ceee1d7db9ffe63ae8b34f0
+    short_anchor: location of Muller cell nuclei
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  notes: No visible alteration reported.
+- claim_id: PMC5355895.c05
+  subject:
+    kind: measured_outcome
+    label: dark-adapted a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: decrease
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 6655513fd55bf3f76750a126964ab43d99444a4f798511c534201dd78d84f2ce
+    short_anchor: dark-adapted a-wave and b-wave
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Highest intensity in the panel.
+- claim_id: PMC5355895.c06
+  subject:
+    kind: measured_outcome
+    label: dark-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: decrease
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 6655513fd55bf3f76750a126964ab43d99444a4f798511c534201dd78d84f2ce
+    short_anchor: dark-adapted a-wave and b-wave
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Highest intensity in the panel.
+- claim_id: PMC5355895.c07
+  subject:
+    kind: measured_outcome
+    label: light-adapted b-wave amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 4d4f737179af7bb0793ddb1eaae1695d3e2af36f3fd1b6a9b7f6edd2cbe3adae
+    short_anchor: light-adapted b-wave amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5355895.c08
+  subject:
+    kind: measured_outcome
+    label: light-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rho
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 3d2bf76e390831b67b32dfbfdf7e06f3e499068e65a65ad2d8a346a8560cc87a
+    short_anchor: slower decline in b-wave amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Postnatal day 67, longitudinal panel.
+- claim_id: PMC5355895.c09
+  subject:
+    kind: measured_outcome
+    label: light-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rho
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 3d2bf76e390831b67b32dfbfdf7e06f3e499068e65a65ad2d8a346a8560cc87a
+    short_anchor: slower decline in b-wave amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Postnatal day 90, longitudinal panel.
+- claim_id: PMC5355895.c10
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rho
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: ec012af96dfd24cbfa7c51f94f80e26c1a30563e381ac9d38cee0f454dab4074
+    short_anchor: relatively well preserved
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Counts per retinal segment, with the sampled cell count distinct from biological replication.
+- claim_id: PMC5355895.c11
+  subject:
+    kind: measured_outcome
+    label: preservation of cone opsin staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rho
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: 940836284df21d022995ddd4942dcd0f061776e6dcee0cc11546487d3f688e6b
+    short_anchor: Cones were protected
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5355895.c12
+  subject:
+    kind: measured_outcome
+    label: light-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rd
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    sentence_sha256: 84c8caebba432304f35540681bab40258201ee194f646ec1275f505b9a4de4a2
+    short_anchor: cone function was preserved
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Highest intensity in the day 84–90 assessment.
+- claim_id: PMC5355895.c13
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rd
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    sentence_sha256: 6bb5e66432143cc2d1ebc07cb341bef71c8dacd5bf0a1113e8365defc153c4bd
+    short_anchor: rod cell bodies
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Counts per retinal segment, with the sampled cell count distinct from biological replication.
+- claim_id: PMC5355895.c14
+  subject:
+    kind: measured_outcome
+    label: preservation of cone opsin staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: rd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: 575b16ada1732a966b990689c07fb1d8c44dce3b342215e88e5db21c39b5683f
+    short_anchor: Cone viability
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5355895.c15
+  subject:
+    kind: measured_outcome
+    label: light-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: p
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    sentence_sha256: c6796c098c1dcd8a980764e9efec425b9aa1b26014da3de861fc30a8aeccc928
+    short_anchor: better optomotor response
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Postnatal day 67, longitudinal panel.
+- claim_id: PMC5355895.c16
+  subject:
+    kind: measured_outcome
+    label: light-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: p
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    sentence_sha256: c6796c098c1dcd8a980764e9efec425b9aa1b26014da3de861fc30a8aeccc928
+    short_anchor: better optomotor response
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Postnatal day 90, longitudinal panel.
+- claim_id: PMC5355895.c17
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: p
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    sentence_sha256: 17c6befcc0dafb826b76f9cf207b4bb2d03f252d5b6eed2350fd90d5b4dc7578
+    short_anchor: more cone opsin
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Counts per retinal segment, with the sampled cell count distinct from biological replication.
+- claim_id: PMC5355895.c18
+  subject:
+    kind: measured_outcome
+    label: preservation of cone opsin staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: p
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8F
+    sentence_sha256: 17c6befcc0dafb826b76f9cf207b4bb2d03f252d5b6eed2350fd90d5b4dc7578
+    short_anchor: more cone opsin
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5355895.c19
+  subject:
+    kind: measured_outcome
+    label: optomotor spatial resolution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced retinal Nrl
+  direction: increase
+  context_id: p
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E
+    sentence_sha256: c6796c098c1dcd8a980764e9efec425b9aa1b26014da3de861fc30a8aeccc928
+    short_anchor: better optomotor response
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Postnatal day 90.

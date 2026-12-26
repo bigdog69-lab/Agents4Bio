@@ -1,0 +1,43 @@
+schema_version: '0.4'
+paper_id: PMC5986736
+models: []
+contexts:
+- context_id: hist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: eight weeks at entry, dystrophin-deficient mice
+- context_id: force
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: eight weeks at entry, dystrophin-deficient mice with the deletion variant
+experiments:
+- experiment_id: e01
+  locator: Figure 3A
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: hist
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4D
+  assay: UNRESOLVED:muscle force measurement
+  design: controlled_laboratory_experiment
+  context_id: force
+  reported_n: 4 for the force curve, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

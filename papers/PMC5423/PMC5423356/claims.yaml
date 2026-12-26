@@ -1,0 +1,170 @@
+schema_version: '0.4'
+paper_id: PMC5423356
+claims:
+- claim_id: PMC5423356.c01
+  subject:
+    kind: measured_outcome
+    label: body weight loss
+    id: EFO:0005245
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia mice
+  direction: decrease
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: Nano.Cas9 + AAV-HDR treatment completely
+    sentence_sha256: 6f72caec7375dac2d3b115edc14b3b68f5af8952c59927ab6602b200f488bbf5
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: deficient controls without maintenance treatment
+    time:
+      label: 30-day follow-up
+  reported_stats:
+    reference_weight_loss_percent: 20
+  notes: Control animals reached humane endpoints early.
+- claim_id: PMC5423356.c02
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia mice
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: All the mice in the
+    sentence_sha256: 1b0a29b639b4ace3871d943217e68ea907c53c6ca6562ae20bce949064adc9b7
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: deficient controls without maintenance treatment
+    time:
+      label: 30-day follow-up
+  reported_stats:
+    surviving_treated: 3
+- claim_id: PMC5423356.c03
+  subject:
+    kind: measured_outcome
+    label: serum total bilirubin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia mice
+  direction: decrease
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: At 30 d after NTBC
+    sentence_sha256: 6f1dff22c4d8a25ec7812ea3a96cb53bbf17713140ad1506a6f2efedc9d401c3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: deficient controls without maintenance treatment
+    time:
+      label: 30-day follow-up
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: The disease control group reached its endpoint earlier than treated mice.
+- claim_id: PMC5423356.c04
+  subject:
+    kind: measured_outcome
+    label: serum AST
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia mice
+  direction: decrease
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: At 30 d after NTBC
+    sentence_sha256: 6f1dff22c4d8a25ec7812ea3a96cb53bbf17713140ad1506a6f2efedc9d401c3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: deficient controls without maintenance treatment
+    time:
+      label: 30-day follow-up
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: The disease control group reached its endpoint earlier than treated mice.
+- claim_id: PMC5423356.c05
+  subject:
+    kind: measured_outcome
+    label: serum ALT
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated tyrosinemia mice
+  direction: decrease
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: At 30 d after NTBC
+    sentence_sha256: 6f1dff22c4d8a25ec7812ea3a96cb53bbf17713140ad1506a6f2efedc9d401c3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: deficient controls without maintenance treatment
+    time:
+      label: 30-day follow-up
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: The disease control group reached its endpoint earlier than treated mice.

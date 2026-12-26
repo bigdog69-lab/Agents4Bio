@@ -1,0 +1,84 @@
+schema_version: '0.4'
+paper_id: PMC5423356
+models:
+- model_id: fah
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Fah
+      id: ENSMUSG00000030630
+    detail: homozygous Fah deficiency
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: tyrosinemia type I
+      id: MONDO:0010161
+    short_anchor: We applied our delivery strategy
+    sentence_sha256: 657f81236137f19f73b2f8da0b378858f8d5a8264c101ff087d8ef6115219c2a
+contexts:
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 8 to 10 weeks at baseline
+  model_id: fah
+- context_id: serum
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 8 to 10 weeks at baseline
+  model_id: fah
+experiments:
+- experiment_id: e01
+  locator: Figure 2b
+  assay: UNRESOLVED:longitudinal weight monitoring
+  design: prospective_cohort
+  context_id: body
+  reported_n: 3 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2b
+  assay: UNRESOLVED:survival assessment
+  design: prospective_cohort
+  context_id: body
+  reported_n: 3 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2c
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: 3 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2c
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: 3 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2c
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: 3 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

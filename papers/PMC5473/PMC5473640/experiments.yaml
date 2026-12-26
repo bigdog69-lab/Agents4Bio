@@ -1,0 +1,74 @@
+schema_version: '0.4'
+paper_id: PMC5473640
+models: []
+contexts:
+- context_id: cnv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: eight weeks at entry, choroidal neovascularization at one week
+  strain_or_population: C57BL/6J
+- context_id: function
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: eight weeks at entry, eight weeks, eyes without choroidal neovascularization
+  strain_or_population: C57BL/6J
+- context_id: cones
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: eight weeks at entry, day 42
+  strain_or_population: C57BL/6J
+experiments:
+- experiment_id: e01
+  locator: Figure 6D
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: cnv
+  reported_n: 17–18, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 6H
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: cones
+  reported_n: 4, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 6E
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 8 in Vegfa group and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 6E
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 6 in Hif1a group and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

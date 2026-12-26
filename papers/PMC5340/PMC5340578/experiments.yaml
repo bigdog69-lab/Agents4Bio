@@ -1,0 +1,719 @@
+schema_version: '0.4'
+paper_id: PMC5340578
+models:
+- model_id: ush
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Ush1c
+      id: ENSMUSG00000030838
+    detail: homozygous c.216G>A
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Usher syndrome type 1C
+      id: MONDO:0010171
+    short_anchor: Of several mouse models for
+    sentence_sha256: 85d3b78e3049305837824a24b8884d7fcbb25ee7e64a750ba23179aefcd53d26
+contexts:
+- context_id: bundle
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: first postnatal week through P18
+  model_id: ush
+- context_id: ih
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type:
+  - kind: cell_type
+    label: cochlear inner hair cell
+    id: CL:0000589
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: first postnatal week
+  model_id: ush
+- context_id: oh
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type:
+  - kind: cell_type
+    label: cochlear outer hair cell
+    id: CL:0000601
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: first postnatal week
+  model_id: ush
+- context_id: utr
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: utricle of membranous labyrinth
+    id: UBERON:0001853
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: P5 to P7
+  model_id: ush
+- context_id: older
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type:
+  - kind: cell_type
+    label: cochlear inner hair cell
+    id: CL:0000589
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: P14 to P16 equivalent
+  model_id: ush
+- context_id: ab
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 6 weeks to 6 months
+  model_id: ush
+- context_id: bal
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 4 to 6 weeks
+  model_id: ush
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 weeks
+  model_id: ush
+- context_id: follow
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 months
+  model_id: ush
+experiments:
+- experiment_id: e01
+  locator: Figure 1d-f
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: bundle
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1g-k
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: bundle
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Supplementary Figure 1
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: bundle
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2b
+  assay: UNRESOLVED:FM1-43 uptake imaging
+  design: cross_sectional
+  context_id: oh
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Results, neonatal hair cell function
+  assay: UNRESOLVED:FM1-43 uptake imaging
+  design: cross_sectional
+  context_id: ih
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2c
+  assay: UNRESOLVED:FM1-43 uptake imaging
+  design: cross_sectional
+  context_id: utr
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2c
+  assay: UNRESOLVED:FM1-43 uptake imaging
+  design: cross_sectional
+  context_id: utr
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2d
+  assay: CHMO:0000107
+  design: cross_sectional
+  context_id: utr
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2g
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: oh
+  reported_n: 24 mutant and 9 control cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2g
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: ih
+  reported_n: 19 mutant and 21 control cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2h
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: utr
+  reported_n: 9 mutant and 8 control cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 2h
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: utr
+  reported_n: 6 mutant cells by text, 5 in plot, 8 comparator
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Results, bundle disorganization
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: oh
+  reported_n: 9 severe and 15 better preserved cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure 2b
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: oh
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figure 2g
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: ih
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Supplementary Figure 2c-e and 2h-j
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: bundle
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure 2c-e and 2h-j
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: bundle
+  reported_n: cell counts unspecified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4c
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: older
+  reported_n: 15 treated and 8 untreated cells from one animal per group
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4c
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: older
+  reported_n: 15 treated and 16 heterozygote cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 4c
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: older
+  reported_n: 7 treated and 8 untreated cells from one animal per group
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 4c
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: older
+  reported_n: 7 treated and 16 heterozygote cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 5b
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 13 homozygotes and 12 heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 5b
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 4 treated and 12 untreated heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 5b
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 25 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 5b
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 11 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 5d
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ab
+  reported_n: 8 at 3 months and 7 at 6 months
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 5c
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: ab
+  reported_n: 13 homozygotes and 12 heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 5c
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: ab
+  reported_n: 4 treated and 12 untreated heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 5c
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: ab
+  reported_n: 25 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 5c
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: ab
+  reported_n: 11 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 5e
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: prospective_cohort
+  context_id: ab
+  reported_n: 8 at 3 months and 7 at 6 months
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 5b
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 12 treated and 13 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 5d
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ab
+  reported_n: 8 responders
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 5d
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ab
+  reported_n: 8 responders
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 5e
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: prospective_cohort
+  context_id: ab
+  reported_n: 8 responders
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Supplementary Figure 4
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 5 responders and 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Supplementary Figure 4
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ab
+  reported_n: 5 responders and 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 6a
+  assay: UNRESOLVED:acoustic startle response
+  design: cross_sectional
+  context_id: bal
+  reported_n: 9 treated and 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 6a
+  assay: UNRESOLVED:acoustic startle response
+  design: cross_sectional
+  context_id: bal
+  reported_n: 9 treated and 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 6a
+  assay: UNRESOLVED:acoustic startle response
+  design: cross_sectional
+  context_id: bal
+  reported_n: 5 treated and 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Figure 6a
+  assay: UNRESOLVED:acoustic startle response
+  design: cross_sectional
+  context_id: bal
+  reported_n: 5 treated and 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Figure 6a
+  assay: UNRESOLVED:acoustic startle response
+  design: cross_sectional
+  context_id: bal
+  reported_n: size of first cohort unspecified, 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Figure 6b
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 7 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Figure 6b
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 11 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 6b
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 11 treated and 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 6b
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 5 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e47
+  locator: Figure 6b
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 5 treated and 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e48
+  locator: Figure 6d
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 7 homozygotes and 6 heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e49
+  locator: Figure 6d
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 12 treated and 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e50
+  locator: Figure 6d
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 15 treated and 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e51
+  locator: Figure 6d
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 18 treated and 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e52
+  locator: Figure 6e
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 7 homozygotes and 6 heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e53
+  locator: Figure 6e
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 12 treated and 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e54
+  locator: Figure 6e
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 15 treated and 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e55
+  locator: Figure 6e
+  assay: UNRESOLVED:open field test
+  design: cross_sectional
+  context_id: bal
+  reported_n: 18 treated and 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e56
+  locator: Figure 7m
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: adult
+  reported_n: 792 cells in 2 rescued ears, 1824 cells in 4 controls
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e57
+  locator: Figure 7m
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: adult
+  reported_n: 792 cells in 2 rescued ears, 1824 cells in 4 controls
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e58
+  locator: Figure 7m
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: adult
+  reported_n: 792 cells in 2 rescued ears, 1824 cells in 4 controls
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e59
+  locator: Figure 7e-h
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e60
+  locator: Figure 7i-p
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e61
+  locator: Supplementary Figure 5d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e62
+  locator: Supplementary Figure 5d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e63
+  locator: Supplementary Figure 5d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e64
+  locator: Supplementary Figure 5d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e65
+  locator: Supplementary Figure 6
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: follow
+  reported_n: 5 total, 3 long-term responders
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e66
+  locator: Supplementary Figure 6
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: follow
+  reported_n: 3 responders
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

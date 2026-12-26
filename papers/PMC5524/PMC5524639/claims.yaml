@@ -1,0 +1,302 @@
+schema_version: '0.4'
+paper_id: PMC5524639
+claims:
+- claim_id: PMC5524639.c01
+  subject:
+    kind: measured_outcome
+    label: avascular retinal area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: increase
+  context_id: oir
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 07cde9f958ed1b17a76e5bde7a22f4d953a147c4da131fd3817e0f6d16a469d7
+    short_anchor: significantly more avascular areas
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC5524639.c02
+  subject:
+    kind: measured_outcome
+    label: preretinal neovascular area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: decrease
+  context_id: oir
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 07cde9f958ed1b17a76e5bde7a22f4d953a147c4da131fd3817e0f6d16a469d7
+    short_anchor: significantly more avascular areas
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Area is the plotted metric. The narrative also refers to fewer tufts.
+- claim_id: PMC5524639.c03
+  subject:
+    kind: measured_outcome
+    label: angiographic choroidal neovascular area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: bfff51fa20f285b593b54598b5d9d58ab472794043e0b4352d6fe77a9fde73d6
+    short_anchor: there was less NV
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Between-group comparison at day 7.
+- claim_id: PMC5524639.c04
+  subject:
+    kind: measured_outcome
+    label: lectin-positive choroidal neovascular area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: bfff51fa20f285b593b54598b5d9d58ab472794043e0b4352d6fe77a9fde73d6
+    short_anchor: there was less NV
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Between-group comparison at day 7.
+- claim_id: PMC5524639.c05
+  subject:
+    kind: measured_outcome
+    label: angiographic choroidal neovascular area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: ab57b5ca14860bc7381abfc7f209b25d3dc23fe29db22d11ec236808a81a6e07
+    short_anchor: there was less CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Between-group comparison at day 14, established lesions.
+- claim_id: PMC5524639.c06
+  subject:
+    kind: measured_outcome
+    label: angiographic choroidal neovascular area
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control eyes at day 14
+  direction: 'null'
+  context_id: cnv
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: control eyes at day 7
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Within-control longitudinal comparison.
+- claim_id: PMC5524639.c07
+  subject:
+    kind: measured_outcome
+    label: angiographic choroidal neovascular area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: VEGFR2 group at day 14
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: same group at day 7
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Longitudinal contrast within the established-lesion cohort.
+- claim_id: PMC5524639.c08
+  subject:
+    kind: measured_outcome
+    label: lectin-positive choroidal neovascular area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: ab57b5ca14860bc7381abfc7f209b25d3dc23fe29db22d11ec236808a81a6e07
+    short_anchor: there was less CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Between-group comparison at day 14, established lesions.
+- claim_id: PMC5524639.c09
+  subject:
+    kind: measured_outcome
+    label: absence of detectable retinal structural damage
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: present
+  context_id: safety
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 82c0867a8eb8e8a2f2052e049edfc9f18589ac5a13e7674c46968d9e2fa768ab
+    short_anchor: detectable damage to the retina
+  significance: not_tested
+  notes: Authors report no detectable damage in the safety assessment. No independent numerical estimate in the main text.
+- claim_id: PMC5524639.c10
+  subject:
+    kind: measured_outcome
+    label: absence of detectable retinal functional impairment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: reduced ocular VEGFR2 function
+  direction: present
+  context_id: safety
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 82c0867a8eb8e8a2f2052e049edfc9f18589ac5a13e7674c46968d9e2fa768ab
+    short_anchor: detectable damage to the retina
+  significance: not_tested
+  notes: Authors report no detectable damage in the safety assessment. No independent numerical estimate in the main text.

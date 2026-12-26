@@ -1,0 +1,423 @@
+schema_version: '0.4'
+paper_id: PMC5482879
+claims:
+- claim_id: PMC5482879.c01
+  subject:
+    kind: measured_outcome
+    label: low plasma factor IX activity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: newborn mutant mice
+  direction: present
+  context_id: base
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Figure 1C-D
+    short_anchor: Newborn mice carrying the mutation
+    sentence_sha256: 6243f5233edc32d3afd9fc4848cf4ef7c9d6d0660d5fd8aea0a5da080f8ab37b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC5482879.c02
+  subject:
+    kind: measured_outcome
+    label: undetectable plasma factor IX activity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: affected second generation males
+  direction: present
+  context_id: f2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Figure 1E
+    short_anchor: DNA sequencing of a strain
+    sentence_sha256: 99fb19ec32555e83e8c6aa41b1bb9550534b948ef04bff0d5fe5b1c869957c95
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC5482879.c03
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: increase
+  context_id: base
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: We detected a significant improvement
+    sentence_sha256: b89dd4d9a36763f7c9cd22e02214db6c2ed2392f0ad6630ed32721fbda9a7b6a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+    time:
+      label: 4 to 8 weeks of follow-up
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Shared direction relative to disease controls, without pooling.
+- claim_id: PMC5482879.c04
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: decrease
+  context_id: base
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: We detected a significant improvement
+    sentence_sha256: b89dd4d9a36763f7c9cd22e02214db6c2ed2392f0ad6630ed32721fbda9a7b6a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC5482879.c05
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: decrease
+  context_id: base
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: (c,d) Blood coagulation assessed by
+    sentence_sha256: e0c61c84dd5dcf81cc83982059a0bdbcfc28706ec81aca21e3f15eb87f425687
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC5482879.c06
+  subject:
+    kind: measured_outcome
+    label: blood loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: decrease
+  context_id: tail
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: We detected a significant improvement
+    sentence_sha256: b89dd4d9a36763f7c9cd22e02214db6c2ed2392f0ad6630ed32721fbda9a7b6a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC5482879.c07
+  subject:
+    kind: measured_outcome
+    label: blood loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: decrease
+  context_id: tail
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: (c,d) Blood coagulation assessed by
+    sentence_sha256: e0c61c84dd5dcf81cc83982059a0bdbcfc28706ec81aca21e3f15eb87f425687
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC5482879.c08
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: decrease
+  context_id: second
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: FIX:C gradually increased to 11.7-39.6%
+    sentence_sha256: 548ee6d53698d671180ac8915747fba5b144c5419dab8ff74ae672ef1f80cccc
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Both treated groups differed from affected controls.
+- claim_id: PMC5482879.c09
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: decrease
+  context_id: second
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: (c) Activated partial thromboplastin time
+    sentence_sha256: 61c63393de772f33ddc7f48625d5664b3784a4df283dce10797bbd22015c49a4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC5482879.c10
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice through week 16
+  direction: 'null'
+  context_id: base
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: (f) AAV8-SaCas9 (intron 1) and
+    sentence_sha256: 966c24a452172958b48f10560d45a30efc0e5d611331eeebeecf46cb2a433c77
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: week 4 level
+  notes: The profile is visually stable. No inferential test reported.
+- claim_id: PMC5482879.c11
+  subject:
+    kind: measured_outcome
+    label: plasma antithrombin activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: decrease
+  context_id: coag
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Plasma AT activity (AT:C) clearly
+    sentence_sha256: fdeaab8af2e85759f3dfe95b9dfe228a199fbe7ec1dbc05c6d79837c74243b3a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: pretreatment
+    time:
+      label: weeks 2 through 8
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: All three assessments differed from baseline.
+- claim_id: PMC5482879.c12
+  subject:
+    kind: measured_outcome
+    label: fibrin formation signal
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: increase
+  context_id: fibrin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c-d
+    short_anchor: AT reduction improved fibrin formation
+    sentence_sha256: 433b54ee059207739e0e1a740d4cf9060126737d927888634eb72b61647d8d84
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  notes: Representative traces.
+- claim_id: PMC5482879.c13
+  subject:
+    kind: measured_outcome
+    label: fibrin formation signal
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: increase
+  context_id: fibrin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c-d
+    short_anchor: (d) Signal intensities of fibrin
+    sentence_sha256: 0308cbe85249d506f9803073003876e13f05353c9888e1285f394a62c2459d9a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  notes: Representative traces.
+- claim_id: PMC5482879.c14
+  subject:
+    kind: measured_outcome
+    label: plasma thrombin generation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: increase
+  context_id: coag
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: AT reduction improved fibrin formation
+    sentence_sha256: 433b54ee059207739e0e1a740d4cf9060126737d927888634eb72b61647d8d84
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilic mice
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
