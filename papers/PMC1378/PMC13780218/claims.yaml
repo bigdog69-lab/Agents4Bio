@@ -1,0 +1,1570 @@
+schema_version: '0.4'
+paper_id: PMC13780218
+claims:
+- claim_id: PMC13780218.c001
+  subject:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Alzheimer disease
+    id: MONDO:0004975
+  direction: decrease
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - GSE222007
+  locator:
+    section: Results
+    figure_or_table: Figure 1b
+    quote: Quantitative analyses across all three human snRNA-seq datasets showed that STAT4 mRNA levels were lower in AD neurons than in control neurons (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    control_displayed_level: 1.5
+    ad_displayed_level: 1.3
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Control donors
+  notes: GSE222007 neuronal expression levels and significance threshold from the printed values and legend.
+- claim_id: PMC13780218.c002
+  subject:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Alzheimer disease
+    id: MONDO:0004975
+  direction: decrease
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - GSE188545
+  locator:
+    section: Results
+    figure_or_table: Figure 1b
+    quote: Quantitative analyses across all three human snRNA-seq datasets showed that STAT4 mRNA levels were lower in AD neurons than in control neurons (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    control_displayed_level: 1.6
+    ad_displayed_level: 1.4
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Control donors
+  notes: GSE188545 neuronal expression levels and significance threshold from the printed values and legend.
+- claim_id: PMC13780218.c003
+  subject:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Alzheimer disease
+    id: MONDO:0004975
+  direction: decrease
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - GSE157827
+  locator:
+    section: Results
+    figure_or_table: Figure 1b
+    quote: Quantitative analyses across all three human snRNA-seq datasets showed that STAT4 mRNA levels were lower in AD neurons than in control neurons (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    control_displayed_level: 1.4
+    ad_displayed_level: 1.3
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Control donors
+  notes: GSE157827 neuronal expression levels and significance threshold from the printed values and legend.
+- claim_id: PMC13780218.c004
+  subject:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  predicate: differs_between
+  object:
+    kind: other
+    label: Neurons
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: human
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cells_human
+  locator:
+    section: Results
+    figure_or_table: Figure 1c
+    quote: In both the human snRNA-seq dataset GSE222007 and the mouse scRNA-seq dataset GSE261596 generated from 3×Tg-AD and corresponding WT mice, STAT4 expression was enriched in neuronal populations relative to other major cell types (Fig.
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Other major brain cell classes
+  notes: Cell-type enrichment is descriptive.
+- claim_id: PMC13780218.c005
+  subject:
+    kind: rna
+    label: Stat4
+    id: ENSMUSG00000062939
+  predicate: differs_between
+  object:
+    kind: other
+    label: Neurons
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: sc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cells_mouse
+  locator:
+    section: Results
+    figure_or_table: Figure 1d
+    quote: In both the human snRNA-seq dataset GSE222007 and the mouse scRNA-seq dataset GSE261596 generated from 3×Tg-AD and corresponding WT mice, STAT4 expression was enriched in neuronal populations relative to other major cell types (Fig.
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Other major brain cell classes
+  notes: Cell-type enrichment is descriptive.
+- claim_id: PMC13780218.c006
+  subject:
+    kind: measured_outcome
+    label: STAT4 and NeuN colocalization
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Hippocampal neurons across the three mouse groups
+    description: Study population or comparison category reported by the authors.
+  direction: present
+  context_id: local
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - local
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    quote: In line with these transcriptomic observations, immunofluorescence analyses in the hippocampi of 3×Tg, 5×FAD, and WT mice showed colocalization of STAT4 with the neuronal marker NeuN (Fig.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13780218.c007
+  subject:
+    kind: protein
+    label: Stat4
+    id: ENSMUSG00000062939
+  predicate: differs_between
+  object:
+    kind: other
+    label: Amyloid-exposed cells
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: line
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - line
+  locator:
+    section: Results
+    figure_or_table: Figure 1f–g
+    quote: Western blot analyses showed reduced STAT4 protein levels in mouse HT22 neuronal cells after Aβ exposure (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c008
+  subject:
+    kind: protein
+    label: Stat4
+    id: ENSMUSG00000062939
+  predicate: differs_between
+  object:
+    kind: other
+    label: Amyloid-exposed cells
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  locator:
+    section: Results
+    figure_or_table: Figure 1h–i
+    quote: A similar reduction was observed in mouse primary neurons derived from WT fetal mice treated with oligomeric Aβ1-42 (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c009
+  subject:
+    kind: protein
+    label: Stat4
+    id: ENSMUSG00000062939
+  predicate: differs_between
+  object:
+    kind: other
+    label: 3×Tg mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: cohort
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ages
+  locator:
+    section: Results
+    figure_or_table: Figure 1j–m
+    quote: In vivo, western blot analyses of cortical and hippocampal tissues from 3×Tg and WT mice at 3, 6, and 9 months of age showed that STAT4 protein levels were significantly reduced in 3×Tg mice from 6 months onward (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched wild-type mice
+    time:
+      label: 6 and 9 months
+  notes: Present in both cortex and hippocampus at the two later visits. Unmarked comparisons at three months are not classified as null tests.
+- claim_id: PMC13780218.c010
+  subject:
+    kind: rna
+    label: DLG4
+    id: ENSG00000132535
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cortex
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: In the human GTEx BA9 cortex and hippocampus, STAT4 expression was positively correlated with the neuronal and synaptic markers DLG4, SYP, and RBFOX3 (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.7
+    read_from_figure: true
+    p_value: 4.4e-16
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels.
+- claim_id: PMC13780218.c011
+  subject:
+    kind: rna
+    label: SYP
+    id: ENSG00000102003
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cortex
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: In the human GTEx BA9 cortex and hippocampus, STAT4 expression was positively correlated with the neuronal and synaptic markers DLG4, SYP, and RBFOX3 (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.79
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels. The display rounds the p value to zero, so no exact p is recorded.
+- claim_id: PMC13780218.c012
+  subject:
+    kind: rna
+    label: RBFOX3
+    id: ENSG00000167281
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cortex
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    quote: In the human GTEx BA9 cortex and hippocampus, STAT4 expression was positively correlated with the neuronal and synaptic markers DLG4, SYP, and RBFOX3 (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.78
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels. The display rounds the p value to zero, so no exact p is recorded.
+- claim_id: PMC13780218.c013
+  subject:
+    kind: rna
+    label: DLG4
+    id: ENSG00000132535
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hip
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: In the human GTEx BA9 cortex and hippocampus, STAT4 expression was positively correlated with the neuronal and synaptic markers DLG4, SYP, and RBFOX3 (Fig.
+  rests_on: both
+  significance: not_reported
+  reported_stats:
+    correlation_r: 0.42
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels. The printed p value is outside the valid range and was omitted.
+- claim_id: PMC13780218.c014
+  subject:
+    kind: rna
+    label: SYP
+    id: ENSG00000102003
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hip
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: In the human GTEx BA9 cortex and hippocampus, STAT4 expression was positively correlated with the neuronal and synaptic markers DLG4, SYP, and RBFOX3 (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.44
+    read_from_figure: true
+    p_value: 2.6e-05
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels.
+- claim_id: PMC13780218.c015
+  subject:
+    kind: rna
+    label: RBFOX3
+    id: ENSG00000167281
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hip
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    quote: In the human GTEx BA9 cortex and hippocampus, STAT4 expression was positively correlated with the neuronal and synaptic markers DLG4, SYP, and RBFOX3 (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.53
+    read_from_figure: true
+    p_value: 2.7e-07
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels.
+- claim_id: PMC13780218.c016
+  subject:
+    kind: rna
+    label: CCND2
+    id: ENSG00000118971
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: bulk
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bulk
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: In addition, in the human AD dataset GSE159699, STAT4 mRNA levels were positively correlated with CCND2 and SOD1 expression (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.73
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels. The display rounds the p value to zero, so no exact p is recorded.
+- claim_id: PMC13780218.c017
+  subject:
+    kind: rna
+    label: SOD1
+    id: ENSG00000142168
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: STAT4
+    id: ENSG00000138378
+  direction: increase
+  context_id: bulk
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bulk
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: In addition, in the human AD dataset GSE159699, STAT4 mRNA levels were positively correlated with CCND2 and SOD1 expression (Fig.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    correlation_r: 0.728
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Correlation coefficients from the plotted panels. The display rounds the p value to zero, so no exact p is recorded.
+- claim_id: PMC13780218.c018
+  subject:
+    kind: measured_outcome
+    label: S-phase fraction
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - line
+  locator:
+    section: Results
+    figure_or_table: Figure 2c–d
+    quote: Flow-cytometric analysis showed a reduction in the S-phase population
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c019
+  subject:
+    kind: measured_outcome
+    label: PSD95 protein abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - line
+  locator:
+    section: Results
+    figure_or_table: Figure 2i–j
+    quote: In parallel, western blot analyses demonstrated decreased protein levels of PSD95, SYP, and NeuN (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c020
+  subject:
+    kind: measured_outcome
+    label: SYP protein abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - line
+  locator:
+    section: Results
+    figure_or_table: Figure 2i–j
+    quote: In parallel, western blot analyses demonstrated decreased protein levels of PSD95, SYP, and NeuN (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c021
+  subject:
+    kind: measured_outcome
+    label: NeuN protein abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - line
+  locator:
+    section: Results
+    figure_or_table: Figure 2i–j
+    quote: In parallel, western blot analyses demonstrated decreased protein levels of PSD95, SYP, and NeuN (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c022
+  subject:
+    kind: measured_outcome
+    label: PSD95 protein abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  locator:
+    section: Results
+    figure_or_table: Figure 2e–f
+    quote: reduced PSD95, SYP, and NeuN protein levels (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c023
+  subject:
+    kind: measured_outcome
+    label: SYP protein abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  locator:
+    section: Results
+    figure_or_table: Figure 2e–f
+    quote: reduced PSD95, SYP, and NeuN protein levels (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c024
+  subject:
+    kind: measured_outcome
+    label: NeuN protein abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  locator:
+    section: Results
+    figure_or_table: Figure 2e–f
+    quote: reduced PSD95, SYP, and NeuN protein levels (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c025
+  subject:
+    kind: measured_outcome
+    label: Dendritic complexity
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  locator:
+    section: Results
+    figure_or_table: Figure 2g–h
+    quote: Sholl analysis demonstrated reduced dendritic complexity in primary neurons
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+- claim_id: PMC13780218.c026
+  subject:
+    kind: measured_outcome
+    label: Early apoptotic fraction
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - viability
+  locator:
+    section: Results
+    figure_or_table: Figure 4c–d
+    quote: At the same time point, Annexin V analysis did not show a statistically significant increase in apoptotic cells relative to the corresponding control group (Fig.
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+    time:
+      label: Early observation
+- claim_id: PMC13780218.c027
+  subject:
+    kind: measured_outcome
+    label: S-phase fraction
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - viability
+  locator:
+    section: Results
+    figure_or_table: Figure 4e–f
+    quote: Flow-cytometric analysis showed a reduction in the S-phase fraction (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+    time:
+      label: Late observation
+- claim_id: PMC13780218.c028
+  subject:
+    kind: measured_outcome
+    label: Apoptotic fraction
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: line
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - viability
+  locator:
+    section: Results
+    figure_or_table: Figure 4g–h
+    quote: In parallel, Annexin V staining showed increased apoptosis
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched control cells
+    time:
+      label: Late observation
+- claim_id: PMC13780218.c029
+  subject:
+    kind: measured_outcome
+    label: Hippocampal 4HNE signal
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5a–b and 5e–f
+    quote: was not associated with a comparable increase at 4 weeks, whereas a clear increase was observed at 8 weeks
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+  notes: The early comparison is described in the article as lacking a comparable increase.
+- claim_id: PMC13780218.c030
+  subject:
+    kind: measured_outcome
+    label: Hippocampal 4HNE signal
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5a–b and 5e–f
+    quote: was not associated with a comparable increase at 4 weeks, whereas a clear increase was observed at 8 weeks
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 8 weeks
+- claim_id: PMC13780218.c031
+  subject:
+    kind: measured_outcome
+    label: Hippocampal apoptotic cell fraction
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5i–j
+    quote: In 3×Tg mice, the number of apoptotic cells was elevated after 8 weeks of STAT4 overexpression, but not at 4 weeks (Fig.
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+- claim_id: PMC13780218.c032
+  subject:
+    kind: measured_outcome
+    label: Hippocampal apoptotic cell fraction
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5i–j
+    quote: In 3×Tg mice, the number of apoptotic cells was elevated after 8 weeks of STAT4 overexpression, but not at 4 weeks (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 8 weeks
+- claim_id: PMC13780218.c033
+  subject:
+    kind: measured_outcome
+    label: Phosphorylated p53 abundance
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5m–n
+    quote: Western blot analyses of hippocampal lysates further showed that p-p53 and cleaved caspase-9 were significantly increased at 8 weeks but not at 4 weeks
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+- claim_id: PMC13780218.c034
+  subject:
+    kind: measured_outcome
+    label: Phosphorylated p53 abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5m–n
+    quote: Western blot analyses of hippocampal lysates further showed that p-p53 and cleaved caspase-9 were significantly increased at 8 weeks but not at 4 weeks
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 8 weeks
+- claim_id: PMC13780218.c035
+  subject:
+    kind: measured_outcome
+    label: Cleaved caspase-9 abundance
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5m–n
+    quote: Western blot analyses of hippocampal lysates further showed that p-p53 and cleaved caspase-9 were significantly increased at 8 weeks but not at 4 weeks
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+- claim_id: PMC13780218.c036
+  subject:
+    kind: measured_outcome
+    label: Cleaved caspase-9 abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5m–n
+    quote: Western blot analyses of hippocampal lysates further showed that p-p53 and cleaved caspase-9 were significantly increased at 8 weeks but not at 4 weeks
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 8 weeks
+- claim_id: PMC13780218.c037
+  subject:
+    kind: measured_outcome
+    label: Tau phosphorylation
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group at later follow-up
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 5m–n
+    quote: phosphorylation of tau at Ser202/Thr205 and Ser396 at the 8-week time point compared to the earlier 4 weeks (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Same study arm at four weeks
+    time:
+      label: 8 weeks
+- claim_id: PMC13780218.c038
+  subject:
+    kind: measured_outcome
+    label: Hippocampal oxidative injury
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 5c–d and 5g–h
+    quote: Instead, the trajectory was delayed, with oxidative stress-, apoptosis-, and tau-associated changes becoming detectable after 12 weeks of STAT4 overexpression, rather than at the 4- or 8-week time points (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The authors describe delayed emergence in wild-type mice.
+- claim_id: PMC13780218.c039
+  subject:
+    kind: measured_outcome
+    label: Hippocampal apoptosis
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 5k–l
+    quote: Instead, the trajectory was delayed, with oxidative stress-, apoptosis-, and tau-associated changes becoming detectable after 12 weeks of STAT4 overexpression, rather than at the 4- or 8-week time points (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The authors describe delayed emergence in wild-type mice.
+- claim_id: PMC13780218.c040
+  subject:
+    kind: measured_outcome
+    label: Tau phosphorylation
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 5o–p
+    quote: Instead, the trajectory was delayed, with oxidative stress-, apoptosis-, and tau-associated changes becoming detectable after 12 weeks of STAT4 overexpression, rather than at the 4- or 8-week time points (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The authors describe delayed emergence in wild-type mice.
+- claim_id: PMC13780218.c041
+  subject:
+    kind: measured_outcome
+    label: Amyloid plaque burden
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 6a–b and 6d–e
+    quote: was associated with reduced Aβ plaque burden, as assessed by 6E10 immunostaining and immunohistochemistry (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+- claim_id: PMC13780218.c042
+  subject:
+    kind: measured_outcome
+    label: Soluble amyloid beta 1–42 level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: adbrain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adbrain
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    quote: 6a, b, d, e), and with lower levels of soluble Aβ1-42 measured by ELISA (Fig. 6g).
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+- claim_id: PMC13780218.c043
+  subject:
+    kind: measured_outcome
+    label: Minimal amyloid plaque burden
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Wild-type groups
+    description: Study population or comparison category reported by the authors.
+  direction: present
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 6c and 6f
+    quote: As expected, WT mice showed minimal Aβ burden across groups (Fig.
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13780218.c044
+  subject:
+    kind: measured_outcome
+    label: Dendritic spine density
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: adhist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - adhist
+  locator:
+    section: Results
+    figure_or_table: Figure 6i–j
+    quote: Golgi staining showed that the dendritic spine density in hippocampal neurons was increased
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+- claim_id: PMC13780218.c045
+  subject:
+    kind: measured_outcome
+    label: Dendritic spine density
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 6k–l
+  rests_on: figure
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+  notes: The chart marks higher density in the first follow-up group than in controls.
+- claim_id: PMC13780218.c046
+  subject:
+    kind: measured_outcome
+    label: Synaptophysin abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 6p–q
+    quote: Similar preservation of synaptic and neuronal markers was observed in WT mice, including at the 12-week time point (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The text reports preservation of the neuronal and synaptic markers. Panel q indicates the direction.
+- claim_id: PMC13780218.c047
+  subject:
+    kind: measured_outcome
+    label: NeuN abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 6p–q
+    quote: Similar preservation of synaptic and neuronal markers was observed in WT mice, including at the 12-week time point (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The text reports preservation of the neuronal and synaptic markers. Panel q indicates the direction.
+- claim_id: PMC13780218.c048
+  subject:
+    kind: measured_outcome
+    label: PSD95 abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wthist
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wthist
+  locator:
+    section: Results
+    figure_or_table: Figure 6p–q
+    quote: Similar preservation of synaptic and neuronal markers was observed in WT mice, including at the 12-week time point (Fig.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The text reports preservation of the neuronal and synaptic markers. Panel q indicates the direction.
+- claim_id: PMC13780218.c049
+  subject:
+    kind: measured_outcome
+    label: Escape latency
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: admemory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - admemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    quote: associated with improved spatial learning at the early time point
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: Early follow-up
+  notes: The direction follows shorter latencies during training. The text reports less benefit later.
+- claim_id: PMC13780218.c050
+  subject:
+    kind: measured_outcome
+    label: Novel object preference
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: admemory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - admemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7g
+    quote: was also associated with improved behavioral performance at the 4-week time point compared to control groups.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+- claim_id: PMC13780218.c051
+  subject:
+    kind: measured_outcome
+    label: Novel object preference
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: admemory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - admemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7g
+    quote: this improvement was reduced, although the novel object preference was still significantly higher
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 8 weeks
+  notes: The reported improvement over controls was smaller than at the earlier follow-up.
+- claim_id: PMC13780218.c052
+  subject:
+    kind: measured_outcome
+    label: Escape latency
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: wtmemory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtmemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7e
+    quote: the difference did not reach statistical significance.
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The numerical difference did not reach significance.
+- claim_id: PMC13780218.c053
+  subject:
+    kind: measured_outcome
+    label: Novel object preference
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wtmemory
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtmemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7h
+  rests_on: figure
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 4 weeks
+- claim_id: PMC13780218.c054
+  subject:
+    kind: measured_outcome
+    label: Novel object preference
+  predicate: differs_between
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: wtmemory
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtmemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7h
+  rests_on: figure
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 8 weeks
+- claim_id: PMC13780218.c055
+  subject:
+    kind: measured_outcome
+    label: Novel object preference
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher STAT4 group
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: wtmemory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wtmemory
+  locator:
+    section: Results
+    figure_or_table: Figure 7h
+    quote: this difference did not reach statistical significance.
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding control mice
+    time:
+      label: 12 weeks
+  notes: The numerical increase did not reach significance.
