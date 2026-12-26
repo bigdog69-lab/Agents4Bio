@@ -1,0 +1,1213 @@
+schema_version: '0.4'
+paper_id: PMC7401909
+claims:
+- claim_id: PMC7401909.c01
+  subject:
+    kind: protein
+    label: Rpgr
+    id: ENSMUSG00000031174
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: wild-type mice connecting cilia at 6 months
+  direction: present
+  context_id: wt
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Expression and localization of Rpgr
+    sentence_sha256: 7e9e118c750ae080594d28f928dee27b5b4a3bca8fdfcf3130673c9f4342fff4
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7401909.c02
+  subject:
+    kind: protein
+    label: Rpgr
+    id: ENSMUSG00000031174
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: Rpgr-null mice connecting cilia at 6 months
+  direction: absent
+  context_id: tissue
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: No staining of Rpgr was
+    sentence_sha256: fcfc0e503bc6d7d8b7f9a9335b4d6ce1b96c77bbb7d9f09759cc5cc582597c50
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7401909.c03
+  subject:
+    kind: measured_outcome
+    label: disseminated pale spots
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Rpgr-null mice at 3 months
+  direction: present
+  context_id: eye
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Until 3 months of age,
+    sentence_sha256: c0ddd2a2c30b050c154fed400538159a1a30262d73ca1d605392c988a53482b8
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7401909.c04
+  subject:
+    kind: measured_outcome
+    label: enlarged coalescent spots
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Rpgr-null mice at 6 months
+  direction: present
+  context_id: eye
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Accompanying photoreceptor degeneration, these spots
+    sentence_sha256: d39bc9a8115460576542f0e6fbb87733f58326f34200a72ebc4f2e08d36c99e7
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7401909.c05
+  subject:
+    kind: measured_outcome
+    label: pigment deposition with fewer spots
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Rpgr-null mice at 12 months
+  direction: present
+  context_id: eye
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: By 12 months of age,
+    sentence_sha256: 857f5c0f533b92e0c102514b158f7d118072057d1a5a22b04eebb860066bf4df
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7401909.c06
+  subject:
+    kind: measured_outcome
+    label: gross retinal morphology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: 'null'
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Until 3 months of age,
+    sentence_sha256: 01be1bec2540a0a9278fa704cb0204be346de4acce4425fdfa6879eb9c4eccb9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+  notes: The authors also note a subtle loss of photoreceptors.
+- claim_id: PMC7401909.c07
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Measurements of ONL thickness across
+    sentence_sha256: bea732b0835ccd39e7e335a62b3c78f1a081e38f7d07c54c66c9d712de8d4759
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+  notes: No specific significance designation for this age across the sampled locations.
+- claim_id: PMC7401909.c08
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Measurements of ONL thickness across
+    sentence_sha256: bea732b0835ccd39e7e335a62b3c78f1a081e38f7d07c54c66c9d712de8d4759
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+  notes: No specific significance designation for this age across the sampled locations.
+- claim_id: PMC7401909.c09
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Measurements of ONL thickness across
+    sentence_sha256: bea732b0835ccd39e7e335a62b3c78f1a081e38f7d07c54c66c9d712de8d4759
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+  notes: No specific significance designation for this age across the sampled locations.
+- claim_id: PMC7401909.c10
+  subject:
+    kind: measured_outcome
+    label: scotopic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: eye
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: At 3 months, dark-adapted ERGs
+    sentence_sha256: c46c1172461d3ac93ebfc64d3b5464c7750614c35e13d950467157e6c76c57cc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+- claim_id: PMC7401909.c11
+  subject:
+    kind: measured_outcome
+    label: scotopic a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: eye
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: (E) ERG intensity-response of dark-adapted
+    sentence_sha256: bb9e90825694ba4def3ddfc6d8340b4e8225c91080aeab45724e6286fbbca6e3
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+  reported_stats:
+    read_from_figure: true
+  notes: Significant at multiple intensities, with variation across stimuli.
+- claim_id: PMC7401909.c12
+  subject:
+    kind: measured_outcome
+    label: scotopic a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: eye
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: At 6 months, ERG amplitudes,
+    sentence_sha256: 3a2834acc0f52be142f9bbd1dc0f044153d2da9642f59d77ae13e238b07aec3d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+  notes: Responses nearly undetectable.
+- claim_id: PMC7401909.c13
+  subject:
+    kind: measured_outcome
+    label: scotopic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: eye
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: (E) ERG intensity-response of dark-adapted
+    sentence_sha256: bb9e90825694ba4def3ddfc6d8340b4e8225c91080aeab45724e6286fbbca6e3
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+  reported_stats:
+    read_from_figure: true
+  notes: Significant at multiple intensities, with variation across stimuli.
+- claim_id: PMC7401909.c14
+  subject:
+    kind: measured_outcome
+    label: scotopic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: eye
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: At 6 months, ERG amplitudes,
+    sentence_sha256: 3a2834acc0f52be142f9bbd1dc0f044153d2da9642f59d77ae13e238b07aec3d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+  notes: Responses nearly undetectable.
+- claim_id: PMC7401909.c15
+  subject:
+    kind: measured_outcome
+    label: photopic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: eye
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: (E) ERG intensity-response of dark-adapted
+    sentence_sha256: bb9e90825694ba4def3ddfc6d8340b4e8225c91080aeab45724e6286fbbca6e3
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+  reported_stats:
+    read_from_figure: true
+  notes: Significant at multiple intensities, with variation across stimuli.
+- claim_id: PMC7401909.c16
+  subject:
+    kind: measured_outcome
+    label: rhodopsin outer segment labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: 'null'
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: At 3 months of age,
+    sentence_sha256: a9607aeef4718dfe76e367a0296e1bd8ae3457c13d5edf1e6cae870975803799
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+  notes: Similar pattern, more diffuse signal.
+- claim_id: PMC7401909.c17
+  subject:
+    kind: measured_outcome
+    label: rhodopsin outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: In 6-month-old Rpgr KO mice,
+    sentence_sha256: e4202ec22664fdf0514a335e458b5df5e19ae0d7a992db2d17fac8db6caf80b8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+- claim_id: PMC7401909.c18
+  subject:
+    kind: measured_outcome
+    label: rhodopsin outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: In 12-month-old Rpgr KO mice,
+    sentence_sha256: 67b51ff946e3dd931cfbf7cc1d674b57b181aabf5b26e394359d708867e07ba8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c19
+  subject:
+    kind: measured_outcome
+    label: PNA outer segment labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: 'null'
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: At 3 months of age,
+    sentence_sha256: a9607aeef4718dfe76e367a0296e1bd8ae3457c13d5edf1e6cae870975803799
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+  notes: Similar pattern, more diffuse signal.
+- claim_id: PMC7401909.c20
+  subject:
+    kind: measured_outcome
+    label: PNA outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: In 6-month-old Rpgr KO mice,
+    sentence_sha256: e4202ec22664fdf0514a335e458b5df5e19ae0d7a992db2d17fac8db6caf80b8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+- claim_id: PMC7401909.c21
+  subject:
+    kind: measured_outcome
+    label: PNA outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: In 12-month-old Rpgr KO mice,
+    sentence_sha256: 67b51ff946e3dd931cfbf7cc1d674b57b181aabf5b26e394359d708867e07ba8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c22
+  subject:
+    kind: measured_outcome
+    label: M-opsin outer segment labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: 'null'
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: At 3 months of age,
+    sentence_sha256: a9607aeef4718dfe76e367a0296e1bd8ae3457c13d5edf1e6cae870975803799
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+  notes: Similar pattern, more diffuse signal.
+- claim_id: PMC7401909.c23
+  subject:
+    kind: measured_outcome
+    label: M-opsin outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In 6-month-old Rpgr KO mice,
+    sentence_sha256: e4202ec22664fdf0514a335e458b5df5e19ae0d7a992db2d17fac8db6caf80b8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+- claim_id: PMC7401909.c24
+  subject:
+    kind: measured_outcome
+    label: M-opsin outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In 12-month-old Rpgr KO mice,
+    sentence_sha256: 67b51ff946e3dd931cfbf7cc1d674b57b181aabf5b26e394359d708867e07ba8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c25
+  subject:
+    kind: measured_outcome
+    label: S-opsin outer segment labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: 'null'
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: At 3 months of age,
+    sentence_sha256: a9607aeef4718dfe76e367a0296e1bd8ae3457c13d5edf1e6cae870975803799
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 3 months
+  notes: Similar pattern, more diffuse signal.
+- claim_id: PMC7401909.c26
+  subject:
+    kind: measured_outcome
+    label: S-opsin outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In 6-month-old Rpgr KO mice,
+    sentence_sha256: e4202ec22664fdf0514a335e458b5df5e19ae0d7a992db2d17fac8db6caf80b8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 6 months
+- claim_id: PMC7401909.c27
+  subject:
+    kind: measured_outcome
+    label: S-opsin outer segment labeling
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rpgr-null mice
+  direction: decrease
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In 12-month-old Rpgr KO mice,
+    sentence_sha256: 67b51ff946e3dd931cfbf7cc1d674b57b181aabf5b26e394359d708867e07ba8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c28
+  subject:
+    kind: measured_outcome
+    label: photoreceptor nuclear layers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: Up to nine layers of
+    sentence_sha256: bb83f40d91da1f28fee2d561caab937e302e02712b440dda6c6be02d378133db
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 12 months
+  reported_stats:
+    maximum_rows: 9
+    comparison_rows: 4
+- claim_id: PMC7401909.c29
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The ONL of the treated
+    sentence_sha256: 47f2e08a409f7ef8fbc6734a2abd1ed8cc886e95f9799592304a07aee6eedaa3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c30
+  subject:
+    kind: measured_outcome
+    label: photoreceptor nuclei per 100 micrometers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The density of photoreceptors in
+    sentence_sha256: 614e0ac90958f321591f63ef96389877b1c627d039985aea45ac475560cc6cb9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 12 months
+  reported_stats:
+    nuclei_per_100_um: 316
+    comparison_nuclei_per_100_um: 128
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Reported counts retained instead of the ambiguous fold-change phrasing.
+- claim_id: PMC7401909.c31
+  subject:
+    kind: measured_outcome
+    label: PNA-positive cell abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: (D) Restoration of Rpgr protein
+    sentence_sha256: 6998567694302beeddd9b8249ae44d92ca81d4d08c501404b4d2b9278668e583
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c32
+  subject:
+    kind: measured_outcome
+    label: M-opsin-positive cell abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: (D) Restoration of Rpgr protein
+    sentence_sha256: 6998567694302beeddd9b8249ae44d92ca81d4d08c501404b4d2b9278668e583
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 12 months
+- claim_id: PMC7401909.c33
+  subject:
+    kind: measured_outcome
+    label: PNA labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: 'null'
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Both PNA and M-opsin expression
+    sentence_sha256: c3424bcd05f9932c0065583317c46f880027e2a6b86c71f4834eff750e93c906
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-month untreated mutant retina
+    time:
+      label: 12 months
+  notes: Qualitative comparison to a younger age group.
+- claim_id: PMC7401909.c34
+  subject:
+    kind: measured_outcome
+    label: M-opsin labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: 'null'
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Both PNA and M-opsin expression
+    sentence_sha256: c3424bcd05f9932c0065583317c46f880027e2a6b86c71f4834eff750e93c906
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-month untreated mutant retina
+    time:
+      label: 12 months
+  notes: Qualitative comparison to a younger age group.
+- claim_id: PMC7401909.c35
+  subject:
+    kind: measured_outcome
+    label: photoreceptor nuclei per 100 micrometers
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: The density of photoreceptors in
+    sentence_sha256: d647e64c6859cb751395ea64ee3b7d720985519c96936d5025b3529049c94cbd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 18 months
+  reported_stats:
+    nuclei_per_100_um: 261
+    comparison_nuclei_per_100_um: 87
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7401909.c36
+  subject:
+    kind: measured_outcome
+    label: rhodopsin-positive cell abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: (D) More numbers of ID4,
+    sentence_sha256: a06308b4aaeb3952bc38b0a67555b2bf8775a66b3ece0f0764ccf0bff663b2aa
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 18 months
+- claim_id: PMC7401909.c37
+  subject:
+    kind: measured_outcome
+    label: PNA-positive cell abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: (D) More numbers of ID4,
+    sentence_sha256: a06308b4aaeb3952bc38b0a67555b2bf8775a66b3ece0f0764ccf0bff663b2aa
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 18 months
+- claim_id: PMC7401909.c38
+  subject:
+    kind: measured_outcome
+    label: M-opsin-positive cell abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: increase
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: (D) More numbers of ID4,
+    sentence_sha256: a06308b4aaeb3952bc38b0a67555b2bf8775a66b3ece0f0764ccf0bff663b2aa
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated region of the same eye
+    time:
+      label: 18 months
+- claim_id: PMC7401909.c39
+  subject:
+    kind: measured_outcome
+    label: rhodopsin labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: 'null'
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Both PNA and M-cone expression
+    sentence_sha256: da9b4b7f8bedf79ca8c4de9fb8977ff30a0a6164bb9b69c70d218761ee123b6e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 3-month untreated mutant retina
+    time:
+      label: 18 months
+  notes: Qualitative comparison to a younger age group.
+- claim_id: PMC7401909.c40
+  subject:
+    kind: measured_outcome
+    label: PNA labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: 'null'
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Both PNA and M-cone expression
+    sentence_sha256: da9b4b7f8bedf79ca8c4de9fb8977ff30a0a6164bb9b69c70d218761ee123b6e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-month untreated mutant retina
+    time:
+      label: 18 months
+  notes: Qualitative comparison to a younger age group.
+- claim_id: PMC7401909.c41
+  subject:
+    kind: measured_outcome
+    label: M-opsin labeling
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated retinal region
+  direction: 'null'
+  context_id: tx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Both PNA and M-cone expression
+    sentence_sha256: da9b4b7f8bedf79ca8c4de9fb8977ff30a0a6164bb9b69c70d218761ee123b6e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-month untreated mutant retina
+    time:
+      label: 18 months
+  notes: Qualitative comparison to a younger age group.
+- claim_id: PMC7401909.c42
+  subject:
+    kind: protein
+    label: Opn1sw
+    id: ENSMUSG00000058831
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: treated retinal region at 18 months
+  direction: absent
+  context_id: tx
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: However, we did not detect
+    sentence_sha256: 0a986828854d224995a98c66652f4eee4d8e40d7e594482fe5fff95ec7714cd2
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7401909.c43
+  subject:
+    kind: protein
+    label: Opn1sw
+    id: ENSMUSG00000058831
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated region of the same eye at 18 months
+  direction: absent
+  context_id: tx
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: However, we did not detect
+    sentence_sha256: 0a986828854d224995a98c66652f4eee4d8e40d7e594482fe5fff95ec7714cd2
+  significance: not_tested
+  claim_type: qualitative_result

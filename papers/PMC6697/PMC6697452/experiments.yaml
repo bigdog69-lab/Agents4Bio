@@ -1,0 +1,286 @@
+schema_version: '0.4'
+paper_id: PMC6697452
+models:
+- model_id: dmsxl
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: DMPK
+      taxon: NCBITaxon:9606
+      id: ENSG00000104936
+    detail: expansion allele in DMSXL mice
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: myotonic dystrophy type 1
+      id: MONDO:0008056
+    short_anchor: To assess whether the CRISPR-SaCas9
+    sentence_sha256: c85618f4959f7ccd5ca1e75c9195b818870cef6db1f8d6d2a625ae2335978a67
+contexts:
+- context_id: d
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks of follow-up
+  model_id: dmsxl
+- context_id: w
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks of follow-up
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: myoblast
+    id: CL:0000056
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: myoblasts
+  disease_state:
+    kind: disease
+    label: myotonic dystrophy type 1
+    id: MONDO:0008056
+- context_id: t
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: differentiated myotubes
+  disease_state:
+    kind: disease
+    label: myotonic dystrophy type 1
+    id: MONDO:0008056
+experiments:
+- experiment_id: e01
+  locator: Figure 2D
+  assay: UNRESOLVED:RNA fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: b
+  reported_n: 3 biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3A
+  assay: UNRESOLVED:RNA fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: b
+  reported_n: representative clone
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 versus 6 replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 versus 6 replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 versus 6 replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 replicates per clone versus 6 controls
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4
+  assay: OBI:0001361
+  design: cross_sectional
+  context_id: t
+  reported_n: 3 versus 6 replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 7B
+  assay: UNRESOLVED:RNA fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: d
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 7C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: d
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Results, muscle histology
+  assay: UNRESOLVED:muscle histopathology
+  design: cross_sectional
+  context_id: d
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 7C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: w
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Results, muscle histology
+  assay: UNRESOLVED:muscle histopathology
+  design: cross_sectional
+  context_id: w
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

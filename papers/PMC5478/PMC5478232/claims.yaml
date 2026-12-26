@@ -1,0 +1,137 @@
+schema_version: '0.4'
+paper_id: PMC5478232
+claims:
+- claim_id: PMC5478232.c01
+  subject:
+    kind: measured_outcome
+    label: body weight loss
+    id: EFO:0005245
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah-null mice
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: Importantly, the Fah−/− mice receiving
+    sentence_sha256: 2a86126e43c85552519d1a1c68b95ad0568b928b2041b898f84e465a0d45aaa2
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Fah-null comparison group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Relative body weight diverged in the latter part of the observation period.
+- claim_id: PMC5478232.c02
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah-null mice
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Importantly, 5 of the 6
+    sentence_sha256: ef606a3f27d43250352ab2f501adb7ad20eae987ace69ebb9a86781eca493092
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Fah-null comparison group
+  reported_stats:
+    numerator: 5
+    denominator: 6
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Five survivors in the treated group. No remaining controls at the endpoint.
+- claim_id: PMC5478232.c03
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah-null mice
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Moreover, the Fah-corrected mice showed
+    sentence_sha256: 62da856e0622c47bd7bc389a7db0e5c97468737ad0255b77d3f6c32f38ec3d70
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Fah-null comparison group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC5478232.c04
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah-null mice
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: Moreover, the Fah-corrected mice showed
+    sentence_sha256: 62da856e0622c47bd7bc389a7db0e5c97468737ad0255b77d3f6c32f38ec3d70
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Fah-null comparison group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001

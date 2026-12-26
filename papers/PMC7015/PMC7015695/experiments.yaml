@@ -1,0 +1,152 @@
+schema_version: '0.4'
+paper_id: PMC7015695
+models:
+- model_id: spf
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Otc
+      id: ENSMUSG00000031173
+    detail: spf-ash allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: ornithine transcarbamylase deficiency
+      id: MONDO:0010703
+    short_anchor: To further assess the impact
+    sentence_sha256: 9c4368e0d8aba6ed54d50527adea97f28e755ac33a49be464d831edd0d3e4be8
+contexts:
+- context_id: pl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 7–8 weeks
+  model_id: spf
+- context_id: life
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 7–8 weeks
+  model_id: spf
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 3 or 8 weeks
+  model_id: spf
+experiments:
+- experiment_id: e01
+  locator: Figure 2F
+  assay: EFO:0022947
+  design: cross_sectional
+  context_id: liv
+  reported_n: 6 treated versus 8 wild-type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2F
+  assay: EFO:0022947
+  design: cross_sectional
+  context_id: liv
+  reported_n: 8 treated versus 8 wild-type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3A
+  assay: UNRESOLVED:ammonia concentration assay
+  design: cross_sectional
+  context_id: pl
+  reported_n: 15 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3A
+  assay: UNRESOLVED:ammonia concentration assay
+  design: cross_sectional
+  context_id: pl
+  reported_n: 13 versus 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3A
+  assay: UNRESOLVED:ammonia concentration assay
+  design: cross_sectional
+  context_id: pl
+  reported_n: 12 versus 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3A
+  assay: UNRESOLVED:ammonia concentration assay
+  design: cross_sectional
+  context_id: pl
+  reported_n: 12 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3B
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: life
+  reported_n: 18
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3B
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: life
+  reported_n: 17
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3B
+  assay: OBI:0000699
+  design: cross_sectional
+  context_id: life
+  reported_n: 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3B
+  assay: OBI:0000699
+  design: cross_sectional
+  context_id: life
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 3B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: life
+  reported_n: 15 versus 18
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

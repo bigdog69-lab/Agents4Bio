@@ -1,0 +1,1919 @@
+schema_version: '0.4'
+paper_id: PMC9889087
+claims:
+- claim_id: PMC9889087.c01
+  subject:
+    kind: protein
+    label: PLA2G6
+    id: ENSG00000184381
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: healthy control cells
+  direction: present
+  context_id: ips
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: This antibody recognizes a band
+    sentence_sha256: b6ca3b8e8b42f48e1939f08885935f54268a8baed573627196f5352038091e87
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c02
+  subject:
+    kind: protein
+    label: PLA2G6
+    id: ENSG00000184381
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: absent
+  context_id: ips
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: Moreover, this band was absent
+    sentence_sha256: 7dbe3cc8b35dd8b3ca9c13529882a6a44046b43ff499d017d0de5c8c9f77a6d8
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c03
+  subject:
+    kind: protein
+    label: PLA2G6
+    id: ENSG00000184381
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: healthy control cells
+  direction: present
+  context_id: n
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: This antibody recognizes a band
+    sentence_sha256: b6ca3b8e8b42f48e1939f08885935f54268a8baed573627196f5352038091e87
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c04
+  subject:
+    kind: protein
+    label: PLA2G6
+    id: ENSG00000184381
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: absent
+  context_id: n
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: Moreover, this band was absent
+    sentence_sha256: 7dbe3cc8b35dd8b3ca9c13529882a6a44046b43ff499d017d0de5c8c9f77a6d8
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c05
+  subject:
+    kind: measured_outcome
+    label: low or undetectable PLA2G6 expression
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: skin fibroblast cultures
+  direction: present
+  context_id: skin
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 1—figure supplement 1D–E
+    short_anchor: In summary, skin fibroblasts express
+    sentence_sha256: 78193515ab6d64a4540b29cf987be3efac85bd1b9299861fe4507d248f84ef7d
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The associated lysosomal and mitochondrial features varied across lines.
+- claim_id: PMC9889087.c06
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: da
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: However, the GlcCer levels are
+    sentence_sha256: 96573aae5f7477a0e7c06dba456f965b018cd2c245d544a8e5ba38d5ec121d65
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Both affected lines. Glucosylceramide signal was roughly two to three times the corrected level.
+- claim_id: PMC9889087.c07
+  subject:
+    kind: measured_outcome
+    label: fraction with lysosomal abnormalities
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: da
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Furthermore, lysosomes are increased in
+    sentence_sha256: c55ee165a309b3843aae2e3cb26eacadd1170f9279a3839019831baf0083f1fe
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Both affected lines.
+- claim_id: PMC9889087.c08
+  subject:
+    kind: measured_outcome
+    label: fraction with abnormal mitochondria
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: da
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Finally, we also observed enlarged
+    sentence_sha256: 7845c2a9f0f0e08d925d6bd092ba0d4b008071c7138b3a810ba60ddf5379602e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Both affected lines.
+- claim_id: PMC9889087.c09
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: undifferentiated progenitors in neuronal cultures
+  direction: absent
+  context_id: n
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 1—figure supplement 3C
+    short_anchor: GlcCer is easily observed in
+    sentence_sha256: 2f1400296ca64fc9f6c286285754d81bee34a3db36e29b2cfe1a968ad68af3d4
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c10
+  subject:
+    kind: measured_outcome
+    label: lysosome count per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: As shown in Figure 1E,
+    sentence_sha256: a9d2f4991f9a6af581ab7d9413d68a839b228ab6c054a8862da78be73d07f8fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c11
+  subject:
+    kind: measured_outcome
+    label: lysosome size
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: As shown in Figure 1E,
+    sentence_sha256: a9d2f4991f9a6af581ab7d9413d68a839b228ab6c054a8862da78be73d07f8fa
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+- claim_id: PMC9889087.c12
+  subject:
+    kind: measured_outcome
+    label: relative mitochondrial length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: However, the mitochondria in the
+    sentence_sha256: fb138aa203348f5f6a913a2269caaff1473e053f1517c8433e438a2916f9ace6
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c13
+  subject:
+    kind: measured_outcome
+    label: mitochondrial fragmentation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: However, the mitochondria in the
+    sentence_sha256: fb138aa203348f5f6a913a2269caaff1473e053f1517c8433e438a2916f9ace6
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+- claim_id: PMC9889087.c14
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Interestingly, LAMP2 levels are significantly
+    sentence_sha256: 0e985508fd6d6cb6caeb28b373b2310602987825efb2302327fdf70607e53c94
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC9889087.c15
+  subject:
+    kind: measured_outcome
+    label: relative ATP levels
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: We found that the ATP
+    sentence_sha256: c1ae258a98ddf4d05110e234fcabc5b3ea4ccf4b79e5aa3c8767a1c0828d2cf4
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c16
+  subject:
+    kind: measured_outcome
+    label: total ceramide
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: As shown in Figure 1H,
+    sentence_sha256: 91f09f0110bfb0db66b778e17e6bd31df3a9fafd9edaff164a27da0eac32f50e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC9889087.c17
+  subject:
+    kind: measured_outcome
+    label: total hexosylceramide
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: As shown in Figure 1H,
+    sentence_sha256: 91f09f0110bfb0db66b778e17e6bd31df3a9fafd9edaff164a27da0eac32f50e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC9889087.c18
+  subject:
+    kind: measured_outcome
+    label: sphinganine abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: However, although the levels of
+    sentence_sha256: d6ddb22585ed2bf25a16cd6397f7d089904489fa22142d1f1c7601e062620768
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.06
+- claim_id: PMC9889087.c19
+  subject:
+    kind: measured_outcome
+    label: sphingosine abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: However, although the levels of
+    sentence_sha256: d6ddb22585ed2bf25a16cd6397f7d089904489fa22142d1f1c7601e062620768
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.17
+- claim_id: PMC9889087.c20
+  subject:
+    kind: measured_outcome
+    label: latency to fall on rotarod
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: single-allele carriers
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: As shown in Figure 2A,
+    sentence_sha256: 7fe3ea1b62153cf6945178be0ef1f165a9e16c0871c0cad1eea6715f2ce6f176
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: The authors describe comparable trajectories.
+- claim_id: PMC9889087.c21
+  subject:
+    kind: measured_outcome
+    label: latency to fall on rotarod
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: decrease
+  context_id: homo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Homozygous Pla2g6G373R/G373R mice show the
+    sentence_sha256: 1a81d8f4a901db71171922a20ad6f0f55e657ade50cbd0152ddc4c79fca15933
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+    time:
+      label: 60–70 days at onset
+- claim_id: PMC9889087.c22
+  subject:
+    kind: measured_outcome
+    label: lifespan
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: decrease
+  context_id: homo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Homozygous Pla2g6G373R/G373R mice show the
+    sentence_sha256: 1a81d8f4a901db71171922a20ad6f0f55e657ade50cbd0152ddc4c79fca15933
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Reported lifespan under 100 days.
+- claim_id: PMC9889087.c23
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homopc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: As shown in Figure 2C,
+    sentence_sha256: 3da30ae14f923fa3bdd95f8de1c5cc79cbf9b2d3f87c80117f750816e338396e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c24
+  subject:
+    kind: measured_outcome
+    label: LAMP1 staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homopc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: As shown in Figure 2D,
+    sentence_sha256: f606c51dda4dbc2f13a7f441821bf0675c6eb868827dca198f4cee9c8b6581e2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c25
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homomb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: As shown in Figure 2C,
+    sentence_sha256: 3da30ae14f923fa3bdd95f8de1c5cc79cbf9b2d3f87c80117f750816e338396e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c26
+  subject:
+    kind: measured_outcome
+    label: LAMP1 staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homomb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: As shown in Figure 2D,
+    sentence_sha256: f606c51dda4dbc2f13a7f441821bf0675c6eb868827dca198f4cee9c8b6581e2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c27
+  subject:
+    kind: measured_outcome
+    label: latency to fall on rotarod
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: decrease
+  context_id: compound
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: The Pla2g6KO/G373R mice show the
+    sentence_sha256: c23240389fdea290b4537b521bf418f09842d97c9e429075996e053b35412d24
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+    time:
+      label: 80–90 days at onset
+  notes: Significance at subsequent weekly assessments.
+- claim_id: PMC9889087.c28
+  subject:
+    kind: measured_outcome
+    label: lifespan
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: decrease
+  context_id: compound
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: The Pla2g6KO/G373R mice show the
+    sentence_sha256: c23240389fdea290b4537b521bf418f09842d97c9e429075996e053b35412d24
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Reported lifespan approximately 150 days.
+- claim_id: PMC9889087.c29
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: increase
+  context_id: compoundpc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: As shown in Figure 2C,
+    sentence_sha256: 3da30ae14f923fa3bdd95f8de1c5cc79cbf9b2d3f87c80117f750816e338396e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c30
+  subject:
+    kind: measured_outcome
+    label: LAMP1 staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: increase
+  context_id: compoundpc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: As shown in Figure 2D,
+    sentence_sha256: f606c51dda4dbc2f13a7f441821bf0675c6eb868827dca198f4cee9c8b6581e2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c31
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: increase
+  context_id: compoundmb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: As shown in Figure 2C,
+    sentence_sha256: 3da30ae14f923fa3bdd95f8de1c5cc79cbf9b2d3f87c80117f750816e338396e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c32
+  subject:
+    kind: measured_outcome
+    label: LAMP1 staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: increase
+  context_id: compoundmb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: As shown in Figure 2D,
+    sentence_sha256: f606c51dda4dbc2f13a7f441821bf0675c6eb868827dca198f4cee9c8b6581e2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+- claim_id: PMC9889087.c33
+  subject:
+    kind: measured_outcome
+    label: whole cerebellum total ceramide
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: 'null'
+  context_id: compoundlip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1D
+    short_anchor: However, unlike in flies and
+    sentence_sha256: 8d7ddded47fda01b9ba4e83415e50cd75a4ad9cc883a17ed80899c093746dede
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Bulk lipidomics is distinct from cell-specific immunofluorescence.
+- claim_id: PMC9889087.c34
+  subject:
+    kind: measured_outcome
+    label: whole cerebellum total hexosylceramide
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: 'null'
+  context_id: compoundlip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1D
+    short_anchor: However, unlike in flies and
+    sentence_sha256: 8d7ddded47fda01b9ba4e83415e50cd75a4ad9cc883a17ed80899c093746dede
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Bulk lipidomics is distinct from cell-specific immunofluorescence.
+- claim_id: PMC9889087.c35
+  subject:
+    kind: measured_outcome
+    label: whole cerebellum sphinganine
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: 'null'
+  context_id: compoundlip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1D
+    short_anchor: However, unlike in flies and
+    sentence_sha256: 8d7ddded47fda01b9ba4e83415e50cd75a4ad9cc883a17ed80899c093746dede
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Bulk lipidomics is distinct from cell-specific immunofluorescence.
+- claim_id: PMC9889087.c36
+  subject:
+    kind: measured_outcome
+    label: whole cerebellum sphingosine
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: 'null'
+  context_id: compoundlip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1D
+    short_anchor: However, unlike in flies and
+    sentence_sha256: 8d7ddded47fda01b9ba4e83415e50cd75a4ad9cc883a17ed80899c093746dede
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Bulk lipidomics is distinct from cell-specific immunofluorescence.
+- claim_id: PMC9889087.c37
+  subject:
+    kind: measured_outcome
+    label: fraction of abnormal mitochondria
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homopc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1C
+    short_anchor: As shown in Figure 2-figure
+    sentence_sha256: 7188050854493c105441e51f982c604e54afc058c78a3618f38e3d821faec109
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c38
+  subject:
+    kind: measured_outcome
+    label: multivesicular bodies per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homopc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1C
+    short_anchor: Moreover, we also observed a
+    sentence_sha256: 4d1eb97dbf78dcd88622332f299785a93d41d89d75a3e6aec18925d355db734a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c39
+  subject:
+    kind: measured_outcome
+    label: tubulovesicular structures per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pla2g6 G373R homozygotes
+  direction: increase
+  context_id: homopc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2—figure supplement 1C
+    short_anchor: Finally, these mice also exhibit
+    sentence_sha256: e7cb6a3f4b2b2369c6f3d1ef5ded1e76ad56d6c56df0d3a2fafa8fbfe6280e3d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c40
+  subject:
+    kind: measured_outcome
+    label: time to recover from mechanical shock
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD flies
+  direction: increase
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: In contrast, INAD flies show
+    sentence_sha256: 940e68c8812bc9a737c72885304b4697c026e2e32986b18e3eb7538c75a52227
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type flies
+  notes: Recovery around 20 seconds compared with less than one second.
+- claim_id: PMC9889087.c41
+  subject:
+    kind: measured_outcome
+    label: time to recover from mechanical shock
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: eight neutral comparisons in mutant flies
+  direction: 'null'
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Another set of drugs did
+    sentence_sha256: c8e0b94e018875f02f024c51ec47ee5c47a9cbd2fcb68e513ddb59f97f7542ff
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated INAD flies
+  notes: The neutral groups included CuATSM, VER-155008, NCGC607, rapamycin, miglustat, metformin, deoxygalactonojirimycin
+    and ibiglustat. No significance symbol is shown.
+- claim_id: PMC9889087.c42
+  subject:
+    kind: measured_outcome
+    label: time to recover from mechanical shock
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant fly drug groups with delayed recovery
+  direction: increase
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: We identified drugs that worsen
+    sentence_sha256: f70c4ed9ed80ee41baef83f1ce6e8c4cff4cf512142715068672854303cf72a0
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated INAD flies
+  notes: Separate comparisons of taurine, ozanimod, lonafarnib, hydrochloroquine, fumonisin, omigapil or fingolimod.
+- claim_id: PMC9889087.c43
+  subject:
+    kind: measured_outcome
+    label: time to recover from mechanical shock
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant fly drug groups with faster recovery
+  direction: decrease
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: However, five drugs suppressed bang-sensitivity,
+    sentence_sha256: 58cbcfa6ae6cb8135f3fbf8d1e3602f2195429200ad4f7f6e688528910e71946
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated INAD flies
+  notes: Separate comparisons of ambroxol, genistein, PADK, ML-SA1 or azoramide.
+- claim_id: PMC9889087.c44
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: ambroxol group
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Importantly, Ambroxol, Azoraminde, and Genistein,
+    sentence_sha256: be101bdeecb76da09508a8ff7c958daa8cb96bb122e11833db5ac03baaf30ebd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC9889087.c45
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: azoramide group
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Importantly, Ambroxol, Azoraminde, and Genistein,
+    sentence_sha256: be101bdeecb76da09508a8ff7c958daa8cb96bb122e11833db5ac03baaf30ebd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC9889087.c46
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: desipramine group
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: As shown in Figure 3B
+    sentence_sha256: b401e1aa04e4cf801c248bd8f4e4fbd86f869885896f735585db9499101dc42b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC9889087.c47
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: genistein group
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e47
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Importantly, Ambroxol, Azoraminde, and Genistein,
+    sentence_sha256: be101bdeecb76da09508a8ff7c958daa8cb96bb122e11833db5ac03baaf30ebd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC9889087.c48
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: ML-SA1 and PADK groups
+  direction: 'null'
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e48
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Error bars represent SEM; *p<0.05;
+    sentence_sha256: 72dfff3a8d6ad8349eb5e3ff96eb318206c66ecdc93595540227a10622730cbb
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9889087.c49
+  subject:
+    kind: measured_outcome
+    label: relative ATP levels
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant cells exposed separately to ambroxol, azoramide, desipramine or genistein
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e49
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: As shown in Figure 3D,
+    sentence_sha256: b060a0f3b1c146b823f371a2318537c4e968a1309460ceb7b727903763c5711e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC9889087.c50
+  subject:
+    kind: measured_outcome
+    label: light-coincident receptor potential amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD flies
+  direction: decrease
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e50
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3—figure supplement 1B
+    short_anchor: As shown in Figure 3-figure
+    sentence_sha256: c4798e719ab42709319bfb7941b2a5c07df4771fee7d24ee4c1b74ef0ffb5e3d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: genetically rescued controls
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9889087.c51
+  subject:
+    kind: measured_outcome
+    label: light-coincident receptor potential amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant flies exposed separately to ambroxol, azoramide, desipramine or genistein
+  direction: increase
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e51
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3—figure supplement 1B
+    short_anchor: As shown in Figure 3-figure
+    sentence_sha256: c4798e719ab42709319bfb7941b2a5c07df4771fee7d24ee4c1b74ef0ffb5e3d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated INAD flies
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC9889087.c52
+  subject:
+    kind: measured_outcome
+    label: on-transient amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD flies
+  direction: decrease
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e52
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3—figure supplement 1C
+    short_anchor: As shown in Figure 3-figure
+    sentence_sha256: c4798e719ab42709319bfb7941b2a5c07df4771fee7d24ee4c1b74ef0ffb5e3d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: genetically rescued controls
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9889087.c53
+  subject:
+    kind: measured_outcome
+    label: on-transient amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant flies exposed separately to ambroxol, azoramide, desipramine or genistein
+  direction: increase
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e53
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3—figure supplement 1C
+    short_anchor: As shown in Figure 3-figure
+    sentence_sha256: c4798e719ab42709319bfb7941b2a5c07df4771fee7d24ee4c1b74ef0ffb5e3d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated INAD flies
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC9889087.c54
+  subject:
+    kind: measured_outcome
+    label: photoreceptors per ommatidium
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD flies
+  direction: decrease
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e54
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3—figure supplement 1E
+    short_anchor: In addition, the loss of
+    sentence_sha256: 9e51af20eeecfb81c2bcb925f5e6107a1987cafb93cc2469b71e6ad729d74d33
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: genetically rescued controls
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9889087.c55
+  subject:
+    kind: measured_outcome
+    label: photoreceptors per ommatidium
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant flies exposed separately to ambroxol, azoramide, desipramine or genistein
+  direction: increase
+  context_id: fly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e55
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3—figure supplement 1E
+    short_anchor: In addition, the loss of
+    sentence_sha256: 9e51af20eeecfb81c2bcb925f5e6107a1987cafb93cc2469b71e6ad729d74d33
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated INAD flies
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC9889087.c56
+  subject:
+    kind: measured_outcome
+    label: LAMP2 abundance relative to actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant cells with restored PLA2G6
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e56
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Interestingly, the LAMP2 levels are
+    sentence_sha256: a0a5dbbc811753bad981fc498f84043ae1af36199a923052cd56ee1f3aa02843
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC9889087.c57
+  subject:
+    kind: measured_outcome
+    label: relative mitochondrial length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant cells with restored PLA2G6
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e57
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: (D) Expression of human PLA2G6
+    sentence_sha256: 35bb9ea4101c509a45540f53bb59da345059eb0083d9bd2c64f63eac8892f5a8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  notes: Direction shared across groups. Magnitude varied.
+- claim_id: PMC9889087.c58
+  subject:
+    kind: measured_outcome
+    label: relative ATP levels
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant cells with restored PLA2G6
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e58
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: We also measured the ATP
+    sentence_sha256: 2000085f9fc193d824d85eefaaa1f84e5ee07aae9cbbf9eb763f45fcbbff4d21
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC9889087.c59
+  subject:
+    kind: measured_outcome
+    label: VPS35 puncta per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: INAD cells
+  direction: decrease
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e59
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: We found that the number
+    sentence_sha256: 5e4ce0435b5136e4cd9ac613523b7f9638aa817e0c7167a356c489b592169b11
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corrected isogenic cells
+- claim_id: PMC9889087.c60
+  subject:
+    kind: measured_outcome
+    label: VPS35 puncta per cell
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mutant cells exposed separately to ambroxol, azoramide, desipramine or genistein
+  direction: 'null'
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e60
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: Interestingly, the addition of Ambroxol,
+    sentence_sha256: 0d9100ed4af1b7a134f7be9b5f115c7f2e6ba1b49ef8657f4856ba7e4d363c9c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+- claim_id: PMC9889087.c61
+  subject:
+    kind: measured_outcome
+    label: VPS35 puncta per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cells with restored PLA2G6
+  direction: increase
+  context_id: n
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e61
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In contrast to the drugs,
+    sentence_sha256: 22b12591495127552c9c02f16cfab488b7f367d6361a2c974f94acc965e70cae
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mutant cells
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC9889087.c62
+  subject:
+    kind: measured_outcome
+    label: latency to fall on rotarod
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type littermates
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e62
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Note that injection of the
+    sentence_sha256: 7f539c36f089605c4cf2eb0a46fd8b106172c668cd1b064568630ae9dfce96cc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  notes: Qualitative statement in text. No separate paired trajectory for wild-type arms.
+- claim_id: PMC9889087.c63
+  subject:
+    kind: measured_outcome
+    label: age of abrupt weight loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated compound heterozygotes
+  direction: increase
+  context_id: compound
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e63
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: This is ~70 days later
+    sentence_sha256: e4af234a433b9df486b804b5766ea8f329575c3882d9676ef198ecf39813b265
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated compound heterozygotes
+  notes: About 190 versus 120 days.
+- claim_id: PMC9889087.c64
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated compound heterozygotes
+  direction: increase
+  context_id: compound
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e64
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Hence, the injected animals live
+    sentence_sha256: 629758da1feb768486c653a0ac21ba8621aece136768964fbb600d8b15a98e2d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated compound heterozygotes
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Authors estimate a gain of at least 65 days. Two survivors were sampled near day 300. The caption gives eight
+    treated mice but the plot and narrative support seven.
+- claim_id: PMC9889087.c65
+  subject:
+    kind: measured_outcome
+    label: failure to maintain position on the rotarod
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated survivors near day 300
+  direction: present
+  context_id: compound
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e65
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Video 1
+    short_anchor: These two mice were not
+    sentence_sha256: b70a1cb744642b8748e03fabefc523524d1445308a370d049e58871e0c64d3ee
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c66
+  subject:
+    kind: measured_outcome
+    label: largely normal home-cage behavior
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated survivors near day 300
+  direction: present
+  context_id: compound
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e66
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Video 1
+    short_anchor: These two mice were not
+    sentence_sha256: b70a1cb744642b8748e03fabefc523524d1445308a370d049e58871e0c64d3ee
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9889087.c67
+  subject:
+    kind: measured_outcome
+    label: glucosylceramide staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated compound heterozygotes
+  direction: decrease
+  context_id: rescue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e67
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: As shown in Figure 7A,
+    sentence_sha256: 8c32299d17a7b03e218c4f4bed744baf75540636c057792903e6192751082f64
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated compound heterozygotes
+  notes: Aged survivors compared with younger untreated mice, so age and selection differ.
+- claim_id: PMC9889087.c68
+  subject:
+    kind: measured_outcome
+    label: LAMP2 staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated compound heterozygotes
+  direction: decrease
+  context_id: rescue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e68
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: Moreover, the levels of LAMP2
+    sentence_sha256: 8ef1e1292e1b939a9776bc035e7f6750c774564cf5f0fbf9f39e8a34baaccfbb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated compound heterozygotes
+  notes: Aged survivors compared with younger untreated mice, so age and selection differ.
+- claim_id: PMC9889087.c69
+  subject:
+    kind: measured_outcome
+    label: VPS35 puncta density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated compound heterozygotes
+  direction: increase
+  context_id: rescue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e69
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: Interestingly, expression of human PLA2G6
+    sentence_sha256: 09ef3bb9ba70c57f02389451dcb3aa33a3c855f9300a82c0462903f2877f0861
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated compound heterozygotes
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Aged survivors compared with younger untreated mice, so age and selection differ.
+- claim_id: PMC9889087.c70
+  subject:
+    kind: measured_outcome
+    label: VPS35 puncta density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compound heterozygotes
+  direction: decrease
+  context_id: compoundpc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e70
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    short_anchor: The levels of Vps35 are
+    sentence_sha256: fe9a4f20fce6c08b32d73ee37db0388d2a761c2e89f8b642728a4a25b6d78473
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    stars: 1
+    read_from_figure: true

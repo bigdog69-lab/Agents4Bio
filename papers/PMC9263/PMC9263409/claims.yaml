@@ -1,0 +1,715 @@
+schema_version: '0.4'
+paper_id: PMC9263409
+claims:
+- claim_id: PMC9263409.c01
+  subject:
+    kind: measured_outcome
+    label: phosphorylated fraction of ribosomal protein S6
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-restored NF2-null cells
+  direction: decrease
+  context_id: ac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Re-introduction of merlin led to
+    sentence_sha256: 85806a4d747d776b1ae99b552956dea908fb25bf8d51e867e436bebc0f291f5d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: merlin-deficient cells
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9263409.c02
+  subject:
+    kind: measured_outcome
+    label: phosphorylated fraction of ribosomal protein S6
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-restored NF2-null cells
+  direction: decrease
+  context_id: sc
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: (B) Immunoblot of human SC-null
+    sentence_sha256: 7ef68f73a58c43122a378ce1125e23aed786f779df4f23935ad207fc1f47178b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: merlin-deficient cells
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9263409.c03
+  subject:
+    kind: measured_outcome
+    label: mean cell area by actin staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-deficient cells
+  direction: increase
+  context_id: ac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: (D) Quantitation of immunoblotting for
+    sentence_sha256: d62fe84a8181925979dddf27c6054fe4d3fca2422b1920fdcc5503c25ec57ccb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: NF2-positive cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9263409.c04
+  subject:
+    kind: measured_outcome
+    label: mean cell area by actin staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-restored NF2-null cells
+  direction: decrease
+  context_id: ac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: When NF2-null ACs were transduced
+    sentence_sha256: 4d56152403f3fda3b9412e279abab14e7131daba78227694831769b042ded0cf
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: merlin-deficient cells
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9263409.c05
+  subject:
+    kind: measured_outcome
+    label: mean cell area by actin staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: merlin-restored NF2-null cells
+  direction: 'null'
+  context_id: ac
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: We also observed normalization of
+    sentence_sha256: 53e3b5802f4175fbf92557473918c121e926e157cfa249b851b213178681301f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: NF2-positive cells
+- claim_id: PMC9263409.c06
+  subject:
+    kind: measured_outcome
+    label: tumor signal by week 4
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: NF2-null schwannoma
+  direction: present
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: In contrast, the SC-null-FC cells
+    sentence_sha256: d02b3ea2e043750dd5cdea2290e2ff1e5092675d9a12429420537ad037e22888
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c07
+  subject:
+    kind: measured_outcome
+    label: detectable graft signal at week 8
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: wild-type Schwann cell grafts
+  direction: absent
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5
+    short_anchor: The SC-WT-FC cells were eliminated
+    sentence_sha256: ca4bd2db89561b194adca806cc9e778d85bee1288fef660ab2582306081093a7
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c08
+  subject:
+    kind: measured_outcome
+    label: intraneural tumor growth with nerve expansion
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: tumor-bearing nerve
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Neuropathologic analysis of the sciatic
+    sentence_sha256: 6a944ba2ebc59e3b1741212a4fd4e648deb31e3d8c6c7a892bf97b412a9ab447
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c09
+  subject:
+    kind: measured_outcome
+    label: proliferating Ki67-positive cells
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: tumor-bearing nerve
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: (C) In naive nerve, we
+    sentence_sha256: bf67952a54508bd93be240cadd7c51afb11bdb3213feaead4cd5324376d06064
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c10
+  subject:
+    kind: measured_outcome
+    label: disruption of nerve architecture with displaced axons
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: tumor-bearing nerve
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: (B and F) As compared
+    sentence_sha256: c3494ba029b9abebaf9488bddd51885e210da6350f31f72c4bd31a05840b8f2f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c11
+  subject:
+    kind: measured_outcome
+    label: SOX10 staining
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: tumor-bearing nerve
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (E) Expression of Schwann cell
+    sentence_sha256: 40c4c05191eaf9a9c61a2a06af7a6d4c540c6855ab52ef76df19f1afe850f0d4
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c12
+  subject:
+    kind: measured_outcome
+    label: Ki67 staining
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: naive sciatic nerve
+  direction: absent
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: (C) In naive nerve, we
+    sentence_sha256: bf67952a54508bd93be240cadd7c51afb11bdb3213feaead4cd5324376d06064
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c13
+  subject:
+    kind: measured_outcome
+    label: SOX10 staining
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: naive sciatic nerve
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: (E) Expression of Schwann cell
+    sentence_sha256: 40c4c05191eaf9a9c61a2a06af7a6d4c540c6855ab52ef76df19f1afe850f0d4
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c14
+  subject:
+    kind: measured_outcome
+    label: mean tumor signal
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: decrease
+  context_id: host
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The growth of tumors was
+    sentence_sha256: 4592399f24c60653e8a36d2967851a2d020aa8a095945c041e06ccb0f116f8c8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated schwannoma
+    time:
+      label: week 14
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.04
+- claim_id: PMC9263409.c15
+  subject:
+    kind: measured_outcome
+    label: complete tumor regression
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: present
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    short_anchor: Out of nine tumors treated
+    sentence_sha256: ce1c4cba25ca867013c699c7ef9669aa9488ab23daada3e9704c4bac1b33c3d3
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 7
+    denominator: 9
+  notes: Seven of nine tumors regressed, one was stable and one grew.
+- claim_id: PMC9263409.c16
+  subject:
+    kind: measured_outcome
+    label: continued tumor growth
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: vehicle-treated schwannoma
+  direction: present
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    short_anchor: Out of nine tumors treated
+    sentence_sha256: ce1c4cba25ca867013c699c7ef9669aa9488ab23daada3e9704c4bac1b33c3d3
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The authors report growth in all controls. Table 2 records a death during follow-up.
+- claim_id: PMC9263409.c17
+  subject:
+    kind: measured_outcome
+    label: normal body weight
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: monitored mice
+  direction: present
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    short_anchor: The overall health of all
+    sentence_sha256: a4618dba0d36fe2a38e357970a24ca14f659d1dbe3911e5fda6a2cba22401f6c
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Clinical assessment in the text. The week 11 death in the control group precludes inferring complete survival.
+- claim_id: PMC9263409.c18
+  subject:
+    kind: measured_outcome
+    label: normal motility
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: monitored mice
+  direction: present
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    short_anchor: The overall health of all
+    sentence_sha256: a4618dba0d36fe2a38e357970a24ca14f659d1dbe3911e5fda6a2cba22401f6c
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Clinical assessment in the text. The week 11 death in the control group precludes inferring complete survival.
+- claim_id: PMC9263409.c19
+  subject:
+    kind: measured_outcome
+    label: death recorded at week 11
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: vehicle-treated schwannoma
+  direction: present
+  context_id: host
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    short_anchor: 11 weeks 2.70E+05 5.19E+05 2.70E+05
+    sentence_sha256: c1f97dd8a69ae7190bfada20f9f60f898e8fb45f83a4eaa05878c901698a1628
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Cause was not specified.
+- claim_id: PMC9263409.c20
+  subject:
+    kind: measured_outcome
+    label: tumor clusters infiltrating expanded nerve bundles
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: vehicle-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: The schwannomas injected with PBS
+    sentence_sha256: 24c5676850c8dd544856a60c9e4e43d21331a01964e6270f143749a32a6dcf73
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c21
+  subject:
+    kind: measured_outcome
+    label: intraneural inflammation and increased cellularity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: vehicle-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: Intraneural inflammation and hypercellularity were
+    sentence_sha256: f05d0743327b1dcce3833009f9d6855492f673a6ffb704779f6241c350ff269c
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c22
+  subject:
+    kind: measured_outcome
+    label: proliferation within and around nerve bundles
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: vehicle-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Ki67 immunostaining of the PBS-treated
+    sentence_sha256: e98c5dc746c62aee44366be6895f81809803e6b5e6fd9404561a05bfbfd84bb3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c23
+  subject:
+    kind: measured_outcome
+    label: peripheral axon displacement amid sparse SOX10 and S100 staining
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: vehicle-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E,G
+    short_anchor: SOX10 and S100 staining of
+    sentence_sha256: eeeabb00ab98d24466eb00d4b7666e1a1421b6459c9bd4c100d46ade9ade8750
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c24
+  subject:
+    kind: measured_outcome
+    label: mild residual hypercellularity and atypical cells
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: Following the treatment of the
+    sentence_sha256: aa94b894962f21a2fa7ee680e99bc6325b47b34b087f451fdb979c0b9166dfbc
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c25
+  subject:
+    kind: measured_outcome
+    label: resolution of proliferative changes
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Ki67 immunostaining confirmed the resolution
+    sentence_sha256: 385589cfa4f5b05e7b80267b16748880db854a4dab246cdd6107646eea204eb9
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c26
+  subject:
+    kind: measured_outcome
+    label: largely preserved architecture of myelinated fibers
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F,H
+    short_anchor: With SOX10 and S100 staining,
+    sentence_sha256: 2513e5b746261430099dd9dd4cb229209171c9230f407d8e68addfe0831afced
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9263409.c27
+  subject:
+    kind: measured_outcome
+    label: small nodules displacing axons
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: A small perineural area of
+    sentence_sha256: 29a2909c61e9aef949464901f2bddab33ef1501a3955cf1852db0c78f0cb91b7
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Residual tumor identity uncertain.
+- claim_id: PMC9263409.c28
+  subject:
+    kind: measured_outcome
+    label: Ki67-positive fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6
+    short_anchor: This was validated by the
+    sentence_sha256: 89f228ee916939e50b078e87adad2b8d563b15635ba7f95f009674f887203062
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated schwannoma
+    time:
+      label: week 14
+- claim_id: PMC9263409.c29
+  subject:
+    kind: measured_outcome
+    label: fraction of cells with apoptotic DNA fragmentation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: merlin-treated schwannoma
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S7
+    short_anchor: Tumors regressed at least in
+    sentence_sha256: 1fb10ee302e95f6065811bb71a05501c81ab3da393aa691cc0c94eac76fc3fb2
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control tumor
+    time:
+      label: day 8
+  notes: Approximately 18% versus under 5%.

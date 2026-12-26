@@ -1,0 +1,919 @@
+schema_version: '0.4'
+paper_id: PMC7307679
+claims:
+- claim_id: PMC7307679.c01
+  subject:
+    kind: measured_outcome
+    label: differential ribosome-associated RNA profile
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: present
+  context_id: cortex
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: We identified 1,145 unique differentially
+    sentence_sha256: 05cf06cf4017aaa48102f6c7b19f2841d4057d3636f98a9f5b921f8b713bf9bd
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    transcript_count: 1145
+  notes: Relative to control prefrontal D2 neurons.
+- claim_id: PMC7307679.c02
+  subject:
+    kind: measured_outcome
+    label: postsynaptic architecture and neurotransmission enrichment
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: present
+  context_id: cortex
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The biggest and most enriched
+    sentence_sha256: 7c7f8b320d937240cd5d8e37300cadbebe002d3f3dbfce75016f49595e8a4173
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: neuronal clusters in the differential expression analysis.
+- claim_id: PMC7307679.c03
+  subject:
+    kind: measured_outcome
+    label: purine, ubiquitin and histone acetylation enrichment
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: present
+  context_id: cortex
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The biggest and most enriched
+    sentence_sha256: 6a1db91a20884bfd1f27dc269bb3d89f2f4c6c4e4ef9dc5a5169fd09e200231a
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: general functional clusters in the differential expression analysis.
+- claim_id: PMC7307679.c04
+  subject:
+    kind: measured_outcome
+    label: more than fivefold higher ribosome-associated RNA
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: present
+  context_id: cortex
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: We then performed pathway enrichment
+    sentence_sha256: efb1b2af31d64a3db22aea89db126c929ff957cd9336f35302965f378032c626
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    transcript_count: 34
+  notes: 34 transcripts in the differential expression analysis.
+- claim_id: PMC7307679.c05
+  subject:
+    kind: measured_outcome
+    label: more than fivefold lower ribosome-associated RNA
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: present
+  context_id: cortex
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: We then performed pathway enrichment
+    sentence_sha256: efb1b2af31d64a3db22aea89db126c929ff957cd9336f35302965f378032c626
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    transcript_count: 81
+  notes: 81 transcripts in the differential expression analysis.
+- claim_id: PMC7307679.c06
+  subject:
+    kind: measured_outcome
+    label: distance in light compartment in cm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: (A) Distance traveled in the
+    sentence_sha256: 12ee6b7c3d4c997cacbe9d3f52e29ddf9277d5918b8be3cc93229cac8bf657cf
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 464.5
+    sem: 29.1
+    control_mean: 357.9
+    control_sem: 18.8
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC7307679.c07
+  subject:
+    kind: measured_outcome
+    label: time in light compartment in seconds
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: (B) Time spent in the
+    sentence_sha256: 8919eac80b9ea9c2e5f20cc69abd70270c3d858ebbc190118ccfe8d37c7a1137
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 85.9
+    sem: 4.9
+    control_mean: 64.6
+    control_sem: 3.7
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC7307679.c08
+  subject:
+    kind: measured_outcome
+    label: entries into light compartment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: (C) Entries in the light
+    sentence_sha256: d89ff94f86fc08c640d2801afdb1ebeda9436c3e090e6ae0d05b91359538afd5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 28
+    sem: 2
+    control_mean: 20.6
+    control_sem: 1.5
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC7307679.c09
+  subject:
+    kind: measured_outcome
+    label: distance traveled in cm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: '(D) Total distance traveled (Ctrl:'
+    sentence_sha256: 8bf50bbf5a7d4f4aa1d680676f1c70a6689efd113c7405c0b761d57ccc13f7e1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 1585
+    sem: 61.6
+    control_mean: 1387
+    control_sem: 41.3
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7307679.c10
+  subject:
+    kind: measured_outcome
+    label: center entries
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: '(E) Center entries (Ctrl: 147'
+    sentence_sha256: bc6e5108c61227e3047f9ec9f6ac673d081fd2cae2a0559afe474dcbe87cbf38
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 162
+    sem: 8.3
+    control_mean: 147
+    control_sem: 9.5
+- claim_id: PMC7307679.c11
+  subject:
+    kind: measured_outcome
+    label: center activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: (F) Activity in the center
+    sentence_sha256: 7fb55c65e11ef5503982e3bf83443285803b1050cece2905a3d79429372c06f5
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 2425
+    sem: 170.1
+    control_mean: 2293
+    control_sem: 159.1
+- claim_id: PMC7307679.c12
+  subject:
+    kind: measured_outcome
+    label: peripheral activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    short_anchor: (G) Activity in the border
+    sentence_sha256: d5b824c4f4d08cd01c6c353a8351b7a9c6e72357b47c71ba318afe49afde1366
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 7111
+    sem: 198
+    control_mean: 6923
+    control_sem: 227
+- claim_id: PMC7307679.c13
+  subject:
+    kind: measured_outcome
+    label: seconds in open arms
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: 'Time in open arms (Ctrl:'
+    sentence_sha256: fa9927ff68304e28041b884d6d655444fc4b35706f3eb24e2b7d39509a720b80
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 45.8
+    sem: 4.5
+    control_mean: 29.5
+    control_sem: 4.5
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7307679.c14
+  subject:
+    kind: measured_outcome
+    label: emotionality Z score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: decrease
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    short_anchor: '(I) Emotionality Z-score (Ctrl: −0.0000000033'
+    sentence_sha256: 2d3f964066a3081dc5df858ac8807e4eb8cf9747f69c0fee6b81cb9e26e8b991
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: -1
+    sem: 0.25
+    control_mean: -3.3e-09
+    control_sem: 0.16
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC7307679.c15
+  subject:
+    kind: measured_outcome
+    label: locomotion Z score
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    short_anchor: '(J) Locomotion Z-score (Ctrl: −0.00000001'
+    sentence_sha256: 7019b8ef2457e149f4c9261aa462b69554f5ce81eae7a06fe1ad64ee4d1c5841
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 0.6
+    sem: 0.25
+    control_mean: -1.0e-08
+    control_sem: 0.19
+- claim_id: PMC7307679.c16
+  subject:
+    kind: measured_outcome
+    label: baseline locomotor distance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    short_anchor: Insert on the right shows
+    sentence_sha256: 2c9471aff56d09678f9bb83cb676152bbb8039ddefac17f6876ceaca5dcd706e
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 805.4
+    sem: 105.8
+    control_mean: 1067
+    control_sem: 121.2
+- claim_id: PMC7307679.c17
+  subject:
+    kind: measured_outcome
+    label: stimulated locomotor distance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    short_anchor: Insert on the right shows
+    sentence_sha256: 2c9471aff56d09678f9bb83cb676152bbb8039ddefac17f6876ceaca5dcd706e
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean: 3639
+    sem: 590.8
+    control_mean: 4384
+    control_sem: 750
+- claim_id: PMC7307679.c18
+  subject:
+    kind: measured_outcome
+    label: total time with objects in session one
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: (B) Total time spent with
+    sentence_sha256: 01a8d85d6b02417f5a37a84c04217c71a2c36fb313a04b338b2bc845d25cc50b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: 50.9
+    control_mean_seconds: 49
+- claim_id: PMC7307679.c19
+  subject:
+    kind: measured_outcome
+    label: initial object time difference
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: decrease
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: (C) Difference in time spent
+    sentence_sha256: 1ba6e61c5dcf23954a654b53d9cdb8ad2e0b6acca3301fc9475c41b6dd52d65d
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: -2
+    control_mean_seconds: -0.7
+- claim_id: PMC7307679.c20
+  subject:
+    kind: measured_outcome
+    label: total time with objects in session two
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: (E) Total time spent with
+    sentence_sha256: 04cbaa3eaf908484a566e1b481d89c0c7d760a743a4deca774adc5d4f00e6380
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: 19.1
+    control_mean_seconds: 16.1
+- claim_id: PMC7307679.c21
+  subject:
+    kind: measured_outcome
+    label: novel minus familiar object time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: decrease
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: (F) Difference in time spent
+    sentence_sha256: 406b9b58b642d15b973426b217d55b08c30e7dfdce0ca5edccf92334ebe83a42
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: 2.1
+    control_mean_seconds: 4.8
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7307679.c22
+  subject:
+    kind: measured_outcome
+    label: object minus social time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: (G) Session 1 (time difference
+    sentence_sha256: 4d84ca2ca14efc0eb819b4159c39e9cd80a9a740d458369f93317e4e3430dd83
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: -48.4
+    control_mean_seconds: -52
+- claim_id: PMC7307679.c23
+  subject:
+    kind: measured_outcome
+    label: novel minus familiar mouse time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: 'null'
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: (H) Session 2 (time difference
+    sentence_sha256: d9f255aa700be386eba8e00062ae8fd112b6ef1cea70f9c6d2c298357e175aa1
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: 31.3
+    control_mean_seconds: 42.5
+- claim_id: PMC7307679.c24
+  subject:
+    kind: measured_outcome
+    label: free interaction time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Gsk3b loss in prefrontal D2 neurons
+  direction: decrease
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    short_anchor: 'Time in interaction (Ctrl: 33.3'
+    sentence_sha256: f2169ac28da2870271b355802d2ffd9c666a619163b22f34329109045f9e9733
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  reported_stats:
+    mean_seconds: 25.1
+    control_mean_seconds: 33.3
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC7307679.c25
+  subject:
+    kind: measured_outcome
+    label: object exploration time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: novel object in Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: (D) NOR test for Ctrl
+    sentence_sha256: 6eddfdf50e4c5a2f40af6adba8a10f8eb623bdaa1926425ccbf23b1e5370425e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: familiar object
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Within-group paired comparison.
+- claim_id: PMC7307679.c26
+  subject:
+    kind: measured_outcome
+    label: time near stimulus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mouse in Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: (G) Session 1 (time difference
+    sentence_sha256: 4d84ca2ca14efc0eb819b4159c39e9cd80a9a740d458369f93317e4e3430dd83
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: inanimate object
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Within-group paired comparison.
+- claim_id: PMC7307679.c27
+  subject:
+    kind: measured_outcome
+    label: time near stimulus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: unfamiliar mouse in Gsk3b loss in prefrontal D2 neurons
+  direction: increase
+  context_id: gsk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: (H) Session 2 (time difference
+    sentence_sha256: d9f255aa700be386eba8e00062ae8fd112b6ef1cea70f9c6d2c298357e175aa1
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: familiar mouse
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Within-group paired comparison.
+- claim_id: PMC7307679.c28
+  subject:
+    kind: measured_outcome
+    label: object exploration time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: novel object in control mice
+  direction: increase
+  context_id: ctrl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: (D) NOR test for Ctrl
+    sentence_sha256: 6eddfdf50e4c5a2f40af6adba8a10f8eb623bdaa1926425ccbf23b1e5370425e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: familiar object
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Within-group paired comparison.
+- claim_id: PMC7307679.c29
+  subject:
+    kind: measured_outcome
+    label: time near stimulus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mouse in control mice
+  direction: increase
+  context_id: ctrl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: (G) Session 1 (time difference
+    sentence_sha256: 4d84ca2ca14efc0eb819b4159c39e9cd80a9a740d458369f93317e4e3430dd83
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: inanimate object
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  notes: Within-group paired comparison.
+- claim_id: PMC7307679.c30
+  subject:
+    kind: measured_outcome
+    label: time near stimulus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: unfamiliar mouse in control mice
+  direction: increase
+  context_id: ctrl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: (H) Session 2 (time difference
+    sentence_sha256: d9f255aa700be386eba8e00062ae8fd112b6ef1cea70f9c6d2c298357e175aa1
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: familiar mouse
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Within-group paired comparison.

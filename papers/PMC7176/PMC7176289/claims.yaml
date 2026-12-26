@@ -1,0 +1,492 @@
+schema_version: '0.4'
+paper_id: PMC7176289
+claims:
+- claim_id: PMC7176289.c01
+  subject:
+    kind: measured_outcome
+    label: frame-to-frame correlation in dendritic spines
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: actin stabilization group
+  direction: increase
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Jasplakinolide (Jasp), which stabilizes actin
+    sentence_sha256: a00137a63e6a622fb0fb79aa3b043c486bcecd4caae43c50be12b1b03d3ac4bc
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    mean: 0.89
+    sem: 0.01
+    control_mean: 0.84
+    control_sem: 0.01
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Increased frame correlation indicates reduced spine dynamics.
+- claim_id: PMC7176289.c02
+  subject:
+    kind: measured_outcome
+    label: diffuse actin in dendrite shafts
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: actin stabilization group
+  direction: decrease
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: We noted that the diffuse
+    sentence_sha256: 7cf6f1d3317d5d74a91fce29d7552d37b11276bdc16a144bb0194b5756821b21
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+- claim_id: PMC7176289.c03
+  subject:
+    kind: measured_outcome
+    label: mobile fraction of spine beta-actin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: actin stabilization group
+  direction: decrease
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: As expected, addition of Jasp
+    sentence_sha256: d0608a6e6b7bb3c5a6d193a3a7c4831d67f63809b06a4804021b663e0b6682a2
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control
+  reported_stats:
+    mean: 0.02
+    sem: 0.01
+    control_mean: 0.87
+    control_sem: 0.01
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC7176289.c04
+  subject:
+    kind: measured_outcome
+    label: two CaMKII alpha mobility populations
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: live neurons
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9E–F
+    short_anchor: From the trajectories, we calculated
+    sentence_sha256: a98b5c65fd577522e9979edb6ff446d729240336d2ba4d9d17deee73cadcb1f5
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    fast_mean_um2_s: 0.145
+    slow_mean_um2_s: 0.014
+- claim_id: PMC7176289.c05
+  subject:
+    kind: protein
+    label: Actb
+    id: ENSRNOG00000034254
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: periodic axonal structures
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B,D
+    short_anchor: Using gSTED imaging, we observed
+    sentence_sha256: 1da8e179b876e5fa158d0f6ab307a50b1ade8c0216592bce53184e8b6da4cbea
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c06
+  subject:
+    kind: protein
+    label: Actb
+    id: ENSRNOG00000034254
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: periodic dendritic structures
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C,E
+    short_anchor: Using gSTED imaging, we observed
+    sentence_sha256: 1da8e179b876e5fa158d0f6ab307a50b1ade8c0216592bce53184e8b6da4cbea
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c07
+  subject:
+    kind: protein
+    label: Actb
+    id: ENSRNOG00000034254
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: spines outside the PSD95-rich domain
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6I–K
+    short_anchor: In contrast, two-color gSTED of
+    sentence_sha256: 35ebd898665397f76f0f518d4e041c21293d27840cac2fd87e783560389e4f11
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c08
+  subject:
+    kind: protein
+    label: Camk2a
+    id: ENSRNOG00000018712
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: dendritic spines with partial PSD95 overlap
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S10G–J
+    short_anchor: Additionally, we found that CaMKIIα
+    sentence_sha256: 280a2a7cd782cf9e1ee95f9ec5803ae087af2b14c999ee7622c0d5f4c07cc1b2
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c09
+  subject:
+    kind: protein
+    label: Gsg1l
+    id: ENSRNOG00000065255
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: dendritic shaft
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6L
+    short_anchor: Using gSTED imaging, we found
+    sentence_sha256: 4b06eee1f44f7461e6de5d031d6238131be3f8617358b9e75ebe54723f39cf08
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c10
+  subject:
+    kind: protein
+    label: Gsg1l
+    id: ENSRNOG00000065255
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: spine regions associated with PSD95
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6L
+    short_anchor: Using gSTED imaging, we found
+    sentence_sha256: 4b06eee1f44f7461e6de5d031d6238131be3f8617358b9e75ebe54723f39cf08
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c11
+  subject:
+    kind: protein
+    label: Frrs1l
+    id: ENSRNOG00000043103
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: synapses
+  direction: absent
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6M
+    short_anchor: In contrast, FRRS1L was found
+    sentence_sha256: 897f43e77513be7ee36c97f37a548ee756d588dd6f5d4bf09b4bec7201352be3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c12
+  subject:
+    kind: protein
+    label: Frrs1l
+    id: ENSRNOG00000043103
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: dendritic puncta near endoplasmic reticulum
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6N
+    short_anchor: In contrast, FRRS1L was found
+    sentence_sha256: 897f43e77513be7ee36c97f37a548ee756d588dd6f5d4bf09b4bec7201352be3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c13
+  subject:
+    kind: measured_outcome
+    label: GluN1 signal intensity
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: PSD95 signal intensity
+  direction: 'null'
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: Interestingly, we found that GFP-GluN1
+    sentence_sha256: 9d1495e46cd824a8474f69006bd936db8a40ccdbae106706c710eace1ef48e9a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: continuous
+  reported_stats:
+    pearson_r: 0.19
+    r_squared: 0.038
+  notes: Authors describe lack of correlation despite a weak positive coefficient.
+- claim_id: PMC7176289.c14
+  subject:
+    kind: measured_outcome
+    label: GluN1 cluster area
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: synapse area
+  direction: increase
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    short_anchor: Next, we measured the total
+    sentence_sha256: 258e7e3a2f7964c86f5d1eb0385a465e63a134b741d2fe3153ff3e7350c9b457
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: continuous
+  reported_stats:
+    pearson_r: 0.64
+    r_squared: 0.4087
+- claim_id: PMC7176289.c15
+  subject:
+    kind: measured_outcome
+    label: GluN1 cluster dimensions
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: extrasynaptic clusters
+  direction: decrease
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: Using gSTED imaging, we found
+    sentence_sha256: 737f5a6f18e97191b0d96bb28e62302e92176f62311e8e8586ed84639b2052db
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: synaptic clusters
+- claim_id: PMC7176289.c16
+  subject:
+    kind: measured_outcome
+    label: one or more GluN1 substructures
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: individual synapses
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7H
+    short_anchor: gSTED imaging of individual synapses
+    sentence_sha256: 7ef02a905e8672dd940f2db012e596b46b1ed4165fc7ea7cf93042e395d58821
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c17
+  subject:
+    kind: measured_outcome
+    label: one to three nanodomains
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: majority of GluN1 clusters
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7L
+    short_anchor: We found that the majority
+    sentence_sha256: b0e3531844f3a5f8702778f026f814a3e0f07b82306fbff23d4d2a406ba9b9ba
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7176289.c18
+  subject:
+    kind: measured_outcome
+    label: GluN1 nanodomain size
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: dendritic receptor clusters
+  direction: present
+  context_id: neur
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7M
+    short_anchor: We found that the majority
+    sentence_sha256: b0e3531844f3a5f8702778f026f814a3e0f07b82306fbff23d4d2a406ba9b9ba
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    median_nm: 62.4
+    iqr_low_nm: 53
+    iqr_high_nm: 71
+    read_from_figure: true
+- claim_id: PMC7176289.c19
+  subject:
+    kind: measured_outcome
+    label: median NMDA receptor diffusion coefficient
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: synaptic receptors
+  direction: decrease
+  context_id: neur
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7P
+    short_anchor: Strikingly, we found that these
+    sentence_sha256: 9a98173a93f17a169017f2b9d6b139690682e742bc3a719ba6482cfe4f4d24ad
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: extrasynaptic receptors
+  reported_stats:
+    median_um2_s: 0.0096
+    reference_median_um2_s: 0.0224

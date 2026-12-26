@@ -1,0 +1,297 @@
+schema_version: '0.4'
+paper_id: PMC9926233
+models:
+- model_id: m
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: mdx-23 nonsense allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: RFs have been examined in
+    sentence_sha256: f024b2802dda57434623ccd7a3eab88df7f7ecd40df1d2ce0f5159c2c842a4d4
+contexts:
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: adult
+- context_id: het
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: adult
+- context_id: carrier
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: adult
+  model_id: m
+- context_id: m
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: m
+- context_id: fib
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: differentiated primary myofibers
+  model_id: m
+- context_id: vivo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: rat
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  strain_or_population: Sprague Dawley
+- context_id: ck
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: m
+experiments:
+- experiment_id: e01
+  locator: Figure 1A
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1A
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: het
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: het
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1F
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: m
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: m
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: het
+  reported_n: 30 segments from 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: carrier
+  reported_n: 114 versus 35 fibers
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 1G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: m
+  reported_n: 86 versus 35 fibers
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: 90 fibers from 9 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure S3E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rat
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 2B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2E
+  assay: UNRESOLVED:RNA fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure S4
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 3D
+  assay: CHMO:0000065
+  design: cross_sectional
+  context_id: wt
+  reported_n: 4 isolated fibers with 12 regions
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 3F
+  assay: CHMO:0000065
+  design: cross_sectional
+  context_id: vivo
+  reported_n: 2 mice with 6 regions
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 3F
+  assay: CHMO:0000065
+  design: cross_sectional
+  context_id: vivo
+  reported_n: 2 mice with 6 regions
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4G
+  assay: UNRESOLVED:serum creatine kinase assay
+  design: cross_sectional
+  context_id: ck
+  reported_n: 4–6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Supplementary Figure S9A
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Supplementary Figure S9B
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: m
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Supplementary Figure S10B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: fib
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Supplementary Figure S10C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: fib
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
