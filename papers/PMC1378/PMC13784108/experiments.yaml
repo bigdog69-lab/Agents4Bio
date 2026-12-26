@@ -1,0 +1,173 @@
+schema_version: '0.4'
+paper_id: PMC13784108
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 4–37 years at diagnosis
+  disease_state:
+    kind: disease
+    label: autosomal recessive bestrophinopathy
+    id: MONDO:0012733
+  strain_or_population: Egyptian series of 30 patients with autosomal recessive bestrophinopathy
+- context_id: srf
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 4–37 years in the parent cohort
+  disease_state:
+    kind: disease
+    label: autosomal recessive bestrophinopathy
+    id: MONDO:0012733
+  strain_or_population: Eyes with subretinal fluid in the Egyptian series
+- context_id: irf
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 4–37 years in the parent cohort
+  disease_state:
+    kind: disease
+    label: autosomal recessive bestrophinopathy
+    id: MONDO:0012733
+  strain_or_population: Eyes with intraretinal fluid in the Egyptian series
+- context_id: fluid
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 4–37 years in the parent cohort
+  disease_state:
+    kind: disease
+    label: autosomal recessive bestrophinopathy
+    id: MONDO:0012733
+  strain_or_population: Eyes with retinal fluid in the Egyptian series considered for carbonic anhydrase inhibitors
+experiments:
+- experiment_id: present
+  locator: Patient demographics
+  assay: UNRESOLVED:clinical presentation
+  design: case_series
+  context_id: study
+  reported_n: 30
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: ref
+  locator: Refractive error
+  assay: UNRESOLVED:refractive examination
+  design: case_series
+  context_id: study
+  reported_n: 29
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: vision
+  locator: BCVA
+  assay: UNRESOLVED:best-corrected visual acuity
+  design: case_series
+  context_id: study
+  reported_n: 30
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: eog
+  locator: Electrophysiological findings
+  assay: UNRESOLVED:electrooculography
+  design: case_series
+  context_id: study
+  reported_n: 58 eyes in 29 patients
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: erg
+  locator: Electrophysiological findings
+  assay: UNRESOLVED:full-field electroretinography
+  design: case_series
+  context_id: study
+  reported_n: 29
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: fundus
+  locator: Imaging features, Figures 1 and 5
+  assay: UNRESOLVED:fundus photography and autofluorescence
+  design: case_series
+  context_id: study
+  reported_n: 30
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: oct
+  locator: Imaging features, Figure 2
+  assay: UNRESOLVED:optical coherence tomography
+  design: case_series
+  context_id: study
+  reported_n: 60 eyes in 30 patients
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: srf
+  locator: Imaging features
+  assay: UNRESOLVED:subretinal fluid on optical coherence tomography
+  design: case_series
+  context_id: srf
+  reported_n: 48 affected eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: irf
+  locator: Imaging features
+  assay: UNRESOLVED:intraretinal fluid on optical coherence tomography
+  design: case_series
+  context_id: irf
+  reported_n: 48 affected eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: fluid
+  locator: Imaging features and Discussion
+  assay: UNRESOLVED:clinical assessment of anatomic and functional response
+  design: case_series
+  context_id: fluid
+  reported_n: not reported
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: other
+  locator: Discussion
+  assay: UNRESOLVED:ocular comorbidities
+  design: case_series
+  context_id: study
+  reported_n: 30
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: lmm
+  locator: Genotype-phenotype correlation
+  assay: UNRESOLVED:adjusted mixed model of visual acuity
+  design: case_series
+  context_id: study
+  reported_n: 60 eyes in 30 patients
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,1212 @@
+schema_version: '0.4'
+paper_id: PMC12940718
+claims:
+- claim_id: PMC12940718.c001
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+    unit: g
+  predicate: differs_between
+  object:
+    kind: other
+    label: Female TDP-43 Q331K glycine cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: For the TDP-43Q331K trial, we observed a significant weight gain in both female cohorts over-expressing the TDP-43
+      mutation and receiving vehicle treatment (glycine and saline) (Figure 1B, lower panel).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC12940718.c002
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+    unit: g
+  predicate: differs_between
+  object:
+    kind: other
+    label: Female TDP-43 Q331K saline cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: For the TDP-43Q331K trial, we observed a significant weight gain in both female cohorts over-expressing the TDP-43
+      mutation and receiving vehicle treatment (glycine and saline) (Figure 1B, lower panel).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC12940718.c003
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+    unit: g
+  predicate: differs_between
+  object:
+    kind: other
+    label: Female TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Importantly, only T3D-959 drug treatment significantly reduced body weight toward WT levels.
+  comparison:
+    type: two_group
+    comparator:
+      label: Female TDP-43 Q331K saline cohort
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC12940718.c004
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+    unit: g
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Female TDP-43 Q331K KD3010 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c2
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: KD3010 treatment did not produce a comparable reduction in body weight.
+  comparison:
+    type: two_group
+    comparator:
+      label: Female TDP-43 Q331K glycine cohort
+- claim_id: PMC12940718.c005
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+    unit: g
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: All four male TDP-43 Q331K cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c3
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  notes: The upper pair of plots marks each comparison with wild type as nonsignificant.
+- claim_id: PMC12940718.c006
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+    unit: g
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Male TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c3
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+  notes: Both drug versus vehicle comparisons are labeled nonsignificant in the upper panels.
+- claim_id: PMC12940718.c007
+  subject:
+    kind: measured_outcome
+    label: Latency to fall from the rotarod
+    unit: s
+  predicate: differs_between
+  object:
+    kind: other
+    label: All four TDP-43 Q331K cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Motor performance was significantly reduced in all TDP-43Q331K cohorts compared to WT controls (p < 0.0001, ****,
+      one-way ANOVA with Tukey's post hoc test).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Each cohort was compared separately with wild type at one year. The Results also report a deficit by four months.
+- claim_id: PMC12940718.c008
+  subject:
+    kind: measured_outcome
+    label: Latency to fall from the rotarod
+    unit: s
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+    quote: Overall, the strong motor deficit demonstrated in the TDP-43Q331K mice was not rescued or mitigated by KD3010 or
+      T3D-959 treatment.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+  notes: Neither drug cohort differed significantly from its own vehicle cohort at one year.
+- claim_id: PMC12940718.c009
+  subject:
+    kind: measured_outcome
+    label: All-limb grip strength
+    unit: g
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K glycine and KD3010 cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: A significant grip strength deficit was detected at the study end for the glycine/KD3010 cohorts (Figure 3, lower
+      panel), and a milder deficit was detected at 10 months of age in the same cohorts (Supplemental Figure S3B, upper panel).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The left panel shows this threshold for each comparison with wild type.
+- claim_id: PMC12940718.c010
+  subject:
+    kind: measured_outcome
+    label: All-limb grip strength
+    unit: g
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K saline cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  notes: The right panel explicitly marks the saline versus wild-type comparison as nonsignificant, despite the broader caption.
+- claim_id: PMC12940718.c011
+  subject:
+    kind: measured_outcome
+    label: All-limb grip strength
+    unit: g
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      relation: below
+      value: 0.001
+  notes: The right panel marks the difference from wild type at one year. The Results describe significance for the saline/T3D-959
+    cohort only at eight months.
+- claim_id: PMC12940718.c012
+  subject:
+    kind: measured_outcome
+    label: All-limb grip strength
+    unit: g
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Overall, the strong motor deficit demonstrated in the TDP-43Q331K mice was not rescued or mitigated by KD3010 or
+      T3D-959 treatment.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+- claim_id: PMC12940718.c013
+  subject:
+    kind: measured_outcome
+    label: Neurological composite score
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K glycine and KD3010 cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: All four TDP-43Q331K cohorts (glycine/KD3010 and saline/T3D-959) exhibited significantly higher NCSs compared to
+      WT controls (p < 0.01 or greater) (Figure 4B).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: A higher score reflects more severe neurological deficits. The marked threshold applies to each comparison with wild
+    type in this panel.
+- claim_id: PMC12940718.c014
+  subject:
+    kind: measured_outcome
+    label: Neurological composite score
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K saline and T3D-959 cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: All four TDP-43Q331K cohorts (glycine/KD3010 and saline/T3D-959) exhibited significantly higher NCSs compared to
+      WT controls (p < 0.01 or greater) (Figure 4B).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      relation: below
+      value: 0.01
+  notes: A higher score reflects more severe neurological deficits. The marked threshold applies to each comparison with wild
+    type in this panel.
+- claim_id: PMC12940718.c015
+  subject:
+    kind: measured_outcome
+    label: Neurological composite score
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Despite the robustness of this phenotype, no significant differences in NCS scores were observed between drug-treated
+      and vehicle-treated TDP-43Q331K mice at any time point.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+  notes: The figure shows the final assessment. The Results report no significant differences at any assessment.
+- claim_id: PMC12940718.c016
+  subject:
+    kind: measured_outcome
+    label: Time spent freezing
+    unit: '%'
+  predicate: differs_between
+  object:
+    kind: other
+    label: All four TDP-43 Q331K cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: For the four TDP-43Q331K transgenic cohorts (glycine, KD3010, saline, T3D-959), all displayed significantly reduced
+      freezing behavior percentages compared with the WT control, consistent with impaired contextual fear conditioning (Figure
+      5, lower panel).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  notes: All four comparisons with wild type were significant. The marked thresholds vary by cohort.
+- claim_id: PMC12940718.c017
+  subject:
+    kind: measured_outcome
+    label: Time spent freezing
+    unit: '%'
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    quote: As in prior behavioral assays, a robust and consistent phenotype was observed only in the TDP-43Q331K model, with
+      no evidence of rescue or amelioration by KD3010 or T3D-959 treatment.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+  notes: Both comparisons with the corresponding vehicle cohort are marked nonsignificant.
+- claim_id: PMC12940718.c018
+  subject:
+    kind: measured_outcome
+    label: Distance traveled in the open field
+    unit: cm
+  predicate: differs_between
+  object:
+    kind: other
+    label: All four TDP-43 Q331K cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    quote: In contrast, all four independent TDP-43Q331K cohorts exhibited significantly reduced distance traveled relative
+      to WT controls (Figure 6A, lower panel).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  notes: All four comparisons with wild type were significant. The marked thresholds vary by cohort.
+- claim_id: PMC12940718.c019
+  subject:
+    kind: measured_outcome
+    label: Distance traveled in the open field
+    unit: cm
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c1
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    quote: Despite the presence of measurable behavioral phenotypes, neither KD3010 nor T3D-959 treatment altered open field
+      performance in either model.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+  notes: Both comparisons with the corresponding vehicle cohort are marked nonsignificant.
+- claim_id: PMC12940718.c020
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive motor neurons per ventral horn
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: All four TDP-43 Q331K cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c4
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e8
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    quote: At one year of age, no significant loss of ChAT+ motor neurons was detected in any of the four TDP-43Q331K cohorts
+      (Figure 7A, lower panel).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  notes: The Results report three mice per group. The small samples limit inference about motor neuron loss.
+- claim_id: PMC12940718.c021
+  subject:
+    kind: measured_outcome
+    label: Proportion of innervated neuromuscular junctions
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K vehicle cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c5
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: In the TDP-43Q331K model, only two pairwise comparisons reached statistical significance (Figure 7C), neither of
+      which involved comparisons between transgenic vehicle-treated mice and WT controls.
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  notes: Neither vehicle group differed significantly from wild type. The two significant contrasts involved drug cohorts.
+- claim_id: PMC12940718.c022
+  subject:
+    kind: measured_outcome
+    label: Proportion of innervated neuromuscular junctions
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K KD3010 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c5
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: We note that the only significant differences were between WT and TDP-43Q331K-KD3010 treated and between TDP-43Q331K-saline
+      and TDP-43Q331K-T3D-959.
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      relation: below
+      value: 0.01
+  notes: The authors did not consider the two isolated differences evidence of a consistent disease phenotype or drug rescue.
+- claim_id: PMC12940718.c023
+  subject:
+    kind: measured_outcome
+    label: Proportion of innervated neuromuscular junctions
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: decrease
+  context_id: c5
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e9
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    quote: We note that the only significant differences were between WT and TDP-43Q331K-KD3010 treated and between TDP-43Q331K-saline
+      and TDP-43Q331K-T3D-959.
+  comparison:
+    type: two_group
+    comparator:
+      label: TDP-43 Q331K saline cohort
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+  notes: The authors did not consider the two isolated differences evidence of a consistent disease phenotype or drug rescue.
+- claim_id: PMC12940718.c024
+  subject:
+    kind: measured_outcome
+    label: Plasma neurofilament light chain concentration
+    unit: pg/mL
+    measures:
+      kind: protein
+      label: Nefl
+      id: ENSMUSG00000022055
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K glycine cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8
+    quote: Mean NfL levels in the glycine-control and KD3010-treated cohorts were 374.3 ± 206.9 pg/mL and 365.3 ± 168.0 pg/mL,
+      respectively, compared with 50.8 ± 21.2 pg/mL in WT controls (ANOVA, p < 0.0001 for both comparisons).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    mean: 374.3
+    sd: 206.9
+    wild_type_mean: 50.8
+    wild_type_sd: 21.2
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Numerical summaries are taken from Results. The lower panel shows the direction and significance of the contrast.
+- claim_id: PMC12940718.c025
+  subject:
+    kind: measured_outcome
+    label: Plasma neurofilament light chain concentration
+    unit: pg/mL
+    measures:
+      kind: protein
+      label: Nefl
+      id: ENSMUSG00000022055
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K KD3010 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8
+    quote: Mean NfL levels in the glycine-control and KD3010-treated cohorts were 374.3 ± 206.9 pg/mL and 365.3 ± 168.0 pg/mL,
+      respectively, compared with 50.8 ± 21.2 pg/mL in WT controls (ANOVA, p < 0.0001 for both comparisons).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    mean: 365.3
+    sd: 168
+    wild_type_mean: 50.8
+    wild_type_sd: 21.2
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Numerical summaries are taken from Results. The lower panel shows the direction and significance of the contrast.
+- claim_id: PMC12940718.c026
+  subject:
+    kind: measured_outcome
+    label: Plasma neurofilament light chain concentration
+    unit: pg/mL
+    measures:
+      kind: protein
+      label: Nefl
+      id: ENSMUSG00000022055
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K saline cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8
+    quote: Similarly, saline-control and T3D-959-treated cohorts exhibited mean NfL levels of 375.6 ± 180.8 pg/mL and 396.8
+      ± 175.8 pg/mL, respectively, compared with 60.7 ± 28.8 pg/mL in WT controls (ANOVA, p < 0.0001 for both comparisons).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    mean: 375.6
+    sd: 180.8
+    wild_type_mean: 60.7
+    wild_type_sd: 28.8
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Numerical summaries are taken from Results. The lower panel shows the direction and significance of the contrast.
+- claim_id: PMC12940718.c027
+  subject:
+    kind: measured_outcome
+    label: Plasma neurofilament light chain concentration
+    unit: pg/mL
+    measures:
+      kind: protein
+      label: Nefl
+      id: ENSMUSG00000022055
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8
+    quote: Similarly, saline-control and T3D-959-treated cohorts exhibited mean NfL levels of 375.6 ± 180.8 pg/mL and 396.8
+      ± 175.8 pg/mL, respectively, compared with 60.7 ± 28.8 pg/mL in WT controls (ANOVA, p < 0.0001 for both comparisons).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    mean: 396.8
+    sd: 175.8
+    wild_type_mean: 60.7
+    wild_type_sd: 28.8
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Numerical summaries are taken from Results. The lower panel shows the direction and significance of the contrast.
+- claim_id: PMC12940718.c028
+  subject:
+    kind: measured_outcome
+    label: Plasma neurofilament light chain concentration
+    unit: pg/mL
+    measures:
+      kind: protein
+      label: Nefl
+      id: ENSMUSG00000022055
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K drug cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c6
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8
+    quote: Across both models, treatment with KD3010 or T3D-959 did not significantly reduce plasma NfL levels.
+  comparison:
+    type: two_group
+    comparator:
+      label: Corresponding TDP-43 Q331K vehicle cohorts
+  notes: Neither drug showed a significant reduction versus its vehicle in the inherited model.
+- claim_id: PMC12940718.c029
+  subject:
+    kind: measured_outcome
+    label: Cryptic exon inclusion in Kcnip2
+    measures:
+      kind: rna
+      label: Kcnip2
+      id: ENSMUSG00000025221
+  predicate: occurs_in
+  object:
+    kind: other
+    label: TDP-43 Q331K glycine and KD3010 cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: present
+  context_id: c7
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    quote: Increased cryptic exon inclusion was detected in Kcnip2 and Eif4h transcripts in the TDP-43Q331K glycine- and KD3010-treated
+      cohorts (Supplemental Figure S6).
+  notes: The Results describe greater inclusion in the cortex, with a similar splicing abnormality in the other pair of cohorts.
+    An effect size is not given.
+- claim_id: PMC12940718.c030
+  subject:
+    kind: measured_outcome
+    label: Cryptic exon inclusion in Eif4h
+    measures:
+      kind: rna
+      label: Eif4h
+      id: ENSMUSG00000040731
+  predicate: occurs_in
+  object:
+    kind: other
+    label: TDP-43 Q331K glycine and KD3010 cohorts
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: present
+  context_id: c7
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_reported
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    quote: Increased cryptic exon inclusion was detected in Kcnip2 and Eif4h transcripts in the TDP-43Q331K glycine- and KD3010-treated
+      cohorts (Supplemental Figure S6).
+  notes: The Results describe greater inclusion in the cortex, with a similar splicing abnormality in the other pair of cohorts.
+    An effect size is not given.
+- claim_id: PMC12940718.c031
+  subject:
+    kind: measured_outcome
+    label: Relative cortical Ucp2 transcript abundance
+    measures:
+      kind: rna
+      label: Ucp2
+      id: ENSMUSG00000033685
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K KD3010 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c7
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: In these mice, neither Ucp2 nor Angptl4 expression was elevated relative to controls (Figure 9B).
+  comparison:
+    type: two_group
+    comparator:
+      label: TDP-43 Q331K glycine cohort
+  notes: The panel also marks the comparison with wild type as nonsignificant.
+- claim_id: PMC12940718.c032
+  subject:
+    kind: measured_outcome
+    label: Relative cortical Ucp2 transcript abundance
+    measures:
+      kind: rna
+      label: Ucp2
+      id: ENSMUSG00000033685
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c7
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: In contrast, TDP-43Q331K mice treated with T3D-959 exhibited strong upregulation of both target genes, with approximately
+      200% and 500% increases in Ucp2 and Angptl4 expression, respectively, relative to WT controls (Figure 9C).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    percent_increase: 200
+    approximate: true
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+  notes: The Results give an approximate percentage relative to wild type. These transcript changes did not establish symptomatic
+    benefit.
+- claim_id: PMC12940718.c033
+  subject:
+    kind: measured_outcome
+    label: Relative cortical Ucp2 transcript abundance
+    measures:
+      kind: rna
+      label: Ucp2
+      id: ENSMUSG00000033685
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c7
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+  comparison:
+    type: two_group
+    comparator:
+      label: TDP-43 Q331K saline cohort
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC12940718.c034
+  subject:
+    kind: measured_outcome
+    label: Relative cortical Angptl4 transcript abundance
+    measures:
+      kind: rna
+      label: Angptl4
+      id: ENSMUSG00000002289
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: TDP-43 Q331K KD3010 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: 'null'
+  context_id: c7
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: In these mice, neither Ucp2 nor Angptl4 expression was elevated relative to controls (Figure 9B).
+  comparison:
+    type: two_group
+    comparator:
+      label: TDP-43 Q331K glycine cohort
+  notes: The panel also marks the comparison with wild type as nonsignificant.
+- claim_id: PMC12940718.c035
+  subject:
+    kind: measured_outcome
+    label: Relative cortical Angptl4 transcript abundance
+    measures:
+      kind: rna
+      label: Angptl4
+      id: ENSMUSG00000002289
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c7
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: In contrast, TDP-43Q331K mice treated with T3D-959 exhibited strong upregulation of both target genes, with approximately
+      200% and 500% increases in Ucp2 and Angptl4 expression, respectively, relative to WT controls (Figure 9C).
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls from the same trial
+  reported_stats:
+    percent_increase: 500
+    approximate: true
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+  notes: The Results give an approximate percentage relative to wild type. These transcript changes did not establish symptomatic
+    benefit.
+- claim_id: PMC12940718.c036
+  subject:
+    kind: measured_outcome
+    label: Relative cortical Angptl4 transcript abundance
+    measures:
+      kind: rna
+      label: Angptl4
+      id: ENSMUSG00000002289
+  predicate: differs_between
+  object:
+    kind: other
+    label: TDP-43 Q331K T3D-959 cohort
+    description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  direction: increase
+  context_id: c7
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+  comparison:
+    type: two_group
+    comparator:
+      label: TDP-43 Q331K saline cohort
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+discrepancies:
+- discrepancy_id: PMC12940718.d01
+  kind: within_paper
+  statements:
+  - quote: Significant grip strength deficits were observed in both vehicle-treated (glycine or saline) and drug-treated TDP-43Q331K
+      mice compared to WT controls (p < 0.001, ***; p < 0.0001, ****; one-way ANOVA with Tukey's post hoc test).
+    locator:
+      section: Results
+      figure_or_table: Figure 3B
+  - quote: The right-hand panel labels the comparison between saline and wild type as nonsignificant.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 3B
+  claim_ids:
+  - PMC12940718.c010
+- discrepancy_id: PMC12940718.d02
+  kind: within_paper
+  statements:
+  - quote: Statistical significance was reached in the saline/T3D-959 cohort at 8 months only (Supplemental Figure S3B, upper
+      panel).
+    locator:
+      section: Results
+  - quote: The right-hand panel at one year shows three stars between the T3D-959 cohort and wild type.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 3B
+  claim_ids:
+  - PMC12940718.c011

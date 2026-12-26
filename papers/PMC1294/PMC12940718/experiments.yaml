@@ -1,0 +1,208 @@
+schema_version: '0.4'
+paper_id: PMC12940718
+models:
+- model_id: m1
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: other
+    entity:
+      kind: other
+      label: Inherited TDP-43 Q331K strain
+      description: C57BL/6 background, inherited TDP-43 Q331K mouse line.
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      id: MONDO:0004976
+      label: amyotrophic lateral sclerosis
+    quote: The TDP-43Q331K transgenic mouse line was originally generated and characterized as described previously [18] and
+      has been widely used in ALS research.
+contexts:
+- context_id: c1
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: mixed
+  age_or_stage: One year at study completion
+  anatomy: []
+  cell_type: []
+- context_id: c2
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: female
+  age_or_stage: One year at study completion
+  anatomy: []
+  cell_type: []
+- context_id: c3
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: male
+  age_or_stage: One year at study completion
+  anatomy: []
+  cell_type: []
+- context_id: c4
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: mixed
+  age_or_stage: One year at study completion
+  anatomy:
+  - kind: anatomy
+    label: ventral horn of spinal cord
+    id: UBERON:0002257
+  cell_type:
+  - kind: cell_type
+    label: motor neuron
+    id: CL:0000100
+- context_id: c5
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: mixed
+  age_or_stage: One year at study completion
+  anatomy:
+  - kind: anatomy
+    label: gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+- context_id: c6
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: mixed
+  age_or_stage: One year at study completion
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+- context_id: c7
+  model_id: m1
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 background
+  sex: mixed
+  age_or_stage: One year at study completion
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+experiments:
+- experiment_id: e1
+  locator: Figure 1B, lower row, female mice
+  assay: OBI:0003839
+  design: controlled_laboratory_experiment
+  context_id: c2
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Figure 1B, upper row, male mice
+  assay: OBI:0003839
+  design: controlled_laboratory_experiment
+  context_id: c3
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Figure 2, lower panels, latency to fall
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: c1
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Figure 3B, grip strength
+  assay: OBI:0003711
+  design: controlled_laboratory_experiment
+  context_id: c1
+  reported_n: At least 11 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Figure 4B, neurological composite score
+  assay: UNRESOLVED:neurological composite scoring
+  design: controlled_laboratory_experiment
+  context_id: c1
+  reported_n: At least 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Figure 5, lower panels, freezing behavior
+  assay: UNRESOLVED:contextual fear conditioning test
+  design: controlled_laboratory_experiment
+  context_id: c1
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: Figure 6A, lower panels, distance traveled
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: c1
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e8
+  locator: Figure 7A, lower panels, motor neuron counts
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: c4
+  reported_n: 3 per group as reported in Results
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e9
+  locator: Figure 7C, neuromuscular junction innervation
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: c5
+  reported_n: Four mice per genotype as reported in the Methods
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 8, lower panels, plasma neurofilament light chain
+  assay: OBI:0002773
+  design: controlled_laboratory_experiment
+  context_id: c6
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Section 2.6.1, cortical splicing, Supplemental Figure S6
+  assay: OBI:0001361
+  design: controlled_laboratory_experiment
+  context_id: c7
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 9B and C, cortical target transcripts at one year
+  assay: OBI:0001361
+  design: controlled_laboratory_experiment
+  context_id: c7
+  reported_n: The paper does not give exact numbers per group for this readout.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

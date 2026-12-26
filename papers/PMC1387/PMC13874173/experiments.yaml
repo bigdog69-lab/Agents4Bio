@@ -1,0 +1,258 @@
+schema_version: '0.4'
+paper_id: PMC13874173
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Parent cohort 60–72 years
+  disease_state:
+    kind: disease
+    label: age-related macular degeneration
+    id: MONDO:0005150
+  strain_or_population: All seven participants in an uncontrolled AL-001 trial in previously treated neovascular age-related
+    macular degeneration. Aflibercept responders were selected.
+- context_id: cnv
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Parent cohort 60–72 years
+  disease_state:
+    kind: disease
+    label: age-related macular degeneration
+    id: MONDO:0005150
+  strain_or_population: Five with evaluable neovascular lesion area in an uncontrolled AL-001 trial in previously treated
+    neovascular age-related macular degeneration. Aflibercept responders were selected.
+- context_id: rescue
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Parent cohort 60–72 years
+  disease_state:
+    kind: disease
+    label: age-related macular degeneration
+    id: MONDO:0005150
+  strain_or_population: Five recipients of rescue treatment in an uncontrolled AL-001 trial in previously treated neovascular
+    age-related macular degeneration. Aflibercept responders were selected.
+- context_id: ext
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Parent cohort 60–72 years
+  disease_state:
+    kind: disease
+    label: age-related macular degeneration
+    id: MONDO:0005150
+  strain_or_population: Three participants with extension records at one centre in an uncontrolled AL-001 trial in previously
+    treated neovascular age-related macular degeneration. Aflibercept responders were selected.
+experiments:
+- experiment_id: disp
+  locator: Participant disposition and baseline characteristics, Figure 1
+  assay: UNRESOLVED:clinical trial follow-up
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: safety
+  locator: Safety and tolerability
+  assay: UNRESOLVED:adverse event surveillance
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: ocular
+  locator: Safety and tolerability, Table 2
+  assay: UNRESOLVED:ocular adverse event surveillance
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: related
+  locator: Safety and tolerability
+  assay: UNRESOLVED:clinical attribution of adverse events
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: vision
+  locator: Preliminary efficacy signals, Figure 2A
+  assay: UNRESOLVED:best corrected visual acuity
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: crt
+  locator: Preliminary efficacy signals, Figure 2B
+  assay: UNRESOLVED:central retinal thickness by optical coherence tomography
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: cnv
+  locator: Preliminary efficacy signals
+  assay: UNRESOLVED:choroidal neovascular lesion area
+  design: non_randomised_intervention
+  context_id: cnv
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: burden
+  locator: Preliminary efficacy signals
+  assay: UNRESOLVED:anti-VEGF treatment history
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: rescue
+  locator: Preliminary efficacy signals
+  assay: UNRESOLVED:time to first rescue and rescue treatment burden
+  design: non_randomised_intervention
+  context_id: rescue
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: AL-001
+    delivery:
+      mode: site_delivered
+      site:
+      - kind: anatomy
+        label: eye
+        id: UBERON:0000970
+- experiment_id: ext
+  locator: Long-term follow-up
+  assay: UNRESOLVED:extension record review
+  design: prospective_cohort
+  context_id: ext
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
