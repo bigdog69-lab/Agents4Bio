@@ -1,0 +1,94 @@
+schema_version: '0.4'
+paper_id: PMC9188557
+models:
+- model_id: mdx
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: Dystrophin deficiency in mdx mice
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    quote: DMD mouse model mdx
+contexts:
+- context_id: muscle
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  model_id: mdx
+  strain_or_population: Uninjured mdx muscles with wild-type reference
+experiments:
+- experiment_id: panelA
+  locator: Figure 1A
+  assay: OBI:0600020
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Four tibialis anterior muscles per group. Number of individual mice unspecified.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: panelB
+  locator: Figure 1B
+  assay: OBI:0600020
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Four tibialis anterior muscles per group. Number of individual mice unspecified.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: panelC
+  locator: Figure 1C
+  assay: CHMO:0002827
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Four tibialis anterior muscles per group. Number of individual mice unspecified.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: panelD
+  locator: Figure 1D
+  assay: OBI:0600020
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Four tibialis anterior muscles per group. Number of individual mice unspecified.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: panelE
+  locator: Figure 1E
+  assay: EFO:0022944
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Four tibialis anterior muscles per group. Number of individual mice unspecified.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: panelF
+  locator: Figure 1F
+  assay: OBI:0003855
+  context_id: muscle
+  design: cross_sectional
+  reported_n: Four tibialis anterior muscles per group. Number of individual mice unspecified.
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

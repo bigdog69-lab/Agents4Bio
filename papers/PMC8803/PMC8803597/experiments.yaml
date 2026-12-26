@@ -1,0 +1,155 @@
+schema_version: '0.4'
+paper_id: PMC8803597
+models:
+- model_id: pku
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Pah
+      id: ENSMUSG00000020051
+    detail: homozygous enu2
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: phenylketonuria
+      id: MONDO:0009861
+    short_anchor: To examine whether correction of
+    sentence_sha256: 0a3fe6f5e2e153e9e4becb5b5f1d8ffa67d2e0612e1491f617da113b848e1d09
+contexts:
+- context_id: male
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8–24 weeks
+  model_id: pku
+- context_id: female
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 8–24 weeks
+  model_id: pku
+- context_id: mixed
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 8–24 weeks
+  model_id: pku
+experiments:
+- experiment_id: e01
+  locator: Figure 4E
+  assay: UNRESOLVED:blood phenylalanine measurement
+  design: cross_sectional
+  context_id: male
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4E
+  assay: UNRESOLVED:blood phenylalanine measurement
+  design: cross_sectional
+  context_id: male
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4F
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: male
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4G
+  assay: UNRESOLVED:coat color assessment
+  design: cross_sectional
+  context_id: male
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4H
+  assay: UNRESOLVED:urinary metabolite assay
+  design: cross_sectional
+  context_id: male
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4E
+  assay: UNRESOLVED:blood phenylalanine measurement
+  design: cross_sectional
+  context_id: female
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4E
+  assay: UNRESOLVED:blood phenylalanine measurement
+  design: cross_sectional
+  context_id: female
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4F
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: female
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4G
+  assay: UNRESOLVED:coat color assessment
+  design: cross_sectional
+  context_id: female
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4H
+  assay: UNRESOLVED:urinary metabolite assay
+  design: cross_sectional
+  context_id: female
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure S6
+  assay: UNRESOLVED:nest building assessment
+  design: cross_sectional
+  context_id: mixed
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Supplementary Figure S6
+  assay: OBI:0003939
+  design: cross_sectional
+  context_id: mixed
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

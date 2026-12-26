@@ -1,0 +1,291 @@
+schema_version: '0.4'
+paper_id: PMC8349887
+claims:
+- claim_id: PMC8349887.c01
+  subject:
+    kind: measured_outcome
+    label: firing frequency response profile
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: not_stated
+  context_id: neurons
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 0c0b7a603d22535802fc3ce83f67b39d22939daa9a445e0d7259db2e8bfd1372
+    short_anchor: significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: The interaction of group with input was significant. Cell counts are nested within animals.
+- claim_id: PMC8349887.c02
+  subject:
+    kind: measured_outcome
+    label: firing frequency averaged across inputs
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: 'null'
+  context_id: neurons
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    sentence_sha256: cd34818053e69b89974d97527f99b76fe72552f31c661485096b15b5de832e40
+    short_anchor: p = 0.32
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.32
+  notes: The overall group term was nonsignificant despite the difference in response profiles.
+- claim_id: PMC8349887.c03
+  subject:
+    kind: measured_outcome
+    label: maximum firing frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: decrease
+  context_id: neurons
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: fa6f97d2a97003bdc3f7b185809c5dee285c9a4b29ae211959b0862531e90be4
+    short_anchor: maximum firing rate
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The text describes a lower maximum. Tests in the panel compare individual input levels.
+- claim_id: PMC8349887.c04
+  subject:
+    kind: measured_outcome
+    label: firing frequency at the high end of the input range
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: decrease
+  context_id: neurons
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: The final four plotted comparisons were significant. Their respective probabilities were 0.016, 0.031, 0.012 and 0.026.
+- claim_id: PMC8349887.c05
+  subject:
+    kind: measured_outcome
+    label: rheobase
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: decrease
+  context_id: neurons
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: e75e19bbbb72a889040675a5a0f0996dfb06a5f8838a035e6aed9d28a0540a77
+    short_anchor: both significantly reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Lower threshold for firing. No exact probability supplied for this contrast.
+- claim_id: PMC8349887.c06
+  subject:
+    kind: measured_outcome
+    label: first spike latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: decrease
+  context_id: neurons
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2G
+    sentence_sha256: 2be491dd7d64b392872574507734a020b3b1b7e6eb8ef21bc218ee9d0e77b035
+    short_anchor: Latency to first spike
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.018
+- claim_id: PMC8349887.c07
+  subject:
+    kind: measured_outcome
+    label: input resistance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: 'null'
+  context_id: neurons
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2H
+    sentence_sha256: 5a96932d2a704d2f686608e2b527b2bcb75b57d90208d1e8293c88b8b94a0ecf
+    short_anchor: Input resistance
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.092
+- claim_id: PMC8349887.c08
+  subject:
+    kind: measured_outcome
+    label: membrane time constant
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Fos enhancement cohort
+  direction: 'null'
+  context_id: neurons
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2I
+    sentence_sha256: de4a88bf5c3a512e80b2b6e91b566b490da32c286cec274aaabe76acf8d2a1f5
+    short_anchor: Membrane time constant
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.091
+- claim_id: PMC8349887.c09
+  subject:
+    kind: measured_outcome
+    label: serum LDL cholesterol concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: baseline group assignment
+  direction: 'null'
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Initial levels across the three groups are labeled nonsignificant.
+- claim_id: PMC8349887.c10
+  subject:
+    kind: measured_outcome
+    label: serum LDL cholesterol concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced hepatic PCSK9 cohort
+  direction: decrease
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 16e80fe851e57168e79d85d3592ad4aa7579b1892db566d6e0894d777d50accc
+    short_anchor: at each time point
+  comparison:
+    type: two_group
+    comparator:
+      label: control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: About 45 percent lower at all four follow-up assessments. No separate pairwise probabilities were assigned from the shared statistical annotation.

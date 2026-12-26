@@ -1,0 +1,58 @@
+schema_version: '0.4'
+paper_id: PMC8026215
+models: []
+contexts:
+- context_id: acute
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: acute physiological assessment
+- context_id: chronic
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: longitudinal energy balance assessment
+experiments:
+- experiment_id: e01
+  locator: Figure 3e-j
+  assay: UNRESOLVED:metabolic cage monitoring
+  design: controlled_laboratory_experiment
+  context_id: acute
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 3-source data 1
+- experiment_id: e02
+  locator: Figure 3k-l
+  assay: UNRESOLVED:temperature monitoring
+  design: controlled_laboratory_experiment
+  context_id: acute
+  reported_n: 8 mice with activation and 7 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4a
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: chronic
+  reported_n: 8 in each condition, controls 5 and 8
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 4-source data 1
+- experiment_id: e04
+  locator: Figure 4b-c
+  assay: UNRESOLVED:food and water intake monitoring
+  design: controlled_laboratory_experiment
+  context_id: chronic
+  reported_n: 8 in each condition
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 4-source data 1

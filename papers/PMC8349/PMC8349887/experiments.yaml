@@ -1,0 +1,46 @@
+schema_version: '0.4'
+paper_id: PMC8349887
+models: []
+contexts:
+- context_id: neurons
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: CA1 field of hippocampus
+    id: UBERON:0003881
+  cell_type:
+  - kind: cell_type
+    label: CA1 pyramidal cell
+    id: CL:0020072
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: lipids
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks at baseline, followed for 8 weeks
+experiments:
+- experiment_id: e01
+  locator: Figure 2D-I
+  assay: OBI:0002185
+  design: controlled_laboratory_experiment
+  context_id: neurons
+  reported_n: 12 control and 14 experimental neurons from two mice per condition
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3E
+  assay: OBI:0003159
+  design: controlled_laboratory_experiment
+  context_id: lipids
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

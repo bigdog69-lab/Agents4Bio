@@ -1,0 +1,147 @@
+schema_version: '0.4'
+paper_id: PMC9664411
+models:
+- model_id: dk
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: mdx
+  - action: knockout
+    entity:
+      kind: gene
+      label: Utrn
+      id: ENSMUSG00000019820
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: Here, we report Dmd gene
+    sentence_sha256: 6ef5203ea17da5965a88ca0d3d31ec2dcbfe593c5d5cc2027141aeaa4b501cf3
+contexts:
+- context_id: co
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: birth to humane endpoint
+  model_id: dk
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: end of follow-up
+  model_id: dk
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: end of follow-up
+experiments:
+- experiment_id: e01
+  locator: Figure 6A
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: co
+  reported_n: 3 and 4 treated versus 5 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 6B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: co
+  reported_n: 3 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 6B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: co
+  reported_n: 4 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 7
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ta
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 7
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 7
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ta
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure S4
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ta
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Figure S4
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ta
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Supplementary Figure S5
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ta
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Figure S6
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ta
+  reported_n: not reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

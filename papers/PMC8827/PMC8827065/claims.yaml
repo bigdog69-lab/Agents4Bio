@@ -1,0 +1,219 @@
+schema_version: '0.4'
+paper_id: PMC8827065
+claims:
+- claim_id: PMC8827065.c01
+  subject:
+    kind: measured_outcome
+    label: HSMGSH to GSH ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: increase
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+    short_anchor: HSMGSH accumulated in ∆ADH5 cells
+    sentence_sha256: 75a238afc947ed94a4be3c9d204fc7074b5868882a0108a06bc9e29faf15ba1b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8827065.c02
+  subject:
+    kind: measured_outcome
+    label: net HSMGSH content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: decrease
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    short_anchor: However, the net amount of
+    sentence_sha256: 2d8cfc1d1d513112292e3140c218c10a9bfb2324c21c3010ddb0d034d9765a1b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8827065.c03
+  subject:
+    kind: measured_outcome
+    label: reduced glutathione abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: decrease
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: The lower amount of GSH
+    sentence_sha256: b7cc72b9ce1d6263727fc52e177c1ccb23e779d132145f870d448887e6b268e7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8827065.c04
+  subject:
+    kind: measured_outcome
+    label: glutathione disulfide abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: 'null'
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6e
+    short_anchor: e GSH disulfide (GSSG) content
+    sentence_sha256: 21b19f0e6b8de2c51255a738228a9e09528c5d361d94094a4968f769d242d9c1
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+- claim_id: PMC8827065.c05
+  subject:
+    kind: measured_outcome
+    label: total glutathione abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: decrease
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: However, the net amount of
+    sentence_sha256: 2d8cfc1d1d513112292e3140c218c10a9bfb2324c21c3010ddb0d034d9765a1b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8827065.c06
+  subject:
+    kind: measured_outcome
+    label: reduced to oxidized glutathione ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: decrease
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: Therefore, we calculated the GSH:GSSG
+    sentence_sha256: eae89be0296ec8d1a2828883b35d158fa9ee5707183b3f833bc5a5a856b9ad4f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+  reported_stats:
+    fold_decrease: 5.9
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8827065.c07
+  subject:
+    kind: measured_outcome
+    label: reduced glutathione abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated ADH5-null cells
+  direction: decrease
+  context_id: cl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5f
+    short_anchor: Indeed, by using an indirect
+    sentence_sha256: 22086ab7e04113fb54ab54c501010ab3bbf51675e1a616ab4a2314abcdbc0aed
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild-type cells
+  reported_stats:
+    percent_reduction: 17.9
+  notes: Independent biochemical readout, distinct from the normalized peak area in Figure 6d.

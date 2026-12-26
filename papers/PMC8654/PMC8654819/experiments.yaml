@@ -1,0 +1,137 @@
+schema_version: '0.4'
+paper_id: PMC8654819
+models:
+- model_id: dystrophy
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: Dystrophin deficiency in hEx45KI-mdx44 mice
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    quote: mouse model of DMD
+contexts:
+- context_id: calf
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  model_id: dystrophy
+- context_id: heart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  model_id: dystrophy
+- context_id: hindlimb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 9 weeks
+  model_id: dystrophy
+- context_id: weight
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Gastrocnemius
+    id: UBERON:0001388
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 5, 9 and 13 weeks
+  model_id: dystrophy
+- context_id: enzyme
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 5, 9 and 13 weeks
+  model_id: dystrophy
+experiments:
+- experiment_id: calf
+  locator: Figure 3d
+  assay: OBI:0000854
+  context_id: calf
+  design: cross_sectional
+  reported_n: Two mice per strain, with confirmation in more than three experiments
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: heart
+  locator: Figure 3d
+  assay: OBI:0000854
+  context_id: heart
+  design: cross_sectional
+  reported_n: Two mice per strain, with confirmation in more than three experiments
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: histology
+  locator: Figure 3e
+  assay: OBI:0600020
+  context_id: hindlimb
+  design: cross_sectional
+  reported_n: Four mice per strain, one representative image each
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: staining
+  locator: Figure 3e
+  assay: OBI:0001986
+  context_id: hindlimb
+  design: cross_sectional
+  reported_n: Four mice per strain, one representative image each
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: weight
+  locator: Figure 3f
+  assay: CHMO:0002827
+  context_id: weight
+  design: cross_sectional
+  reported_n: Four mice per measured group and age. C57BL/6J not tested at 5 weeks.
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: enzyme
+  locator: Figure 3g
+  assay: EFO:0022947
+  context_id: enzyme
+  design: cross_sectional
+  reported_n: Four mice per measured group and age. C57BL/6J not tested at 5 weeks.
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

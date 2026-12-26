@@ -1,0 +1,267 @@
+schema_version: '0.4'
+paper_id: PMC8397837
+models:
+- model_id: md
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: exon 50 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: The ΔEx50 DMD mouse model
+    sentence_sha256: 17b24836e611cde2e2f620eef4bd2d00ba12ddeab10dc58cc071eace68675736
+contexts:
+- context_id: ed
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about one month
+  model_id: md
+- context_id: so
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: soleus muscle
+    id: UBERON:0001389
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about one month
+  model_id: md
+- context_id: sk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about one month
+  model_id: md
+- context_id: grip
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: about one month
+  model_id: md
+- context_id: ip
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: cardiac muscle cell
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: iPSC-derived cardiomyocytes
+  disease_state:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+experiments:
+- experiment_id: e01
+  locator: Figure 2E
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: ip
+  reported_n: 40
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2E
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: ip
+  reported_n: 40
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2E
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: ip
+  reported_n: 40
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2F
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: ip
+  reported_n: 40
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2F
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: ip
+  reported_n: 40
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2F
+  assay: UNRESOLVED:calcium imaging
+  design: cross_sectional
+  context_id: ip
+  reported_n: 40
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure S8A–C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Figure S9–10
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Supplementary Figure S9–11
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Figure S12
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: grip
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure S12
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: grip
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 5A
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5A
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 5C
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 5E
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 5E
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 5B
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 5B
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 5D
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 5F
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 5F
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

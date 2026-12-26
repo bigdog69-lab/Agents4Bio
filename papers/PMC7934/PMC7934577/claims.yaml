@@ -1,0 +1,1624 @@
+schema_version: '0.4'
+paper_id: PMC7934577
+claims:
+- claim_id: PMC7934577.c01
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem responses
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated Tmc1 nulls
+  direction: absent
+  context_id: del
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: At P28-P30, Tmc1Δ/Δ mice were
+    sentence_sha256: 9658bc491e7cc826a8eb1fbe8209a76cd664c80da3e57a63da293a893b41c586
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    maximum_tested_dB: 110
+  notes: Undetectable at four weeks. Threshold values at the ceiling are censored.
+- claim_id: PMC7934577.c02
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem responses
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: absent
+  context_id: bar
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Uninjected Baringo mice had no
+    sentence_sha256: 66660b99bd05a7e344f5e354a0e62d8023480b596cebc39778a33fbeeb86599e
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    maximum_tested_dB: 110
+  notes: Undetectable at four weeks. Threshold values at the ceiling are censored.
+- claim_id: PMC7934577.c03
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: decrease
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: PHP.B-Tmc1-injected mice, however, showed significant
+    sentence_sha256: c6233d3c745cc98ce2ec8c0a0aa4c394710ce2f09739067e40d67daa4c24a8af
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Tmc1 nulls
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 56.3
+    sem_dB: 3.8
+    reference_ceiling_dB: 110
+- claim_id: PMC7934577.c04
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: five strongest Tmc1 null recoveries
+  direction: 'null'
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: The five best performers out
+    sentence_sha256: be36b5dda392306ded3bf9c74be34fc4d4731cf7d618e22ba94dd4d666f19329
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 31
+    sem_dB: 1.9
+    reference_mean_dB: 25.8
+    reference_sem_dB: 0.8
+  notes: Descriptive similarity in a selected subset of 28 treated mice.
+- claim_id: PMC7934577.c05
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: 'null'
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Additionally, recovery of both ABRs
+    sentence_sha256: 1a286190189d9cc10dceda113b70b713e12e39479b42741e04b454c746aae5c3
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort at four weeks
+    time:
+      label: 8 and 12 weeks
+  reported_stats:
+    weeks:
+    - 4
+    - 8
+    - 12
+    means_dB:
+    - 59.2
+    - 58.3
+    - 60.8
+    sems_dB:
+    - 10.4
+    - 10
+    - 9.3
+  notes: Persistence without a reported significance test.
+- claim_id: PMC7934577.c06
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Baringo heterozygotes
+  direction: 'null'
+  context_id: het
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Heterozygous (Het) mice (Tmc1Y182C/+) retained
+    sentence_sha256: bba6b909042ba5e97c7b9e922ac4212e88b3b52dbc6a1c6f0f926f47d3c55903
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 27
+    sem_dB: 1.2
+  notes: The reference to wild-type hearing is qualitative.
+- claim_id: PMC7934577.c07
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Baringo homozygotes
+  direction: decrease
+  context_id: bar
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Uninjected Baringo mice had no
+    sentence_sha256: 66660b99bd05a7e344f5e354a0e62d8023480b596cebc39778a33fbeeb86599e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Baringo homozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 66.9
+    sem_dB: 6.7
+    reference_ceiling_dB: 110
+  notes: Significance refers to reported hearing recovery, without a separate P value for this frequency.
+- claim_id: PMC7934577.c08
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: present
+  context_id: bth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: At 4 weeks of age,
+    sentence_sha256: ee8bc95f1e3f2de8f7f4652d53e16331d5ff99fbe549b733c58317a0ae77c55c
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_dB: 54.5
+    sem_dB: 8.9
+  notes: Four-week baseline. Sample counts differ between prose and caption.
+- claim_id: PMC7934577.c09
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: increase
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: As age increased for Bth
+    sentence_sha256: e7b63e6e8047d36b86ce5ad8ef5024894561069af6d851c3efc5d18a8248889b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same genotype at four weeks
+    time:
+      label: 24 weeks
+  reported_stats:
+    maximum_tested_dB: 110
+  notes: Virtually no detectable responses by 24 weeks.
+- claim_id: PMC7934577.c10
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emissions
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated Tmc1 nulls
+  direction: absent
+  context_id: del
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: At P28-P30, Tmc1Δ/Δ mice were
+    sentence_sha256: 9658bc491e7cc826a8eb1fbe8209a76cd664c80da3e57a63da293a893b41c586
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    maximum_tested_dB: 80
+  notes: Undetectable at four weeks. Threshold values at the ceiling are censored.
+- claim_id: PMC7934577.c11
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emissions
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: absent
+  context_id: bar
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Uninjected Baringo mice had no
+    sentence_sha256: 66660b99bd05a7e344f5e354a0e62d8023480b596cebc39778a33fbeeb86599e
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    maximum_tested_dB: 80
+  notes: Undetectable at four weeks. Threshold values at the ceiling are censored.
+- claim_id: PMC7934577.c12
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: decrease
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: DPOAEs, a measure of OHC
+    sentence_sha256: 1dd5470a86ad6289aec0742045000e196b4a93c16764d49ba9aff6fc67a21631
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Tmc1 nulls
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 45.5
+    sem_dB: 3.0
+    reference_ceiling_dB: 80
+- claim_id: PMC7934577.c13
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: five strongest Tmc1 null recoveries
+  direction: 'null'
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: The five best performers had
+    sentence_sha256: 30bb314e7f62161cee3e7c17755df422c1af49c82732f8b8218a2f53a645edf8
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 30
+    sem_dB: 1.6
+    reference_mean_dB: 38.3
+    reference_sem_dB: 1.7
+  notes: Descriptive similarity in a selected subset of 28 treated mice.
+- claim_id: PMC7934577.c14
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: 'null'
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Additionally, recovery of both ABRs
+    sentence_sha256: 1a286190189d9cc10dceda113b70b713e12e39479b42741e04b454c746aae5c3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort at four weeks
+    time:
+      label: 8 and 12 weeks
+  notes: Persistence without a reported significance test.
+- claim_id: PMC7934577.c15
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Baringo heterozygotes
+  direction: 'null'
+  context_id: het
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Heterozygous (Het) mice (Tmc1Y182C/+) retained
+    sentence_sha256: bba6b909042ba5e97c7b9e922ac4212e88b3b52dbc6a1c6f0f926f47d3c55903
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 24
+    sem_dB: 1
+  notes: The reference to wild-type hearing is qualitative.
+- claim_id: PMC7934577.c16
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Baringo homozygotes
+  direction: decrease
+  context_id: bar
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Notably, DPOAE thresholds were recovered
+    sentence_sha256: 4928f42703e759fe6fca47a1a0bf0c2f9eb59cb220558689a57fb324340b94e9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Baringo homozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 39.4
+    sem_dB: 8.2
+    reference_ceiling_dB: 80
+  notes: Significance refers to reported hearing recovery, without a separate P value for this frequency.
+- claim_id: PMC7934577.c17
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: present
+  context_id: bth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: DPOAEs of Bth mice, on
+    sentence_sha256: 4e0531af19fdd5925fc2977e92b329b4c6200a99d0cf52fc4b3958f606c65eea
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_dB: 71.7
+    sem_dB: 8.3
+  notes: Four-week baseline. Sample counts differ between prose and caption.
+- claim_id: PMC7934577.c18
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: increase
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: As age increased for Bth
+    sentence_sha256: e7b63e6e8047d36b86ce5ad8ef5024894561069af6d851c3efc5d18a8248889b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same genotype at four weeks
+    time:
+      label: 24 weeks
+  reported_stats:
+    maximum_tested_dB: 80
+  notes: Virtually no detectable responses by 24 weeks.
+- claim_id: PMC7934577.c19
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold up to 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: 'null'
+  context_id: del
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: DPOAEs, a measure of OHC
+    sentence_sha256: 1dd5470a86ad6289aec0742045000e196b4a93c16764d49ba9aff6fc67a21631
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+- claim_id: PMC7934577.c20
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: three strongest Baringo recoveries
+  direction: 'null'
+  context_id: bar
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Notably, DPOAE thresholds were recovered
+    sentence_sha256: 4928f42703e759fe6fca47a1a0bf0c2f9eb59cb220558689a57fb324340b94e9
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Baringo heterozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 26.7
+    sem_dB: 4.4
+    reference_mean_dB: 24
+    reference_sem_dB: 1
+  notes: Selected subset at 5.6 to 11.3 kHz.
+- claim_id: PMC7934577.c21
+  subject:
+    kind: measured_outcome
+    label: inner hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Tmc1 nulls
+  direction: decrease
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: At 12 weeks old, Tmc1Δ/Δ
+    sentence_sha256: 0f8738b092d9969c5091ad887c1c7e173f09d9f397da77118c0ff117299bc5dc
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 12 weeks
+  reported_stats:
+    apical_mean: 3
+    apical_sem: 0.6
+    reference_apical_mean: 12.3
+    reference_apical_sem: 0.3
+  notes: Counts refer to the apex. Bracket spans cochlear turns.
+- claim_id: PMC7934577.c22
+  subject:
+    kind: measured_outcome
+    label: inner hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: increase
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: For mice injected at P1
+    sentence_sha256: 0ed3784287b8fbe704be5724f2bb9af4dafddd7b4dc3960e035bd14519f33b48
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Tmc1 nulls
+    time:
+      label: 12 weeks
+  reported_stats:
+    apical_mean: 8.5
+    apical_sem: 0.9
+    reference_apical_mean: 3
+    reference_apical_sem: 0.6
+    p_upper_inclusive: 0.001
+    stars: 3
+    read_from_figure: true
+  notes: Counts refer to the apex. Bracket spans cochlear turns.
+- claim_id: PMC7934577.c23
+  subject:
+    kind: measured_outcome
+    label: inner hair cell count per 100 μm
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: 'null'
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A–B
+    short_anchor: For OHCs, survival decreased along
+    sentence_sha256: 38b725103c9b6c7111a5f79c8cb13347da5a6c516a4769b16aeef580c0be0f3a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding group at twelve weeks
+    time:
+      label: 4 weeks
+  reported_stats:
+    apical_mean: 10
+    apical_sem: 0.4
+- claim_id: PMC7934577.c24
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Tmc1 nulls
+  direction: decrease
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: At 12 weeks old, Tmc1Δ/Δ
+    sentence_sha256: 0f8738b092d9969c5091ad887c1c7e173f09d9f397da77118c0ff117299bc5dc
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 12 weeks
+  reported_stats:
+    apical_mean: 3.6
+    apical_sem: 1.7
+    reference_apical_mean: 39.3
+    reference_apical_sem: 1.3
+  notes: Counts refer to the apex. Bracket spans cochlear turns.
+- claim_id: PMC7934577.c25
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: increase
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: For mice injected at P1
+    sentence_sha256: 0ed3784287b8fbe704be5724f2bb9af4dafddd7b4dc3960e035bd14519f33b48
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Tmc1 nulls
+    time:
+      label: 12 weeks
+  reported_stats:
+    apical_mean: 34.7
+    apical_sem: 2.6
+    reference_apical_mean: 3.6
+    reference_apical_sem: 1.7
+    p_upper_inclusive: 0.001
+    stars: 3
+    read_from_figure: true
+  notes: Counts refer to the apex. Bracket spans cochlear turns.
+- claim_id: PMC7934577.c26
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count per 100 μm
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Tmc1 nulls
+  direction: 'null'
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A–B
+    short_anchor: For OHCs, survival decreased along
+    sentence_sha256: 38b725103c9b6c7111a5f79c8cb13347da5a6c516a4769b16aeef580c0be0f3a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding group at twelve weeks
+    time:
+      label: 4 weeks
+  reported_stats:
+    apical_mean: 38.6
+    apical_sem: 0.7
+- claim_id: PMC7934577.c27
+  subject:
+    kind: measured_outcome
+    label: residual hair cells
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: four-week Tmc1 nulls
+  direction: present
+  context_id: delh
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2A
+    short_anchor: This could be partially explained
+    sentence_sha256: 63f257678e0d7c4dfc81b0ccdaa89315f5ac902f187a7d6f5f79cdcd3cb1ad66
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7934577.c28
+  subject:
+    kind: measured_outcome
+    label: outer hair cell survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated basal turn
+  direction: decrease
+  context_id: delh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: For OHCs, survival decreased along
+    sentence_sha256: 38b725103c9b6c7111a5f79c8cb13347da5a6c516a4769b16aeef580c0be0f3a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated apical turn
+    time:
+      label: 12 weeks
+- claim_id: PMC7934577.c29
+  subject:
+    kind: measured_outcome
+    label: middle inner hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: decrease
+  context_id: barh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: At 4 weeks of age,
+    sentence_sha256: b09c7b9f5958ab08a9938ef00ac657ca6bef1bac899ee67a52a6fc71c08eece7
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Baringo heterozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean: 8.4
+    sem: 0.7
+    reference_mean: 13
+    reference_sem: 0
+- claim_id: PMC7934577.c30
+  subject:
+    kind: measured_outcome
+    label: basal inner hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: decrease
+  context_id: barh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: At 4 weeks of age,
+    sentence_sha256: b09c7b9f5958ab08a9938ef00ac657ca6bef1bac899ee67a52a6fc71c08eece7
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Baringo heterozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean: 8.3
+    sem: 0.9
+    reference_mean: 10.8
+    reference_sem: 0.5
+- claim_id: PMC7934577.c31
+  subject:
+    kind: measured_outcome
+    label: inner hair cell count per 100 μm
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Baringo homozygotes
+  direction: 'null'
+  context_id: barh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: P1- and P7-injected mice had
+    sentence_sha256: 98af1e3ec6b7d4c33504f955572416d89e50d4b6d84038324114919525021068
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Baringo homozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    regions:
+    - middle
+    - basal
+    means:
+    - 7.8
+    - 8
+    sems:
+    - 1.3
+    - 0.6
+  notes: Comparison for the treated cohort shown in blue. Bracket spans cochlear regions.
+- claim_id: PMC7934577.c32
+  subject:
+    kind: measured_outcome
+    label: middle outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: decrease
+  context_id: barh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: On the other hand, OHCs
+    sentence_sha256: 82b3f6e7b0fa7c64efb36bf58657196ae7a9b0aea0fad94d74df9366fc0b2a13
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Baringo heterozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean: 11
+    sem: 1.6
+    reference_mean: 41.5
+    reference_sem: 0.9
+- claim_id: PMC7934577.c33
+  subject:
+    kind: measured_outcome
+    label: basal outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: decrease
+  context_id: barh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: On the other hand, OHCs
+    sentence_sha256: 82b3f6e7b0fa7c64efb36bf58657196ae7a9b0aea0fad94d74df9366fc0b2a13
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Baringo heterozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean: 10.8
+    sem: 2
+    reference_mean: 36.8
+    reference_sem: 0.8
+- claim_id: PMC7934577.c34
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Baringo homozygotes
+  direction: increase
+  context_id: barh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: P1-injected Baringo mice had significantly
+    sentence_sha256: 599ef1a0e95196ccecaf4038fecbdb18a1e2b5d7616c6581436534cbd1fe5af1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Baringo homozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    regions:
+    - middle
+    - basal
+    means:
+    - 31.5
+    - 29.3
+    sems:
+    - 4.5
+    - 3
+    p_upper_inclusive: 0.001
+    stars: 3
+    read_from_figure: true
+  notes: Comparison for the treated cohort shown in blue. Bracket spans cochlear regions.
+- claim_id: PMC7934577.c35
+  subject:
+    kind: measured_outcome
+    label: disorganized outer hair cells
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated Baringo homozygotes
+  direction: present
+  context_id: barh
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: On the other hand, OHCs
+    sentence_sha256: 82b3f6e7b0fa7c64efb36bf58657196ae7a9b0aea0fad94d74df9366fc0b2a13
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC7934577.c36
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: present
+  context_id: bth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: These results are similar to
+    sentence_sha256: a2ec4cf4243cb2826d9c180443c35646efab19de3e37e5fe1c4779c82048acc0
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    age_weeks: 4
+    mean_dB: 57.2
+    sem_dB: 0.4
+  notes: 4 weeks of age.
+- claim_id: PMC7934577.c37
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: DPOAEs were also significantly recovered
+    sentence_sha256: 725c37df8a575450d51777ac59b891a699c3b9f6883bcbdfd9fd8c5e2acc5b59
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 4 weeks
+  reported_stats:
+    mean_dB: 36.1
+    sem_dB: 5.8
+    p_upper_inclusive: 0.001
+    stars: 3
+    read_from_figure: true
+  notes: Caption denominators. Holm–Sidak correction.
+- claim_id: PMC7934577.c38
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: present
+  context_id: bth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: These results are similar to
+    sentence_sha256: a2ec4cf4243cb2826d9c180443c35646efab19de3e37e5fe1c4779c82048acc0
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    age_weeks: 6
+    mean_dB: 66.7
+    sem_dB: 4.4
+  notes: 6 weeks of age.
+- claim_id: PMC7934577.c39
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: DPOAEs were also significantly recovered
+    sentence_sha256: 725c37df8a575450d51777ac59b891a699c3b9f6883bcbdfd9fd8c5e2acc5b59
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 6 weeks
+  reported_stats:
+    mean_dB: 48.8
+    sem_dB: 4.9
+    p_upper_inclusive: 0.05
+    stars: 1
+    read_from_figure: true
+  notes: Caption denominators. Holm–Sidak correction.
+- claim_id: PMC7934577.c40
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: present
+  context_id: bth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: These results are similar to
+    sentence_sha256: a2ec4cf4243cb2826d9c180443c35646efab19de3e37e5fe1c4779c82048acc0
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    age_weeks: 12
+    mean_dB: 73.9
+    sem_dB: 6.3
+  notes: 12 weeks of age.
+- claim_id: PMC7934577.c41
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: DPOAEs were also significantly recovered
+    sentence_sha256: 725c37df8a575450d51777ac59b891a699c3b9f6883bcbdfd9fd8c5e2acc5b59
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 12 weeks
+  reported_stats:
+    mean_dB: 56.1
+    sem_dB: 5.3
+    p_upper_inclusive: 0.05
+    stars: 1
+    read_from_figure: true
+  notes: Caption denominators. Holm–Sidak correction.
+- claim_id: PMC7934577.c42
+  subject:
+    kind: measured_outcome
+    label: ABR threshold at 11.3 kHz
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: present
+  context_id: bth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: These results are similar to
+    sentence_sha256: a2ec4cf4243cb2826d9c180443c35646efab19de3e37e5fe1c4779c82048acc0
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    age_weeks: 24
+    mean_dB: 73.8
+    sem_dB: 5.2
+  notes: 24 weeks of age.
+- claim_id: PMC7934577.c43
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: DPOAEs were also significantly recovered
+    sentence_sha256: 725c37df8a575450d51777ac59b891a699c3b9f6883bcbdfd9fd8c5e2acc5b59
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 24 weeks
+  reported_stats:
+    mean_dB: 54.4
+    sem_dB: 5.3
+    p_upper_inclusive: 0.01
+    stars: 2
+    read_from_figure: true
+  notes: Caption denominators. Holm–Sidak correction.
+- claim_id: PMC7934577.c44
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: 'null'
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: DPOAEs were also significantly recovered
+    sentence_sha256: 725c37df8a575450d51777ac59b891a699c3b9f6883bcbdfd9fd8c5e2acc5b59
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+  notes: Descriptive similarity only.
+- claim_id: PMC7934577.c45
+  subject:
+    kind: measured_outcome
+    label: DPOAE threshold at 11.3 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: 'null'
+  context_id: bth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: DPOAEs were also significantly recovered
+    sentence_sha256: 725c37df8a575450d51777ac59b891a699c3b9f6883bcbdfd9fd8c5e2acc5b59
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated mice at 12 weeks
+    time:
+      label: 24 weeks
+  notes: The authors describe a plateau.
+- claim_id: PMC7934577.c46
+  subject:
+    kind: measured_outcome
+    label: inner hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: decrease
+  context_id: bthh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: At 24 weeks of age,
+    sentence_sha256: 225942bc5bf4b45da0b6a57aa474bbd3865f5a51cc0df3c98da35667d988cce9
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 24 weeks
+  reported_stats:
+    regions:
+    - apex
+    - middle
+    - base
+    means:
+    - 5
+    - 3.3
+    - 0
+    sems:
+    - 1.5
+    - 0.7
+    - 0
+  notes: The reported middle inner hair cell count is nonzero despite a broad description of complete loss.
+- claim_id: PMC7934577.c47
+  subject:
+    kind: measured_outcome
+    label: inner hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: bthh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e47
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Dual-injected Bth mice, however, have
+    sentence_sha256: ded1f8441a04d27eed5ab2839f4dc534ad3c859734a579bbcddc588d27ebfc10
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 24 weeks
+  reported_stats:
+    regions:
+    - apex
+    - middle
+    - base
+    means:
+    - 8.8
+    - 8.7
+    - 4.7
+    sems:
+    - 1.9
+    - 1.1
+    - 0.9
+    p_upper_inclusive: 0.01
+    stars: 2
+    read_from_figure: true
+  notes: The caption assigns P ≤ 0.01 to both symbol levels. Basal recovery was limited to inner cells.
+- claim_id: PMC7934577.c48
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: decrease
+  context_id: bthh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e48
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: At 24 weeks of age,
+    sentence_sha256: 225942bc5bf4b45da0b6a57aa474bbd3865f5a51cc0df3c98da35667d988cce9
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 24 weeks
+  reported_stats:
+    regions:
+    - apex
+    - middle
+    - base
+    means:
+    - 15.7
+    - 0
+    - 0
+    sems:
+    - 4.3
+    - 0
+    - 0
+- claim_id: PMC7934577.c49
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count per 100 μm
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: bthh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e49
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Dual-injected Bth mice, however, have
+    sentence_sha256: ded1f8441a04d27eed5ab2839f4dc534ad3c859734a579bbcddc588d27ebfc10
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 24 weeks
+  reported_stats:
+    regions:
+    - apex
+    - middle
+    - base
+    means:
+    - 31.5
+    - 10.8
+    - 2.5
+    sems:
+    - 4.7
+    - 4.7
+    - 2.5
+    p_upper_inclusive: 0.01
+    stars: 1
+    read_from_figure: true
+  notes: The caption assigns P ≤ 0.01 to both symbol levels. Basal recovery was limited to inner cells.
+- claim_id: PMC7934577.c50
+  subject:
+    kind: measured_outcome
+    label: frequency-matched ABR threshold
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: percentage of surviving hair cells
+  direction: decrease
+  context_id: bthh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e50
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Data fit with linear regression
+    sentence_sha256: 601521beb286411f65ae71cc1b892b095e92b89df325aa9c3878baad938416fe
+  significance: significant
+  claim_type: quantitative_result
+  reported_stats:
+    pearson_r: -0.62
+    p_value: 0.013
+  notes: The signed correlation follows the legend and the descending line. The prose gives the unsigned magnitude.
+  comparison:
+    type: continuous
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC7934577.c50
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 6C
+    short_anchor: To confirm that hearing recovery
+    sentence_sha256: 10aaa6d1ab8d1ac86c66d01d6b1cdcdf621c5c56248b6f72d82bc250b0e357e1
+  - locator:
+      section: Results
+      figure_or_table: Figure 6C
+    read_from_figure: true
+    quote: The fitted slope is negative. The panel reports r = −0.624.

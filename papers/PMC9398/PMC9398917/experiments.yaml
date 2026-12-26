@@ -1,0 +1,337 @@
+schema_version: '0.4'
+paper_id: PMC9398917
+models:
+- model_id: dm
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: humanized dystrophin with exon 50 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: The dystrophic phenotype manifested in
+    sentence_sha256: a19ed28593e81e28a265443bdafd6ea21b78467e9705ff82ed168a600dcbae33
+contexts:
+- context_id: tri
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: triceps brachii
+    id: UBERON:0001509
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about four weeks
+  model_id: dm
+  strain_or_population: B6C3F1 background
+- context_id: ht
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about four weeks
+  model_id: dm
+  strain_or_population: B6C3F1 background
+- context_id: so
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: soleus muscle
+    id: UBERON:0001389
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about four weeks
+  model_id: dm
+  strain_or_population: B6C3F1 background
+- context_id: ed
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about four weeks
+  model_id: dm
+  strain_or_population: B6C3F1 background
+- context_id: sk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: about four weeks
+  model_id: dm
+  strain_or_population: B6C3F1 background
+- context_id: whole
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: about four weeks
+  model_id: dm
+  strain_or_population: B6C3F1 background
+- context_id: ref
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: juvenile
+  strain_or_population: h51KI controls
+experiments:
+- experiment_id: e01
+  locator: Supplementary Figure S2C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: ref
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure S2D–E
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: ref
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: tri
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: tri
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1F
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: tri
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ht
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1F
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: ht
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1G
+  assay: UNRESOLVED:serum creatine kinase assay
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5A
+  assay: UNRESOLVED:serum creatine kinase assay
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 5A
+  assay: UNRESOLVED:serum creatine kinase assay
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 5A
+  assay: UNRESOLVED:serum creatine kinase assay
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 5B
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5B
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 5B
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: whole
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figure S6–7
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Supplementary Figure S8
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure S8
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 5C
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 5C
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 5E
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 5E
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: so
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 5D
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 10 saline versus 6 per other group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 5D
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 10 saline versus 6 per other group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 5F
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 10 saline versus 6 per other group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 5F
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: ed
+  reported_n: 10 saline versus 6 per other group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Supplementary Figures S9–10
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

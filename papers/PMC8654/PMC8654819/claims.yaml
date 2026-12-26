@@ -1,0 +1,468 @@
+schema_version: '0.4'
+paper_id: PMC8654819
+claims:
+- claim_id: PMC8654819.c01
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: Gastrocnemius
+    id: UBERON:0001388
+  direction: absent
+  context_id: calf
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - calf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    quote: By a Western blot of skeletal muscle and heart samples, a comparable molecular weight of dystrophin protein from wild-type mice
+      was expressed in hEx45KI mice, but no expression was detected in hEx45KI-mdx44 mice (Fig.
+  significance: not_tested
+  notes: No dystrophin band detected. Both reference groups show the full-length band.
+- claim_id: PMC8654819.c02
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: expressed_in
+  object:
+    kind: anatomy
+    label: Heart
+    id: UBERON:0000948
+  direction: absent
+  context_id: heart
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - heart
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    quote: By a Western blot of skeletal muscle and heart samples, a comparable molecular weight of dystrophin protein from wild-type mice
+      was expressed in hEx45KI mice, but no expression was detected in hEx45KI-mdx44 mice (Fig.
+  significance: not_tested
+  notes: No dystrophin band detected. Both reference groups show the full-length band.
+- claim_id: PMC8654819.c03
+  subject:
+    kind: measured_outcome
+    label: Muscle fiber necrosis
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Tibialis anterior
+    id: UBERON:0001385
+  direction: present
+  context_id: hindlimb
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - histology
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: Histological H&E analysis showed necrosis, centrally nucleated fibers, and the loss of membrane-associated dystrophin protein
+      in hEx45KI-mdx44, but not in hEx45KI mice (Fig.
+  significance: not_tested
+  notes: Reported in dystrophic muscle and not in hEx45KI reference muscle.
+- claim_id: PMC8654819.c04
+  subject:
+    kind: measured_outcome
+    label: Centrally nucleated muscle fibers
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Tibialis anterior
+    id: UBERON:0001385
+  direction: present
+  context_id: hindlimb
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - histology
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: Histological H&E analysis showed necrosis, centrally nucleated fibers, and the loss of membrane-associated dystrophin protein
+      in hEx45KI-mdx44, but not in hEx45KI mice (Fig.
+  significance: not_tested
+  notes: Reported in dystrophic muscle and not in hEx45KI reference muscle.
+- claim_id: PMC8654819.c05
+  subject:
+    kind: measured_outcome
+    label: Sarcolemmal dystrophin staining
+    measures:
+      kind: protein
+      label: Dmd
+      id: ENSMUSG00000045103
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: decrease
+  context_id: hindlimb
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - staining
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: Histological H&E analysis showed necrosis, centrally nucleated fibers, and the loss of membrane-associated dystrophin protein
+      in hEx45KI-mdx44, but not in hEx45KI mice (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+  notes: The continuous membrane pattern in the reference tissue is lost. Scattered positive fibers remain in dystrophic muscle.
+- claim_id: PMC8654819.c06
+  subject:
+    kind: measured_outcome
+    label: Gastrocnemius weight per body weight
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: weight
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+    time:
+      value: 5
+      unit: weeks
+  notes: Descriptive bar difference without a displayed test for this age.
+- claim_id: PMC8654819.c07
+  subject:
+    kind: measured_outcome
+    label: Gastrocnemius weight per body weight
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: weight
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: hEx45KI-mdx44 mice also showed calf hypertrophy and greater weight of the GC than C57BL/6J or hEx45KI mice at 9- and 13-week of
+      age (Fig.
+  significance: significant
+  reported_stats:
+    p_value: 0.0099
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+    time:
+      value: 9
+      unit: weeks
+  notes: Two-sided Dunnett test for this age.
+- claim_id: PMC8654819.c08
+  subject:
+    kind: measured_outcome
+    label: Gastrocnemius weight per body weight
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: weight
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: hEx45KI-mdx44 mice also showed calf hypertrophy and greater weight of the GC than C57BL/6J or hEx45KI mice at 9- and 13-week of
+      age (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched C57BL/6J mice
+    time:
+      value: 9
+      unit: weeks
+  notes: Higher mean. The caption assigns displayed p values to the hEx45KI reference, leaving this contrast without a separate p value.
+- claim_id: PMC8654819.c09
+  subject:
+    kind: measured_outcome
+    label: Gastrocnemius weight per body weight
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: weight
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: hEx45KI-mdx44 mice also showed calf hypertrophy and greater weight of the GC than C57BL/6J or hEx45KI mice at 9- and 13-week of
+      age (Fig.
+  significance: significant
+  reported_stats:
+    p_value: 0.0002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+    time:
+      value: 13
+      unit: weeks
+  notes: Two-sided Dunnett test for this age.
+- claim_id: PMC8654819.c10
+  subject:
+    kind: measured_outcome
+    label: Gastrocnemius weight per body weight
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: weight
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: hEx45KI-mdx44 mice also showed calf hypertrophy and greater weight of the GC than C57BL/6J or hEx45KI mice at 9- and 13-week of
+      age (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched C57BL/6J mice
+    time:
+      value: 13
+      unit: weeks
+  notes: Higher mean. The caption assigns displayed p values to the hEx45KI reference, leaving this contrast without a separate p value.
+- claim_id: PMC8654819.c11
+  subject:
+    kind: measured_outcome
+    label: Plasma creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: enzyme
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - enzyme
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+  significance: not_significant
+  reported_stats:
+    p_value: 0.0545
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+    time:
+      value: 5
+      unit: weeks
+  notes: At five weeks the mean is higher but the comparison misses the 0.05 threshold.
+- claim_id: PMC8654819.c12
+  subject:
+    kind: measured_outcome
+    label: Plasma creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: enzyme
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - enzyme
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    quote: Finally, the plasma CK level in hEx45KI-mdx44 mice was significantly higher than that in C57BL/6J or hEx45KI mice (Fig.
+  significance: significant
+  reported_stats:
+    p_value: 0.0011
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+    time:
+      value: 9
+      unit: weeks
+  notes: Two-sided Dunnett test for this age.
+- claim_id: PMC8654819.c13
+  subject:
+    kind: measured_outcome
+    label: Plasma creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: enzyme
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - enzyme
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    quote: Finally, the plasma CK level in hEx45KI-mdx44 mice was significantly higher than that in C57BL/6J or hEx45KI mice (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched C57BL/6J mice
+    time:
+      value: 9
+      unit: weeks
+  notes: Higher mean. The caption assigns displayed p values to the hEx45KI reference, leaving this contrast without a separate p value.
+- claim_id: PMC8654819.c14
+  subject:
+    kind: measured_outcome
+    label: Plasma creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: enzyme
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - enzyme
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    quote: Finally, the plasma CK level in hEx45KI-mdx44 mice was significantly higher than that in C57BL/6J or hEx45KI mice (Fig.
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched hEx45KI mice
+    time:
+      value: 13
+      unit: weeks
+  notes: Two-sided Dunnett test for this age.
+- claim_id: PMC8654819.c15
+  subject:
+    kind: measured_outcome
+    label: Plasma creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: enzyme
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - enzyme
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    quote: Finally, the plasma CK level in hEx45KI-mdx44 mice was significantly higher than that in C57BL/6J or hEx45KI mice (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age-matched C57BL/6J mice
+    time:
+      value: 13
+      unit: weeks
+  notes: Higher mean. The caption assigns displayed p values to the hEx45KI reference, leaving this contrast without a separate p value.
+discrepancies:
+- discrepancy_id: PMC8654819.d01
+  kind: within_paper
+  statements:
+  - quote: Finally, the plasma CK level in hEx45KI-mdx44 mice was significantly higher than that in C57BL/6J or hEx45KI mice (Fig.
+    locator:
+      section: Results
+      figure_or_table: Figure 3g
+  - quote: The 5-week comparison to the same-age hEx45KI group is labeled p = 0.0545 despite the higher mean. The later ages meet the significance
+      threshold.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 3g
+  claim_ids:
+  - PMC8654819.c11

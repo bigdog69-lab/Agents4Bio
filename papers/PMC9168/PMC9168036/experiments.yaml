@@ -1,0 +1,102 @@
+schema_version: '0.4'
+paper_id: PMC9168036
+models: []
+contexts:
+- context_id: base
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: T cell
+    id: CL:0000084
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Untreated XLP cells and healthy reference
+- context_id: hc
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: T cell
+    id: CL:0000084
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state: healthy
+  strain_or_population: Group at initial thaw
+- context_id: xlp
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type:
+  - kind: cell_type
+    label: T cell
+    id: CL:0000084
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: X-linked lymphoproliferative disease due to SH2D1A deficiency
+    id: MONDO:0024551
+  strain_or_population: Group at initial thaw
+experiments:
+- experiment_id: sap
+  locator: Figure 4A–B
+  assay: OBI:0000916
+  context_id: base
+  design: cross_sectional
+  reported_n: Five unrelated cases in the series. Exact control count not stated for this panel.
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hclineage
+  locator: Figure 4C
+  assay: OBI:0000916
+  context_id: hc
+  design: cross_sectional
+  reported_n: Five unrelated cases in the series. Exact control count not stated for this panel.
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hcmemory
+  locator: Figure 4D–E
+  assay: OBI:0000916
+  context_id: hc
+  design: cross_sectional
+  reported_n: Five unrelated cases in the series. Exact control count not stated for this panel.
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: xlplineage
+  locator: Figure 4C
+  assay: OBI:0000916
+  context_id: xlp
+  design: cross_sectional
+  reported_n: Five unrelated cases in the series. Exact control count not stated for this panel.
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: xlpmemory
+  locator: Figure 4D–E
+  assay: OBI:0000916
+  context_id: xlp
+  design: cross_sectional
+  reported_n: Five unrelated cases in the series. Exact control count not stated for this panel.
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

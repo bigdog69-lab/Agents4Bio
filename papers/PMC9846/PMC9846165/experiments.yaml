@@ -1,0 +1,123 @@
+schema_version: '0.4'
+paper_id: PMC9846165
+models: []
+contexts:
+- context_id: primary
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  strain_or_population: Untreated CD34-positive XSCID samples
+- context_id: thymus
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: T cell
+    id: CL:0000084
+  - kind: cell_type
+    label: Pro-T cell
+    id: CL:0000827
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Week 6
+  disease_state:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  strain_or_population: Untreated XSCID-derived thymic organoids
+- context_id: nk
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Natural killer cell
+    id: CL:0000623
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Day 35
+  disease_state:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  strain_or_population: Untreated XSCID-derived NK lineage samples
+experiments:
+- experiment_id: viability
+  locator: Figure 1C
+  assay: OBI:0003583
+  context_id: primary
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: apoptosis
+  locator: Figure 1D
+  assay: OBI:0000916
+  context_id: primary
+  design: cross_sectional
+  reported_n: 3–5 independent experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: composition
+  locator: Figure 1E
+  assay: OBI:0000916
+  context_id: primary
+  design: cross_sectional
+  reported_n: 3–5 independent experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: stages
+  locator: Figure 3A
+  assay: OBI:0000916
+  context_id: thymus
+  design: cross_sectional
+  reported_n: 9 independent experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tmarker
+  locator: Figure 3C
+  assay: OBI:0000916
+  context_id: thymus
+  design: cross_sectional
+  reported_n: 7 independent experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: nkprop
+  locator: Figure 3E
+  assay: OBI:0000916
+  context_id: nk
+  design: cross_sectional
+  reported_n: 12 independent experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: nkmarker
+  locator: Figure 3G
+  assay: OBI:0000916
+  context_id: nk
+  design: cross_sectional
+  reported_n: 12 independent experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

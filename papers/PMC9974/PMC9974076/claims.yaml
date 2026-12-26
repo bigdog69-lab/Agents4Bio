@@ -1,0 +1,1223 @@
+schema_version: '0.4'
+paper_id: PMC9974076
+claims:
+- claim_id: PMC9974076.c01
+  subject:
+    kind: measured_outcome
+    label: liver to body weight ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    short_anchor: Notably, the repopulation did not
+    sentence_sha256: 742c33dcd466ad04ec963da602c1f7d1aaac8849f65ed74df6cae594bd4fc0f6
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ reference values
+- claim_id: PMC9974076.c02
+  subject:
+    kind: measured_outcome
+    label: fraction of hepatocytes with ATZ inclusions
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In the liver of untreated
+    sentence_sha256: 3b153c371fda3bcc942298a235b46dc5093853ee1dfcea068c777f5cd85d153a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 8-week PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    mean_percent: 60
+    sem_points: 8
+    reference_mean_percent: 85
+    reference_sem_points: 10
+- claim_id: PMC9974076.c03
+  subject:
+    kind: measured_outcome
+    label: fraction of hepatocytes with ATZ inclusions
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In PiZ mice receiving rAAV-TI
+    sentence_sha256: a16c3fdb8a1246e6ef2cbfb3230a8cd4f15891ce5e64ff11fd5dae0bbb9ba4b9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 8 weeks old
+- claim_id: PMC9974076.c04
+  subject:
+    kind: measured_outcome
+    label: fraction of hepatocytes with ATZ inclusions
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In all groups that received
+    sentence_sha256: d6d94dded5ae4488f0d34a73ced0f333bb1f9888c54af497e7abcdc37b654b5f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 8 weeks old
+- claim_id: PMC9974076.c05
+  subject:
+    kind: measured_outcome
+    label: fraction of hepatocytes with ATZ inclusions
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In PiZ mice receiving rAAV-TI
+    sentence_sha256: a16c3fdb8a1246e6ef2cbfb3230a8cd4f15891ce5e64ff11fd5dae0bbb9ba4b9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c06
+  subject:
+    kind: measured_outcome
+    label: fraction of hepatocytes with ATZ inclusions
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: However, 6 months after treatment,
+    sentence_sha256: 1e1aa577430491b8fcf4a6f26837e224a10ed0cce40480257693ea26a3df43ff
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c07
+  subject:
+    kind: measured_outcome
+    label: serum total human alpha-1-antitrypsin
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Serum human AAT concentrations in
+    sentence_sha256: 42a161df6b6466e50dbf6502fb3bc9a77bbbfa7b3d4cef64b220435980db46cb
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same study arms at two weeks
+    time:
+      label: six months of follow-up
+- claim_id: PMC9974076.c08
+  subject:
+    kind: measured_outcome
+    label: serum total human alpha-1-antitrypsin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: decrease
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: In contrast, in all groups
+    sentence_sha256: e8c1a5a0653991e52c8250f2c0d6fa1ae4aacb57c2ca6937af7f01b0e942ee28
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same study arms at two weeks
+    time:
+      label: six months of follow-up
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c09
+  subject:
+    kind: measured_outcome
+    label: Sirius red positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In PBS-treated control PiZ mice,
+    sentence_sha256: 73fc5bd50c0a9cc0a2e9e128d3d50edc4ddca228c9fdd83efa3d1c1432098622
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 8 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c10
+  subject:
+    kind: measured_outcome
+    label: Sirius red positive area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In PiZ mice receiving rAAV-TI
+    sentence_sha256: 37da974793889df82bb719f54fc5da3c12a0aace7328d751a2ca3125aa67e6f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 8 weeks old
+- claim_id: PMC9974076.c11
+  subject:
+    kind: measured_outcome
+    label: Sirius red positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In the PBS-treated PiZ mice,
+    sentence_sha256: f5d3568fb16d35396c811dfef97ad54560b188f4401b6af3afec9c1658313c7d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+  reported_stats:
+    fold_increase_greater_than: 2
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c12
+  subject:
+    kind: measured_outcome
+    label: Sirius red positive area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In PiZ mice receiving rAAV-TI
+    sentence_sha256: 37da974793889df82bb719f54fc5da3c12a0aace7328d751a2ca3125aa67e6f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c13
+  subject:
+    kind: measured_outcome
+    label: Sirius red positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In contrast, in all groups
+    sentence_sha256: 25cc2ac1552e82eebc99631ed81e23c74f4e220a1d2b7b635f58326a9557ad35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c14
+  subject:
+    kind: measured_outcome
+    label: Masson trichrome positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In PBS-treated control PiZ mice,
+    sentence_sha256: 73fc5bd50c0a9cc0a2e9e128d3d50edc4ddca228c9fdd83efa3d1c1432098622
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 8 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c15
+  subject:
+    kind: measured_outcome
+    label: Masson trichrome positive area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In PiZ mice receiving rAAV-TI
+    sentence_sha256: 37da974793889df82bb719f54fc5da3c12a0aace7328d751a2ca3125aa67e6f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 8 weeks old
+- claim_id: PMC9974076.c16
+  subject:
+    kind: measured_outcome
+    label: Masson trichrome positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In the PBS-treated PiZ mice,
+    sentence_sha256: f5d3568fb16d35396c811dfef97ad54560b188f4401b6af3afec9c1658313c7d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+  reported_stats:
+    fold_increase_greater_than: 2
+    p_value:
+      relation: below
+      value: 0.02
+- claim_id: PMC9974076.c17
+  subject:
+    kind: measured_outcome
+    label: Masson trichrome positive area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In PiZ mice receiving rAAV-TI
+    sentence_sha256: 37da974793889df82bb719f54fc5da3c12a0aace7328d751a2ca3125aa67e6f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c18
+  subject:
+    kind: measured_outcome
+    label: Masson trichrome positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In contrast, in all groups
+    sentence_sha256: 25cc2ac1552e82eebc99631ed81e23c74f4e220a1d2b7b635f58326a9557ad35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+  notes: Panel E illustrates only one treated arm.
+- claim_id: PMC9974076.c19
+  subject:
+    kind: measured_outcome
+    label: Masson trichrome positive area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 3 and 5)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In groups receiving HD of
+    sentence_sha256: b620a0f37f2e8c97cd96affb58e1238fafe80b6ce3c16d91015d6aeb29b2c23b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c20
+  subject:
+    kind: measured_outcome
+    label: regenerative nodules
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: 30-week PiZ reference mice
+  direction: present
+  context_id: liv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: At this time point, some
+    sentence_sha256: 106db07ee8004fe56cfd0c13a502e762de63547cb50160a3f831173dfb00d548
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Representative tissue from the control and group 5 is shown.
+- claim_id: PMC9974076.c21
+  subject:
+    kind: measured_outcome
+    label: regenerative nodules
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: 30-week treated PiZ mice (groups 3 and 5)
+  direction: absent
+  context_id: liv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: In groups receiving HD of
+    sentence_sha256: b620a0f37f2e8c97cd96affb58e1238fafe80b6ce3c16d91015d6aeb29b2c23b
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Representative tissue from the control and group 5 is shown.
+- claim_id: PMC9974076.c22
+  subject:
+    kind: measured_outcome
+    label: type I collagen content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Western blot for collagen-1 (Figure
+    sentence_sha256: c780da9b19d3a603295c17908e0e19708270a8622704ed8b945818f914b7c75b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 8-week PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c23
+  subject:
+    kind: measured_outcome
+    label: type I collagen content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 2–5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Western blot for collagen-1 (Figure
+    sentence_sha256: c780da9b19d3a603295c17908e0e19708270a8622704ed8b945818f914b7c75b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Text uses P < 0.01. The plot legend provides a less specific 0.02 threshold. The time axis confirms six months.
+- claim_id: PMC9974076.c24
+  subject:
+    kind: protein
+    label: Ihh
+    id: ENSMUSG00000006538
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In 30-week-old PiZ mice, hepatic
+    sentence_sha256: f40cc277995c0c2520cf0ab3235b061734c88b484eb352218221a96e2463ea5a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+  reported_stats:
+    fold_change_range:
+    - 5
+    - 6
+- claim_id: PMC9974076.c25
+  subject:
+    kind: protein
+    label: Ihh
+    id: ENSMUSG00000006538
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In age-matched PiZ mice 6-month
+    sentence_sha256: 42fa127f20bd0289e7c8e6711178091dd0a915b4f2f0aa01adccb47b5e1b6d79
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c26
+  subject:
+    kind: protein
+    label: Ihh
+    id: ENSMUSG00000006538
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 3 and 5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In contrast, in all PiZ
+    sentence_sha256: e30e28be531fb69d1f3fc17354d9c38ed3a1e55519e47497d67fd1fec8712ed2
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+  notes: Contrast limited to arms plotted in the figure.
+- claim_id: PMC9974076.c27
+  subject:
+    kind: protein
+    label: Shh
+    id: ENSMUSG00000002633
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In 30-week-old PiZ mice, hepatic
+    sentence_sha256: f40cc277995c0c2520cf0ab3235b061734c88b484eb352218221a96e2463ea5a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+  reported_stats:
+    fold_change_range:
+    - 5
+    - 6
+- claim_id: PMC9974076.c28
+  subject:
+    kind: protein
+    label: Shh
+    id: ENSMUSG00000002633
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In age-matched PiZ mice 6-month
+    sentence_sha256: 42fa127f20bd0289e7c8e6711178091dd0a915b4f2f0aa01adccb47b5e1b6d79
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c29
+  subject:
+    kind: protein
+    label: Shh
+    id: ENSMUSG00000002633
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 3 and 5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In contrast, in all PiZ
+    sentence_sha256: e30e28be531fb69d1f3fc17354d9c38ed3a1e55519e47497d67fd1fec8712ed2
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+  notes: Contrast limited to arms plotted in the figure.
+- claim_id: PMC9974076.c30
+  subject:
+    kind: protein
+    label: Wwtr1
+    id: ENSMUSG00000027803
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Hepatic TAZ content was low
+    sentence_sha256: 25363483b2299455b5f8c9cbaa069758a37eaae7583d50baffb8342444ccdfcc
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+  reported_stats:
+    fold_increase_greater_than: 6
+- claim_id: PMC9974076.c31
+  subject:
+    kind: protein
+    label: Wwtr1
+    id: ENSMUSG00000027803
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Six weeks after treatment, TAZ
+    sentence_sha256: 9425c2af62c4bf2db07cd3a3e090f7ebc349b288190a7978d5b8d3aa8239ea3b
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: six weeks after treatment
+  notes: The text gives six weeks. The corresponding panel shows six months.
+- claim_id: PMC9974076.c32
+  subject:
+    kind: protein
+    label: Wwtr1
+    id: ENSMUSG00000027803
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 3 and 5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: In contrast, in PiZ mice
+    sentence_sha256: 041ce3297671a6e6711efa072d716e3b095761b49aa71329d21b045f13fcf885
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+  notes: Contrast limited to arms plotted in the figure.
+- claim_id: PMC9974076.c33
+  subject:
+    kind: protein
+    label: Gli2
+    id: ENSMUSG00000048402
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Hepatic Gli2 content was ~3-fold
+    sentence_sha256: b5f9b15746587067f7f5e707422671ee0f1fd63010867efc3a26ac3533df03d2
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+  reported_stats:
+    approximate: true
+    fold_increase: 3
+  notes: The authors report approximately threefold. The bar appears above fivefold.
+- claim_id: PMC9974076.c34
+  subject:
+    kind: protein
+    label: Gli2
+    id: ENSMUSG00000048402
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reference arm (group 1)
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Gli2 content was not significantly
+    sentence_sha256: 33f85f26434094e5d1d6b77d747e7c45bc9a10bfafefc89f552f8fa2fc91baef
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c35
+  subject:
+    kind: protein
+    label: Gli2
+    id: ENSMUSG00000048402
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 3 and 5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: In contrast, in PiZ mice
+    sentence_sha256: 69e14ddbff890df1c542c7971dccbbb5f575cde825de61c8ce0a7c2611f8ffea
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.02
+  notes: Contrast limited to arms plotted in the figure.
+- claim_id: PMC9974076.c36
+  subject:
+    kind: protein
+    label: Timp1
+    id: ENSMUSG00000001131
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PiZ controls
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: The degradation of matrix proteins
+    sentence_sha256: c1487fd45225a763fcd11f6481f4be9fe676d29ac092a010114fac53153a47f2
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild types
+    time:
+      label: 30 weeks old
+- claim_id: PMC9974076.c37
+  subject:
+    kind: protein
+    label: Timp1
+    id: ENSMUSG00000001131
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice (groups 3 and 5)
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: TIMP-1 levels were reduced 6
+    sentence_sha256: 9082c17fca0c1006b1596fa4209694e37277cddd3f5cb1437d6e161448dba29c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: PiZ controls
+    time:
+      label: 30 weeks old
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Contrast limited to arms plotted in the figure.
+- claim_id: PMC9974076.c38
+  subject:
+    kind: measured_outcome
+    label: serum bilirubin concentration within reference range
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: all PiZ study arms at six months
+  direction: present
+  context_id: co
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Serological analysis
+    short_anchor: Serum bilirubin, albumin, and alanine
+    sentence_sha256: ebcdea1e10314010a2860fe6f3813f3e2907bab4d8828510f694b85830e2b993
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9974076.c39
+  subject:
+    kind: measured_outcome
+    label: serum albumin concentration within reference range
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: all PiZ study arms at six months
+  direction: present
+  context_id: co
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Serological analysis
+    short_anchor: Serum bilirubin, albumin, and alanine
+    sentence_sha256: ebcdea1e10314010a2860fe6f3813f3e2907bab4d8828510f694b85830e2b993
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9974076.c40
+  subject:
+    kind: measured_outcome
+    label: serum alanine aminotransferase activity within reference range
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: all PiZ study arms at six months
+  direction: present
+  context_id: co
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Serological analysis
+    short_anchor: Serum bilirubin, albumin, and alanine
+    sentence_sha256: ebcdea1e10314010a2860fe6f3813f3e2907bab4d8828510f694b85830e2b993
+  significance: not_tested
+  claim_type: qualitative_result
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC9974076.c31
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 5F
+    short_anchor: Six weeks after treatment, TAZ
+    sentence_sha256: 9425c2af62c4bf2db07cd3a3e090f7ebc349b288190a7978d5b8d3aa8239ea3b
+  - locator:
+      section: Results
+      figure_or_table: Figure 5F
+    read_from_figure: true
+    quote: Panel F labels this assessment six months after treatment.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC9974076.c33
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 6B
+    short_anchor: Hepatic Gli2 content was ~3-fold
+    sentence_sha256: b5f9b15746587067f7f5e707422671ee0f1fd63010867efc3a26ac3533df03d2
+  - locator:
+      section: Results
+      figure_or_table: Figure 6B
+    read_from_figure: true
+    quote: The PiZ bar on the relative scale is near 550% of wild type.
