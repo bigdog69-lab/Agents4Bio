@@ -1,0 +1,111 @@
+schema_version: '0.4'
+paper_id: PMC8917273
+models: []
+contexts:
+- context_id: course
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: VWM development through nine months
+- context_id: motor
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: seven months
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brainstem
+    id: UBERON:0002298
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: early deaths and nine-month follow-up
+- context_id: path
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: early deaths
+experiments:
+- experiment_id: e01
+  locator: Figure 2C
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2E
+  assay: OBI:0003839
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 30 treated homozygotes and 42 treated heterozygotes at 42 days, 21 and 25 controls at seven months
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2F
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2G
+  assay: UNRESOLVED:balance beam test
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: 10 treated and 21 control homozygotes, 24 or 25 heterozygotes per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2H
+  assay: UNRESOLVED:balance beam test
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: 10 treated and 21 control homozygotes, 24 or 25 heterozygotes per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2I
+  assay: OBI:0003711
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: 10 treated and 21 control homozygotes, 24 or 25 heterozygotes per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3A-F
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: path
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

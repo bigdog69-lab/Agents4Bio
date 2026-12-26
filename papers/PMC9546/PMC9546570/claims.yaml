@@ -1,0 +1,386 @@
+schema_version: '0.4'
+paper_id: PMC9546570
+claims:
+- claim_id: PMC9546570.c01
+  subject:
+    kind: measured_outcome
+    label: open field distance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rats with reduced VMAT2
+  direction: decrease
+  context_id: movement
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3B
+    sentence_sha256: b127ad172fdb1fb5a2b65366bde5c6e1af6e38d8aff7631140737960705ea951
+    short_anchor: distance traveled
+  comparison:
+    type: two_group
+    comparator:
+      label: control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9546570.c02
+  subject:
+    kind: measured_outcome
+    label: contralateral forepaw contact fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rats with reduced VMAT2
+  direction: decrease
+  context_id: movement
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3C
+    sentence_sha256: 647cc9173d819f7517fbb5337c73e11d3d67208075b3d29b37f9e0fe05d2172a
+    short_anchor: contralateral paw touches
+  comparison:
+    type: two_group
+    comparator:
+      label: control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9546570.c03
+  subject:
+    kind: measured_outcome
+    label: contralateral slip fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rats with reduced VMAT2
+  direction: increase
+  context_id: movement
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: 91f47dbe6c732de5cbcac016b39e9e0c608d03a8a5c08c1b9565ebfeb20f039c
+    short_anchor: stumbled with higher frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9546570.c04
+  subject:
+    kind: measured_outcome
+    label: weight gain over fourteen weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rats with reduced VMAT2
+  direction: decrease
+  context_id: movement
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    sentence_sha256: c524813ebaec23f86395b267fb44119cd6c4a1e8fd18d4f0c64bdf76eb240fc7
+    short_anchor: 30% reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC9546570.c05
+  subject:
+    kind: measured_outcome
+    label: net spontaneous clockwise turns
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rats with reduced VMAT2
+  direction: increase
+  context_id: movement
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3J
+    sentence_sha256: b6be5718499341d552cba5f4b58b553e231fb21e228219210ea61281dcaf85c9
+    short_anchor: increased clockwise rotations
+  comparison:
+    type: two_group
+    comparator:
+      label: control rats
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9546570.c06
+  subject:
+    kind: measured_outcome
+    label: number of tyrosine hydroxylase positive cells in VMAT2 reduction rats
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: right nigral region
+  direction: 'null'
+  context_id: nigral
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4D
+    sentence_sha256: 08b1df587fad4ea852e9178a6cf1e3c98c84bacd6648781ed6dd36911e4c7f9f
+    short_anchor: no cell loss
+  comparison:
+    type: two_group
+    comparator:
+      label: left nigral region
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9546570.c07
+  subject:
+    kind: measured_outcome
+    label: striatal dopamine concentration in VMAT2 reduction rats
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: right striatum
+  direction: decrease
+  context_id: striatal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4F
+    sentence_sha256: 3cce34458a33654c7e37d6bc359c34942850e27c09629bd25c8551adfbc2d0e1
+    short_anchor: normalized to total protein
+  comparison:
+    type: two_group
+    comparator:
+      label: left striatum
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9546570.c08
+  subject:
+    kind: measured_outcome
+    label: striatal dopamine metabolite to dopamine ratio in VMAT2 reduction rats
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: right striatum
+  direction: increase
+  context_id: striatal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: d98a27118d649f7b0b380b7586e87dba2d8001f48dac3876e1850b1867f5df74
+    short_anchor: increased ratio of metabolites
+  comparison:
+    type: two_group
+    comparator:
+      label: left striatum
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9546570.c09
+  subject:
+    kind: measured_outcome
+    label: striatal serotonin concentration in VMAT2 reduction rats
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: right striatum
+  direction: 'null'
+  context_id: striatal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: 8414a37f44d9fb373a29ba1b61fae876f9f4d2225a9c6ebd21e83c4de404448f
+    short_anchor: serotonin was unchanged
+  comparison:
+    type: two_group
+    comparator:
+      label: left striatum
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9546570.c10
+  subject:
+    kind: measured_outcome
+    label: number of tyrosine hydroxylase positive cells in control rats
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: right nigral region
+  direction: 'null'
+  context_id: nigral
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4D
+    sentence_sha256: 08b1df587fad4ea852e9178a6cf1e3c98c84bacd6648781ed6dd36911e4c7f9f
+    short_anchor: no cell loss
+  comparison:
+    type: two_group
+    comparator:
+      label: left nigral region
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9546570.c11
+  subject:
+    kind: measured_outcome
+    label: striatal dopamine concentration in control rats
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: right striatum
+  direction: 'null'
+  context_id: striatal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4F
+    sentence_sha256: 3cce34458a33654c7e37d6bc359c34942850e27c09629bd25c8551adfbc2d0e1
+    short_anchor: normalized to total protein
+  comparison:
+    type: two_group
+    comparator:
+      label: left striatum
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9546570.c12
+  subject:
+    kind: measured_outcome
+    label: striatal dopamine metabolite to dopamine ratio in control rats
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: right striatum
+  direction: 'null'
+  context_id: striatal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+  comparison:
+    type: two_group
+    comparator:
+      label: left striatum
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9546570.c13
+  subject:
+    kind: measured_outcome
+    label: striatal serotonin concentration in control rats
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: right striatum
+  direction: 'null'
+  context_id: striatal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: 8414a37f44d9fb373a29ba1b61fae876f9f4d2225a9c6ebd21e83c4de404448f
+    short_anchor: serotonin was unchanged
+  comparison:
+    type: two_group
+    comparator:
+      label: left striatum
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true

@@ -1,0 +1,71 @@
+schema_version: '0.4'
+paper_id: PMC6225988
+models:
+- model_id: mt
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: mt-Ta
+      id: ENSMUSG00000064347
+    detail: heteroplasmic m.5024C>T
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mitochondrial disease
+      id: MONDO:0044970
+    short_anchor: A common feature of mt-tRNA
+    sentence_sha256: c483742647416b52ffbe158d3c194c351042b9cee442228aafa77964e0ac61e5
+contexts:
+- context_id: h
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 2–8 months at enrollment
+  model_id: mt
+  strain_or_population: C57BL/6J background
+experiments:
+- experiment_id: e01
+  locator: Figure 2B
+  assay: OBI:0000860
+  design: cross_sectional
+  context_id: h
+  reported_n: 4 versus 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2D
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: h
+  reported_n: 4 treated and 3 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2E
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: h
+  reported_n: 4 treated and 3 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2F
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: h
+  reported_n: 4 treated and 3 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,910 @@
+schema_version: '0.4'
+paper_id: PMC12956334
+claims:
+- claim_id: PMC12956334.c01
+  subject:
+    kind: measured_outcome
+    label: perinuclear PLP accumulation
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: present
+  context_id: ol
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: In contrast, PLPA243V accumulated perinuclearly
+    sentence_sha256: e40c0490a9a4fedab85a1db7ba62755f908ba09dc05acd5c18dd1aaedf06e827
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC12956334.c02
+  subject:
+    kind: measured_outcome
+    label: PLP cell body fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type oligodendrocytes
+  direction: 'null'
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Functional safety was further confirmed
+    sentence_sha256: a18e1c3526614b5b4d57881fad9c5055ea64b7f51291fed90d200aff8bd8b09c
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 0.28
+    reference_value: 0.22
+    units: fraction
+  notes: The body fraction follows the text. The panel labeled B/P has the opposite ordering.
+- claim_id: PMC12956334.c03
+  subject:
+    kind: measured_outcome
+    label: PLP cell body fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: increase
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: In contrast, PLPA243V accumulated perinuclearly
+    sentence_sha256: e40c0490a9a4fedab85a1db7ba62755f908ba09dc05acd5c18dd1aaedf06e827
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 0.69
+    reference_value: 0.22
+    units: fraction
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: The body fraction follows the text. The panel labeled B/P has the opposite ordering.
+- claim_id: PMC12956334.c04
+  subject:
+    kind: measured_outcome
+    label: PLP cell body fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: decrease
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: cABE-2.0 correction restored PLP distribution
+    sentence_sha256: 3d9db063bb69b171516575fc3e03726ab38c6efb505832b5921ad6cccbb0bb7d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: A243V oligodendrocytes
+  reported_stats:
+    value: 0.33
+    reference_value: 0.69
+    units: fraction
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: The body fraction follows the text. The panel labeled B/P has the opposite ordering.
+- claim_id: PMC12956334.c05
+  subject:
+    kind: measured_outcome
+    label: PLP cell body fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: 'null'
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: (D-F) Quantification of PLP body-to-process
+    sentence_sha256: 83947300bc2f06aeb22cbf56b58e37002fd5c551cb06a1c253f3cefd02db7f70
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 0.33
+    reference_value: 0.22
+    units: fraction
+  notes: The body fraction follows the text. The panel labeled B/P has the opposite ordering.
+- claim_id: PMC12956334.c06
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type oligodendrocytes
+  direction: 'null'
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: Functional safety was further confirmed
+    sentence_sha256: a18e1c3526614b5b4d57881fad9c5055ea64b7f51291fed90d200aff8bd8b09c
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 13.3
+    reference_value: 15.01
+    units: branches
+- claim_id: PMC12956334.c07
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: decrease
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: In contrast, PLPA243V accumulated perinuclearly
+    sentence_sha256: e40c0490a9a4fedab85a1db7ba62755f908ba09dc05acd5c18dd1aaedf06e827
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 8.21
+    reference_value: 15.01
+    units: branches
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC12956334.c08
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: increase
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: cABE-2.0 correction restored PLP distribution
+    sentence_sha256: 3d9db063bb69b171516575fc3e03726ab38c6efb505832b5921ad6cccbb0bb7d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: A243V oligodendrocytes
+  reported_stats:
+    value: 12.71
+    reference_value: 8.21
+    units: branches
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC12956334.c09
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: decrease
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: (D-F) Quantification of PLP body-to-process
+    sentence_sha256: 83947300bc2f06aeb22cbf56b58e37002fd5c551cb06a1c253f3cefd02db7f70
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 12.71
+    reference_value: 15.01
+    units: branches
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC12956334.c10
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type oligodendrocytes
+  direction: 'null'
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Functional safety was further confirmed
+    sentence_sha256: a18e1c3526614b5b4d57881fad9c5055ea64b7f51291fed90d200aff8bd8b09c
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 67.16
+    reference_value: 70.93
+    units: μm
+  notes: Branch totals by group in plotted order were 83 then 59 then 58 then 66.
+- claim_id: PMC12956334.c11
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: decrease
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: In contrast, PLPA243V accumulated perinuclearly
+    sentence_sha256: e40c0490a9a4fedab85a1db7ba62755f908ba09dc05acd5c18dd1aaedf06e827
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 31.96
+    reference_value: 70.93
+    units: μm
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Branch totals by group in plotted order were 83 then 59 then 58 then 66.
+- claim_id: PMC12956334.c12
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: increase
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: cABE-2.0 correction restored PLP distribution
+    sentence_sha256: 3d9db063bb69b171516575fc3e03726ab38c6efb505832b5921ad6cccbb0bb7d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: A243V oligodendrocytes
+  reported_stats:
+    value: 66.79
+    reference_value: 31.96
+    units: μm
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Branch totals by group in plotted order were 83 then 59 then 58 then 66.
+- claim_id: PMC12956334.c13
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: 'null'
+  context_id: ol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: (D-F) Quantification of PLP body-to-process
+    sentence_sha256: 83947300bc2f06aeb22cbf56b58e37002fd5c551cb06a1c253f3cefd02db7f70
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 66.79
+    reference_value: 70.93
+    units: μm
+  notes: Branch totals by group in plotted order were 83 then 59 then 58 then 66.
+- claim_id: PMC12956334.c14
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type oligodendrocytes
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: For panel (H), n =
+    sentence_sha256: 59c8ebb084a49a8ec4370e19c40db5091f6cee87d352fcde4e9aaceac1325aa9
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+- claim_id: PMC12956334.c15
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: decrease
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: For panel (H), n =
+    sentence_sha256: 59c8ebb084a49a8ec4370e19c40db5091f6cee87d352fcde4e9aaceac1325aa9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC12956334.c16
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: increase
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: For panel (H), n =
+    sentence_sha256: 59c8ebb084a49a8ec4370e19c40db5091f6cee87d352fcde4e9aaceac1325aa9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: A243V oligodendrocytes
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC12956334.c17
+  subject:
+    kind: measured_outcome
+    label: branch number per cell
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: For panel (H), n =
+    sentence_sha256: 59c8ebb084a49a8ec4370e19c40db5091f6cee87d352fcde4e9aaceac1325aa9
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+- claim_id: PMC12956334.c18
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type oligodendrocytes
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6I
+    short_anchor: For panel (I), n =
+    sentence_sha256: 7d57d00dfe25d3bc3182d6cd3bc1d44f40d31c6eafa06914f558ff0a1069fd5f
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  notes: Branch totals by group in plotted order were 92 then 94 then 77 then 76.
+- claim_id: PMC12956334.c19
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: decrease
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6I
+    short_anchor: For panel (I), n =
+    sentence_sha256: 7d57d00dfe25d3bc3182d6cd3bc1d44f40d31c6eafa06914f558ff0a1069fd5f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Branch totals by group in plotted order were 92 then 94 then 77 then 76.
+- claim_id: PMC12956334.c20
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: increase
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6I
+    short_anchor: For panel (I), n =
+    sentence_sha256: 7d57d00dfe25d3bc3182d6cd3bc1d44f40d31c6eafa06914f558ff0a1069fd5f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: A243V oligodendrocytes
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Branch totals by group in plotted order were 92 then 94 then 77 then 76.
+- claim_id: PMC12956334.c21
+  subject:
+    kind: measured_outcome
+    label: mean branch length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: decrease
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6I
+    short_anchor: For panel (I), n =
+    sentence_sha256: 7d57d00dfe25d3bc3182d6cd3bc1d44f40d31c6eafa06914f558ff0a1069fd5f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Branch totals by group in plotted order were 92 then 94 then 77 then 76.
+- claim_id: PMC12956334.c22
+  subject:
+    kind: measured_outcome
+    label: percentage of axons with myelin colocalization
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type oligodendrocytes
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6J
+    short_anchor: For panel (J), n =
+    sentence_sha256: def34b8c9ad75af981641d1acc22dd32186458d75477f9a7a1a8e998b7a05255
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  notes: Sample units are microscopic fields. Neurons were mouse-derived and oligodendrocytes were from a rat line.
+- claim_id: PMC12956334.c23
+  subject:
+    kind: measured_outcome
+    label: percentage of axons with myelin colocalization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: A243V oligodendrocytes
+  direction: decrease
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J
+    short_anchor: In contrast, PLPA243V OLs exhibited
+    sentence_sha256: 4f890e154f73fa54b1f88c1a0d41ba119943976adff7e01fb0788b9025875f20
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 4.67
+    reference_value: 93.3
+    units: '%'
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Sample units are microscopic fields. Neurons were mouse-derived and oligodendrocytes were from a rat line.
+- claim_id: PMC12956334.c24
+  subject:
+    kind: measured_outcome
+    label: percentage of axons with myelin colocalization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: increase
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J
+    short_anchor: Remarkably, correction with cABE-2.0 restored
+    sentence_sha256: c4466f5e403739fa0bc1f6b09bf5280ebd83ae23e486b1e5b05e846e481f862f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: A243V oligodendrocytes
+  reported_stats:
+    value: 52.67
+    reference_value: 4.67
+    units: '%'
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Sample units are microscopic fields. Neurons were mouse-derived and oligodendrocytes were from a rat line.
+- claim_id: PMC12956334.c25
+  subject:
+    kind: measured_outcome
+    label: percentage of axons with myelin colocalization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated A243V oligodendrocytes
+  direction: decrease
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J
+    short_anchor: Remarkably, correction with cABE-2.0 restored
+    sentence_sha256: c4466f5e403739fa0bc1f6b09bf5280ebd83ae23e486b1e5b05e846e481f862f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type oligodendrocytes
+  reported_stats:
+    value: 52.67
+    reference_value: 93.3
+    units: '%'
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Sample units are microscopic fields. Neurons were mouse-derived and oligodendrocytes were from a rat line.
+- claim_id: PMC12956334.c26
+  subject:
+    kind: measured_outcome
+    label: time remaining on rotating rod
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with reduced oligodendrocyte PLP
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7H
+    short_anchor: Mice treated with AAV-cABE-2.0 exhibited
+    sentence_sha256: 12095e51f13f7a9bf6d514f1e29fa1a53b7078e988b0f52e78754435854d7075
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference mice
+  reported_stats:
+    mean: 90.33
+    reference_mean: 300
+    units: seconds
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: The first plotted group is the comparator. Replicate tests were averaged within each mouse.
+- claim_id: PMC12956334.c27
+  subject:
+    kind: measured_outcome
+    label: rotational speed at fall
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with reduced oligodendrocyte PLP
+  direction: decrease
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7I
+    short_anchor: Mice treated with AAV-cABE-2.0 exhibited
+    sentence_sha256: 12095e51f13f7a9bf6d514f1e29fa1a53b7078e988b0f52e78754435854d7075
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference mice
+  reported_stats:
+    mean: 24.42
+    reference_mean: 41.17
+    units: rpm
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: The first plotted group is the comparator. Replicate tests were averaged within each mouse.
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12956334.c03
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 6D
+    short_anchor: In contrast, PLPA243V accumulated perinuclearly
+    sentence_sha256: e40c0490a9a4fedab85a1db7ba62755f908ba09dc05acd5c18dd1aaedf06e827
+  - locator:
+      section: Results
+      figure_or_table: Figure 6D
+    read_from_figure: true
+    quote: The B/P ordinate is lower in untreated mutant cells than in both the wild-type and treated mutant groups.
+      The Results list paired body and process values with the opposite ordering for the body component.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC12956334.c04
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 6D
+    short_anchor: cABE-2.0 correction restored PLP distribution
+    sentence_sha256: 3d9db063bb69b171516575fc3e03726ab38c6efb505832b5921ad6cccbb0bb7d
+  - locator:
+      section: Results
+      figure_or_table: Figure 6D
+    read_from_figure: true
+    quote: The B/P ordinate is lower in untreated mutant cells than in both the wild-type and treated mutant groups.
+      The Results list paired body and process values with the opposite ordering for the body component.

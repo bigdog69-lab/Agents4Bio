@@ -1,0 +1,685 @@
+schema_version: '0.4'
+paper_id: PMC8065162
+claims:
+- claim_id: PMC8065162.c01
+  subject:
+    kind: measured_outcome
+    label: soluble amyloid beta 40 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: older homozygous humanized mice
+  direction: decrease
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a1
+    sentence_sha256: 1ee81601c52b13217446d5f176b6b13727e097fd1d806df0d3f572c3ea5dbb22
+    short_anchor: decreased during aging
+  comparison:
+    type: two_group
+    comparator:
+      label: younger homozygous humanized mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Age pattern across groups. Significance symbols refer to selected pairwise comparisons.
+- claim_id: PMC8065162.c02
+  subject:
+    kind: measured_outcome
+    label: soluble amyloid beta 42 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: older homozygous humanized mice
+  direction: decrease
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a2
+    sentence_sha256: 1ee81601c52b13217446d5f176b6b13727e097fd1d806df0d3f572c3ea5dbb22
+    short_anchor: decreased during aging
+  comparison:
+    type: two_group
+    comparator:
+      label: younger homozygous humanized mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Age pattern across groups. Significance symbols refer to selected pairwise comparisons.
+- claim_id: PMC8065162.c03
+  subject:
+    kind: measured_outcome
+    label: insoluble amyloid beta 40 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: older homozygous humanized mice
+  direction: increase
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a3
+    sentence_sha256: 1ee81601c52b13217446d5f176b6b13727e097fd1d806df0d3f572c3ea5dbb22
+    short_anchor: decreased during aging
+  comparison:
+    type: two_group
+    comparator:
+      label: younger homozygous humanized mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Age pattern across groups. Significance symbols refer to selected pairwise comparisons.
+- claim_id: PMC8065162.c04
+  subject:
+    kind: measured_outcome
+    label: insoluble amyloid beta 42 abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: older homozygous humanized mice
+  direction: increase
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a4
+    sentence_sha256: 1ee81601c52b13217446d5f176b6b13727e097fd1d806df0d3f572c3ea5dbb22
+    short_anchor: decreased during aging
+  comparison:
+    type: two_group
+    comparator:
+      label: younger homozygous humanized mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Age pattern across groups. Significance symbols refer to selected pairwise comparisons.
+- claim_id: PMC8065162.c05
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: hippocampal amyloid beta 42 to 40 ratio
+  direction: 'null'
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 013d9bc4650e7c4a1ed1779c4a1c0da929c690285d4737007a4da4823f68ac7c
+    short_anchor: did not change with age
+  comparison:
+    type: continuous
+  significance: not_significant
+  notes: Humanized animals only.
+- claim_id: PMC8065162.c06
+  subject:
+    kind: measured_outcome
+    label: absence of detectable amyloid plaques
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2d4-d6
+    sentence_sha256: 40b2d970a32570dac9b88b9e68245fc197d9e4a098e8758e91b5ae14207970b5
+    short_anchor: showed no sign
+  significance: not_tested
+  notes: Neither isoform showed plaque staining.
+- claim_id: PMC8065162.c07
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: OC-positive granule clusters per section in wild-type mice
+  direction: increase
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 31315d6f31bfe9a10d79d0727ea7ce2f7415c901883d8432614c58f86219906a
+    short_anchor: increased with age
+  comparison:
+    type: continuous
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Age trend only. Significance annotations concern genotype comparisons within ages.
+- claim_id: PMC8065162.c08
+  subject:
+    kind: measured_outcome
+    label: age
+    id: EFO:0000246
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: OC-positive granule clusters per section in homozygous humanized mice
+  direction: increase
+  context_id: aging
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 31315d6f31bfe9a10d79d0727ea7ce2f7415c901883d8432614c58f86219906a
+    short_anchor: increased with age
+  comparison:
+    type: continuous
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Age trend only. Significance annotations concern genotype comparisons within ages.
+- claim_id: PMC8065162.c09
+  subject:
+    kind: measured_outcome
+    label: OC-positive granule clusters per section at 10 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: increase
+  context_id: aging
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3b
+    sentence_sha256: bbab5c7883366b07229852c291b5d63c37f51c49ff94f2a9368419eee118f744
+    short_anchor: clusters/hippocampal section
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0411
+- claim_id: PMC8065162.c10
+  subject:
+    kind: measured_outcome
+    label: OC-positive granule clusters per section at 14 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: increase
+  context_id: aging
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3b
+    sentence_sha256: bbab5c7883366b07229852c291b5d63c37f51c49ff94f2a9368419eee118f744
+    short_anchor: clusters/hippocampal section
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.007
+  notes: Plotted at 14 months. The caption lists 15 months for the wild-type count.
+- claim_id: PMC8065162.c11
+  subject:
+    kind: measured_outcome
+    label: OC-positive granule clusters per section at 22 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: increase
+  context_id: aging
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3b
+    sentence_sha256: bbab5c7883366b07229852c291b5d63c37f51c49ff94f2a9368419eee118f744
+    short_anchor: clusters/hippocampal section
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0022
+- claim_id: PMC8065162.c12
+  subject:
+    kind: measured_outcome
+    label: novel object recognition index at 14 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5a
+    sentence_sha256: 4d2cdcb8b510a1019638ba4d8f61dd38002e4ed2791353fa395ccd2013de30cb
+    short_anchor: showed cortical deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0381
+- claim_id: PMC8065162.c13
+  subject:
+    kind: measured_outcome
+    label: novel object recognition index at 18 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5a
+    sentence_sha256: 4d2cdcb8b510a1019638ba4d8f61dd38002e4ed2791353fa395ccd2013de30cb
+    short_anchor: showed cortical deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0131
+- claim_id: PMC8065162.c14
+  subject:
+    kind: measured_outcome
+    label: novel object recognition index at 22 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5a
+    sentence_sha256: 4d2cdcb8b510a1019638ba4d8f61dd38002e4ed2791353fa395ccd2013de30cb
+    short_anchor: showed cortical deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0024
+- claim_id: PMC8065162.c15
+  subject:
+    kind: measured_outcome
+    label: contextual memory freezing fraction at 10 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5b
+    sentence_sha256: 8b12060da07aaaf2d92fe0394a1603ed6fe2118a98375f67c197cc0793eee1b6
+    short_anchor: Hippocampal deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0037
+- claim_id: PMC8065162.c16
+  subject:
+    kind: measured_outcome
+    label: contextual memory freezing fraction at 14 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5b
+    sentence_sha256: 8b12060da07aaaf2d92fe0394a1603ed6fe2118a98375f67c197cc0793eee1b6
+    short_anchor: Hippocampal deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0239
+- claim_id: PMC8065162.c17
+  subject:
+    kind: measured_outcome
+    label: contextual memory freezing fraction at 18 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5b
+    sentence_sha256: 8b12060da07aaaf2d92fe0394a1603ed6fe2118a98375f67c197cc0793eee1b6
+    short_anchor: Hippocampal deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0112
+- claim_id: PMC8065162.c18
+  subject:
+    kind: measured_outcome
+    label: contextual memory freezing fraction at 22 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5b
+    sentence_sha256: 8b12060da07aaaf2d92fe0394a1603ed6fe2118a98375f67c197cc0793eee1b6
+    short_anchor: Hippocampal deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.002
+- claim_id: PMC8065162.c19
+  subject:
+    kind: measured_outcome
+    label: sustained synaptic potentiation at 2 months
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: 'null'
+  context_id: plasticity
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    sentence_sha256: 2a83f456c41ed405f74860db7111a1bbaa850925adece6444803846742431a7e
+    short_anchor: No LTP impairment
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8065162.c20
+  subject:
+    kind: measured_outcome
+    label: early synaptic potentiation at 18 months
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: 'null'
+  context_id: plasticity
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    sentence_sha256: e7a554fb892831c6ccb7b899ba868c03ae3c58b340ecda82b37e015d0328b467
+    short_anchor: was unaffected
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8065162.c21
+  subject:
+    kind: measured_outcome
+    label: sustained synaptic potentiation at 18 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: plasticity
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    sentence_sha256: 8976b425a546c725e51314a7b30eda34b3dea446f28abb26a21bad721827a971
+    short_anchor: at 18 months
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC8065162.c22
+  subject:
+    kind: measured_outcome
+    label: presynaptic synaptophysin punctum count
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: puncta
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5e
+    sentence_sha256: cdace3d7ed3155ad80e74554996294f690d199061f2880b65ccc96be6e6648d3
+    short_anchor: significant decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0062
+- claim_id: PMC8065162.c23
+  subject:
+    kind: measured_outcome
+    label: hippocampal volume at 22 months
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5f
+    sentence_sha256: f15153d1e39f3ef4106225d957edfa5d8c81e1a7f3a2a33e9fbb8d7b8d014fb1
+    short_anchor: hippocampal volume
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0199
+- claim_id: PMC8065162.c24
+  subject:
+    kind: measured_outcome
+    label: CA1 pyramidal cell loss at 22 months
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: homozygous humanized amyloid beta
+  direction: 'null'
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 843d8ebe8e6da3539c85c178919e98d7041800a6fb1aafb21d4e62bc1f67e08c
+    short_anchor: no cell loss
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant

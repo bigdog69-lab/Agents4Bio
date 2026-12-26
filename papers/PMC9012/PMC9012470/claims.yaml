@@ -1,0 +1,270 @@
+schema_version: '0.4'
+paper_id: PMC9012470
+claims:
+- claim_id: PMC9012470.c01
+  subject:
+    kind: measured_outcome
+    label: nigral dopaminergic neuron count
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: decrease
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 86ca6d3c142165d6f08cbf2779c6558e0a21918f683f67762fa73d2d34bf8822
+    short_anchor: significant reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: significant
+  reported_stats:
+    p_value: 0.0042
+  notes: Approximate halving in the disease group.
+- claim_id: PMC9012470.c02
+  subject:
+    kind: measured_outcome
+    label: total glial count
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 86ca6d3c142165d6f08cbf2779c6558e0a21918f683f67762fa73d2d34bf8822
+    short_anchor: significant reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: significant
+  reported_stats:
+    p_value: 0.0318
+- claim_id: PMC9012470.c03
+  subject:
+    kind: measured_outcome
+    label: fraction of TH-positive neurons with nuclear γH2AX foci
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    sentence_sha256: 121ab1a8cf45211a2290aaee99a03853c59323fb4bc2c5fa59439ce0759d6649
+    short_anchor: proportion of SN
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.008
+  notes: Reported cell-level test. Approximately 45 percent versus 24 percent.
+- claim_id: PMC9012470.c04
+  subject:
+    kind: measured_outcome
+    label: fraction of pigmented neurons with nuclear γH2AX foci
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: dfd2b6465329e20caa3476c3f896214a75716b97818ed3b0cb82442464b15175
+    short_anchor: total melanized
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.033
+  notes: Cell-level comparison including cells regardless of TH status.
+- claim_id: PMC9012470.c05
+  subject:
+    kind: measured_outcome
+    label: prevalence of nuclear γH2AX foci
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: TH-positive pigmented neurons in Parkinson disease
+  direction: 'null'
+  context_id: postmortem
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 9ea963bd4428ac94fd3d990ee1a7c2f82aa6ec1117503670dac92a085ba7a8d3
+    short_anchor: was comparable
+  comparison:
+    type: two_group
+    comparator:
+      label: TH-negative pigmented neurons in Parkinson disease
+  significance: not_significant
+- claim_id: PMC9012470.c06
+  subject:
+    kind: measured_outcome
+    label: TH-negative fraction among pigmented neurons
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1d4ab7ca1393035f713eee1faf1f54a4c2cb1dca1304c8e81130e277085ad316
+    short_anchor: significantly higher
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 1.0e-05
+      relation: below
+- claim_id: PMC9012470.c07
+  subject:
+    kind: measured_outcome
+    label: fraction of microglia with nuclear γH2AX foci
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7M
+    sentence_sha256: 19b8d18066ceac7653be62565e78d51061aa0b417605e56f879d8dad8d5918ea
+    short_anchor: in microglia
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 1.0e-05
+      relation: below
+- claim_id: PMC9012470.c08
+  subject:
+    kind: measured_outcome
+    label: fraction of astroglial cells with nuclear γH2AX foci
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: 'null'
+  context_id: postmortem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7N
+    sentence_sha256: ddf019484ae57824d94bd146a176101cc641ea719fae37bf70fa543cd40c84d2
+    short_anchor: observed in astroglia
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched unaffected controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.15
+  notes: The cell count in the test and the number of cells described differ. Plot percentages also differ slightly from the text.
+- claim_id: PMC9012470.c09
+  subject:
+    kind: measured_outcome
+    label: fraction of TH-positive neurons with nuclear γH2AX foci
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: older unaffected donors
+  direction: increase
+  context_id: aging
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7Q
+    sentence_sha256: 5ddd3c29dca74334a5ed899d1c2dd60464121b974476a6528f7c196b6f108db7
+    short_anchor: older age group
+  comparison:
+    type: two_group
+    comparator:
+      label: younger unaffected donors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.016
+  notes: Reported test uses 103 cells. The two group counts in the text sum to 95.

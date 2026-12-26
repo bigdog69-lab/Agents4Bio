@@ -1,0 +1,137 @@
+schema_version: '0.4'
+paper_id: PMC6225988
+claims:
+- claim_id: PMC6225988.c01
+  subject:
+    kind: measured_outcome
+    label: cardiac mitochondrial alanine tRNA relative abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mitochondrial disease mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: To assess the effects of
+    sentence_sha256: 04bd2fed85b6599bf382a2bb203dc55c63c68cf657b91fd62e6f13ffb3062357
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched vehicle mice
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 1.0e-05
+  notes: The treated cohort corresponding to the metabolite panels is compared with vehicle.
+- claim_id: PMC6225988.c02
+  subject:
+    kind: measured_outcome
+    label: myocardial pyruvate abundance
+    measures:
+      kind: chemical
+      label: pyruvate
+      id: CHEBI:15361
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mitochondrial disease mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: S7), demonstrating significantly increased pyruvate
+    sentence_sha256: 506c54c598e2665654dfa1a466c8e4f8aec522960a5035e3d0e441a82eec2773
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched vehicle mice
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.046403
+  notes: One-tailed t test.
+- claim_id: PMC6225988.c03
+  subject:
+    kind: measured_outcome
+    label: myocardial lactate abundance
+    measures:
+      kind: chemical
+      label: lactate
+      id: CHEBI:24996
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mitochondrial disease mice
+  direction: decrease
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: 2D) and significantly decreased lactate
+    sentence_sha256: b914b89809e35fdd9b5db3479b0a2e3c47845489c68f853ccc15efd491dc1210
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched vehicle mice
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.03505
+  notes: One-tailed t test.
+- claim_id: PMC6225988.c04
+  subject:
+    kind: measured_outcome
+    label: myocardial aspartate abundance
+    measures:
+      kind: chemical
+      label: aspartate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mitochondrial disease mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: 2E) in treated mice, suggestive
+    sentence_sha256: 89a3342c1e77015c685f0ef3c07cb3879cda0a68544705e727b147d11f7b0496
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched vehicle mice
+  notes: The article refers to panel F and the graph identifies aspartate there. The caption repeats E. No significance
+    was reported for this trend.

@@ -1,0 +1,1204 @@
+schema_version: '0.4'
+paper_id: PMC9762195
+claims:
+- claim_id: PMC9762195.c01
+  subject:
+    kind: measured_outcome
+    label: rearing episode count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 862db585cb218a3120b331623199b5c23b6319b1f990e1d1030f4390e49d9ce6
+    short_anchor: increased repetitive rearing
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0003
+- claim_id: PMC9762195.c02
+  subject:
+    kind: measured_outcome
+    label: rearing episode count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 24e6e0e0c56ea72d530bf28711b85d0989d98da3de44dc6778777232c8ef1a24
+    short_anchor: normalizes excessive repetitive rearing
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0263
+- claim_id: PMC9762195.c03
+  subject:
+    kind: measured_outcome
+    label: rearing episode count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: e00dd78ce5ce2f55f5e356405da680b8d8791f1771ce9bd79a07d560d4139265
+    short_anchor: rearing or exploratory patterns
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c04
+  subject:
+    kind: measured_outcome
+    label: center time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: b490f80a30528adb9ef72269e165603045f1280ce8e3c2b15e4aeae6cdc823fa
+    short_anchor: more time in the center
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+- claim_id: PMC9762195.c05
+  subject:
+    kind: measured_outcome
+    label: center time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9762195.c06
+  subject:
+    kind: measured_outcome
+    label: periphery time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+- claim_id: PMC9762195.c07
+  subject:
+    kind: measured_outcome
+    label: periphery time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9762195.c08
+  subject:
+    kind: measured_outcome
+    label: distance traveled
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four genotype and treatment groups
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1fd651dd863fac42f2e3cd03f385ebdc0dffe45dac39b63b3bda3686fd9d352a
+    short_anchor: similar travel distance
+  comparison:
+    type: multi_level
+  significance: not_significant
+  notes: No group differences reported.
+- claim_id: PMC9762195.c09
+  subject:
+    kind: measured_outcome
+    label: movement speed
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four genotype and treatment groups
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c0a0ca6d932d69a0c2e9aaacb93c1a5b524ecaf568c984d32d9d71e724168d5c
+    short_anchor: movement speed
+  comparison:
+    type: multi_level
+  significance: not_significant
+  notes: No group differences reported.
+- claim_id: PMC9762195.c10
+  subject:
+    kind: measured_outcome
+    label: self-grooming
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f59c880c0ab442137422b9c6bacc74108a44005b75bb19616ca802718ad7e117
+    short_anchor: self-grooming behaviors
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+- claim_id: PMC9762195.c11
+  subject:
+    kind: measured_outcome
+    label: anxiety-like behavior
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b490f80a30528adb9ef72269e165603045f1280ce8e3c2b15e4aeae6cdc823fa
+    short_anchor: more time in the center
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+- claim_id: PMC9762195.c12
+  subject:
+    kind: measured_outcome
+    label: social dominance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a6c3907ba14d2e02279afeaef74fee3dec0ed57342aa10b24ff9715bf88304fd
+    short_anchor: social dominance deficits
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_significant
+- claim_id: PMC9762195.c13
+  subject:
+    kind: measured_outcome
+    label: body weight at 7 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: growth
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 919111446381c5b1dec6ae9b2aedbdab4a7c4a5ea26891a4f7fef15ce73b5f56
+    short_anchor: significantly overweight
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c14
+  subject:
+    kind: measured_outcome
+    label: body weight at 5 through 8 weeks
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: growth
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: f844440ba788f8d5e138603fa140841ac409e701ff644e194552d81db2d34e20
+    short_anchor: similar body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c15
+  subject:
+    kind: measured_outcome
+    label: body weight at 9 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: increase
+  context_id: growth
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: c493df6c906ba9da3fc6b5755193733d6b16462164238cc0b2935e10c9b27d59
+    short_anchor: significantly more obese
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c16
+  subject:
+    kind: measured_outcome
+    label: body weight at 6 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: decrease
+  context_id: growth
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: a38c46d7b522931cdf79b0551ddde41d2cf7a6c6d47e903c442bec3686cdabd8
+    short_anchor: significantly lower body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c17
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9762195.c18
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: b604a4e040f0916449300f90bd79511e4960c1ed0d18fc17f229f3aec3d64a03
+    short_anchor: modest but significant
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0397
+- claim_id: PMC9762195.c19
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: 'null'
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8621
+- claim_id: PMC9762195.c20
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0008
+- claim_id: PMC9762195.c21
+  subject:
+    kind: measured_outcome
+    label: lean mass
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 733d631d33426e41caba7214c214243a19eb6044d37f641d11defc27d9c2ab77
+    short_anchor: lean mass and fat mass
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0031
+- claim_id: PMC9762195.c22
+  subject:
+    kind: measured_outcome
+    label: lean mass
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 37f800f90943eb97e8246150242cbb89eac5cf53e07a84d54bc671efa10d65ea
+    short_anchor: fully normalizes
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0182
+- claim_id: PMC9762195.c23
+  subject:
+    kind: measured_outcome
+    label: lean mass
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0068
+- claim_id: PMC9762195.c24
+  subject:
+    kind: measured_outcome
+    label: lean mass
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 37f800f90943eb97e8246150242cbb89eac5cf53e07a84d54bc671efa10d65ea
+    short_anchor: fully normalizes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8173
+- claim_id: PMC9762195.c25
+  subject:
+    kind: measured_outcome
+    label: fat mass
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 733d631d33426e41caba7214c214243a19eb6044d37f641d11defc27d9c2ab77
+    short_anchor: lean mass and fat mass
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9762195.c26
+  subject:
+    kind: measured_outcome
+    label: fat mass
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 37f800f90943eb97e8246150242cbb89eac5cf53e07a84d54bc671efa10d65ea
+    short_anchor: fully normalizes
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3248
+- claim_id: PMC9762195.c27
+  subject:
+    kind: measured_outcome
+    label: fat mass
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: 'null'
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3051
+- claim_id: PMC9762195.c28
+  subject:
+    kind: measured_outcome
+    label: fat mass
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0006
+- claim_id: PMC9762195.c29
+  subject:
+    kind: measured_outcome
+    label: serum leptin
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 5af1ad0f35505f9e737313d3fed9ff24c8789d97724454ef7f53e95c2732b98b
+    short_anchor: increased serum levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_reported
+- claim_id: PMC9762195.c30
+  subject:
+    kind: measured_outcome
+    label: serum leptin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a4934eb85e56ca6ef0c8cec150ebef743e43db8401fa61da6a88932b07424dac
+    short_anchor: leptin and HDL
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+- claim_id: PMC9762195.c31
+  subject:
+    kind: measured_outcome
+    label: serum leptin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a4934eb85e56ca6ef0c8cec150ebef743e43db8401fa61da6a88932b07424dac
+    short_anchor: leptin and HDL
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_significant
+- claim_id: PMC9762195.c32
+  subject:
+    kind: measured_outcome
+    label: serum HDL
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 5af1ad0f35505f9e737313d3fed9ff24c8789d97724454ef7f53e95c2732b98b
+    short_anchor: increased serum levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_reported
+- claim_id: PMC9762195.c33
+  subject:
+    kind: measured_outcome
+    label: serum HDL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a4934eb85e56ca6ef0c8cec150ebef743e43db8401fa61da6a88932b07424dac
+    short_anchor: leptin and HDL
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+- claim_id: PMC9762195.c34
+  subject:
+    kind: measured_outcome
+    label: serum HDL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a4934eb85e56ca6ef0c8cec150ebef743e43db8401fa61da6a88932b07424dac
+    short_anchor: leptin and HDL
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_significant
+- claim_id: PMC9762195.c35
+  subject:
+    kind: measured_outcome
+    label: combined LDL and VLDL
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 5af1ad0f35505f9e737313d3fed9ff24c8789d97724454ef7f53e95c2732b98b
+    short_anchor: increased serum levels
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+- claim_id: PMC9762195.c36
+  subject:
+    kind: measured_outcome
+    label: dark period food intake
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: nutrition
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: ab65bd02b892548a2a8e8ca41459c8cf2b81c4a72278012391fa8096ce0f50cf
+    short_anchor: increased food intake
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9762195.c37
+  subject:
+    kind: measured_outcome
+    label: dark period food intake
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: 'null'
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: 82b04dcad42b1b2e8ec5dc8982cee3863dc89dec172ebfc0d5f3fc9053e8da80
+    short_anchor: did not show significantly altered
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c38
+  subject:
+    kind: measured_outcome
+    label: dark period food intake
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: decrease
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: 51ad75d59c3c60375ae6394af9ad0d0f747bfae9d24d22157592fc241efaa388
+    short_anchor: partially rescued food intake
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The text describes partial recovery. The upper plotted bracket compares the two treated groups.
+- claim_id: PMC9762195.c39
+  subject:
+    kind: measured_outcome
+    label: light period food intake
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control Smith-Magenis syndrome group
+  direction: increase
+  context_id: nutrition
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    sentence_sha256: ab65bd02b892548a2a8e8ca41459c8cf2b81c4a72278012391fa8096ce0f50cf
+    short_anchor: increased food intake
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0004
+- claim_id: PMC9762195.c40
+  subject:
+    kind: measured_outcome
+    label: light period food intake
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: 'null'
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    sentence_sha256: 82b04dcad42b1b2e8ec5dc8982cee3863dc89dec172ebfc0d5f3fc9053e8da80
+    short_anchor: did not show significantly altered
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c41
+  subject:
+    kind: measured_outcome
+    label: light period food intake
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    sentence_sha256: 9ebc39f0b316fffaf2a4087cacce0f7c0fa8a8be0f5591546d1d1e567f1b925a
+    short_anchor: decreased cumulative food intake
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9762195.c42
+  subject:
+    kind: measured_outcome
+    label: respiratory exchange ratio during darkness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated wild types
+  direction: increase
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 08032d0e3fb27c1284bea3d8baf31cd6cf3952eb13e7d28213d06a5b52bd74e2
+    short_anchor: increases RER
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  significance: not_reported
+- claim_id: PMC9762195.c43
+  subject:
+    kind: measured_outcome
+    label: respiratory exchange ratio during darkness
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated Smith-Magenis syndrome group
+  direction: 'null'
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 08032d0e3fb27c1284bea3d8baf31cd6cf3952eb13e7d28213d06a5b52bd74e2
+    short_anchor: increases RER
+  comparison:
+    type: two_group
+    comparator:
+      label: control Smith-Magenis syndrome group
+  significance: not_significant
+- claim_id: PMC9762195.c44
+  subject:
+    kind: measured_outcome
+    label: energy expenditure across light and dark phases
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: four genotype and treatment groups
+  direction: 'null'
+  context_id: nutrition
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: e336cb1d2a3083c89ec4fb79a5ffe904078f644e8b4ed68e337bd3f1e5521f5b
+    short_anchor: similar energy expenditure
+  comparison:
+    type: multi_level
+  significance: not_significant
+  notes: No between-group difference described in either phase.

@@ -1,0 +1,571 @@
+schema_version: '0.4'
+paper_id: PMC8917273
+claims:
+- claim_id: PMC8917273.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated VWM study animals
+  direction: decrease
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 19eda91c1fa591b51eff44f82cd3b5a9c14ce4af2046820045abebea0fc56cf8
+    short_anchor: unexpected premature death
+  comparison:
+    type: two_group
+    comparator:
+      label: control groups
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive separation across the follow-up.
+- claim_id: PMC8917273.c02
+  subject:
+    kind: measured_outcome
+    label: age at death
+    id: EFO:0005056
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: 'null'
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 36900631deb01718ce9ee941148155f9929b676792ed78a3db849a952d97098f
+    short_anchor: average age of death
+  comparison:
+    type: two_group
+    comparator:
+      label: treated heterozygous Eif2b5 R191H mice
+  significance: not_significant
+  notes: The two passages give different animal counts.
+- claim_id: PMC8917273.c03
+  subject:
+    kind: measured_outcome
+    label: absence of preceding weight loss
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated VWM study animals
+  direction: present
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: e335e049a887f1b722429d43f1acbe52ddd005c251d8a415b59ef16f43447c8d
+    short_anchor: no signs of discomfort
+  significance: not_tested
+- claim_id: PMC8917273.c04
+  subject:
+    kind: measured_outcome
+    label: body weight on day 42
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: decrease
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 6e1e71818dcb7aa15ed07eefc42bfb12a7e7274dd9c992f5a03f8063e47c888e
+    short_anchor: weighed significantly less
+  comparison:
+    type: two_group
+    comparator:
+      label: treated heterozygous Eif2b5 R191H mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reported probability for the four-group statistic is below 0.001.
+- claim_id: PMC8917273.c05
+  subject:
+    kind: measured_outcome
+    label: body weight at seven months
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: homozygous control mice
+  direction: decrease
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: cdf8fe5c0b1c36e5a0bee74e024880ea01c41d1156b9ae57d4ea9984be85bacb
+    short_anchor: weight difference between genotypes
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: The control genotype difference emerged later.
+- claim_id: PMC8917273.c06
+  subject:
+    kind: measured_outcome
+    label: neurological impairment score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: increase
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: a58e28e1aae5ac1fd7cd0843b617ee2423276a7cbc47825651b2fcaab279a645
+    short_anchor: at 7 months
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reported four-group test at seven months.
+- claim_id: PMC8917273.c07
+  subject:
+    kind: measured_outcome
+    label: neurological impairment score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated heterozygous Eif2b5 R191H mice
+  direction: increase
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: a58e28e1aae5ac1fd7cd0843b617ee2423276a7cbc47825651b2fcaab279a645
+    short_anchor: at 7 months
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reported four-group test at seven months.
+- claim_id: PMC8917273.c08
+  subject:
+    kind: measured_outcome
+    label: balance beam crossing time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: 0b8f2b95a58479c796413a49423108f21e854aa5559975b2ad3b599e70602140
+    short_anchor: poorer grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The caption and prose reverse the two heterozygote sample counts. Pairwise significance from the plot.
+- claim_id: PMC8917273.c09
+  subject:
+    kind: measured_outcome
+    label: balance beam crossing time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated heterozygous Eif2b5 R191H mice
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: b22df6c3aefc842aad01356206a95ce2ae521887d3a850d7d4cd77056af17658
+    short_anchor: every motor assay
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The caption and prose reverse the two heterozygote sample counts. Pairwise significance from the plot.
+- claim_id: PMC8917273.c10
+  subject:
+    kind: measured_outcome
+    label: balance beam slips
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    sentence_sha256: 0b8f2b95a58479c796413a49423108f21e854aa5559975b2ad3b599e70602140
+    short_anchor: poorer grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The caption and prose reverse the two heterozygote sample counts. Pairwise significance from the plot.
+- claim_id: PMC8917273.c11
+  subject:
+    kind: measured_outcome
+    label: balance beam slips
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated heterozygous Eif2b5 R191H mice
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    sentence_sha256: b22df6c3aefc842aad01356206a95ce2ae521887d3a850d7d4cd77056af17658
+    short_anchor: every motor assay
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The caption and prose reverse the two heterozygote sample counts. Pairwise significance from the plot.
+- claim_id: PMC8917273.c12
+  subject:
+    kind: measured_outcome
+    label: balance beam slips
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: 'null'
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+  comparison:
+    type: two_group
+    comparator:
+      label: homozygous control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8917273.c13
+  subject:
+    kind: measured_outcome
+    label: grip force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: decrease
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: 0b8f2b95a58479c796413a49423108f21e854aa5559975b2ad3b599e70602140
+    short_anchor: poorer grip strength
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The caption and prose reverse the two heterozygote sample counts. Pairwise significance from the plot.
+- claim_id: PMC8917273.c14
+  subject:
+    kind: measured_outcome
+    label: grip force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated heterozygous Eif2b5 R191H mice
+  direction: decrease
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: b22df6c3aefc842aad01356206a95ce2ae521887d3a850d7d4cd77056af17658
+    short_anchor: every motor assay
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygous control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The caption and prose reverse the two heterozygote sample counts. Pairwise significance from the plot.
+- claim_id: PMC8917273.c15
+  subject:
+    kind: measured_outcome
+    label: grip force
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated heterozygous Eif2b5 R191H mice
+  direction: 'null'
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+  comparison:
+    type: two_group
+    comparator:
+      label: homozygous control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8917273.c16
+  subject:
+    kind: measured_outcome
+    label: acute coagulative brainstem necrosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated VWM study animals
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A-B
+    sentence_sha256: 638cc141435dfc1e74d698ad93d72f79d83add8b74063dd961d3e91c5a66a905
+    short_anchor: necrotic tissue in the brainstem
+  significance: not_tested
+- claim_id: PMC8917273.c17
+  subject:
+    kind: measured_outcome
+    label: brainstem necrosis at nine months
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated homozygous Eif2b5 R191H mice
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 4762aea2baddac047ef0b08e0e7bbfcc5bdae81f3806e8ec550175483bd984c8
+    short_anchor: Necrosis was also observed
+  significance: not_tested
+- claim_id: PMC8917273.c18
+  subject:
+    kind: measured_outcome
+    label: brainstem necrosis at nine months
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated heterozygous Eif2b5 R191H mice
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 4762aea2baddac047ef0b08e0e7bbfcc5bdae81f3806e8ec550175483bd984c8
+    short_anchor: Necrosis was also observed
+  significance: not_tested
+- claim_id: PMC8917273.c19
+  subject:
+    kind: measured_outcome
+    label: absence of brainstem necrosis
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: age-matched controls
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D,F
+    sentence_sha256: 9c1fabeb904bfdcdd32abbeb8b7d34203fad80488e1c5d75f68f15f8af9454f3
+    short_anchor: not in control animals
+  significance: not_tested
+- claim_id: PMC8917273.c20
+  subject:
+    kind: measured_outcome
+    label: hypoxic neuronal changes
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated VWM study animals
+  direction: present
+  context_id: path
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 76e4e516a4e56b4d431f1741adcb88ccda27e84b0823b2f05d41f32dadfef834
+    short_anchor: Hypoxic red neurons
+  significance: not_tested
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC8917273.c02
+  statements:
+  - sentence_sha256: 36900631deb01718ce9ee941148155f9929b676792ed78a3db849a952d97098f
+    short_anchor: average age of death
+    locator:
+      section: Results
+  - sentence_sha256: 80e4c444347deee46655837400fc8d2a65239404799fee862f977dfd75d30453
+    short_anchor: Age of death
+    locator:
+      section: Results
+      figure_or_table: Figure 2C

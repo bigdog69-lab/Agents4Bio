@@ -1,0 +1,281 @@
+schema_version: '0.4'
+paper_id: PMC9899767
+claims:
+- claim_id: PMC9899767.c01
+  subject:
+    kind: measured_outcome
+    label: severely attenuated dark-adapted response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: present
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5a
+    sentence_sha256: 135cbfeac7805bf2b18f358221f12a3f6dddec55352fcf6d4c1db9e44a1565ac
+    short_anchor: detectable, but severely abnormal
+  significance: not_tested
+  notes: Only detected at the highest brightness.
+- claim_id: PMC9899767.c02
+  subject:
+    kind: measured_outcome
+    label: severely attenuated green-sensitive cone response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: present
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    sentence_sha256: 135cbfeac7805bf2b18f358221f12a3f6dddec55352fcf6d4c1db9e44a1565ac
+    short_anchor: detectable, but severely abnormal
+  significance: not_tested
+  notes: Only detected at the highest brightness.
+- claim_id: PMC9899767.c03
+  subject:
+    kind: measured_outcome
+    label: absence of detectable ultraviolet cone response
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: present
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    sentence_sha256: 0d4a29bf5b9b4f89e484dc71f7ca2087146ee2c37890c22eba6cf503f410ebd2
+    short_anchor: No response was elicited
+  significance: not_tested
+- claim_id: PMC9899767.c04
+  subject:
+    kind: measured_outcome
+    label: time on the apparent drop side
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated rd12 mice
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    sentence_sha256: 138ddbf10bdfb91adeb4c9bb47d2a15792f2ca21dd1ad016182ff7746b1a952f
+    short_anchor: had no preference
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The untreated mean was 152.5 seconds compared with 91.7 in wild types.
+- claim_id: PMC9899767.c05
+  subject:
+    kind: measured_outcome
+    label: zone occupancy in untreated rd12 mice
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: apparent drop side
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    sentence_sha256: 138ddbf10bdfb91adeb4c9bb47d2a15792f2ca21dd1ad016182ff7746b1a952f
+    short_anchor: had no preference
+  comparison:
+    type: two_group
+    comparator:
+      label: safe side
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: No preference described. No within-group probability supplied.
+- claim_id: PMC9899767.c06
+  subject:
+    kind: measured_outcome
+    label: small surviving cone population in the dorsal periphery
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    sentence_sha256: a45b1b38479890db2f945dccbafbed7c73ce32902c3c8ea8be487e81ab4cc5eb
+    short_anchor: only a few cones
+  significance: not_tested
+- claim_id: PMC9899767.c07
+  subject:
+    kind: measured_outcome
+    label: predominance of M cones among dorsal survivors
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6b-c
+    sentence_sha256: 534c2949934d09f9ac52cee05433b32cdcff282d3e2c9819c391611379e5dcca
+    short_anchor: mainly M-cones
+  significance: not_tested
+- claim_id: PMC9899767.c08
+  subject:
+    kind: measured_outcome
+    label: dorsal retinal M cone count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: acbbd1e9d2d4c52526a63f6474e23b97a6f3a7efbe4d18091262da133d795823
+    short_anchor: 22.2% in the untreated group
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type eyes
+  significance: not_tested
+  notes: Untreated count is 22.2 percent of the wild-type reference. The fields are subsamples.
+- claim_id: PMC9899767.c09
+  subject:
+    kind: measured_outcome
+    label: ventral retinal M cone count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: dfd0de9c206dcf6928cb3ed97f583659419f1e9643b8f5e6dac3cee1e2955a12
+    short_anchor: 2.6% in untreated groups
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type eyes
+  significance: not_tested
+  notes: Untreated count is 2.6 percent of the wild-type reference. The fields are subsamples.
+- claim_id: PMC9899767.c10
+  subject:
+    kind: measured_outcome
+    label: dorsal retinal S cone count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: fdf3e16dadb34cac5a9e12a2bbd0b8fdc09614cb853e462f5b2cd2bf77862c23
+    short_anchor: 0.7% in the untreated group
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type eyes
+  significance: not_tested
+  notes: Untreated count is 0.7 percent of the wild-type reference. The fields are subsamples.
+- claim_id: PMC9899767.c11
+  subject:
+    kind: measured_outcome
+    label: ventral retinal S cone count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated rd12 eyes
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 04a9e89d0a8c819b9b6069e33493be538288bb13363de0c964e07211a67d0fbd
+    short_anchor: 5.4% in the untreated groups
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type eyes
+  significance: not_tested
+  notes: Untreated count is 5.4 percent of the wild-type reference. The fields are subsamples.

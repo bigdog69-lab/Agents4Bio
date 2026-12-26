@@ -1,0 +1,68 @@
+schema_version: '0.4'
+paper_id: PMC9899767
+models: []
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 7 weeks
+- context_id: behavior
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 7 weeks
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 14 weeks
+experiments:
+- experiment_id: e01
+  locator: Figure 5a-c
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5f
+  assay: UNRESOLVED:visual cliff test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 6a-c
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supplementary Figure S8b-c
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
