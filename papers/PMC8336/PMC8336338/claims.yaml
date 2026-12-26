@@ -1,0 +1,741 @@
+schema_version: '0.4'
+paper_id: PMC8336338
+claims:
+- claim_id: PMC8336338.c01
+  subject:
+    kind: rna
+    label: ERBB2
+    id: ENSG00000141736
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: decrease
+  context_id: tc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: Strikingly, ERBB2 and GRB7-chromosomally co-localized with ERBB2 and known to be frequently co-amplified with it in HER2-amplified
+      breast cancer [38]-are the two most significantly downregulated genes in the kinase+PTENloss group when compared to wildtype samples
+      (Supplemental Figure 7A).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c02
+  subject:
+    kind: rna
+    label: ERBB2
+    id: ENSG00000141736
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: decrease
+  context_id: tc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - val
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8C
+    quote: As seen in TCGA samples, only the kinase+PTENloss group showed statistically significant lower expression of both ERBB2 and GRB7
+      compared to wildtype samples (Fig.
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c03
+  subject:
+    kind: rna
+    label: GRB7
+    id: ENSG00000141738
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: decrease
+  context_id: tc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: Strikingly, ERBB2 and GRB7-chromosomally co-localized with ERBB2 and known to be frequently co-amplified with it in HER2-amplified
+      breast cancer [38]-are the two most significantly downregulated genes in the kinase+PTENloss group when compared to wildtype samples
+      (Supplemental Figure 7A).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c04
+  subject:
+    kind: rna
+    label: GRB7
+    id: ENSG00000141738
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: decrease
+  context_id: tc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - val
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8C
+    quote: As seen in TCGA samples, only the kinase+PTENloss group showed statistically significant lower expression of both ERBB2 and GRB7
+      compared to wildtype samples (Fig.
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c05
+  subject:
+    kind: protein
+    label: ERBB2
+    id: ENSG00000141736
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: decrease
+  context_id: tc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: That is, samples with H1047 mutation in PIK3CA or loss of PTEN have significantly lower protein expression of HER2 compared to
+      wildtype samples, and this is not seen in E542/E545 mutant PIK3CA samples.
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Significance threshold follows the caption for panel B.
+- claim_id: PMC8336338.c06
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7C
+    quote: We also note that protein levels of pAKT, pPRAS40, and pS6 are not significantly different between wildtype samples and either
+      the helical group or the kinase+PTENloss group (Supplemental Figure 7C).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Baseline phosphorylation in TCGA tumors.
+- claim_id: PMC8336338.c07
+  subject:
+    kind: protein
+    label: AKT1S1
+    id: ENSG00000204673
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7C
+    quote: We also note that protein levels of pAKT, pPRAS40, and pS6 are not significantly different between wildtype samples and either
+      the helical group or the kinase+PTENloss group (Supplemental Figure 7C).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Baseline phosphorylation in TCGA tumors.
+- claim_id: PMC8336338.c08
+  subject:
+    kind: protein
+    label: RPS6
+    id: ENSG00000137154
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA kinase domain mutation or PTEN loss
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7C
+    quote: We also note that protein levels of pAKT, pPRAS40, and pS6 are not significantly different between wildtype samples and either
+      the helical group or the kinase+PTENloss group (Supplemental Figure 7C).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Baseline phosphorylation in TCGA tumors.
+- claim_id: PMC8336338.c09
+  subject:
+    kind: rna
+    label: ERBB2
+    id: ENSG00000141736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: These two genes are not significantly altered in helical domain mutant samples compared to wildtype (Supplemental Figure 7B).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c10
+  subject:
+    kind: rna
+    label: ERBB2
+    id: ENSG00000141736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - val
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8C
+    quote: As seen in TCGA samples, only the kinase+PTENloss group showed statistically significant lower expression of both ERBB2 and GRB7
+      compared to wildtype samples (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c11
+  subject:
+    kind: rna
+    label: GRB7
+    id: ENSG00000141738
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    quote: These two genes are not significantly altered in helical domain mutant samples compared to wildtype (Supplemental Figure 7B).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c12
+  subject:
+    kind: rna
+    label: GRB7
+    id: ENSG00000141738
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - val
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8C
+    quote: As seen in TCGA samples, only the kinase+PTENloss group showed statistically significant lower expression of both ERBB2 and GRB7
+      compared to wildtype samples (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+- claim_id: PMC8336338.c13
+  subject:
+    kind: protein
+    label: ERBB2
+    id: ENSG00000141736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8B
+    quote: That is, samples with H1047 mutation in PIK3CA or loss of PTEN have significantly lower protein expression of HER2 compared to
+      wildtype samples, and this is not seen in E542/E545 mutant PIK3CA samples.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Significance threshold follows the caption for panel B.
+- claim_id: PMC8336338.c14
+  subject:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7C
+    quote: We also note that protein levels of pAKT, pPRAS40, and pS6 are not significantly different between wildtype samples and either
+      the helical group or the kinase+PTENloss group (Supplemental Figure 7C).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Baseline phosphorylation in TCGA tumors.
+- claim_id: PMC8336338.c15
+  subject:
+    kind: protein
+    label: AKT1S1
+    id: ENSG00000204673
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7C
+    quote: We also note that protein levels of pAKT, pPRAS40, and pS6 are not significantly different between wildtype samples and either
+      the helical group or the kinase+PTENloss group (Supplemental Figure 7C).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Baseline phosphorylation in TCGA tumors.
+- claim_id: PMC8336338.c16
+  subject:
+    kind: protein
+    label: RPS6
+    id: ENSG00000137154
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PIK3CA helical domain mutation
+  direction: 'null'
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7C
+    quote: We also note that protein levels of pAKT, pPRAS40, and pS6 are not significantly different between wildtype samples and either
+      the helical group or the kinase+PTENloss group (Supplemental Figure 7C).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type PIK3CA tumors
+  notes: Baseline phosphorylation in TCGA tumors.
+- claim_id: PMC8336338.c17
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Growth rate
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated parental cells
+  notes: Parental line only, comparing the high end of the response curve with untreated cells.
+- claim_id: PMC8336338.c18
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: protein
+    label: ERBB3
+    id: ENSG00000065361
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells
+    time:
+      label: 48 hours
+  notes: Change in phosphoprotein band intensity for parental SK-BR-3 only.
+- claim_id: PMC8336338.c19
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells
+    time:
+      label: 48 hours
+  notes: Change in phosphoprotein band intensity for parental SK-BR-3 only.
+- claim_id: PMC8336338.c20
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: protein
+    label: ERK
+    id: FPLX:ERK
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells
+    time:
+      label: 48 hours
+  notes: Change in phosphoprotein band intensity for parental SK-BR-3 only.
+- claim_id: PMC8336338.c21
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: protein
+    label: AKT1S1
+    id: ENSG00000204673
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells
+    time:
+      label: 48 hours
+  notes: Change in phosphoprotein band intensity for parental SK-BR-3 only.
+- claim_id: PMC8336338.c22
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: protein
+    label: RPS6
+    id: ENSG00000137154
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells
+    time:
+      label: 48 hours
+  notes: Change in phosphoprotein band intensity for parental SK-BR-3 only.
+- claim_id: PMC8336338.c23
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: decreases
+  object:
+    kind: protein
+    label: EIF4EBP1
+    id: ENSG00000187840
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells
+    time:
+      label: 48 hours
+  notes: Change in phosphoprotein band intensity for parental SK-BR-3 only.
+- claim_id: PMC8336338.c24
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Membrane PIP3 intensity
+  direction: 'null'
+  context_id: sk
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - lip
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: Wildtype SK-BR-3 maintained PIP3 levels after treatment with lapatinib (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Vehicle-treated parental cells

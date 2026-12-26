@@ -1,0 +1,187 @@
+schema_version: '0.4'
+paper_id: PMC7652757
+models: []
+contexts:
+- context_id: three
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Retina
+    id: UBERON:0000966
+  cell_type:
+  - kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  - kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Days 42 to 98 of maturation
+- context_id: mixed
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Retina
+    id: UBERON:0000966
+  cell_type:
+  - kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  - kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Mixed retinal neurons after week eight of organoid development
+- context_id: inj
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Retina
+    id: UBERON:0000966
+  cell_type:
+  - kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: Four weeks after optic nerve injury
+experiments:
+- experiment_id: time
+  locator: Figure 1A
+  assay: OBI:0000893
+  context_id: three
+  design: cross_sectional
+  reported_n: At least 30 organoids from at least three differentiations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lab
+  locator: Figure 1B
+  assay: EFO:0022944
+  context_id: three
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mea
+  locator: Figure 1C
+  assay: UNRESOLVED:multielectrode array recording
+  context_id: three
+  design: cross_sectional
+  reported_n: Seven independent experiments with ten active electrodes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: m
+  locator: Figure 2B
+  assay: OBI:0003854
+  context_id: mixed
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: p
+  locator: Figure 2C
+  assay: EFO:0022944
+  context_id: mixed
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ex
+  locator: Figure 2D
+  assay: OBI:0000893
+  context_id: mixed
+  design: cross_sectional
+  reported_n: At least 30 organoids from at least three differentiations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sp
+  locator: Figure 3A
+  assay: UNRESOLVED:extracellular recording
+  context_id: mixed
+  design: cross_sectional
+  reported_n: 61 cells across nine differentiations
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: vc
+  locator: Figure 3B
+  assay: OBI:0002177
+  context_id: mixed
+  design: cross_sectional
+  reported_n: 22 cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cc
+  locator: Figure 3C
+  assay: OBI:0002185
+  context_id: mixed
+  design: cross_sectional
+  reported_n: 10 cells in five experiments
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: gl
+  locator: Figure 3D
+  assay: OBI:0002177
+  context_id: mixed
+  design: cross_sectional
+  reported_n: One cell with three technical replicates
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: vp
+  locator: Figure 4B-E
+  assay: OBI:0002177
+  context_id: mixed
+  design: cross_sectional
+  reported_n: Seven photoreceptors and four ganglion-like cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cp
+  locator: Figure 4D-F
+  assay: OBI:0002185
+  context_id: mixed
+  design: cross_sectional
+  reported_n: Seven photoreceptors and four ganglion-like cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: loss
+  locator: Figure 9B
+  assay: EFO:0022944
+  context_id: inj
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Optic nerve injury
+    delivery:
+      mode: not_stated

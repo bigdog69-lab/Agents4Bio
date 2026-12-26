@@ -1,0 +1,302 @@
+schema_version: '0.4'
+paper_id: PMC7575323
+claims:
+- claim_id: PMC7575323.c01
+  subject:
+    kind: measured_outcome
+    label: vesicular glutamate abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cortical synaptic vesicle fraction
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: d3263aa083f35a36a3c9d53c4681f553210809b00f81ff1bd97eab7bf8c73536
+    short_anchor: glutamate was the sole metabolite
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7575323.c02
+  subject:
+    kind: measured_outcome
+    label: non-neurotransmitter amino acid enrichment
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: cortical synaptic vesicle fraction
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: b04fd5a64e5e49b02b8c42822ff90f2326d4b1f1062ea4c519e098bc1b09bf3c
+    short_anchor: amino acids were not enriched
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No enrichment detected among profiled amino acids in this analysis.
+- claim_id: PMC7575323.c03
+  subject:
+    kind: measured_outcome
+    label: vesicular glutamate abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: cortical synaptic vesicle fraction
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: c8f46e9603e00ee8a1202ca2f9f2ecbdf638b252294145dd0271b7220f4c8779
+    short_anchor: glutamate was the sole detected metabolite
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Among the surveyed polar metabolites.
+- claim_id: PMC7575323.c04
+  subject:
+    kind: measured_outcome
+    label: vesicular GABA abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: medial ganglionic eminence-derived neurons
+  direction: increase
+  context_id: cortical_mge
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    sentence_sha256: afdc9a0b80862f8ab5e95ea0d84d2fdb127fe5f00b3d71b4213abe2bdb6c2e77
+    short_anchor: enriched for GABA
+    figure_or_table: Figure 2, supplement 1C
+  comparison:
+    type: two_group
+    comparator:
+      label: cortical neurons
+  significance: significant
+  reported_stats:
+    p_value: 0.0048
+- claim_id: PMC7575323.c05
+  subject:
+    kind: measured_outcome
+    label: vesicular glutamate abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: medial ganglionic eminence-derived neurons
+  direction: decrease
+  context_id: cortical_mge
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    sentence_sha256: afdc9a0b80862f8ab5e95ea0d84d2fdb127fe5f00b3d71b4213abe2bdb6c2e77
+    short_anchor: enriched for GABA
+    figure_or_table: Figure 2, supplement 1C
+  comparison:
+    type: two_group
+    comparator:
+      label: cortical neurons
+  significance: significant
+  reported_stats:
+    p_value: 7.5e-05
+- claim_id: PMC7575323.c06
+  subject:
+    kind: measured_outcome
+    label: vesicular GABA abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hippocampal synaptic vesicle fraction
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 6f0dd743d7eca8e20f65cec8ce6d28a89398d6ad76613269c10b1ee1553649ce
+    short_anchor: glutamate and GABA detected
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The panel color key denotes enrichment at p < 0.05.
+- claim_id: PMC7575323.c07
+  subject:
+    kind: measured_outcome
+    label: vesicular glutamate abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: hippocampal synaptic vesicle fraction
+  direction: increase
+  context_id: hip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 6f0dd743d7eca8e20f65cec8ce6d28a89398d6ad76613269c10b1ee1553649ce
+    short_anchor: glutamate and GABA detected
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The panel color key denotes enrichment at p < 0.05.
+- claim_id: PMC7575323.c08
+  subject:
+    kind: measured_outcome
+    label: vesicular GABA abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: vesicles of striatal GABAergic neurons
+  direction: increase
+  context_id: stri
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 6508342effc264822d6702ce265de755dc9ade0453ae9767f6c1dad34e1093bb
+    short_anchor: enrichment of GABA
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC7575323.c09
+  subject:
+    kind: measured_outcome
+    label: vesicular glutamate abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: vesicles of striatal GABAergic neurons
+  direction: decrease
+  context_id: stri
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 6508342effc264822d6702ce265de755dc9ade0453ae9767f6c1dad34e1093bb
+    short_anchor: enrichment of GABA
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Below the reference on the log scale but blue in the significance key.
+- claim_id: PMC7575323.c10
+  subject:
+    kind: measured_outcome
+    label: vesicular dopamine abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: vesicles of substantia nigra dopaminergic neurons
+  direction: increase
+  context_id: mid
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    sentence_sha256: 08bc3b08cceadae5d7c479257af645f72fbed652b9255d7fe20256d9874e7ef3
+    short_anchor: enriched for dopamine
+  comparison:
+    type: two_group
+    comparator:
+      label: matched background fraction
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: Untreated comparison only.

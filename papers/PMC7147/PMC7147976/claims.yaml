@@ -1,0 +1,416 @@
+schema_version: '0.4'
+paper_id: PMC7147976
+claims:
+- claim_id: PMC7147976.c01
+  subject:
+    kind: measured_outcome
+    label: associative memory acquisition
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 3f2bd459f2a1aa29a1d2bd32ad69177c13e862d238147a68e9d538a5f7154203
+    short_anchor: memory acquisition
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7147976.c02
+  subject:
+    kind: measured_outcome
+    label: freezing at long-term recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: decrease
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: f2d34f0184236f13285fb9193e783a2474eee1284af355797b6f445ac87cf68c
+    short_anchor: was significantly impaired
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Recall was impaired across three cue presentations.
+- claim_id: PMC7147976.c03
+  subject:
+    kind: measured_outcome
+    label: freezing during second acquisition cue
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5C
+    sentence_sha256: c17b1a8b7e0058214601612417437c16da517d36281d4855eea8eb580236f20a
+    short_anchor: p = 0.0740
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.074
+  notes: The legend describes better learning but the pairwise p value exceeds 0.05.
+- claim_id: PMC7147976.c04
+  subject:
+    kind: measured_outcome
+    label: freezing at long-term recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 7b30cd48873db69d864d9d28bd41938146505b32456d92702df3a57bfc387822
+    short_anchor: significantly higher freezing responses
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7147976.c05
+  subject:
+    kind: measured_outcome
+    label: freezing between cues
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5G
+    sentence_sha256: 0c342b50e8dcc3ff7c14efbf41d6e43b304375eabf1bd4dc01421ff689afc2f9
+    short_anchor: higher rate compared to the WT
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC7147976.c06
+  subject:
+    kind: measured_outcome
+    label: locomotor activity before cues
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5H
+    sentence_sha256: e6b27dbf0bd0e917b7a9aa56ed722012973b2b7031b47bbd4c70cf686da6e23d
+    short_anchor: locomotor activity was equivalent
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7147976.c07
+  subject:
+    kind: measured_outcome
+    label: acclimation to novelty
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 583d457333ad85bf1d3c38738501953479f98612bcc8320e9ca3a06e0e25d9a9
+    short_anchor: total locomotor activity
+    figure_or_table: Extended Data Figure 4A
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC7147976.c08
+  subject:
+    kind: measured_outcome
+    label: total locomotor activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 583d457333ad85bf1d3c38738501953479f98612bcc8320e9ca3a06e0e25d9a9
+    short_anchor: total locomotor activity
+    figure_or_table: Extended Data Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC7147976.c09
+  subject:
+    kind: measured_outcome
+    label: open field thigmotaxis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 583d457333ad85bf1d3c38738501953479f98612bcc8320e9ca3a06e0e25d9a9
+    short_anchor: total locomotor activity
+    figure_or_table: Extended Data Figure 4C
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC7147976.c10
+  subject:
+    kind: measured_outcome
+    label: open arm time fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 08af62d0d6eaac3117c55440debe2ff4a9bc11cb4ada0c240b39800e55990534
+    short_anchor: equivalent entries
+    figure_or_table: Extended Data Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: same genotype control condition
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC7147976.c11
+  subject:
+    kind: measured_outcome
+    label: open arm entry rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 08af62d0d6eaac3117c55440debe2ff4a9bc11cb4ada0c240b39800e55990534
+    short_anchor: equivalent entries
+    figure_or_table: Extended Data Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC7147976.c12
+  subject:
+    kind: measured_outcome
+    label: total locomotor activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 341907b42f3f9160ea4e81284e853dd7e8cc2f9bc24577cf44e6f5feab49c222
+    short_anchor: comparable spontaneous locomotion
+    figure_or_table: Extended Data Figure 6C
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+- claim_id: PMC7147976.c13
+  subject:
+    kind: measured_outcome
+    label: open arm time fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: decrease
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    sentence_sha256: 53b859376473bd1ee00b72db9641a5ddc036db8f9ed431558625a6551684f561
+    short_anchor: decrease in the percentage
+    figure_or_table: Extended Data Figure 6F
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Lower mean in the plot agrees with Results. The caption reverses the direction and misidentifies the panel.
+- claim_id: PMC7147976.c14
+  subject:
+    kind: measured_outcome
+    label: open arm entry rate
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: elevated protein synthesis in lateral amygdala principal neurons
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Figure legend
+    sentence_sha256: 2ecbb62e5d9f773bf2c04b45c3ab8a27f54035b3d7945ecc90ca46e476716524
+    short_anchor: significantly higher duration
+    figure_or_table: Extended Data Figure 6G
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC7147976.c13
+  statements:
+  - sentence_sha256: 53b859376473bd1ee00b72db9641a5ddc036db8f9ed431558625a6551684f561
+    short_anchor: decrease in the percentage
+    locator:
+      section: Results
+  - sentence_sha256: 2ecbb62e5d9f773bf2c04b45c3ab8a27f54035b3d7945ecc90ca46e476716524
+    short_anchor: significantly higher duration
+    locator:
+      section: Figure legend
+      figure_or_table: Extended Data Figure 6F

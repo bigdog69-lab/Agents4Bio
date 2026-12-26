@@ -1,0 +1,61 @@
+schema_version: '0.4'
+paper_id: PMC8288881
+models: []
+contexts:
+- context_id: lesions
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: choroidal neovascularization at day seven
+- context_id: safety
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: one and two months
+experiments:
+- experiment_id: e01
+  locator: Figure 1L
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: lesions
+  reported_n: 4 mice with multiple lesions per eye
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figures 3–4
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: lesions
+  reported_n: 6 mice with multiple lesions per eye
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1M
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: lesions
+  reported_n: 4 mice with multiple lesions per eye
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supplementary Figure 5
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: safety
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

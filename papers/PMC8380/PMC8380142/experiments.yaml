@@ -1,0 +1,80 @@
+schema_version: '0.4'
+paper_id: PMC8380142
+models: []
+contexts:
+- context_id: base
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: six to eight weeks, baseline
+- context_id: old
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: one year, baseline conditions
+- context_id: ld
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: six to eight weeks, light-associated retinal injury
+experiments:
+- experiment_id: e01
+  locator: Figure 1A
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: base
+  reported_n: 8–10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1C
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: ld
+  reported_n: 8–10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2B
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: old
+  reported_n: 8–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2D
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: ld
+  reported_n: 8–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2E
+  assay: UNRESOLVED:fundus photography
+  design: controlled_laboratory_experiment
+  context_id: ld
+  reported_n: 8–12 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

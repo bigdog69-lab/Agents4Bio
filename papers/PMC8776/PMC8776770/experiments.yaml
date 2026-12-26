@@ -1,0 +1,68 @@
+schema_version: '0.4'
+paper_id: PMC8776770
+models: []
+contexts:
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Developing cortical organoids, standard hCO group
+experiments:
+- experiment_id: m
+  locator: Supplementary Figure 6A
+  assay: OBI:0003854
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Amyloid beta oligomer exposure
+    delivery:
+      mode: in_culture
+- experiment_id: sc
+  locator: Figure 4C-H
+  assay: EFO:0008913
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: 49,867 cells across the full experiment. The standard organoid subset size was not given in the caption.
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE175722
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Amyloid beta oligomer exposure
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: GSE175722
+    repository: GEO
+    use: deposited
+    described_as: Single cell RNA profiles of human cortical organoids
+    source_kind: repository
+    locatable: true
+  - dataset_id: GSE110731
+    repository: GEO
+    use: reused
+    described_as: Cortical expression by Braak stage
+    source_kind: repository
+    locatable: true
+  - dataset_id: GSE112384
+    repository: GEO
+    use: reused
+    described_as: Ferroptosis reference signatures
+    source_kind: repository
+    locatable: true

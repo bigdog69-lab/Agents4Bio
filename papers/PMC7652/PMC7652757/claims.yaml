@@ -1,0 +1,912 @@
+schema_version: '0.4'
+paper_id: PMC7652757
+claims:
+- claim_id: PMC7652757.c01
+  subject:
+    kind: rna
+    label: POU4F1
+    id: ENSG00000152192
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Day 56 organoids
+  direction: increase
+  context_id: three
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - time
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: RT-qPCR analysis revealed a low increase in THY1 expression in maturating organoids between D42 and D84 contrasting with the transient
+      increase in BRN3A expression that demonstrated the generation of RGCs during this period (Figure 1A) (n ≥ 30 organoids from N ≥ 3 differentiations;
+      ∗∗p < 0.01, Kruskal-Wallis test followed by Dunn's multiple comparison).
+  significance: significant
+  reported_stats:
+    fold_change: 6.2
+    approximate: true
+    read_from_figure: true
+    stars: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 42 organoids
+  notes: Baseline follows text and the vertical axis. The horizontal baseline tick says D40.
+- claim_id: PMC7652757.c02
+  subject:
+    kind: rna
+    label: POU4F1
+    id: ENSG00000152192
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Day 70 organoids
+  direction: increase
+  context_id: three
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - time
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: RT-qPCR analysis revealed a low increase in THY1 expression in maturating organoids between D42 and D84 contrasting with the transient
+      increase in BRN3A expression that demonstrated the generation of RGCs during this period (Figure 1A) (n ≥ 30 organoids from N ≥ 3 differentiations;
+      ∗∗p < 0.01, Kruskal-Wallis test followed by Dunn's multiple comparison).
+  significance: significant
+  reported_stats:
+    fold_change: 5.6
+    approximate: true
+    read_from_figure: true
+    stars: 2
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 42 organoids
+  notes: Baseline follows text and the vertical axis. The horizontal baseline tick says D40.
+- claim_id: PMC7652757.c03
+  subject:
+    kind: rna
+    label: THY1
+    id: ENSG00000154096
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Day 84 organoids
+  direction: increase
+  context_id: three
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - time
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: RT-qPCR analysis revealed a low increase in THY1 expression in maturating organoids between D42 and D84 contrasting with the transient
+      increase in BRN3A expression that demonstrated the generation of RGCs during this period (Figure 1A) (n ≥ 30 organoids from N ≥ 3 differentiations;
+      ∗∗p < 0.01, Kruskal-Wallis test followed by Dunn's multiple comparison).
+  significance: not_reported
+  reported_stats:
+    fold_change: 2
+    approximate: true
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 42 organoids
+- claim_id: PMC7652757.c04
+  subject:
+    kind: protein
+    label: POU4F1
+    id: ENSG00000152192
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Immunofluorescence analysis showed that numerous immunoreactive cells for specific RGC markers (BRN3A, RBPMS, and HuC/D) are present
+      in floating retinal organoids at D56, D70, and D84, while their density decreased at D98 (Figure 1B) and became undetectable at later
+      stages as previously described (Reichman et al., 2014).
+  significance: not_tested
+  notes: Detected on days 56, 70 and 84.
+- claim_id: PMC7652757.c05
+  subject:
+    kind: protein
+    label: RBPMS
+    id: ENSG00000157110
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Immunofluorescence analysis showed that numerous immunoreactive cells for specific RGC markers (BRN3A, RBPMS, and HuC/D) are present
+      in floating retinal organoids at D56, D70, and D84, while their density decreased at D98 (Figure 1B) and became undetectable at later
+      stages as previously described (Reichman et al., 2014).
+  significance: not_tested
+  notes: Detected on days 56, 70 and 84.
+- claim_id: PMC7652757.c06
+  subject:
+    kind: protein
+    label: HuC/D
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Immunofluorescence analysis showed that numerous immunoreactive cells for specific RGC markers (BRN3A, RBPMS, and HuC/D) are present
+      in floating retinal organoids at D56, D70, and D84, while their density decreased at D98 (Figure 1B) and became undetectable at later
+      stages as previously described (Reichman et al., 2014).
+  significance: not_tested
+  notes: Detected on days 56, 70 and 84.
+- claim_id: PMC7652757.c07
+  subject:
+    kind: measured_outcome
+    label: Ganglion cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Day 98 organoids
+  direction: decrease
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Immunofluorescence analysis showed that numerous immunoreactive cells for specific RGC markers (BRN3A, RBPMS, and HuC/D) are present
+      in floating retinal organoids at D56, D70, and D84, while their density decreased at D98 (Figure 1B) and became undetectable at later
+      stages as previously described (Reichman et al., 2014).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Earlier stages from days 56 to 84
+- claim_id: PMC7652757.c08
+  subject:
+    kind: protein
+    label: THY1
+    id: ENSG00000154096
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: absent
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Surprisingly, immunofluorescence analysis did not detect expression of THY1 in retinal organoids between D42 and D98 (Figure 1B)
+      despite the gene expression detected at mRNA level by RT-qPCR (Figure 1A).
+  significance: not_tested
+  notes: Protein was undetectable despite the RNA signal in organoids.
+- claim_id: PMC7652757.c09
+  subject:
+    kind: protein
+    label: CRX
+    id: ENSG00000105392
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  direction: present
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: By contrast, the photoreceptor population was clearly traceable at D98 according to CRX and Recoverin (RCVRN) expression ruling
+      out a global and non-specific cell loss (Supplementary Figure S1).
+  significance: not_tested
+  notes: Photoreceptors persisted at day 98.
+- claim_id: PMC7652757.c10
+  subject:
+    kind: protein
+    label: RCVRN
+    id: ENSG00000109047
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  direction: present
+  context_id: three
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: By contrast, the photoreceptor population was clearly traceable at D98 according to CRX and Recoverin (RCVRN) expression ruling
+      out a global and non-specific cell loss (Supplementary Figure S1).
+  significance: not_tested
+  notes: Photoreceptors persisted at day 98.
+- claim_id: PMC7652757.c11
+  subject:
+    kind: measured_outcome
+    label: Spontaneous action potentials
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Retinal organoids
+  direction: present
+  context_id: three
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mea
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Spiking activity was recorded at the surface of four out of seven MEA chipset, and the average spiking activity of individual
+      cells was 0.37 ± 0.13 Hz (mean ± SEM; N = 4 out of seven experiments, n = 10 responding electrodes).
+  significance: not_tested
+  reported_stats:
+    numerator: 4
+    denominator: 7
+    mean_hz: 0.37
+    sem_hz: 0.13
+  notes: Frequency refers to responsive recordings. Ganglion cell identity is presumptive.
+- claim_id: PMC7652757.c12
+  subject:
+    kind: measured_outcome
+    label: Neuronal morphology
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Mixed retinal cultures
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - m
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: After 1 week, the dissociated retinal cells showed a typical neuronal morphology (Figure 2B).
+  significance: not_tested
+- claim_id: PMC7652757.c13
+  subject:
+    kind: protein
+    label: POU4F1
+    id: ENSG00000152192
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Most cells were identified as RGCs by the co-expression of BRN3A and THY1 (Figure 2C), or the co-expression of PAX6 with RBPMS
+      or βIII-tubulin (Figure 2C; Fournier and McKerracher, 1997; Zhang et al., 2010; Rodriguez et al., 2014; Li et al., 2017).
+  significance: not_tested
+- claim_id: PMC7652757.c14
+  subject:
+    kind: protein
+    label: THY1
+    id: ENSG00000154096
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Most cells were identified as RGCs by the co-expression of BRN3A and THY1 (Figure 2C), or the co-expression of PAX6 with RBPMS
+      or βIII-tubulin (Figure 2C; Fournier and McKerracher, 1997; Zhang et al., 2010; Rodriguez et al., 2014; Li et al., 2017).
+  significance: not_tested
+- claim_id: PMC7652757.c15
+  subject:
+    kind: protein
+    label: RBPMS
+    id: ENSG00000157110
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Most cells were identified as RGCs by the co-expression of BRN3A and THY1 (Figure 2C), or the co-expression of PAX6 with RBPMS
+      or βIII-tubulin (Figure 2C; Fournier and McKerracher, 1997; Zhang et al., 2010; Rodriguez et al., 2014; Li et al., 2017).
+  significance: not_tested
+- claim_id: PMC7652757.c16
+  subject:
+    kind: protein
+    label: PAX6
+    id: ENSG00000007372
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Most cells were identified as RGCs by the co-expression of BRN3A and THY1 (Figure 2C), or the co-expression of PAX6 with RBPMS
+      or βIII-tubulin (Figure 2C; Fournier and McKerracher, 1997; Zhang et al., 2010; Rodriguez et al., 2014; Li et al., 2017).
+  significance: not_tested
+- claim_id: PMC7652757.c17
+  subject:
+    kind: protein
+    label: TUBB3
+    id: ENSG00000258947
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Most cells were identified as RGCs by the co-expression of BRN3A and THY1 (Figure 2C), or the co-expression of PAX6 with RBPMS
+      or βIII-tubulin (Figure 2C; Fournier and McKerracher, 1997; Zhang et al., 2010; Rodriguez et al., 2014; Li et al., 2017).
+  significance: not_tested
+- claim_id: PMC7652757.c18
+  subject:
+    kind: protein
+    label: CRX
+    id: ENSG00000105392
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The co-expression of CRX and RCVRN in some cells confirmed that differentiating photoreceptors were also present (Figure 2C).
+  significance: not_tested
+- claim_id: PMC7652757.c19
+  subject:
+    kind: protein
+    label: RCVRN
+    id: ENSG00000109047
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: The co-expression of CRX and RCVRN in some cells confirmed that differentiating photoreceptors were also present (Figure 2C).
+  significance: not_tested
+- claim_id: PMC7652757.c20
+  subject:
+    kind: rna
+    label: POU4F1
+    id: ENSG00000152192
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mixed retinal neurons one week later
+  direction: increase
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ex
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: RT-qPCR analysis revealed a higher expression of BRN3A and RBPMS in retinal cells 1 week after plating compared to D56 organoids
+      (Figure 2D) (n ≥ 30 organoids from N ≥ 3 differentiations; ∗p < 0.05, Mann-Whitney test) and a weak but not statistically significant
+      increase in THY1 expression (Figure 2D) (n ≥ 30 organoids from N ≥ 3 differentiations).
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 56 retinal organoids
+- claim_id: PMC7652757.c21
+  subject:
+    kind: rna
+    label: RBPMS
+    id: ENSG00000157110
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Mixed retinal neurons one week later
+  direction: increase
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ex
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: RT-qPCR analysis revealed a higher expression of BRN3A and RBPMS in retinal cells 1 week after plating compared to D56 organoids
+      (Figure 2D) (n ≥ 30 organoids from N ≥ 3 differentiations; ∗p < 0.05, Mann-Whitney test) and a weak but not statistically significant
+      increase in THY1 expression (Figure 2D) (n ≥ 30 organoids from N ≥ 3 differentiations).
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 56 retinal organoids
+- claim_id: PMC7652757.c22
+  subject:
+    kind: rna
+    label: THY1
+    id: ENSG00000154096
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Mixed retinal neurons one week later
+  direction: 'null'
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ex
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: RT-qPCR analysis revealed a higher expression of BRN3A and RBPMS in retinal cells 1 week after plating compared to D56 organoids
+      (Figure 2D) (n ≥ 30 organoids from N ≥ 3 differentiations; ∗p < 0.05, Mann-Whitney test) and a weak but not statistically significant
+      increase in THY1 expression (Figure 2D) (n ≥ 30 organoids from N ≥ 3 differentiations).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 56 retinal organoids
+- claim_id: PMC7652757.c23
+  subject:
+    kind: measured_outcome
+    label: Spontaneous spiking
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: Twenty out of sixty-one RGCs, defined by morphological criteria and recorded extracellularly showed spontaneous spiking (Figure
+      3A).
+  significance: not_tested
+  reported_stats:
+    numerator: 20
+    denominator: 61
+  notes: Morphological classification of ganglion-like cells.
+- claim_id: PMC7652757.c24
+  subject:
+    kind: measured_outcome
+    label: Spontaneous firing frequency
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: The resting membrane potential was similar for all recording cells (−43.2 ± 2.1 mV; mean ± SEM), and the mean firing frequency
+      was 0.31 ± 0.07 Hz (mean ± SEM; n = 20 out of 61 recorded cells from N = 9 differentiations).
+  significance: not_tested
+  reported_stats:
+    mean_hz: 0.31
+    sem_hz: 0.07
+  notes: For the 20 firing cells.
+- claim_id: PMC7652757.c25
+  subject:
+    kind: measured_outcome
+    label: Membrane potential at rest
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sp
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: The resting membrane potential was similar for all recording cells (−43.2 ± 2.1 mV; mean ± SEM), and the mean firing frequency
+      was 0.31 ± 0.07 Hz (mean ± SEM; n = 20 out of 61 recorded cells from N = 9 differentiations).
+  significance: not_tested
+  reported_stats:
+    mean_mv: -43.2
+    sem_mv: 2.1
+  notes: Reported in the results narrative for recorded cells.
+- claim_id: PMC7652757.c26
+  subject:
+    kind: measured_outcome
+    label: Fast voltage-dependent inward currents
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Patch-clamp recordings revealed fast inward ionic currents in a majority of putative RGCs (Figure 3B) (n = 15 out of 22 patched
+      cells) and a voltage-dependence of these currents with an inward peak of activity at −20 mV.
+  significance: not_tested
+  reported_stats:
+    numerator: 15
+    denominator: 22
+    peak_mv: -20
+- claim_id: PMC7652757.c27
+  subject:
+    kind: measured_outcome
+    label: Evoked action potential count
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Firing response ranged from 1 to 10 action potentials per stimulation.
+  significance: not_tested
+  reported_stats:
+    minimum: 1
+    maximum: 10
+  notes: Range in responsive cells.
+- claim_id: PMC7652757.c28
+  subject:
+    kind: measured_outcome
+    label: Slow inward current in response to glutamate
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+  significance: not_tested
+- claim_id: PMC7652757.c29
+  subject:
+    kind: measured_outcome
+    label: Fast inward current response rate
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: As expected, patch-clamp recordings showed that mCherry/CRX-positive photoreceptors failed to evoke fast inward currents (Figures
+      4B,C) (n = 7) and never evoked spike after current injection (Figure 4D) (n = 7).
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 7
+  notes: Cells identified by CRX status and morphology.
+- claim_id: PMC7652757.c30
+  subject:
+    kind: measured_outcome
+    label: Evoked action potential response rate
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Photoreceptor cell
+    id: CL:0000210
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: As expected, patch-clamp recordings showed that mCherry/CRX-positive photoreceptors failed to evoke fast inward currents (Figures
+      4B,C) (n = 7) and never evoked spike after current injection (Figure 4D) (n = 7).
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 7
+  notes: Cells identified by CRX status and morphology.
+- claim_id: PMC7652757.c31
+  subject:
+    kind: measured_outcome
+    label: Fast inward current response rate
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    quote: By contrast, mCherry/CRX-negative cells (classified as RGCs based on additional morphological criteria) displayed fast inward
+      currents (Figures 4B,E) (n = 4) and evoked spikes after current injections (Figure 4F) (n = 3 out of 4).
+  significance: not_tested
+  reported_stats:
+    numerator: 4
+    denominator: 4
+  notes: Cells identified by CRX status and morphology.
+- claim_id: PMC7652757.c32
+  subject:
+    kind: measured_outcome
+    label: Evoked action potential response rate
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: present
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: By contrast, mCherry/CRX-negative cells (classified as RGCs based on additional morphological criteria) displayed fast inward
+      currents (Figures 4B,E) (n = 4) and evoked spikes after current injections (Figure 4F) (n = 3 out of 4).
+  significance: not_tested
+  reported_stats:
+    numerator: 3
+    denominator: 4
+  notes: Cells identified by CRX status and morphology.
+- claim_id: PMC7652757.c33
+  subject:
+    kind: measured_outcome
+    label: Membrane potential at rest
+  predicate: not_associated_with
+  object:
+    kind: cell_type
+    label: Retinal ganglion cell
+    id: CL:0000740
+  direction: 'null'
+  context_id: mixed
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cp
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: The resting membrane potential was similar for all recording cells, ranging from −38.3 ± 3.1 mV (mean ± SEM; CRX-positive cells)
+      to −42.7 ± 4 mV (mean ± SEM; RGC-like CRX-negative cells).
+  significance: asserted_without_test
+  reported_stats:
+    ganglion_mean_mv: -42.7
+    ganglion_sem_mv: 4
+    photoreceptor_mean_mv: -38.3
+    photoreceptor_sem_mv: 3.1
+  comparison:
+    type: two_group
+    comparator:
+      label: CRX-positive photoreceptors
+- claim_id: PMC7652757.c34
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Optic nerve injury
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Endogenous retinal ganglion cell abundance
+  direction: decrease
+  context_id: inj
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - loss
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    quote: ONC was followed by a progressive loss of endogenous RGCs visualized after 4 weeks (Figure 9B).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured controls
+    time:
+      value: 28
+      unit: days

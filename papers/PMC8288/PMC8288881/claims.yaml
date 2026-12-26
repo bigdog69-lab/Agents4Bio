@@ -1,0 +1,117 @@
+schema_version: '0.4'
+paper_id: PMC8288881
+claims:
+- claim_id: PMC8288881.c01
+  subject:
+    kind: measured_outcome
+    label: choroidal neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular Vegfa expression
+  direction: decrease
+  context_id: lesions
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    sentence_sha256: ed216d945e5d927fb6f79d7e14b968f1d8678a8ca5c598b31287fa19bba2d4c8
+    short_anchor: reduced the area of CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.002
+  notes: Main panel, vehicle comparator. Lesions within eyes are subsamples.
+- claim_id: PMC8288881.c02
+  subject:
+    kind: measured_outcome
+    label: choroidal neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular Vegfa expression
+  direction: decrease
+  context_id: lesions
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: ed216d945e5d927fb6f79d7e14b968f1d8678a8ca5c598b31287fa19bba2d4c8
+    short_anchor: reduced the area of CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control eyes
+  significance: significant
+  reported_stats:
+    p_value: 0.004
+  notes: Additional cohort described in the text and supplementary material. Lesions within eyes are subsamples.
+- claim_id: PMC8288881.c03
+  subject:
+    kind: measured_outcome
+    label: choroidal neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced ocular Vegfa expression
+  direction: decrease
+  context_id: lesions
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1M
+    sentence_sha256: ca752f95185729ec67f5fd31844554674050d5823b8d6ecf8db2b7bd7735d33c
+    short_anchor: Reduction of CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+  notes: Independent control comparison. Lesions within eyes are subsamples.
+- claim_id: PMC8288881.c04
+  subject:
+    kind: measured_outcome
+    label: electroretinographic response
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced ocular Vegfa expression
+  direction: 'null'
+  context_id: safety
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 10a80e66dddea3b59876791cac12dcaae7baa4df28332f6064640934104ccfc2
+    short_anchor: no significant change in the responses
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control eyes
+  significance: not_significant
+  notes: No significant difference at either one or two months.

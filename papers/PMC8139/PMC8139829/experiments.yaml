@@ -1,0 +1,455 @@
+schema_version: '0.4'
+paper_id: PMC8139829
+models: []
+contexts:
+- context_id: k
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: 293A-TOA
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: HCT 116
+    id: CVCL_0291
+experiments:
+- experiment_id: dNUDT21
+  locator: Figure 2F
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: Four observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: sNUDT21
+  locator: Figure 2I
+  assay: OBI:0000470
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least six observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: hsNUDT21
+  locator: Figure 3C
+  assay: OBI:0000470
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: Three plotted observations per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: hrNUDT21
+  locator: Supplementary Figure 3A
+  assay: OBI:0000860
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: Four observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: dMETTL16
+  locator: Figure 2F
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: Four observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: sMETTL16
+  locator: Figure 2I
+  assay: OBI:0000470
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least six observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: hsMETTL16
+  locator: Figure 3C
+  assay: OBI:0000470
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: Three plotted observations per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: hrMETTL16
+  locator: Supplementary Figure 3A
+  assay: OBI:0000860
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: Four observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: wb
+  locator: Figure 2G
+  assay: OBI:0000854
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: pair
+  locator: Figure 2H
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: Three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    components:
+    - action: knockdown
+      entity:
+        kind: gene
+        label: NUDT21
+        id: ENSG00000167005
+    - action: knockdown
+      entity:
+        kind: gene
+        label: METTL16
+        id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: iso
+  locator: Supplementary Figure 2A
+  assay: OBI:0000860
+  context_id: k
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: isom
+  locator: Supplementary Figure 2A
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Methionine deprivation
+    delivery:
+      mode: in_culture
+- experiment_id: ison
+  locator: Supplementary Figure 2A
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: isoa
+  locator: Supplementary Figure 2A
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: ind
+  locator: Figure 3B
+  assay: OBI:0000860
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Methionine deprivation
+    delivery:
+      mode: in_culture
+- experiment_id: apa
+  locator: Figure 3D
+  assay: EFO:0008866
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE158591
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: GSE158591
+    repository: GEO
+    use: deposited
+    described_as: Transcript end usage in HCT116
+    source_kind: repository
+    locatable: true
+- experiment_id: CPSF6
+  locator: Figure 5A-B
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF6
+      id: ENSG00000111605
+    delivery:
+      mode: in_culture
+- experiment_id: CPSF7
+  locator: Figure 5A-B
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF7
+      id: ENSG00000149532
+    delivery:
+      mode: in_culture
+- experiment_id: CPSF3
+  locator: Figure 5A-B
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CPSF3
+      id: ENSG00000119203
+    delivery:
+      mode: in_culture
+- experiment_id: cf
+  locator: Figure 5A-B
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: At least three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    components:
+    - action: knockdown
+      entity:
+        kind: gene
+        label: CPSF6
+        id: ENSG00000111605
+    - action: knockdown
+      entity:
+        kind: gene
+        label: CPSF7
+        id: ENSG00000149532
+    delivery:
+      mode: in_culture
+- experiment_id: curvem
+  locator: Figure 5C-D
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: Three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: METTL16
+      id: ENSG00000127804
+    delivery:
+      mode: in_culture
+- experiment_id: curven
+  locator: Figure 5C-D
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: Three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NUDT21
+      id: ENSG00000167005
+    delivery:
+      mode: in_culture
+- experiment_id: curvecf
+  locator: Figure 5C-D
+  assay: OBI:0000860
+  context_id: k
+  design: controlled_laboratory_experiment
+  reported_n: Three observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    components:
+    - action: knockdown
+      entity:
+        kind: gene
+        label: CPSF6
+        id: ENSG00000111605
+    - action: knockdown
+      entity:
+        kind: gene
+        label: CPSF7
+        id: ENSG00000149532
+    delivery:
+      mode: in_culture

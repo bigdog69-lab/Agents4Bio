@@ -1,0 +1,131 @@
+schema_version: '0.4'
+paper_id: PMC7688003
+models: []
+contexts:
+- context_id: early
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Erythroid cells from early embryoid bodies
+- context_id: late
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  - kind: cell_type
+    label: Polychromatophilic erythroblast
+    id: CL:0000550
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Erythroid cells from later organoid progenitors
+- context_id: org
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  - kind: cell_type
+    label: Endothelial cell
+    id: CL:0000115
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Developing blood organoids
+experiments:
+- experiment_id: r
+  locator: Figure 1E-F
+  assay: OBI:0000916
+  context_id: org
+  design: cross_sectional
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: h
+  locator: Figure 2A
+  assay: OBI:0003854
+  context_id: late
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ch
+  locator: Figure 2D
+  assay: OBI:0002116
+  context_id: early
+  design: cross_sectional
+  reported_n: One analysis
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ch2
+  locator: Figure 2D
+  assay: OBI:0002116
+  context_id: late
+  design: cross_sectional
+  reported_n: One analysis
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: el
+  locator: Figure 2E
+  assay: UNRESOLVED:hemoglobin electrophoresis
+  context_id: late
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cell
+  locator: Figure 2F
+  assay: OBI:0003854
+  context_id: late
+  design: cross_sectional
+  reported_n: Five replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lab
+  locator: Figure 3C
+  assay: EFO:0022944
+  context_id: org
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: img
+  locator: Figure 5A-B
+  assay: OBI:0003855
+  context_id: org
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mt
+  locator: Supplementary Figure 4E
+  assay: UNRESOLVED:two-photon microscopy
+  context_id: org
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

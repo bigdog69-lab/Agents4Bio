@@ -1,0 +1,136 @@
+schema_version: '0.4'
+paper_id: PMC8336338
+models: []
+contexts:
+- context_id: tc
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: HER2-positive tumors
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: sk
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+  cell_line:
+    kind: cell_line
+    label: SK-BR-3
+    id: CVCL_0033
+experiments:
+- experiment_id: rna
+  locator: Figure 8A
+  assay: OBI:0001271
+  context_id: tc
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA HER2-enriched breast cancer cohort
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: pt
+  locator: Figure 8B
+  assay: OBI:0002957
+  context_id: tc
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA HER2-enriched breast cancer cohort
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: val
+  locator: Figure 8C
+  assay: UNRESOLVED:gene expression profiling
+  context_id: tc
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: METABRIC HER2-enriched breast cancer cohort
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: gr
+  locator: Figure 1B
+  assay: UNRESOLVED:growth inhibition assay
+  context_id: sk
+  design: controlled_laboratory_experiment
+  reported_n: Triplicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+    delivery:
+      mode: in_culture
+- experiment_id: sig
+  locator: Figure 2A
+  assay: OBI:0000854
+  context_id: sk
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+    delivery:
+      mode: in_culture
+- experiment_id: lip
+  locator: Figure 5B
+  assay: EFO:0022944
+  context_id: sk
+  design: controlled_laboratory_experiment
+  reported_n: 15 images
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Lapatinib
+      id: CHEBI:49603
+    delivery:
+      mode: in_culture

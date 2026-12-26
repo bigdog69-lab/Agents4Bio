@@ -1,0 +1,576 @@
+schema_version: '0.4'
+paper_id: PMC7688003
+claims:
+- claim_id: PMC7688003.c01
+  subject:
+    kind: measured_outcome
+    label: Progenitor cell fraction
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Day 10 organoids
+  direction: present
+  context_id: org
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: The HSPC-enriched fraction reached 8.9% at day 10 of hematopoietic differentiation and was slightly reduced at the end of differentiation
+      (7.6%) (Fig.
+  significance: not_tested
+  reported_stats:
+    percent: 8.9
+- claim_id: PMC7688003.c02
+  subject:
+    kind: measured_outcome
+    label: Progenitor cell fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late maturation
+  direction: decrease
+  context_id: org
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: The HSPC-enriched fraction reached 8.9% at day 10 of hematopoietic differentiation and was slightly reduced at the end of differentiation
+      (7.6%) (Fig.
+  significance: not_reported
+  reported_stats:
+    percent: 7.6
+    reference_percent: 8.9
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 10 organoids
+- claim_id: PMC7688003.c03
+  subject:
+    kind: measured_outcome
+    label: Hemogenic endothelial fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Later organoid maturation
+  direction: decrease
+  context_id: org
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: On the other hand, a small fraction of HE cells was detected at the end of EB maturation at day 7 (0.09 ± 0.01%) but the fraction
+      was at almost undetectable levels after this time point (Fig.
+  significance: significant
+  reported_stats:
+    reference_percent: 0.09
+    reference_sem: 0.01
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Early embryoid bodies
+  notes: The later measurements approached the detection limit.
+- claim_id: PMC7688003.c04
+  subject:
+    kind: measured_outcome
+    label: Hemoglobinization
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Later developmental stages
+  direction: increase
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - h
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: Hemoglobinization in the differentiated cells became more evident and robust at later time points of differentiation (Fig.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Early progenitor stage
+- claim_id: PMC7688003.c05
+  subject:
+    kind: protein
+    label: Gamma globin
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  direction: present
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: RP-HPLC analysis of differentiated RBCs demonstrated that EB7-derived RBCs expressed only γ- and ε-globin (Fig.
+  significance: not_tested
+  notes: Erythrocytes derived from early progenitors.
+- claim_id: PMC7688003.c06
+  subject:
+    kind: protein
+    label: HBE1
+    id: ENSG00000213931
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  direction: present
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: RP-HPLC analysis of differentiated RBCs demonstrated that EB7-derived RBCs expressed only γ- and ε-globin (Fig.
+  significance: not_tested
+  notes: Erythrocytes derived from early progenitors.
+- claim_id: PMC7688003.c07
+  subject:
+    kind: protein
+    label: HBB
+    id: ENSG00000244734
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  direction: absent
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: RP-HPLC analysis of differentiated RBCs demonstrated that EB7-derived RBCs expressed only γ- and ε-globin (Fig.
+  significance: not_tested
+  notes: Erythrocytes derived from early progenitors.
+- claim_id: PMC7688003.c08
+  subject:
+    kind: protein
+    label: HBB
+    id: ENSG00000244734
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  direction: present
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ch2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Longer organoid differentiation time in HSPC differentiation resulted in higher β-globin expressing RBCs with the highest level
+      noted in the EB7+8 group (14.5%) (Fig.
+  significance: not_tested
+  reported_stats:
+    percent: 14.5
+  notes: Fraction of beta-like globin chains at the later developmental stage.
+- claim_id: PMC7688003.c09
+  subject:
+    kind: complex
+    label: Fetal hemoglobin
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - el
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Globin expression profile in the EB7+8 group was confirmed with hemoglobin electrophoresis showing robust fetal globin expression
+      and detectable adult globin expression (Fig.
+  significance: not_tested
+  notes: Strong band
+- claim_id: PMC7688003.c10
+  subject:
+    kind: complex
+    label: Adult hemoglobin
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Erythrocyte
+    id: CL:0000232
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - el
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Globin expression profile in the EB7+8 group was confirmed with hemoglobin electrophoresis showing robust fetal globin expression
+      and detectable adult globin expression (Fig.
+  significance: not_tested
+  notes: Faint but detectable band
+- claim_id: PMC7688003.c11
+  subject:
+    kind: measured_outcome
+    label: Predominance of polychromatophilic erythroblasts
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Later erythroid population
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: Additionally, differentiated RBCs from the EB7+8 group displayed mostly polychromatic erythroblast stage and 8.1 ± 1.3% of cells
+      underwent successful enucleation (Fig.
+  significance: not_tested
+- claim_id: PMC7688003.c12
+  subject:
+    kind: measured_outcome
+    label: Erythroid enucleation
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Later erythroid population
+  direction: present
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: Additionally, differentiated RBCs from the EB7+8 group displayed mostly polychromatic erythroblast stage and 8.1 ± 1.3% of cells
+      underwent successful enucleation (Fig.
+  significance: not_tested
+  reported_stats:
+    percent: 8.1
+    sem_percent: 1.3
+- claim_id: PMC7688003.c13
+  subject:
+    kind: protein
+    label: CD34
+    id: ENSG00000174059
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Non-attached spherical cells in sac-like structures were mostly positive for CD34/CD43 markers.
+  significance: not_tested
+  notes: Rounded cells in the organoid sacs. SPN corresponds to CD43.
+- claim_id: PMC7688003.c14
+  subject:
+    kind: protein
+    label: SPN
+    id: ENSG00000197471
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Non-attached spherical cells in sac-like structures were mostly positive for CD34/CD43 markers.
+  significance: not_tested
+  notes: Rounded cells in the organoid sacs. SPN corresponds to CD43.
+- claim_id: PMC7688003.c15
+  subject:
+    kind: measured_outcome
+    label: Coexistence of single and double positive progenitors
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Single- and double-positive cells in the same sacs indicate different maturation stages of HSPCs (Fig.
+  significance: not_tested
+  notes: CD34 and CD43 staining varied within the same sac.
+- claim_id: PMC7688003.c16
+  subject:
+    kind: measured_outcome
+    label: Close proximity of progenitors to CD31-positive cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - lab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Given HSPCs from ESCs displayed definitive characteristics, a close association of CD34+ and CD43+ cells with CD31+ cells indicates
+      the potential emergence of HSPCs from HE through EHT (Fig.
+  significance: not_tested
+  notes: Consistent with an endothelial origin, but proximity alone does not prove lineage.
+- claim_id: PMC7688003.c17
+  subject:
+    kind: measured_outcome
+    label: Spindle-shaped and elongated cells at organoid margins
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - img
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    quote: Spreading cells produced a mixture of the spindle-shaped (fibroblast-like) and elongated/hexagonal-shaped (endothelial-like) cells
+      around the center of organoid-like structures (Supplemental Figure 4A).
+  significance: not_tested
+- claim_id: PMC7688003.c18
+  subject:
+    kind: measured_outcome
+    label: Rounded free cells inside central sacs
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - img
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    quote: After day 10 of differentiation, spherical non-attached cells started to emerge and accumulated inside the sacs in the center
+      of the structure (Supplemental Figure 4A).
+  significance: not_tested
+- claim_id: PMC7688003.c19
+  subject:
+    kind: measured_outcome
+    label: Peripheral clusters of nonadherent cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - img
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4C
+    quote: Spherical non-attached cells emerged at the borders of the center of the structure where spindle-shaped and endothelial-like elongated
+      cells started to spread out (Supplemental Figure 4C).
+  significance: not_tested
+- claim_id: PMC7688003.c20
+  subject:
+    kind: protein
+    label: CD34
+    id: ENSG00000174059
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Elongated cells at organoid margins
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - img
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4D
+    quote: The edges of the organoids were mostly positive for CD34-expressing elongated/hexagonal cells, suggesting that the spreading cells
+      have an endothelial origin (Supplemental Figure 4D).
+  significance: not_tested
+- claim_id: PMC7688003.c21
+  subject:
+    kind: measured_outcome
+    label: Tubular structures
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - img
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: Furthermore, several tube-like structures in the organoids were noted, suggesting high endothelial cell activity (Fig.
+  significance: not_tested
+- claim_id: PMC7688003.c22
+  subject:
+    kind: measured_outcome
+    label: Spatial clustering of spherical cells by lineage label
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - img
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A-B
+    quote: Interestingly, confocal imaging of the structures depicted that single color spherical non-attached cells clustered in different
+      locations of the structure (Supplemental Figure 4C, Fig.
+  significance: not_tested
+  notes: Compatible with local expansion of a rare progenitor.
+- claim_id: PMC7688003.c23
+  subject:
+    kind: measured_outcome
+    label: Dense superficial collagen meshwork
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4E
+    quote: Sac structures that accumulated visible spherical non-attached cells consisted of a complex superficial dense collagen fiber network
+      (Supplemental Figure 4E, Supplemental Video 6, 7).
+  significance: not_tested
+- claim_id: PMC7688003.c24
+  subject:
+    kind: measured_outcome
+    label: Contact between collagen and spherical cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Hematopoietic organoid sacs
+  direction: present
+  context_id: org
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mt
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4E
+    quote: The results revealed that organoids display collagen-rich structures, and localize and interact with non-attached spherical cells
+      (Supplemental Figure 4E).
+  significance: not_tested

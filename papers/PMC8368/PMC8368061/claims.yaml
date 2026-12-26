@@ -1,0 +1,213 @@
+schema_version: '0.4'
+paper_id: PMC8368061
+claims:
+- claim_id: PMC8368061.c01
+  subject:
+    kind: measured_outcome
+    label: photoreceptor layer thickness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rhodopsin replacement in the primary retinal cohort
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 2ec45c27dcc3986c1f402f1c7f4420ffa6ff6b35fc7d7270a9f4db8de7453718
+    short_anchor: significant slowing of retinal
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.018
+  notes: Longitudinal treatment effect. Thickness still declines over time in both eyes.
+- claim_id: PMC8368061.c02
+  subject:
+    kind: measured_outcome
+    label: photoreceptor layer thickness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rhodopsin replacement in the primary retinal cohort
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0006
+  notes: Month 2, adjusted time-specific contrast.
+- claim_id: PMC8368061.c03
+  subject:
+    kind: measured_outcome
+    label: photoreceptor layer thickness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rhodopsin replacement in the primary retinal cohort
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Month 3, adjusted time-specific contrast.
+- claim_id: PMC8368061.c04
+  subject:
+    kind: measured_outcome
+    label: photoreceptor layer thickness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated affected eyes at six months
+  direction: decrease
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at one month
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Progressive loss visible in the fellow-eye series. No within-eye test is inferred.
+- claim_id: PMC8368061.c05
+  subject:
+    kind: measured_outcome
+    label: dark-adapted a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rhodopsin replacement in the primary retinal cohort
+  direction: decrease
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6E
+    sentence_sha256: 68a982fa3c4ef1fbc9e680861afce25da39409b351284b8ba38ec382135836f8
+    short_anchor: Equivalent ERG responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated fellow eyes
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Three months. Slightly smaller sample mean without a significance annotation.
+- claim_id: PMC8368061.c06
+  subject:
+    kind: measured_outcome
+    label: dark-adapted b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rhodopsin replacement in the primary retinal cohort
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6E
+    sentence_sha256: 68a982fa3c4ef1fbc9e680861afce25da39409b351284b8ba38ec382135836f8
+    short_anchor: Equivalent ERG responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Three months. Paired-eye contrast read from the panel.
+- claim_id: PMC8368061.c07
+  subject:
+    kind: measured_outcome
+    label: light-adapted response amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rhodopsin replacement in the primary retinal cohort
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 6E
+    sentence_sha256: 68a982fa3c4ef1fbc9e680861afce25da39409b351284b8ba38ec382135836f8
+    short_anchor: Equivalent ERG responses
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Three months. Paired-eye contrast read from the panel.
