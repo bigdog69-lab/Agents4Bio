@@ -1,0 +1,550 @@
+schema_version: '0.4'
+paper_id: PMC12998519
+models:
+- model_id: hd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Huntington disease
+      id: MONDO:0007739
+    sentence_sha256: 001dcfb69715f69fca12fbf79687e7a623783566b180676755e92c562feb8bde
+    short_anchor: BAC226Q mouse model
+contexts:
+- context_id: behavior
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: primary motor cohort
+  model_id: hd
+- context_id: growth
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: weight trajectory
+  model_id: hd
+- context_id: survival
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: primary survival cohort
+  model_id: hd
+- context_id: second
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: additional behavioral cohort
+  model_id: hd
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: later symptomatic cohort
+  model_id: hd
+- context_id: middle
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: symptomatic cohort
+  model_id: hd
+- context_id: late_surv
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: later symptomatic cohort, survival
+  model_id: hd
+- context_id: first
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: striatum
+    id: UBERON:0002435
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 4 and 8 months
+  model_id: hd
+- context_id: older
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: striatum
+    id: UBERON:0002435
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 7 and 11 months
+  model_id: hd
+experiments:
+- experiment_id: e01
+  locator: Figure 3B
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e02
+  locator: Figure 3C
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e03
+  locator: Figure 3D
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e04
+  locator: Figure 3D
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e05
+  locator: Figure 3F
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e06
+  locator: Figure 3H
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e07
+  locator: Figure 3H
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e08
+  locator: Figure 3E
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e09
+  locator: Figure 3E
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e10
+  locator: Figure 3E
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e11
+  locator: Figure 3E
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e12
+  locator: Figure 3J
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: survival
+  reported_n: 17
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e13
+  locator: Figure 3B
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 3D
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 3E
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 3E
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 3H
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 3H
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 3I
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: growth
+  reported_n: 26
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 3J
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: survival
+  reported_n: 21 treated, 17 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 3J
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: survival
+  reported_n: 21 treated, 17 nontransgenic
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 3F
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 9–10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 4C
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: first
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 4D
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: first
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 4E
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: first
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 4G
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: older
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 4H
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: older
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 4I
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: older
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure S6B
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: middle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure S6D
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: middle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure S6E
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: late_surv
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure S6F
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 6B
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: second
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e34
+  locator: Figure 6C
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: second
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e35
+  locator: Figure 6C
+  assay: UNRESOLVED:gait analysis
+  design: controlled_laboratory_experiment
+  context_id: second
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e36
+  locator: Figure 6D
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: second
+  reported_n: 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e37
+  locator: Figure 6D
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: second
+  reported_n: 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q
+- experiment_id: e38
+  locator: Figure 6E
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: second
+  reported_n: 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human HTT transgene
+    detail: BAC226Q

@@ -1,0 +1,653 @@
+schema_version: '0.4'
+paper_id: PMC12886918
+claims:
+- claim_id: PMC12886918.c01
+  subject:
+    kind: measured_outcome
+    label: blood urea nitrogen amount
+    id: OBA:VT0005265
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated acute kidney injury cohort
+  direction: decrease
+  context_id: acute
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: Further, Il10 activation in the
+    sentence_sha256: 427caa5e223ebabf5cc198237e2f39ec17ea660805f237c5987b53d956dc956a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated acute kidney injury
+    time:
+      label: day 4
+  reported_stats:
+    mg_per_dl: 162.6
+    reference_mg_per_dl: 270.2
+    read_from_figure: true
+    p_value: 0.000334
+- claim_id: PMC12886918.c02
+  subject:
+    kind: measured_outcome
+    label: serum creatinine amount
+    id: OBA:2050096
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated acute kidney injury cohort
+  direction: decrease
+  context_id: acute
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: Further, Il10 activation in the
+    sentence_sha256: 427caa5e223ebabf5cc198237e2f39ec17ea660805f237c5987b53d956dc956a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated acute kidney injury
+    time:
+      label: day 4
+  reported_stats:
+    micromol_per_liter: 65
+    reference_micromol_per_liter: 113.9
+    read_from_figure: true
+    p_value: 0.0051
+- claim_id: PMC12886918.c03
+  subject:
+    kind: protein
+    label: Lcn2
+    id: ENSMUSG00000026822
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated acute kidney injury cohort
+  direction: decrease
+  context_id: kidney
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Immunohistochemical staining revealed that renal
+    sentence_sha256: 517a0c23dd337913a28097d48446fa46cd6bb171990fe516028f0748683f8ef1
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated acute kidney injury
+- claim_id: PMC12886918.c04
+  subject:
+    kind: measured_outcome
+    label: apoptotic cells per field
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated acute kidney injury cohort
+  direction: decrease
+  context_id: kidney
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: Moreover, TUNEL staining of kidney
+    sentence_sha256: c94f4aeeb17c5fe39bfe9b350aff7af9a610915d1095ec069c5c24911d440233
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated acute kidney injury
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 1.0e-15
+- claim_id: PMC12886918.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: By eight weeks post-administration, the
+    sentence_sha256: 30e921828bb6272418cbc9ee2c1c1ab1809de3763ae4e2a14163571d32142085
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    mean_grams: 36.1
+    reference_grams: 51.9
+    p_value:
+      relation: below
+      value: 1.0e-15
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c06
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: 'null'
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: f-m Metabolic parameters assessments in
+    sentence_sha256: 30eb2f0a6d3708834aee92a30bbdf9d2d596ed65a4c594b3b9e83af5ae35b425
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: non-obese group G1
+- claim_id: PMC12886918.c07
+  subject:
+    kind: measured_outcome
+    label: epididymal white fat mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: fat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: In addition, mice in the
+    sentence_sha256: 1c2140a9b82c5bd57ffe399e8f842a757e85649bf0552b79b4bc09c45eaca803
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    mean_grams: 0.92
+    reference_grams: 2.86
+    p_value:
+      relation: below
+      value: 1.0e-15
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c08
+  subject:
+    kind: measured_outcome
+    label: inguinal white fat mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: fat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: In addition, mice in the
+    sentence_sha256: 1c2140a9b82c5bd57ffe399e8f842a757e85649bf0552b79b4bc09c45eaca803
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    mean_grams: 0.73
+    reference_grams: 2.72
+    p_value:
+      relation: below
+      value: 1.0e-15
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c09
+  subject:
+    kind: measured_outcome
+    label: brown fat mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: fat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: In addition, mice in the
+    sentence_sha256: 1c2140a9b82c5bd57ffe399e8f842a757e85649bf0552b79b4bc09c45eaca803
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    mean_grams: 0.08
+    reference_grams: 0.7
+    p_value: 0.0012
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c10
+  subject:
+    kind: measured_outcome
+    label: body fat percentage
+    id: EFO:0007800
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6h
+    short_anchor: Moreover, the fat mass-to-body weight
+    sentence_sha256: 1a9ff7a71209906275d9019936edb5cd0f0fa217ec15344ab553b2f2f896bf5e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 1.0e-15
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c11
+  subject:
+    kind: measured_outcome
+    label: body fat percentage
+    id: EFO:0007800
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: 'null'
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6h
+    short_anchor: f-m Metabolic parameters assessments in
+    sentence_sha256: 30eb2f0a6d3708834aee92a30bbdf9d2d596ed65a4c594b3b9e83af5ae35b425
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: non-obese group G1
+- claim_id: PMC12886918.c12
+  subject:
+    kind: measured_outcome
+    label: lean mass percentage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: increase
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Moreover, the fat mass-to-body weight
+    sentence_sha256: 1a9ff7a71209906275d9019936edb5cd0f0fa217ec15344ab553b2f2f896bf5e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 1.0e-15
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c13
+  subject:
+    kind: measured_outcome
+    label: lean mass percentage
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: 'null'
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: f-m Metabolic parameters assessments in
+    sentence_sha256: 30eb2f0a6d3708834aee92a30bbdf9d2d596ed65a4c594b3b9e83af5ae35b425
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: non-obese group G1
+- claim_id: PMC12886918.c14
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6k
+    short_anchor: Metabolic parameters, including intraperitoneal glucose
+    sentence_sha256: 1674e244f3f4ad19d176899ff7aa9d3bae425b6c2060365a01b9a4f35dee8ab1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0006
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c15
+  subject:
+    kind: measured_outcome
+    label: insulin tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: obesity
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6m
+    short_anchor: Metabolic parameters, including intraperitoneal glucose
+    sentence_sha256: 1674e244f3f4ad19d176899ff7aa9d3bae425b6c2060365a01b9a4f35dee8ab1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 1.0e-15
+  notes: The figure groups obese controls under a shared bracket.
+- claim_id: PMC12886918.c16
+  subject:
+    kind: measured_outcome
+    label: total cholesterol measurement
+    id: EFO:0004574
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 12a-b
+    short_anchor: Metabolic parameters, including intraperitoneal glucose
+    sentence_sha256: 1674e244f3f4ad19d176899ff7aa9d3bae425b6c2060365a01b9a4f35dee8ab1
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+- claim_id: PMC12886918.c17
+  subject:
+    kind: measured_outcome
+    label: triglyceride measurement
+    id: EFO:0004530
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 12a-b
+    short_anchor: Metabolic parameters, including intraperitoneal glucose
+    sentence_sha256: 1674e244f3f4ad19d176899ff7aa9d3bae425b6c2060365a01b9a4f35dee8ab1
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+- claim_id: PMC12886918.c18
+  subject:
+    kind: measured_outcome
+    label: epididymal white adipocyte size
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: fat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6n
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 5661467c2d9b00e460010dc2454e754434d0862a3098f49ccc8f5a622971fbea
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+- claim_id: PMC12886918.c19
+  subject:
+    kind: measured_outcome
+    label: inguinal white adipocyte size
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: fat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6n
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 5661467c2d9b00e460010dc2454e754434d0862a3098f49ccc8f5a622971fbea
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+- claim_id: PMC12886918.c20
+  subject:
+    kind: measured_outcome
+    label: brown adipocyte size
+    id: OBA:0004616
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: fat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6n
+    short_anchor: Histological analysis by hematoxylin and
+    sentence_sha256: 5661467c2d9b00e460010dc2454e754434d0862a3098f49ccc8f5a622971fbea
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+- claim_id: PMC12886918.c21
+  subject:
+    kind: measured_outcome
+    label: steatosis severity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: decrease
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6n
+    short_anchor: Moreover, ABA-treated AAVTslp mice had
+    sentence_sha256: 2d5c6f21170b17f4f1d1d4a06624c424907f282af08d04d2979f380279084e0d
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated obesity group G2
+- claim_id: PMC12886918.c22
+  subject:
+    kind: measured_outcome
+    label: normal lung architecture
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated obesity group G5
+  direction: present
+  context_id: lung
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 13
+    short_anchor: Long-term treatment with AAVTslp and
+    sentence_sha256: 8523463ed7722088ed3cb8bb29b33ef2303e0d6140ce58cab3e456a51f1d6ba1
+  significance: not_tested
+  claim_type: qualitative_result

@@ -1,0 +1,1268 @@
+schema_version: '0.4'
+paper_id: PMC13104551
+claims:
+- claim_id: PMC13104551.c01
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: heterozygous twitcher allele
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: body weight over weeks 3 to 5
+  direction: 'null'
+  context_id: hetgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: d866f075a59708501e395e84d0ae5b687a37c281bfe232cbdcf30162f5fe4ab5
+    short_anchor: maintained body weights comparable
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    confidence: not_reported
+- claim_id: PMC13104551.c02
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: body weight over weeks 3 to 5
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: d866f075a59708501e395e84d0ae5b687a37c281bfe232cbdcf30162f5fe4ab5
+    short_anchor: maintained body weights comparable
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c03
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: body weight over weeks 3 to 5
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: d866f075a59708501e395e84d0ae5b687a37c281bfe232cbdcf30162f5fe4ab5
+    short_anchor: maintained body weights comparable
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c04
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: heterozygous twitcher allele
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: brain weight at day 38
+  direction: 'null'
+  context_id: hetbrain
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: dd04656a377ce705fe464d8826f2ce372ed87cef4cd06969d95d35d15d020ea0
+    short_anchor: similar brain weights
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    confidence: not_reported
+- claim_id: PMC13104551.c05
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: brain weight at day 38
+  direction: decrease
+  context_id: hombrain
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: dd04656a377ce705fe464d8826f2ce372ed87cef4cd06969d95d35d15d020ea0
+    short_anchor: similar brain weights
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c06
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: brain weight at day 38
+  direction: decrease
+  context_id: hombrain
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: dd04656a377ce705fe464d8826f2ce372ed87cef4cd06969d95d35d15d020ea0
+    short_anchor: similar brain weights
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c07
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 3
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 7057e8d84a043234423c3658c0659ec77d0a9b0c2308acabddb528aef1005375
+    short_anchor: increases in hindlimb severity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c08
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 4
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 7057e8d84a043234423c3658c0659ec77d0a9b0c2308acabddb528aef1005375
+    short_anchor: increases in hindlimb severity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c09
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 5
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 7057e8d84a043234423c3658c0659ec77d0a9b0c2308acabddb528aef1005375
+    short_anchor: increases in hindlimb severity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c10
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 3
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 7057e8d84a043234423c3658c0659ec77d0a9b0c2308acabddb528aef1005375
+    short_anchor: increases in hindlimb severity
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c11
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 4
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 7057e8d84a043234423c3658c0659ec77d0a9b0c2308acabddb528aef1005375
+    short_anchor: increases in hindlimb severity
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c12
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 5
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: 7057e8d84a043234423c3658c0659ec77d0a9b0c2308acabddb528aef1005375
+    short_anchor: increases in hindlimb severity
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c13
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 3
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 94776de5b28bd39348c2ca1996fd9c8ec5d479b5e13b577a6da9a7a0acb15d92
+    short_anchor: Rotarod performance scores
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c14
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 4
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 94776de5b28bd39348c2ca1996fd9c8ec5d479b5e13b577a6da9a7a0acb15d92
+    short_anchor: Rotarod performance scores
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c15
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 5
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 94776de5b28bd39348c2ca1996fd9c8ec5d479b5e13b577a6da9a7a0acb15d92
+    short_anchor: Rotarod performance scores
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c16
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 3
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 94776de5b28bd39348c2ca1996fd9c8ec5d479b5e13b577a6da9a7a0acb15d92
+    short_anchor: Rotarod performance scores
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c17
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 4
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 94776de5b28bd39348c2ca1996fd9c8ec5d479b5e13b577a6da9a7a0acb15d92
+    short_anchor: Rotarod performance scores
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c18
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Galc
+      id: ENSMUSG00000021003
+    detail: homozygous twitcher allele
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 5
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 94776de5b28bd39348c2ca1996fd9c8ec5d479b5e13b577a6da9a7a0acb15d92
+    short_anchor: Rotarod performance scores
+  comparison:
+    type: two_group
+    comparator:
+      label: heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c19
+  subject:
+    kind: measured_outcome
+    label: week 5 body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: b0131f3b8d522f9de2670fc49415beca3ac13addd2615a2ccff3672073fae0e1
+    short_anchor: significantly higher
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c20
+  subject:
+    kind: measured_outcome
+    label: brain weight at day 38
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: hombrain
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 8c39afc0b0b0761451c5a6e898d4761e519ffc6de6e96984e40b57d657fb6705
+    short_anchor: Brain weight
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c21
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 4
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: ca968f0b864610afe93dd4909a8af957382603e3b4b8277b4ac81ee352a084a0
+    short_anchor: Clasping scores
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c22
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score at week 5
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: ca968f0b864610afe93dd4909a8af957382603e3b4b8277b4ac81ee352a084a0
+    short_anchor: Clasping scores
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c23
+  subject:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 983f1d7b58be003276c41ec375390a556b8356577c05d87658c19c0e1083c42d
+    short_anchor: rotarod performance
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC13104551.c24
+  subject:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 4
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 983f1d7b58be003276c41ec375390a556b8356577c05d87658c19c0e1083c42d
+    short_anchor: rotarod performance
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13104551.c25
+  subject:
+    kind: measured_outcome
+    label: rotarod latency to fall at week 5
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: homgrowth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 983f1d7b58be003276c41ec375390a556b8356577c05d87658c19c0e1083c42d
+    short_anchor: rotarod performance
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c26
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: survive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    sentence_sha256: 7c1e52e4e7ddb4e3a815f7fa47bd2391e2662175a97a7ef2f3eac1afd0775c85
+    short_anchor: improvement in lifespan
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean lifespan of 43.60 versus 36.20 days.
+- claim_id: PMC13104551.c27
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 70e1514e9800e4666f1ed88e80f6644eed85eb19287432d7205a3d4f06a46f07
+    short_anchor: differences in body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: control wild-type mice
+  significance: not_significant
+- claim_id: PMC13104551.c28
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 67bcf66259b32b0056670b1a560cdc389a2f0aebe70576e0540a21fdd4f0500f
+    short_anchor: clasping and rotarod tests
+  comparison:
+    type: two_group
+    comparator:
+      label: control wild-type mice
+  significance: not_significant
+- claim_id: PMC13104551.c29
+  subject:
+    kind: measured_outcome
+    label: rotarod latency to fall
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 67bcf66259b32b0056670b1a560cdc389a2f0aebe70576e0540a21fdd4f0500f
+    short_anchor: clasping and rotarod tests
+  comparison:
+    type: two_group
+    comparator:
+      label: control wild-type mice
+  significance: not_significant
+- claim_id: PMC13104551.c30
+  subject:
+    kind: measured_outcome
+    label: GALC enzyme activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: b31ab7b742fcadd87bc522acba1cf605942b6604e720feba936a96a9b1bcdb6e
+    short_anchor: GALC enzyme expression
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13104551.c31
+  subject:
+    kind: measured_outcome
+    label: brain psychosine concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: hombrain
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 892e01f872ed5b02102455ddce9b945df5c5988825e1bdbe9b18f80c345faa96
+    short_anchor: Mean psychosine levels
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Means were 256.45 versus 470.79 pmol/mg. Used reported concentrations without the ambiguous percent reduction.
+- claim_id: PMC13104551.c32
+  subject:
+    kind: measured_outcome
+    label: MBP-positive myelinated area fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: eb6c854007bd2c7b643e468f0f007945fab52cbef5c1622b73e83fb95717c5cd
+    short_anchor: MBP levels
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c33
+  subject:
+    kind: measured_outcome
+    label: PAS-positive globoid cells per field
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 5ba46af75259fa0e449f1c4eec4f5e1855cc252a12e53aa9f2a9eecf8bc33c28
+    short_anchor: number of PAS+ globoid cells
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC13104551.c34
+  subject:
+    kind: measured_outcome
+    label: fractional anisotropy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: a209a8a3c21ba259fcff0fb919c53efb97629229176343ba4a9be43e47847602
+    short_anchor: FA and AD
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c35
+  subject:
+    kind: measured_outcome
+    label: axial diffusivity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: increase
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: a209a8a3c21ba259fcff0fb919c53efb97629229176343ba4a9be43e47847602
+    short_anchor: FA and AD
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c36
+  subject:
+    kind: measured_outcome
+    label: radial diffusivity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: b9882ed44e0fd96a41bda9561b35555ec46c465a0a834f087f66caf14f5e7f23
+    short_anchor: RD and MD
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c37
+  subject:
+    kind: measured_outcome
+    label: mean diffusivity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: b9882ed44e0fd96a41bda9561b35555ec46c465a0a834f087f66caf14f5e7f23
+    short_anchor: RD and MD
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13104551.c38
+  subject:
+    kind: measured_outcome
+    label: axonal g-ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational GALC restoration therapy
+  direction: decrease
+  context_id: cc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    sentence_sha256: 1bc8dfdf6073656c6a037f4053e7575ab3fcaba34489bef3b8e4dcdb592b3df5
+    short_anchor: analysis of g-ratios
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated twitcher mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
