@@ -1,0 +1,884 @@
+schema_version: '0.4'
+paper_id: PMC9585323
+claims:
+- claim_id: PMC9585323.c01
+  subject:
+    kind: measured_outcome
+    label: Day 15 troponin T positive fraction
+    measures:
+      kind: protein
+      label: TNNT2
+      id: ENSG00000118194
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: v
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vearly
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2A
+    quote: At day 15, the percentage of cells positive for the CM marker cardiac troponin T (cTNT) was ∼90% in both lines, as detected by
+      flow cytometry (Supplementary Figure S2A), suggesting efficient CM differentiation.
+  significance: not_tested
+  reported_stats:
+    percent: 90
+    approximate: true
+- claim_id: PMC9585323.c02
+  subject:
+    kind: measured_outcome
+    label: Day 60 cardiomyocyte fraction
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: v
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vlate
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: The CM purity of homozygous and heterozygous lines was over 97% at day 60 (Figure 1B), when electrophysiological analysis was
+      performed.
+  significance: not_tested
+  reported_stats:
+    lower_bound_percent: 97
+  notes: The plot labels the two populations 98.2% and 97%, with the smaller value equal to the threshold in rounded form.
+- claim_id: PMC9585323.c03
+  subject:
+    kind: protein
+    label: MYL2
+    id: ENSG00000111245
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: v
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vstain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Immunostaining for the ventricular isoform of the myosin light chain-2 (MLC2v) and the atrial isoform of the myosin light chain-2
+      (MLC2a) showed that at day 60 around 90% of the CMs were positive for MLC2v, confirming ventricular identity (Figure 1C).
+  significance: not_tested
+  reported_stats:
+    percent: 90
+    approximate: true
+  notes: At day 60.
+- claim_id: PMC9585323.c04
+  subject:
+    kind: measured_outcome
+    label: Day 15 troponin T positive fraction
+    measures:
+      kind: protein
+      label: TNNT2
+      id: ENSG00000118194
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: present
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - aearly
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3A
+    quote: high CM differentiation efficiency of ∼90%, as detected by flow cytometry at day 15 and 60
+  significance: not_tested
+  reported_stats:
+    percent: 90
+    approximate: true
+- claim_id: PMC9585323.c05
+  subject:
+    kind: measured_outcome
+    label: Day 60 cardiomyocyte fraction
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: present
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - alate
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: high CM differentiation efficiency of ∼90%, as detected by flow cytometry at day 15 and 60
+  significance: not_tested
+  reported_stats:
+    approximate: true
+    percent: 90
+  notes: The example in 3B is 92%.
+- claim_id: PMC9585323.c06
+  subject:
+    kind: protein
+    label: MYL7
+    id: ENSG00000106631
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: present
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - astain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: More than 95% of the CMs were positive for MLC2a in both homozygous and heterozygous lines (Figure 3C, Supplementary Figure S3B),
+      suggesting a highly efficient CM subtype specification.
+  significance: not_tested
+  reported_stats:
+    lower_bound_percent: 95
+  notes: At day 60.
+- claim_id: PMC9585323.c07
+  subject:
+    kind: measured_outcome
+    label: Day 15 troponin T positive fraction
+    measures:
+      kind: protein
+      label: TNNT2
+      id: ENSG00000118194
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: present
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - nearly
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3F
+    quote: At day 15, the percentage of cTNT + cells was around 90%, as verified by flow cytometry (Supplementary Figure S3F), indicating
+      efficient CM differentiation.
+  significance: not_tested
+  reported_stats:
+    percent: 90
+    approximate: true
+- claim_id: PMC9585323.c08
+  subject:
+    kind: measured_outcome
+    label: Day 60 cardiomyocyte fraction
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: present
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - nlate
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3F
+    quote: The CM purity was over 98% at day 60 (Supplementary Figure S3F), when APs were recorded.
+  significance: not_tested
+  reported_stats:
+    lower_bound_percent: 98
+- claim_id: PMC9585323.c09
+  subject:
+    kind: protein
+    label: SHOX2
+    id: ENSG00000168779
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: present
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - nstain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    quote: over 95% of the cTNT + CMs were also positive for the nodal lineage marker SHOX2
+  significance: not_tested
+  reported_stats:
+    lower_bound_percent: 95
+  notes: At day 60. Nodal denominator is troponin T positive cells.
+- claim_id: PMC9585323.c10
+  subject:
+    kind: protein
+    label: SHOX2
+    id: ENSG00000168779
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: absent
+  context_id: v
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vref
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+  significance: not_tested
+  notes: Little or no red nuclear staining in ventricular comparator cells.
+- claim_id: PMC9585323.c11
+  subject:
+    kind: measured_outcome
+    label: Spontaneous action potentials
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: v
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vap
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: (E) Spontaneous optical AP measurement of ventricular CMs.
+  significance: not_tested
+- claim_id: PMC9585323.c12
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 90% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: v
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: not_tested
+  reported_stats:
+    duration_ms: 590
+    read_from_figure: true
+    approximate: true
+  notes: Approximate mean of the ventricular reference group also shown in Figure 3E.
+- claim_id: PMC9585323.c13
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 50% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: v
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - vap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: not_tested
+  reported_stats:
+    duration_ms: 430
+    read_from_figure: true
+    approximate: true
+  notes: Approximate mean of the ventricular reference group also shown in Figure 3E.
+- claim_id: PMC9585323.c14
+  subject:
+    kind: measured_outcome
+    label: Spontaneous action potentials
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: present
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - aap
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: (D) Spontaneous optical AP measurement of atrial CMs.
+  significance: not_tested
+- claim_id: PMC9585323.c15
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 90% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: present
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - aap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+  significance: not_tested
+  reported_stats:
+    duration_ms: 530
+    read_from_figure: true
+    approximate: true
+  notes: Approximate plotted mean.
+- claim_id: PMC9585323.c16
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 50% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: present
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - aap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+  significance: not_tested
+  reported_stats:
+    duration_ms: 360
+    read_from_figure: true
+    approximate: true
+  notes: Approximate plotted mean.
+- claim_id: PMC9585323.c17
+  subject:
+    kind: measured_outcome
+    label: Spontaneous action potentials
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: present
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - nap
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    quote: (H) Spontaneous optical AP measurement of nodal CMs.
+  significance: not_tested
+- claim_id: PMC9585323.c18
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 90% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: present
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - nap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+  significance: not_tested
+  reported_stats:
+    duration_ms: 470
+    read_from_figure: true
+    approximate: true
+  notes: Approximate plotted mean.
+- claim_id: PMC9585323.c19
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 50% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: present
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - nap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+  significance: not_tested
+  reported_stats:
+    duration_ms: 330
+    read_from_figure: true
+    approximate: true
+  notes: Approximate plotted mean.
+- claim_id: PMC9585323.c20
+  subject:
+    kind: measured_outcome
+    label: Spontaneous action potentials
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - tap
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    quote: (E) Spontaneous optical AP recording in a 3D heart patch.
+  significance: not_tested
+- claim_id: PMC9585323.c21
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 90% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - tap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+  significance: not_tested
+  reported_stats:
+    duration_ms: 700
+    read_from_figure: true
+    approximate: true
+  notes: Approximate plotted mean.
+- claim_id: PMC9585323.c22
+  subject:
+    kind: measured_outcome
+    label: Action potential duration at 50% repolarization
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - tap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+  significance: not_tested
+  reported_stats:
+    duration_ms: 480
+    read_from_figure: true
+    approximate: true
+  notes: Approximate plotted mean.
+- claim_id: PMC9585323.c23
+  subject:
+    kind: measured_outcome
+    label: Day 60 APD50
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: decrease
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - av
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: significantly shorter APD90 and APD50
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: Ventricular cells
+- claim_id: PMC9585323.c24
+  subject:
+    kind: measured_outcome
+    label: Day 60 APD90
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Regular atrial cardiac myocyte
+    id: CL:0002129
+  direction: decrease
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - av
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: significantly shorter APD90 and APD50
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: Ventricular cells
+- claim_id: PMC9585323.c25
+  subject:
+    kind: measured_outcome
+    label: Day 60 APD50
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - nv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    quote: the APD90 and APD50 were significantly shorter in nodal when compared to atrial and ventricular CMs
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Ventricular cells
+  notes: The authors report the nodal versus ventricular contrast in the text. The displayed brackets link adjacent groups.
+- claim_id: PMC9585323.c26
+  subject:
+    kind: measured_outcome
+    label: Day 60 APD90
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: decrease
+  context_id: n
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - nv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    quote: the APD90 and APD50 were significantly shorter in nodal when compared to atrial and ventricular CMs
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Ventricular cells
+  notes: The authors report the nodal versus ventricular contrast in the text. The displayed brackets link adjacent groups.
+- claim_id: PMC9585323.c27
+  subject:
+    kind: measured_outcome
+    label: Day 60 APD50
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: decrease
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - na
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    quote: the APD90 and APD50 were significantly shorter in nodal when compared to atrial and ventricular CMs
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: Atrial cells
+- claim_id: PMC9585323.c28
+  subject:
+    kind: measured_outcome
+    label: Day 60 APD90
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Nodal cardiomyocyte
+  direction: decrease
+  context_id: n
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - na
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    quote: the APD90 and APD50 were significantly shorter in nodal when compared to atrial and ventricular CMs
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+    stars: 1
+  comparison:
+    type: two_group
+    comparator:
+      label: Atrial cells
+- claim_id: PMC9585323.c29
+  subject:
+    kind: measured_outcome
+    label: Contractile force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Day 21
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - force
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: An increase of contractile force was observed (Figure 4C), suggesting electromechanical maturation of the CMs.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Day 7
+- claim_id: PMC9585323.c30
+  subject:
+    kind: measured_outcome
+    label: Organized sarcomeres
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - arch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: Moreover, the 3D CMs exhibited highly-organized sarcomeres as visualized by α-actinin and cTNT immunostaining and were mainly
+      of ventricular identity (Figure 4D).
+  significance: not_tested
+- claim_id: PMC9585323.c31
+  subject:
+    kind: measured_outcome
+    label: Elongated cellular morphology
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - arch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: Notably, when compared to 2D, hiPSC-CMs in 3D displayed a more elongated CM shape, a feature of adult CMs, indicating further
+      maturation (Figure 4D).
+  significance: not_tested
+- claim_id: PMC9585323.c32
+  subject:
+    kind: protein
+    label: MYL2
+    id: ENSG00000111245
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - arch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: Moreover, the 3D CMs exhibited highly-organized sarcomeres as visualized by α-actinin and cTNT immunostaining and were mainly
+      of ventricular identity (Figure 4D).
+  significance: not_tested
+  notes: Predominantly ventricular staining pattern.
+- claim_id: PMC9585323.c33
+  subject:
+    kind: protein
+    label: TNNT2
+    id: ENSG00000118194
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - arch
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: Moreover, the 3D CMs exhibited highly-organized sarcomeres as visualized by α-actinin and cTNT immunostaining and were mainly
+      of ventricular identity (Figure 4D).
+  significance: not_tested
+- claim_id: PMC9585323.c34
+  subject:
+    kind: measured_outcome
+    label: Rising contractile force and sarcomeric organization
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Cardiomyocyte maturation
+  direction: not_stated
+  context_id: t
+  claim_type: interpretation
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - force
+  - arch
+  rests_on: text
+  locator:
+    section: Results
+    quote: An increase of contractile force was observed (Figure 4C), suggesting electromechanical maturation of the CMs.
+  supported_by_claims:
+  - PMC9585323.c29
+  - PMC9585323.c30
+  - PMC9585323.c31

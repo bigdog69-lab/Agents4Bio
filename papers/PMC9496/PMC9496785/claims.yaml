@@ -1,0 +1,539 @@
+schema_version: '0.4'
+paper_id: PMC9496785
+claims:
+- claim_id: PMC9496785.c01
+  subject:
+    kind: measured_outcome
+    label: FOXA1 alteration
+    measures:
+      kind: gene
+      label: FOXA1
+      id: ENSG00000129514
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Prostate adenocarcinoma
+    id: MONDO:0005082
+  direction: present
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - prim
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The mutation frequencies of FOXA1 and FOXP1 were assessed in primary PCa from the TCGA (Firehose legacy; https://www.cancer.gov/tcga,
+      accessed on 5 February 2020) data set and revealed mutations in 8 and 7%, respectively (Figure 1).
+  significance: not_tested
+  reported_stats:
+    percent: 8
+  notes: Alterations in the oncoprint include copy-number and sequence changes.
+- claim_id: PMC9496785.c02
+  subject:
+    kind: measured_outcome
+    label: FOXP1 alteration
+    measures:
+      kind: gene
+      label: FOXP1
+      id: ENSG00000114861
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Prostate adenocarcinoma
+    id: MONDO:0005082
+  direction: present
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - prim
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The mutation frequencies of FOXA1 and FOXP1 were assessed in primary PCa from the TCGA (Firehose legacy; https://www.cancer.gov/tcga,
+      accessed on 5 February 2020) data set and revealed mutations in 8 and 7%, respectively (Figure 1).
+  significance: not_tested
+  reported_stats:
+    percent: 7
+  notes: Alterations in the oncoprint include copy-number and sequence changes.
+- claim_id: PMC9496785.c03
+  subject:
+    kind: measured_outcome
+    label: PTEN alteration
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Prostate adenocarcinoma
+    id: MONDO:0005082
+  direction: present
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - prim
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: PTEN was mutated in 22% of primary PCa, and this increased to 33% in metastatic samples (Figure S1).
+  significance: not_tested
+  reported_stats:
+    percent: 22
+- claim_id: PMC9496785.c04
+  subject:
+    kind: measured_outcome
+    label: FOXP1 alteration
+    measures:
+      kind: gene
+      label: FOXP1
+      id: ENSG00000114861
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: FOXA1 alteration
+    measures:
+      kind: gene
+      label: FOXA1
+      id: ENSG00000129514
+  direction: decrease
+  context_id: prim
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - prim
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Furthermore, the analysis indicated that the mutations in these two FOX genes were mutually exclusive in primary PCa but co-occurrent
+      in metastatic disease (p = 0.029).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples lacking FOXA1 alteration
+  notes: Authors describe a trend toward mutual exclusivity. The figure does include a shared alteration column.
+- claim_id: PMC9496785.c05
+  subject:
+    kind: measured_outcome
+    label: FOXA1 alteration
+    measures:
+      kind: gene
+      label: FOXA1
+      id: ENSG00000129514
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+  direction: present
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In metastatic PCa, FOXA1 was found mutated in 14% of the samples, but for FOXP1 the number was not increased (SU2C/PCF [24]) (Figure
+      1).
+  significance: not_tested
+  reported_stats:
+    percent: 14
+  notes: Alterations in the oncoprint include copy-number and sequence changes.
+- claim_id: PMC9496785.c06
+  subject:
+    kind: measured_outcome
+    label: FOXP1 alteration
+    measures:
+      kind: gene
+      label: FOXP1
+      id: ENSG00000114861
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+  direction: present
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In metastatic PCa, FOXA1 was found mutated in 14% of the samples, but for FOXP1 the number was not increased (SU2C/PCF [24]) (Figure
+      1).
+  significance: not_tested
+  reported_stats:
+    percent: 5
+    read_from_figure: true
+  notes: Alterations in the oncoprint include copy-number and sequence changes.
+- claim_id: PMC9496785.c07
+  subject:
+    kind: measured_outcome
+    label: PTEN alteration
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+  direction: present
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: PTEN was mutated in 22% of primary PCa, and this increased to 33% in metastatic samples (Figure S1).
+  significance: not_tested
+  reported_stats:
+    percent: 33
+- claim_id: PMC9496785.c08
+  subject:
+    kind: measured_outcome
+    label: FOXP1 alteration
+    measures:
+      kind: gene
+      label: FOXP1
+      id: ENSG00000114861
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: FOXA1 alteration
+    measures:
+      kind: gene
+      label: FOXA1
+      id: ENSG00000129514
+  direction: increase
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Furthermore, the analysis indicated that the mutations in these two FOX genes were mutually exclusive in primary PCa but co-occurrent
+      in metastatic disease (p = 0.029).
+  significance: significant
+  reported_stats:
+    p_value: 0.029
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples lacking FOXA1 alteration
+  notes: Co-occurrence in metastatic tumors.
+- claim_id: PMC9496785.c09
+  subject:
+    kind: measured_outcome
+    label: Prevalence of FOXA1 alterations
+    measures:
+      kind: gene
+      label: FOXA1
+      id: ENSG00000129514
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+  direction: increase
+  context_id: met
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  - prim
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In metastatic PCa, FOXA1 was found mutated in 14% of the samples, but for FOXP1 the number was not increased (SU2C/PCF [24]) (Figure
+      1).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary prostate adenocarcinoma
+  notes: Cross-cohort comparison.
+- claim_id: PMC9496785.c10
+  subject:
+    kind: measured_outcome
+    label: Prevalence of FOXP1 alterations
+    measures:
+      kind: gene
+      label: FOXP1
+      id: ENSG00000114861
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+  direction: 'null'
+  context_id: met
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  - prim
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In metastatic PCa, FOXA1 was found mutated in 14% of the samples, but for FOXP1 the number was not increased (SU2C/PCF [24]) (Figure
+      1).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary prostate adenocarcinoma
+  notes: No increase for FOXP1. Frequencies are descriptive.
+- claim_id: PMC9496785.c11
+  subject:
+    kind: measured_outcome
+    label: Prevalence of PTEN alterations
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+  direction: increase
+  context_id: met
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  - prim
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: PTEN was mutated in 22% of primary PCa, and this increased to 33% in metastatic samples (Figure S1).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary prostate adenocarcinoma
+  notes: Cross-cohort comparison.
+- claim_id: PMC9496785.c12
+  subject:
+    kind: measured_outcome
+    label: FOXP1 loss
+    measures:
+      kind: gene
+      label: FOXP1
+      id: ENSG00000114861
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: PTEN loss
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  direction: increase
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - prim
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: The loss of PTEN in primary PCa co-occurred with a loss of FOXP1 (p = 0.028), but not with FOXA1 alterations.
+  significance: significant
+  reported_stats:
+    p_value: 0.028
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary tumors without PTEN loss
+- claim_id: PMC9496785.c13
+  subject:
+    kind: measured_outcome
+    label: FOXA1 alteration
+    measures:
+      kind: gene
+      label: FOXA1
+      id: ENSG00000129514
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: PTEN loss
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  direction: 'null'
+  context_id: prim
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - prim
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: The loss of PTEN in primary PCa co-occurred with a loss of FOXP1 (p = 0.028), but not with FOXA1 alterations.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary tumors without PTEN loss
+- claim_id: PMC9496785.c14
+  subject:
+    kind: rna
+    label: FOXP1
+    id: ENSG00000114861
+  predicate: negatively_associated_with
+  object:
+    kind: rna
+    label: TMPRSS2
+    id: ENSG00000184012
+  direction: decrease
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: The expressions of FOXP1 and TMPRSS2 are negatively correlated in prostate adenocarcinoma (TCGA, PanCancer Atlas; https://www.cancer.gov/tcga,
+      accessed on 9 May 2022).
+  significance: significant
+  reported_stats:
+    spearman_r: -0.136
+    q_value: 0.0116
+    read_from_figure: true
+  comparison:
+    type: continuous
+- claim_id: PMC9496785.c15
+  subject:
+    kind: rna
+    label: FOXP1
+    id: ENSG00000114861
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: APP
+    id: ENSG00000142192
+  direction: 'null'
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: However, expressions of NKX3-1, APP and KLK4 were not negatively correlated to FOXP1, similarly to the observations from our mouse
+      model above (Figure 3F).
+  significance: not_significant
+  reported_stats:
+    spearman_r: 0.088
+    q_value: 0.122
+    read_from_figure: true
+  comparison:
+    type: continuous
+- claim_id: PMC9496785.c16
+  subject:
+    kind: rna
+    label: FOXP1
+    id: ENSG00000114861
+  predicate: not_associated_with
+  object:
+    kind: rna
+    label: KLK4
+    id: ENSG00000167749
+  direction: 'null'
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: However, expressions of NKX3-1, APP and KLK4 were not negatively correlated to FOXP1, similarly to the observations from our mouse
+      model above (Figure 3F).
+  significance: not_significant
+  reported_stats:
+    spearman_r: -0.0078
+    q_value: 0.913
+    read_from_figure: true
+  comparison:
+    type: continuous
+- claim_id: PMC9496785.c17
+  subject:
+    kind: rna
+    label: FOXP1
+    id: ENSG00000114861
+  predicate: positively_associated_with
+  object:
+    kind: rna
+    label: NKX3-1
+    id: ENSG00000167034
+  direction: increase
+  context_id: prim
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: However, expressions of NKX3-1, APP and KLK4 were not negatively correlated to FOXP1, similarly to the observations from our mouse
+      model above (Figure 3F).
+  significance: significant
+  reported_stats:
+    spearman_r: 0.238
+    q_value: 4.582e-06
+    read_from_figure: true
+  comparison:
+    type: continuous
+  notes: Absence of an inverse relationship is consistent with the positive correlation in the plot.

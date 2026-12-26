@@ -1,0 +1,114 @@
+schema_version: '0.4'
+paper_id: PMC9278866
+models: []
+contexts:
+- context_id: primary
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type:
+  - kind: cell_type
+    label: Pulmonary alveolar type 2 cell
+    id: CL:0002063
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: fetal
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Early and later fetal specimens
+- context_id: prog
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Pluripotent cells and lung progenitors
+- context_id: diff
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type:
+  - kind: cell_type
+    label: Pulmonary alveolar type 2 cell
+    id: CL:0002063
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Stem cell derived alveolar cells
+experiments:
+- experiment_id: hfetal
+  locator: Figure 1C
+  assay: UNRESOLVED:developmental expression profiling
+  context_id: fetal
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hprog
+  locator: Figure 1C
+  assay: UNRESOLVED:developmental expression profiling
+  context_id: prog
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hdiff
+  locator: Figure 1C
+  assay: UNRESOLVED:developmental expression profiling
+  context_id: diff
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hprimary
+  locator: Figure 1C
+  assay: UNRESOLVED:developmental expression profiling
+  context_id: primary
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: scrna
+  locator: Supplementary Figure 3A
+  assay: EFO:0008913
+  context_id: primary
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - dataset_id: GSE135893
+    repository: GEO
+    use: reused
+    source_kind: repository
+    locatable: true
+    described_as: Published lung single-cell data reanalyzed by the authors
+  - dataset_id: GSE168191
+    repository: GEO
+    use: reused
+    source_kind: repository
+    locatable: true
+    described_as: Published lung single-cell data reanalyzed by the authors

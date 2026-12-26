@@ -1,0 +1,547 @@
+schema_version: '0.4'
+paper_id: PMC13250130
+claims:
+- claim_id: PMC13250130.c01
+  subject:
+    kind: measured_outcome
+    label: inward potassium current magnitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated LCA16 cells
+  direction: decrease
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13250130.c02
+  subject:
+    kind: measured_outcome
+    label: inward potassium current magnitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 cells
+  direction: increase
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    sentence_sha256: 430c69ab76251e80e2759feabcf18e4c7802807648249dcf93fd484f7718c3a4
+    short_anchor: an improvement
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated LCA16 cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.035
+- claim_id: PMC13250130.c03
+  subject:
+    kind: measured_outcome
+    label: inward current enhancement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated LCA16 cells
+  direction: decrease
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13250130.c04
+  subject:
+    kind: measured_outcome
+    label: inward current enhancement
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 cells
+  direction: increase
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    sentence_sha256: 0bdfd6b4c477230e50e78f4fc50f290d1f157f664723a68d4deb5caac3a2d0f0
+    short_anchor: one-way ANOVA test
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated LCA16 cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC13250130.c05
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated LCA16 cells
+  direction: increase
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13250130.c06
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 cells
+  direction: decrease
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    sentence_sha256: 7f551960a41817fba850399cc0e328ef3ecbe40c10145f3f9032957629fa989e
+    short_anchor: hyperpolarized
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated LCA16 cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0005
+      relation: below
+- claim_id: PMC13250130.c07
+  subject:
+    kind: measured_outcome
+    label: internalized photoreceptor outer segments per field
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated LCA16 cells
+  direction: decrease
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3l
+    sentence_sha256: 4a3735f0dd9215a63a59b19896f7039e137bbfc0732ad6e58b4d13965ff44f78
+    short_anchor: very low phagocytic activity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13250130.c08
+  subject:
+    kind: measured_outcome
+    label: internalized photoreceptor outer segments per field
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 cells
+  direction: increase
+  context_id: rpe
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3l
+    sentence_sha256: 09d4a77c15409eaeb792507b62db3d0e783b83fc7c88366922bb08cda462f631
+    short_anchor: increased phagocytic activity
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated LCA16 cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13250130.c09
+  subject:
+    kind: measured_outcome
+    label: electroretinographic c-wave amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated wild-type eyes
+  direction: 'null'
+  context_id: controls
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    sentence_sha256: 373670f53c6a2c9ac74d1bac909d80f69be61486f498f19f70857112632903ad
+    short_anchor: significant decrement
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13250130.c10
+  subject:
+    kind: measured_outcome
+    label: c-wave amplitude at week 4
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: eyes with LCA16 phenotype
+  direction: decrease
+  context_id: controls
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4h
+    sentence_sha256: f085a2810830eb3ddb373199397bddef85368fe040c06a89ffbcccd5b1b87457
+    short_anchor: decreased significantly
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier baseline
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC13250130.c11
+  subject:
+    kind: measured_outcome
+    label: c-wave amplitude at week 8
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: eyes with LCA16 phenotype
+  direction: decrease
+  context_id: controls
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4h
+    sentence_sha256: f085a2810830eb3ddb373199397bddef85368fe040c06a89ffbcccd5b1b87457
+    short_anchor: decreased significantly
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier baseline
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.005
+      relation: below
+- claim_id: PMC13250130.c12
+  subject:
+    kind: measured_outcome
+    label: a-wave amplitude after 8 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4j
+    sentence_sha256: 6894fb7cb5d1bfd18a70045914afd573b41ebbb2ec5fabd946e7f89c6690f46a
+    short_anchor: a-wave amplitude increased
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.71
+  notes: Numerical rise only.
+- claim_id: PMC13250130.c13
+  subject:
+    kind: measured_outcome
+    label: a-wave amplitude after 14 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4j
+    sentence_sha256: 6894fb7cb5d1bfd18a70045914afd573b41ebbb2ec5fabd946e7f89c6690f46a
+    short_anchor: a-wave amplitude increased
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.11
+  notes: Numerical rise only.
+- claim_id: PMC13250130.c14
+  subject:
+    kind: measured_outcome
+    label: b-wave amplitude after 8 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4j
+    sentence_sha256: b2b917c1485ac66ec5224de3944a5c366da1808dfec57ffb93208cc97cdc31ec
+    short_anchor: b-wave amplitude increased
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.39
+  notes: Numerical rise only.
+- claim_id: PMC13250130.c15
+  subject:
+    kind: measured_outcome
+    label: b-wave amplitude after 14 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4j
+    sentence_sha256: b2b917c1485ac66ec5224de3944a5c366da1808dfec57ffb93208cc97cdc31ec
+    short_anchor: b-wave amplitude increased
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.05
+  notes: Numerical rise. The graph does not mark the borderline result.
+- claim_id: PMC13250130.c16
+  subject:
+    kind: measured_outcome
+    label: c-wave amplitude after 4 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4k
+    sentence_sha256: 9cae90b2bafbe41ca328850364f53bf4ca1415009e3bb69d7153f4e6a21c48a9
+    short_anchor: over 4 weeks
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Repeated observation in the same eyes. The graph marks the final comparison.
+- claim_id: PMC13250130.c17
+  subject:
+    kind: measured_outcome
+    label: c-wave amplitude after 8 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4k
+    sentence_sha256: fbc84f219f8db436135d0d92070c15af2514eeae9253290c575dfa7621e8c636
+    short_anchor: increasing trend
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Repeated observation in the same eyes. The graph marks the final comparison.
+- claim_id: PMC13250130.c18
+  subject:
+    kind: measured_outcome
+    label: c-wave amplitude after 14 weeks
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated LCA16 eyes
+  direction: increase
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4k
+    sentence_sha256: 41c428119f2393e5f0bad9e350b2f8ea764ed4f85b26896a7d0578f335f02302
+    short_anchor: After 14 weeks
+  comparison:
+    type: two_group
+    comparator:
+      label: same eyes at the disease baseline
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Repeated observation in the same eyes. The graph marks the final comparison.

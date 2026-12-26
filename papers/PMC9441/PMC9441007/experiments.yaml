@@ -1,0 +1,382 @@
+schema_version: '0.4'
+paper_id: PMC9441007
+models: []
+contexts:
+- context_id: normal
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  - kind: anatomy
+    label: Trachea
+    id: UBERON:0003126
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: path
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: LUAD
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+- context_id: LUSC
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+- context_id: ns
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: locale
+  locator: Figure 1B
+  assay: OBI:0001986
+  context_id: normal
+  design: cross_sectional
+  reported_n: n = 200
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: array
+  locator: Figure 1D-E
+  assay: OBI:0001986
+  context_id: path
+  design: cross_sectional
+  reported_n: 208 specimens on tissue array LC2083
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tLUAD
+  locator: Figure 1C
+  assay: OBI:0001271
+  context_id: LUAD
+  design: in_silico_reanalysis
+  reported_n: 59 normal samples, T1–4 groups of 169, 276, 47, 19
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    dataset_id: TCGA-LUAD
+    locatable: true
+    described_as: TCGA lung tumor cohort
+- experiment_id: corrLUAD
+  locator: Figure 4B
+  assay: OBI:0001271
+  context_id: LUAD
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    dataset_id: TCGA-LUAD
+    locatable: true
+    described_as: TCGA lung tumor cohort
+- experiment_id: altLUAD
+  locator: Figure 4A
+  assay: UNRESOLVED:integrative tumor profiling
+  context_id: LUAD
+  design: in_silico_reanalysis
+  reported_n: n = 517
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    dataset_id: TCGA-LUAD
+    locatable: true
+    described_as: TCGA lung tumor cohort
+- experiment_id: tLUSC
+  locator: Figure 1C
+  assay: OBI:0001271
+  context_id: LUSC
+  design: in_silico_reanalysis
+  reported_n: 51 normal samples, T1–4 groups of 114, 293, 71, 23
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    dataset_id: TCGA-LUSC
+    locatable: true
+    described_as: TCGA lung tumor cohort
+- experiment_id: corrLUSC
+  locator: Figure 4B
+  assay: OBI:0001271
+  context_id: LUSC
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    dataset_id: TCGA-LUSC
+    locatable: true
+    described_as: TCGA lung tumor cohort
+- experiment_id: altLUSC
+  locator: Figure 4A
+  assay: UNRESOLVED:integrative tumor profiling
+  context_id: LUSC
+  design: in_silico_reanalysis
+  reported_n: n = 501
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    dataset_id: TCGA-LUSC
+    locatable: true
+    described_as: TCGA lung tumor cohort
+- experiment_id: stage1
+  locator: Figure 1F
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 449
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: stage2
+  locator: Figure 1F
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 161
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: stage3
+  locator: Figure 1F
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 44
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: adcos
+  locator: Figure 1G
+  assay: OBI:0200194
+  context_id: LUAD
+  design: in_silico_reanalysis
+  reported_n: n = 346
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: sccos
+  locator: Figure 1G
+  assay: OBI:0200194
+  context_id: LUSC
+  design: in_silico_reanalysis
+  reported_n: n = 110
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: pfs
+  locator: Figure 7A
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 596
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: post
+  locator: Supplementary Figure 8A
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: post1
+  locator: Supplementary Figure 8B
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: false
+    described_as: KM plotter lung samples from GEO, caBIG and TCGA
+- experiment_id: osEGFR
+  locator: Figure 7B
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 33
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: TCGA lung tumors via UCSC Xena
+- experiment_id: osRAS
+  locator: Figure 7B
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 41
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: TCGA lung tumors via UCSC Xena
+- experiment_id: osPIK3CA
+  locator: Figure 7B
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 10
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: TCGA lung tumors via UCSC Xena
+- experiment_id: osBRAF
+  locator: Figure 7B
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: n = 17
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: TCGA lung tumors via UCSC Xena
+- experiment_id: p53
+  locator: Supplementary Figure 8D
+  assay: OBI:0200194
+  context_id: ns
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

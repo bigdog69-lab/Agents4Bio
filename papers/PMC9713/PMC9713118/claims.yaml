@@ -1,0 +1,647 @@
+schema_version: '0.4'
+paper_id: PMC9713118
+claims:
+- claim_id: PMC9713118.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: increase
+  context_id: long
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    sentence_sha256: 7b2e310e67fd34a3a38dd3bd662b3f30391845cc7f4357563fd65a0b64fec7d8
+    short_anchor: extended the life span
+  comparison:
+    type: two_group
+    comparator:
+      label: control G93A mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Extension of 137 days reported. Two treatment curves are shown. The text reports one extension for this cohort. Cohort numbers differ between
+    caption and graph.
+- claim_id: PMC9713118.c02
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: increase
+  context_id: long
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    sentence_sha256: 7b2e310e67fd34a3a38dd3bd662b3f30391845cc7f4357563fd65a0b64fec7d8
+    short_anchor: extended the life span
+  comparison:
+    type: two_group
+    comparator:
+      label: control G93A mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Extension of 113 days reported. The plotted medians were 171 and 284 days. Cohort numbers differ between caption and graph.
+- claim_id: PMC9713118.c03
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    sentence_sha256: be8ef2a21b5db334e1ff4199f51e66de202d6524a417069f1c06e81dcf1e533c
+    short_anchor: maintained body weights
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c04
+  subject:
+    kind: measured_outcome
+    label: rotarod latency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    sentence_sha256: ecb2271e57ab3f169fc5f4f796993d680745b1f278c3505fbe561f80b503d308
+    short_anchor: not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Individual tests have different observation windows. Comparisons use the wild-type reference.
+- claim_id: PMC9713118.c05
+  subject:
+    kind: measured_outcome
+    label: rotarod latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: decrease
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    sentence_sha256: 8d79d8c69f4590df15158c4b71f83728755a0195cd3a12490aaa6fa1a5ddebb8
+    short_anchor: motor deficits beginning
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Declining performance in the affected controls. Direction follows the graph.
+- claim_id: PMC9713118.c06
+  subject:
+    kind: measured_outcome
+    label: open field distance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    sentence_sha256: ecb2271e57ab3f169fc5f4f796993d680745b1f278c3505fbe561f80b503d308
+    short_anchor: not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Individual tests have different observation windows. Comparisons use the wild-type reference.
+- claim_id: PMC9713118.c07
+  subject:
+    kind: measured_outcome
+    label: open field distance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: decrease
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    sentence_sha256: 8d79d8c69f4590df15158c4b71f83728755a0195cd3a12490aaa6fa1a5ddebb8
+    short_anchor: motor deficits beginning
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Declining performance in the affected controls. Direction follows the graph.
+- claim_id: PMC9713118.c08
+  subject:
+    kind: measured_outcome
+    label: inverted grid latency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    sentence_sha256: ecb2271e57ab3f169fc5f4f796993d680745b1f278c3505fbe561f80b503d308
+    short_anchor: not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Individual tests have different observation windows. Comparisons use the wild-type reference.
+- claim_id: PMC9713118.c09
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: increase
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    sentence_sha256: 4f000902fdf889f8db581e86dea58f72597d0b4ad89f66314b038e5e5f96cac5
+    short_anchor: abnormal clasping behavior
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Scores became abnormal around week 21.
+- claim_id: PMC9713118.c10
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: long
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    sentence_sha256: 4f000902fdf889f8db581e86dea58f72597d0b4ad89f66314b038e5e5f96cac5
+    short_anchor: abnormal clasping behavior
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c11
+  subject:
+    kind: measured_outcome
+    label: compound muscle action potential amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: electrical
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    sentence_sha256: 54a221e9990048651ad223f35442566431473b0184eb3a9fbacaaf778200b485
+    short_anchor: wild type littermates
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c12
+  subject:
+    kind: measured_outcome
+    label: denervated junction fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: increase
+  context_id: junction
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    sentence_sha256: c42afa0512d03774129544a490cb62f9d3ed3f0123757469bb5db3e1967597f2
+    short_anchor: maintained innervation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9713118.c13
+  subject:
+    kind: measured_outcome
+    label: denervated junction fraction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: junction
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c14
+  subject:
+    kind: measured_outcome
+    label: fully innervated junction fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: decrease
+  context_id: junction
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    sentence_sha256: c42afa0512d03774129544a490cb62f9d3ed3f0123757469bb5db3e1967597f2
+    short_anchor: maintained innervation
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9713118.c15
+  subject:
+    kind: measured_outcome
+    label: fully innervated junction fraction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: junction
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c16
+  subject:
+    kind: measured_outcome
+    label: partially innervated junction fraction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: 'null'
+  context_id: junction
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c17
+  subject:
+    kind: measured_outcome
+    label: partially innervated junction fraction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: junction
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c18
+  subject:
+    kind: measured_outcome
+    label: fast myosin fiber diameter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: decrease
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 07ab1d224ea6433051df3c28081271642a20e71a2061cc82b41ac5ff830f557f
+    short_anchor: fast-myosin fiber diameter
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9713118.c19
+  subject:
+    kind: measured_outcome
+    label: fast myosin fiber diameter
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: bcf0fad99680b3357d6341ff3f081c3d202928f73506406eb558d7cdafe3ef2f
+    short_anchor: indistinguishable from wild type
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c20
+  subject:
+    kind: measured_outcome
+    label: spinal motor neuron count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control G93A mice
+  direction: decrease
+  context_id: spinal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    sentence_sha256: caefa3b97dd01138b6124a8e41ab01ea0d421ac79fb2f7d91a47921b3086ea7e
+    short_anchor: 37% decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The authors report a 37 percent loss.
+- claim_id: PMC9713118.c21
+  subject:
+    kind: measured_outcome
+    label: spinal motor neuron count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: 'null'
+  context_id: spinal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    sentence_sha256: 23d9feb3865fdcd7dcb60cd090974058b25976bf64fb9db00e1aeab3d5337665
+    short_anchor: no decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9713118.c22
+  subject:
+    kind: measured_outcome
+    label: phosphorylated neurofilament heavy chain concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: G93A mice with reduced human SOD1
+  direction: decrease
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    sentence_sha256: 29db8565b43d82a69e5736ead5bda6b5fe54ae761e62930d51a5b03cd209b1e6
+    short_anchor: lower levels of serum pNFH
+  comparison:
+    type: two_group
+    comparator:
+      label: control G93A mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Residual signal persisted. Stars in the panel refer to comparisons against wild types.

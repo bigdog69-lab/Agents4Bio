@@ -1,0 +1,285 @@
+schema_version: '0.4'
+paper_id: PMC9081909
+claims:
+- claim_id: PMC9081909.c01
+  subject:
+    kind: measured_outcome
+    label: similar spontaneous movement across disease groups
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: mice with parkinsonian motor impairment
+  direction: present
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f95e3f2bf3f0bf0fae6130c6345ac8a0164165e2a62da8f9863656285855bd8b
+    short_anchor: spontaneous motor behavior
+  significance: not_tested
+  notes: Descriptive early comparison. The difference from unaffected mice was still apparent.
+- claim_id: PMC9081909.c02
+  subject:
+    kind: measured_outcome
+    label: mean walking speed
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mice with parkinsonian motor impairment
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 7A
+    sentence_sha256: 075b6e90b7d0f25cf2a477309cf52d6a1be212535348e9088805e324b093412b
+    short_anchor: average speed
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0063
+  notes: Disease versus unaffected reference groups only.
+- claim_id: PMC9081909.c03
+  subject:
+    kind: measured_outcome
+    label: mean walking speed
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mice with parkinsonism
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    sentence_sha256: a6fc01f43f91377f1e840decb4542a05e5cf09bfe8174bb113b17ce5a9178f31
+    short_anchor: average speed of the animal
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.015
+  notes: Within the dark blue series. The treatment comparison uses the first and third groups and a multiple-comparison adjustment.
+- claim_id: PMC9081909.c04
+  subject:
+    kind: measured_outcome
+    label: hind paw stride length
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mice with parkinsonian motor impairment
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 7B
+    sentence_sha256: 050afba085093557483645f14d5c0aa9bd515679fa37acda67b79b76d2703e5c
+    short_anchor: Stride length of hind paws
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0164
+  notes: Disease versus unaffected reference groups only.
+- claim_id: PMC9081909.c05
+  subject:
+    kind: measured_outcome
+    label: hind paw stride length
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mice with parkinsonism
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    sentence_sha256: a6fc01f43f91377f1e840decb4542a05e5cf09bfe8174bb113b17ce5a9178f31
+    short_anchor: average speed of the animal
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.005
+  notes: Within the dark blue series. The treatment comparison uses the first and third groups and a multiple-comparison adjustment.
+- claim_id: PMC9081909.c06
+  subject:
+    kind: measured_outcome
+    label: left front paw duty cycle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mice with parkinsonian motor impairment
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 7C
+    sentence_sha256: ace49597426f351c39e3e3f17a946ed56fdf84f631816638eb44c3e072ecb870
+    short_anchor: Duty cycle of left front paws
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0096
+  notes: Disease versus unaffected reference groups only.
+- claim_id: PMC9081909.c07
+  subject:
+    kind: measured_outcome
+    label: left front paw duty cycle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mice with parkinsonism
+  direction: decrease
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C
+    sentence_sha256: 97bff86992dd79b830a2007f2efa4c8a88ea1e7fef48ec0cf75beaa540b4f5f2
+    short_anchor: duty cycle of the front paw
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.036
+  notes: Within the light blue series. The treatment comparison uses the first and third groups and a multiple-comparison adjustment.
+- claim_id: PMC9081909.c08
+  subject:
+    kind: measured_outcome
+    label: trend toward better vertical pole performance
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: treated mice with parkinsonism
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: abdb91fedc813af5d6f7799c6d469a541bce0e41c353b66fab1344f35d427d9e
+    short_anchor: trend toward improved behavior
+  significance: not_tested
+  notes: One cohort only. No significance claim.
+- claim_id: PMC9081909.c09
+  subject:
+    kind: measured_outcome
+    label: net rotations
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: mice with parkinsonian motor impairment
+  direction: 'null'
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 7D
+    sentence_sha256: b9f77769722bd4399841f03998abce44100151e7cd1ddb8f30fd84bf9d40058a
+    short_anchor: Net rotation
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.09
+- claim_id: PMC9081909.c10
+  subject:
+    kind: measured_outcome
+    label: net rotations
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated mice with parkinsonism
+  direction: 'null'
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: f8710599110322a8f330c15967c65deb0da7a7aa512d683d061e039eeba8f44a
+    short_anchor: no rescue in rotation behavior
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No improvement was reported in either cohort.

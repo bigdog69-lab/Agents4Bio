@@ -1,0 +1,46 @@
+schema_version: '0.4'
+paper_id: PMC9734078
+models: []
+contexts:
+- context_id: pooled
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: pooled follow-up in three studies
+- context_id: progression
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: mucopolysaccharidosis studies
+experiments:
+- experiment_id: e01
+  locator: Table 2
+  assay: UNRESOLVED:adverse event assessment
+  design: non_randomised_intervention
+  context_id: pooled
+  reported_n: 13
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Table S1
+  assay: UNRESOLVED:serious adverse event assessment
+  design: non_randomised_intervention
+  context_id: pooled
+  reported_n: 13
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Results, other results
+  assay: UNRESOLVED:clinical outcome assessment
+  design: non_randomised_intervention
+  context_id: progression
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

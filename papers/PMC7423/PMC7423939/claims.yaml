@@ -1,0 +1,258 @@
+schema_version: '0.4'
+paper_id: PMC7423939
+claims:
+- claim_id: PMC7423939.c01
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: WAS protein positive fraction
+  direction: decrease
+  context_id: mac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp3a
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: Most wild-type cells are positive and the disease reference group is near zero. I used the outer bracket.
+- claim_id: PMC7423939.c02
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: relative frequency of cells forming podosomes
+  direction: decrease
+  context_id: mac
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp3d
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: Values are referenced to wild type. The disease reference is close to zero. A separate wild-type bar is not plotted.
+- claim_id: PMC7423939.c03
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: size by forward scatter
+  direction: 'null'
+  context_id: plt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp3f
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Although this did not reach
+    sentence_sha256: b2774c7516099568f4d933a325cadd50b92002058a0843a87b92252bf7d94afb
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: Lower mean in the disease group. The comparison does not reach significance.
+- claim_id: PMC7423939.c04
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: granularity by side scatter
+  direction: 'null'
+  context_id: plt
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp3g
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Although this did not reach
+    sentence_sha256: b2774c7516099568f4d933a325cadd50b92002058a0843a87b92252bf7d94afb
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: Lower mean in the disease group. The comparison does not reach significance.
+- claim_id: PMC7423939.c05
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: relative CD62P activation signal normalized to CD61
+  direction: increase
+  context_id: plt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp3h
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In terms of functional changes,
+    sentence_sha256: a71165037a5a19e172cc69db4f29e19890b1bc1a0ce11a7a0575ffe955e4abfb
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: The disease mean exceeds the healthy reference. The Results call this significant, but the marked bracket joins the first two groups,
+    not the wild-type control. The caption assigns nonsignificance to the other comparisons. Significance is unresolved for this contrast.
+- claim_id: PMC7423939.c06
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Annexin V positive fraction
+  direction: increase
+  context_id: plt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp3i
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    short_anchor: In terms of functional changes,
+    sentence_sha256: a71165037a5a19e172cc69db4f29e19890b1bc1a0ce11a7a0575ffe955e4abfb
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: The disease mean exceeds the healthy reference. The Results call this significant, but the marked bracket joins the first two groups,
+    not the wild-type control. The caption assigns nonsignificance to the other comparisons. Significance is unresolved for this contrast.
+- claim_id: PMC7423939.c07
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: fraction positive for WAS protein
+  direction: decrease
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp4c
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: The disease reference lies near zero. The high wild-type group is distinct from the other comparator arms.
+- claim_id: PMC7423939.c08
+  subject:
+    kind: measured_outcome
+    label: Wiskott-Aldrich syndrome reference cells
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: fraction of cycling cells
+  direction: decrease
+  context_id: tc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - exp4f
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy donor reference cells
+  notes: Descriptive disease contrast from a small sample. The star above the first two bars does not compare the disease group with wild
+    type.
+discrepancies:
+- discrepancy_id: comparisonh
+  kind: within_paper
+  claim_ids:
+  - PMC7423939.c05
+  statements:
+  - locator:
+      section: Results
+    short_anchor: In terms of functional changes,
+    sentence_sha256: a71165037a5a19e172cc69db4f29e19890b1bc1a0ce11a7a0575ffe955e4abfb
+  - locator:
+      section: Results
+      figure_or_table: Figure 3h
+    read_from_figure: true
+    quote: The asterisk spans columns one and two. The wild-type reference is in column five.
+- discrepancy_id: comparisoni
+  kind: within_paper
+  claim_ids:
+  - PMC7423939.c06
+  statements:
+  - locator:
+      section: Results
+    short_anchor: In terms of functional changes,
+    sentence_sha256: a71165037a5a19e172cc69db4f29e19890b1bc1a0ce11a7a0575ffe955e4abfb
+  - locator:
+      section: Results
+      figure_or_table: Figure 3i
+    read_from_figure: true
+    quote: The asterisk spans columns one and two. The wild-type reference is in column five.

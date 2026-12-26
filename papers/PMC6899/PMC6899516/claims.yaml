@@ -1,0 +1,363 @@
+schema_version: '0.4'
+paper_id: PMC6899516
+claims:
+- claim_id: PMC6899516.c01
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: study cohort peripheral blood at week 4
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primaryblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: A substantial population of B
+    sentence_sha256: fd72bcd3cdf5c3d3f2fbfef2748eb20e00347837cf89fb1c57b0436301d354c8
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients at the same time
+  notes: The text gives a representative percentage rather than the plotted group mean.
+- claim_id: PMC6899516.c02
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: study cohort peripheral blood at week 8
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primaryblood
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients at the same time
+  notes: Group distribution and example plot, no inferential test shown.
+- claim_id: PMC6899516.c03
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: peripheral blood in secondary recipients at week 5
+  direction: present
+  context_id: secondary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - secondblood
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11D
+    short_anchor: 5 weeks after secondary reconstitution,
+    sentence_sha256: 1b2fb4b812c8a873c5ddfabb8efa7f9559f1d3f55e43bbfabec60680239d3735
+  significance: not_tested
+  notes: Detection reported in the main text only. The primary cohort size is not used here.
+- claim_id: PMC6899516.c04
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: study cohort peripheral blood at week 4
+  direction: present
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - primaryblood
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+  significance: not_tested
+  notes: The example has a small nonzero signal and both groups lie near baseline. No absence or equivalence inferred.
+- claim_id: PMC6899516.c05
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: study cohort peripheral blood at week 8
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primaryblood
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: A substantial population of B
+    sentence_sha256: fd72bcd3cdf5c3d3f2fbfef2748eb20e00347837cf89fb1c57b0436301d354c8
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients at the same time
+  notes: The text gives a representative percentage rather than the plotted group mean.
+- claim_id: PMC6899516.c06
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: peripheral blood in secondary recipients at week 5
+  direction: present
+  context_id: secondary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - secondblood
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11D
+    short_anchor: 5 weeks after secondary reconstitution,
+    sentence_sha256: 1b2fb4b812c8a873c5ddfabb8efa7f9559f1d3f55e43bbfabec60680239d3735
+  significance: not_tested
+  notes: Detection reported in the main text only. The primary cohort size is not used here.
+- claim_id: PMC6899516.c07
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: bone marrow cell counts in the primary study cohort at week 8
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primarymarrow
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: Consistent with these observations, 8
+    sentence_sha256: f31f9666b7e4aff4b8ac9880b088ff264d41815530ba9a5eb643204c0de62010
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients in the same tissue
+  notes: The representative percentages in C and individual animal counts in D support the same observation. No significance test shown.
+- claim_id: PMC6899516.c08
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: bone marrow in secondary recipients at week 5
+  direction: present
+  context_id: secondary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - secondmarrow
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11D
+    short_anchor: 5 weeks after secondary reconstitution,
+    sentence_sha256: 1b2fb4b812c8a873c5ddfabb8efa7f9559f1d3f55e43bbfabec60680239d3735
+  significance: not_tested
+  notes: Detection reported in the main text only. The primary cohort size is not used here.
+- claim_id: PMC6899516.c09
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: bone marrow cell counts in the primary study cohort at week 8
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primarymarrow
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: Consistent with these observations, 8
+    sentence_sha256: f31f9666b7e4aff4b8ac9880b088ff264d41815530ba9a5eb643204c0de62010
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients in the same tissue
+  notes: The representative percentages in C and individual animal counts in D support the same observation. No significance test shown.
+- claim_id: PMC6899516.c10
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: bone marrow in secondary recipients at week 5
+  direction: present
+  context_id: secondary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - secondmarrow
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11D
+    short_anchor: 5 weeks after secondary reconstitution,
+    sentence_sha256: 1b2fb4b812c8a873c5ddfabb8efa7f9559f1d3f55e43bbfabec60680239d3735
+  significance: not_tested
+  notes: Detection reported in the main text only. The primary cohort size is not used here.
+- claim_id: PMC6899516.c11
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: spleen cell counts in the primary study cohort at week 8
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primaryspl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: Consistent with these observations, 8
+    sentence_sha256: f31f9666b7e4aff4b8ac9880b088ff264d41815530ba9a5eb643204c0de62010
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients in the same tissue
+  notes: The representative percentages in C and individual animal counts in D support the same observation. No significance test shown.
+- claim_id: PMC6899516.c12
+  subject:
+    kind: cell_type
+    label: B cell
+    id: CL:0000236
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: spleen in secondary recipients at week 5
+  direction: present
+  context_id: secondary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - secondspl
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11D
+    short_anchor: 5 weeks after secondary reconstitution,
+    sentence_sha256: 1b2fb4b812c8a873c5ddfabb8efa7f9559f1d3f55e43bbfabec60680239d3735
+  significance: not_tested
+  notes: Detection reported in the main text only. The primary cohort size is not used here.
+- claim_id: PMC6899516.c13
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: spleen cell counts in the primary study cohort at week 8
+  direction: increase
+  context_id: primary
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primaryspl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: Consistent with these observations, 8
+    sentence_sha256: f31f9666b7e4aff4b8ac9880b088ff264d41815530ba9a5eb643204c0de62010
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: control recipients in the same tissue
+  notes: The representative percentages in C and individual animal counts in D support the same observation. No significance test shown.
+- claim_id: PMC6899516.c14
+  subject:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: spleen in secondary recipients at week 5
+  direction: present
+  context_id: secondary
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - secondspl
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S11D
+    short_anchor: 5 weeks after secondary reconstitution,
+    sentence_sha256: 1b2fb4b812c8a873c5ddfabb8efa7f9559f1d3f55e43bbfabec60680239d3735
+  significance: not_tested
+  notes: Detection reported in the main text only. The primary cohort size is not used here.

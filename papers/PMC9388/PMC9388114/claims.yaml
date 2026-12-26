@@ -1,0 +1,461 @@
+schema_version: '0.4'
+paper_id: PMC9388114
+claims:
+- claim_id: PMC9388114.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated Rett syndrome model mice
+  direction: decrease
+  context_id: survive
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 54719a2e7237489d66d0e48cdf116007af8336f50a5871516022fb5cd097deb8
+    short_anchor: 11 and 12 wk
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Half the cohort had died by week 11. Wild types survived to the end of observation.
+- claim_id: PMC9388114.c02
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control-treated mutant mice
+  direction: decrease
+  context_id: survive
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 54719a2e7237489d66d0e48cdf116007af8336f50a5871516022fb5cd097deb8
+    short_anchor: 11 and 12 wk
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Half the cohort had died by week 12. Wild types survived to the end of observation.
+- claim_id: PMC9388114.c03
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: increase
+  context_id: survive
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 6e7b3f9b32827b890da41cf865ec4eec9101dc3165a0f2e708d26203ac4c9184
+    short_anchor: survived to 16 wk
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated male mutants
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Half survived to week 16.
+- claim_id: PMC9388114.c04
+  subject:
+    kind: measured_outcome
+    label: apnea count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated Rett syndrome model mice
+  direction: increase
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: cb3ab9dfcd00bf64c37274d876c14fd02776cabce1a1c660a72cd3cf98614d51
+    short_anchor: high apneic frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9388114.c05
+  subject:
+    kind: measured_outcome
+    label: apnea count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control-treated mutant mice
+  direction: increase
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: cb3ab9dfcd00bf64c37274d876c14fd02776cabce1a1c660a72cd3cf98614d51
+    short_anchor: high apneic frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9388114.c06
+  subject:
+    kind: measured_outcome
+    label: apnea count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control-treated mutant mice
+  direction: 'null'
+  context_id: resp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: b0c21b68a0c2af598262c73f214eab1a0a9ea89316ebab733c0e117732ebeb7e
+    short_anchor: frequencies were not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated male mutants
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9388114.c07
+  subject:
+    kind: measured_outcome
+    label: apnea count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: decrease
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: b0c21b68a0c2af598262c73f214eab1a0a9ea89316ebab733c0e117732ebeb7e
+    short_anchor: frequencies were not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated male mutants
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9388114.c08
+  subject:
+    kind: measured_outcome
+    label: apnea count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: decrease
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: b0c21b68a0c2af598262c73f214eab1a0a9ea89316ebab733c0e117732ebeb7e
+    short_anchor: frequencies were not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: control-treated male mutants
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9388114.c09
+  subject:
+    kind: measured_outcome
+    label: apnea count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: 'null'
+  context_id: resp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Nonsignificant multiple-comparison result. Equivalence was not tested.
+- claim_id: PMC9388114.c10
+  subject:
+    kind: measured_outcome
+    label: respiratory irregularity score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated Rett syndrome model mice
+  direction: increase
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 72fe8e897d409999f2064b3938c0ea416fce221449ba9b2be2177c3f6b48b4ab
+    short_anchor: irregularities in breathing patterns
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC9388114.c11
+  subject:
+    kind: measured_outcome
+    label: respiratory irregularity score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: control-treated mutant mice
+  direction: increase
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 72fe8e897d409999f2064b3938c0ea416fce221449ba9b2be2177c3f6b48b4ab
+    short_anchor: irregularities in breathing patterns
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9388114.c12
+  subject:
+    kind: measured_outcome
+    label: respiratory irregularity score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control-treated mutant mice
+  direction: 'null'
+  context_id: resp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 72fe8e897d409999f2064b3938c0ea416fce221449ba9b2be2177c3f6b48b4ab
+    short_anchor: irregularities in breathing patterns
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated male mutants
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9388114.c13
+  subject:
+    kind: measured_outcome
+    label: respiratory irregularity score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: decrease
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 5abed2aafc1746d4021b489ee25c3160e868365f9ddf3f03b6bd779485d4d701
+    short_anchor: irregularity scores not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated male mutants
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9388114.c14
+  subject:
+    kind: measured_outcome
+    label: respiratory irregularity score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: decrease
+  context_id: resp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 5abed2aafc1746d4021b489ee25c3160e868365f9ddf3f03b6bd779485d4d701
+    short_anchor: irregularity scores not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: control-treated male mutants
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9388114.c15
+  subject:
+    kind: measured_outcome
+    label: respiratory irregularity score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated mutant mice
+  direction: 'null'
+  context_id: resp
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 5abed2aafc1746d4021b489ee25c3160e868365f9ddf3f03b6bd779485d4d701
+    short_anchor: irregularity scores not significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Nonsignificant multiple-comparison result. Equivalence was not tested.
