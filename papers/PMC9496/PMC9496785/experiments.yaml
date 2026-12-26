@@ -1,0 +1,82 @@
+schema_version: '0.4'
+paper_id: PMC9496785
+models: []
+contexts:
+- context_id: prim
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Prostate gland
+    id: UBERON:0002367
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Prostate adenocarcinoma
+    id: MONDO:0005082
+- context_id: met
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Prostate gland
+    id: UBERON:0002367
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Metastatic prostate carcinoma
+    id: MONDO:0004956
+experiments:
+- experiment_id: prim
+  locator: Figure 1
+  assay: UNRESOLVED:genomic alteration analysis
+  context_id: prim
+  design: in_silico_reanalysis
+  reported_n: 501 samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: TCGA Firehose Legacy
+    locatable: true
+    repository: TCGA
+    dataset_id: TCGA-PRAD
+- experiment_id: met
+  locator: Figure 1
+  assay: UNRESOLVED:genomic alteration analysis
+  context_id: met
+  design: in_silico_reanalysis
+  reported_n: 444 samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: SU2C/PCF Dream Team via cBioPortal
+    locatable: false
+- experiment_id: t
+  locator: Figure 3F
+  assay: OBI:0001271
+  context_id: prim
+  design: in_silico_reanalysis
+  reported_n: 494 samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: TCGA PanCancer Atlas
+    locatable: true
+    repository: TCGA
+    dataset_id: TCGA-PRAD

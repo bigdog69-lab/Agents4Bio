@@ -1,0 +1,390 @@
+schema_version: '0.4'
+paper_id: PMC9163128
+claims:
+- claim_id: PMC9163128.c01
+  subject:
+    kind: measured_outcome
+    label: Epidermal thickness
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Hutchinson-Gilford progeria syndrome
+    id: MONDO:0008310
+  direction: increase
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    quote: At this age, saline-treated as well as untreated HGPS mice have developed a severe skin phenotype with regional variations, and
+      showed epidermal hyperplasia and hyperkeratosis, hyperplasia of sebaceous glands, apoptosis of sebocytes, and an increase in inflammation33.
+  significance: not_reported
+  reported_stats:
+    thickness_um: 38
+    reference_um: 10
+    read_from_figure: true
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin
+  notes: Descriptive baseline comparison. Significance brackets refer to other contrasts.
+- claim_id: PMC9163128.c02
+  subject:
+    kind: measured_outcome
+    label: Regional variation in thickness
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Skin epidermis
+    id: UBERON:0001003
+  direction: present
+  context_id: baseline
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    quote: Histopathological analysis revealed regional variation of the epidermal thickness (as previously described for this model30).
+  significance: not_tested
+- claim_id: PMC9163128.c03
+  subject:
+    kind: measured_outcome
+    label: Inflammation
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Skin of body
+    id: UBERON:0002097
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: At this age, saline-treated as well as untreated HGPS mice have developed a severe skin phenotype with regional variations, and
+      showed epidermal hyperplasia and hyperkeratosis, hyperplasia of sebaceous glands, apoptosis of sebocytes, and an increase in inflammation33.
+  significance: not_tested
+  reported_stats:
+    mean_severity_grade: 2.8
+    approximate: true
+    read_from_figure: true
+- claim_id: PMC9163128.c04
+  subject:
+    kind: measured_outcome
+    label: Sebocyte apoptosis
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Skin of body
+    id: UBERON:0002097
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: At this age, saline-treated as well as untreated HGPS mice have developed a severe skin phenotype with regional variations, and
+      showed epidermal hyperplasia and hyperkeratosis, hyperplasia of sebaceous glands, apoptosis of sebocytes, and an increase in inflammation33.
+  significance: not_tested
+  reported_stats:
+    mean_severity_grade: 4.2
+    approximate: true
+    read_from_figure: true
+- claim_id: PMC9163128.c05
+  subject:
+    kind: measured_outcome
+    label: Hyperkeratosis
+    id: MP:0001242
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Skin of body
+    id: UBERON:0002097
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: At this age, saline-treated as well as untreated HGPS mice have developed a severe skin phenotype with regional variations, and
+      showed epidermal hyperplasia and hyperkeratosis, hyperplasia of sebaceous glands, apoptosis of sebocytes, and an increase in inflammation33.
+  significance: not_tested
+  reported_stats:
+    mean_severity_grade: 3.0
+    approximate: true
+    read_from_figure: true
+- claim_id: PMC9163128.c06
+  subject:
+    kind: measured_outcome
+    label: Fibrosis
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Skin of body
+    id: UBERON:0002097
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+  significance: not_tested
+  reported_stats:
+    mean_severity_grade: 2.2
+    approximate: true
+    read_from_figure: true
+- claim_id: PMC9163128.c07
+  subject:
+    kind: measured_outcome
+    label: Progerin relative to lamin A
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Skin of body
+    id: UBERON:0002097
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - western
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3h-i
+  significance: not_tested
+  reported_stats:
+    ratio: 0.6
+    read_from_figure: true
+    approximate: true
+- claim_id: PMC9163128.c08
+  subject:
+    kind: measured_outcome
+    label: Progerin-positive cell fraction
+    measures:
+      kind: protein
+      label: LMNA
+      id: ENSG00000160789
+      taxon: NCBITaxon:9606
+      form:
+        isoform: progerin
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Interfollicular epidermis
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pos
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+  significance: not_tested
+  reported_stats:
+    percent: 91
+    read_from_figure: true
+    approximate: true
+- claim_id: PMC9163128.c09
+  subject:
+    kind: measured_outcome
+    label: Progerin-positive cell fraction
+    measures:
+      kind: protein
+      label: LMNA
+      id: ENSG00000160789
+      taxon: NCBITaxon:9606
+      form:
+        isoform: progerin
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Stratum basale of epidermis
+    id: UBERON:0002025
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pos
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+  significance: not_tested
+  reported_stats:
+    percent: 88
+    read_from_figure: true
+    approximate: true
+- claim_id: PMC9163128.c10
+  subject:
+    kind: measured_outcome
+    label: Progerin-positive cell fraction
+    measures:
+      kind: protein
+      label: LMNA
+      id: ENSG00000160789
+      taxon: NCBITaxon:9606
+      form:
+        isoform: progerin
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Epidermis suprabasal layer
+    id: UBERON:0010402
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pos
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+  significance: not_tested
+  reported_stats:
+    percent: 91
+    read_from_figure: true
+    approximate: true
+- claim_id: PMC9163128.c11
+  subject:
+    kind: measured_outcome
+    label: Small keratin 5 positive clusters lacking progerin
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Interfollicular epidermis
+  direction: present
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pos
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    quote: Saline-treated controls displayed an average cluster size of 1.6 progerin negative per K5 positive cells/cluster with no clusters
+      larger than five cells in the IFE (Fig.
+  significance: not_tested
+  reported_stats:
+    mean_cells_per_cluster: 1.6
+  notes: No cluster above five cells was observed in this reference group.
+- claim_id: PMC9163128.c12
+  subject:
+    kind: protein
+    label: LMNA
+    id: ENSG00000160789
+    taxon: NCBITaxon:9606
+    form:
+      isoform: progerin
+  predicate: localizes_to
+  object:
+    kind: cellular_component
+    label: Nuclear lamina
+    id: GO:0005652
+  direction: present
+  context_id: baseline
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - signal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    quote: Next, we assessed the accumulation of progerin, in the nuclear lamina by measurement of the fluorescence intensity.
+  significance: not_tested
+- claim_id: PMC9163128.c13
+  subject:
+    kind: measured_outcome
+    label: Nuclear progerin intensity normalized to DNA
+    measures:
+      kind: protein
+      label: LMNA
+      id: ENSG00000160789
+      taxon: NCBITaxon:9606
+      form:
+        isoform: progerin
+  predicate: differs_between
+  object:
+    kind: anatomy
+    label: Epidermis suprabasal layer
+    id: UBERON:0010402
+  direction: increase
+  context_id: baseline
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - signal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    quote: Units) Significant progerin accumulation (p = 0.002) between the basal (n = 3 biologically independent samples) and suprabasal
+      skin layer (n = 3 biologically independent samples) of saline-treated HGPS mice.
+  significance: significant
+  reported_stats:
+    p_value: 0.0002
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Basal epidermal layer
+  notes: The panel and legend differ on the P value. Both indicate significance.
+discrepancies:
+- discrepancy_id: PMC9163128.d01
+  kind: within_paper
+  statements:
+  - quote: Units) Significant progerin accumulation (p = 0.002) between the basal (n = 3 biologically independent samples) and suprabasal
+      skin layer (n = 3 biologically independent samples) of saline-treated HGPS mice.
+    locator:
+      section: Results
+      figure_or_table: Figure 4f
+  - quote: The bracket joining the two red bars for basal and suprabasal compartments is labeled p = 0.0002.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 4f
+  claim_ids:
+  - PMC9163128.c13

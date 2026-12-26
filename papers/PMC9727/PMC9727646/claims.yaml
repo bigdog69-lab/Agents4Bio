@@ -1,0 +1,563 @@
+schema_version: '0.4'
+paper_id: PMC9727646
+claims:
+- claim_id: PMC9727646.c01
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: 'null'
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 0de31b10f8fe72b9e2ea32b489af882db4daea9a52d09f5845e4126b38c48c16
+    short_anchor: no difference in the resting
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3464
+- claim_id: PMC9727646.c02
+  subject:
+    kind: measured_outcome
+    label: membrane capacitance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: 'null'
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 0de31b10f8fe72b9e2ea32b489af882db4daea9a52d09f5845e4126b38c48c16
+    short_anchor: no difference in the resting
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8953
+- claim_id: PMC9727646.c03
+  subject:
+    kind: measured_outcome
+    label: membrane input resistance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: decrease
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 6bc17e97659477ca28e9810cb69c775f4d4861e27253a1c0157d4f239cedfffc
+    short_anchor: membrane input resistance
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0055
+- claim_id: PMC9727646.c04
+  subject:
+    kind: measured_outcome
+    label: rheobase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: 'null'
+  context_id: arc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 045cd2c326642a79618a9a475cd89be231c55878d48cfece76b6c3ab08b3ee73
+    short_anchor: rheobase
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9727646.c05
+  subject:
+    kind: measured_outcome
+    label: evoked firing frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: decrease
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 045cd2c326642a79618a9a475cd89be231c55878d48cfece76b6c3ab08b3ee73
+    short_anchor: rheobase
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0452
+  notes: Group main effect. The group by current interaction was also significant.
+- claim_id: PMC9727646.c06
+  subject:
+    kind: measured_outcome
+    label: action potential overshoot
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: decrease
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: ff29abe0b2a403afcc62302bc8e4951a36800cccdc84b8584c8734af4bed4fd6
+    short_anchor: reduced overshoot
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0039
+- claim_id: PMC9727646.c07
+  subject:
+    kind: measured_outcome
+    label: action potential half-width
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: increase
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: ff29abe0b2a403afcc62302bc8e4951a36800cccdc84b8584c8734af4bed4fd6
+    short_anchor: reduced overshoot
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0322
+- claim_id: PMC9727646.c08
+  subject:
+    kind: measured_outcome
+    label: peak to afterhyperpolarization amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: decrease
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    sentence_sha256: ff29abe0b2a403afcc62302bc8e4951a36800cccdc84b8584c8734af4bed4fd6
+    short_anchor: reduced overshoot
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0266
+- claim_id: PMC9727646.c09
+  subject:
+    kind: measured_outcome
+    label: action potential threshold
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: 'null'
+  context_id: arc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: ff29abe0b2a403afcc62302bc8e4951a36800cccdc84b8584c8734af4bed4fd6
+    short_anchor: reduced overshoot
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9727646.c10
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: 'null'
+  context_id: arc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    sentence_sha256: ff29abe0b2a403afcc62302bc8e4951a36800cccdc84b8584c8734af4bed4fd6
+    short_anchor: reduced overshoot
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9727646.c11
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization duration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: 'null'
+  context_id: arc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    sentence_sha256: ff29abe0b2a403afcc62302bc8e4951a36800cccdc84b8584c8734af4bed4fd6
+    short_anchor: reduced overshoot
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9727646.c12
+  subject:
+    kind: measured_outcome
+    label: maximum action potential rise and decay speeds
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Stim1-deficient POMC neurons
+  direction: decrease
+  context_id: arc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2L
+    sentence_sha256: 66a17777813e9cf8d7dab72e3e5ef048bcad0646d77aed9423613212314e95af
+    short_anchor: maximum rise and decay
+  comparison:
+    type: two_group
+    comparator:
+      label: control POMC neurons
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive phase plot.
+- claim_id: PMC9727646.c13
+  subject:
+    kind: measured_outcome
+    label: percent body weight gain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: decrease
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 9e753c55f7f9620c35ec8204c6a456a157e8d0c09c56ea58781f70dd030b59e4
+    short_anchor: less gain in body weight
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0196
+  notes: Overall group effect. Separation was apparent from week five.
+- claim_id: PMC9727646.c14
+  subject:
+    kind: measured_outcome
+    label: fat percentage across assessments
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: 'null'
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5B
+    sentence_sha256: fcae87633468119bdfa1de6a45cdb2086a920f0782f2c2f348d96bb16f0221ae
+    short_anchor: body fat percentage
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1005
+  notes: Overall group effect. Distinct from the comparison at week four.
+- claim_id: PMC9727646.c15
+  subject:
+    kind: measured_outcome
+    label: body fat percentage at week four
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: decrease
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5B
+    sentence_sha256: fcae87633468119bdfa1de6a45cdb2086a920f0782f2c2f348d96bb16f0221ae
+    short_anchor: body fat percentage
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9727646.c16
+  subject:
+    kind: measured_outcome
+    label: lean mass percentage at week four
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: increase
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5C
+    sentence_sha256: 482be974710a6f1817c31d788f4a2329e0af8e3a1ed04ee6917201b12058abc6
+    short_anchor: main effect of treatment
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9727646.c17
+  subject:
+    kind: measured_outcome
+    label: mean daily food intake
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: decrease
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 5788e0d70b5834740a0785c1290e6c63258b1632b22a5246713589264c9bc350
+    short_anchor: food intake was reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0321
+- claim_id: PMC9727646.c18
+  subject:
+    kind: measured_outcome
+    label: blood glucose during tolerance testing
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: 'null'
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5E
+    sentence_sha256: cac0ab69bec0f9c1f3c43d2669473fbbad714fb4e580af6fceda9aca148b1023
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.35
+  notes: Overall group effect. The time by group interaction was also nonsignificant.
+- claim_id: PMC9727646.c19
+  subject:
+    kind: measured_outcome
+    label: gonadal fat pad mass
+    id: OBA:VT0010423
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: male mice with POMC neuron Stim1 deficiency
+  direction: decrease
+  context_id: diet
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5F
+    sentence_sha256: db92577741475d64d9bcaa4b8b9138cf54fce416085c1f4b0648bc37a914b4ad
+    short_anchor: 30% lighter
+  comparison:
+    type: two_group
+    comparator:
+      label: male littermate controls on the same diet
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0165
+  notes: Approximately 30 percent lower at the last assessment.

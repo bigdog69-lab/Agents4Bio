@@ -1,0 +1,66 @@
+schema_version: '0.4'
+paper_id: PMC9388114
+models:
+- model_id: rett
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Mecp2
+      id: ENSMUSG00000031393
+    detail: G311A hemizygote
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Rett syndrome
+      id: MONDO:0010726
+    sentence_sha256: 16bbc4a6e6fc505953e96253bee4d575ac8b4291f07145097de998c237f8d0db
+    short_anchor: Rett Syndrome Mouse Model
+contexts:
+- context_id: survive
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: through 28 weeks
+  model_id: rett
+- context_id: resp
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: eight weeks
+  model_id: rett
+experiments:
+- experiment_id: e01
+  locator: Figure 5A
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: survive
+  reported_n: 16 males in each of four groups
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5C
+  assay: UNRESOLVED:whole-body plethysmography
+  design: controlled_laboratory_experiment
+  context_id: resp
+  reported_n: 16 males in each of four groups
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5D
+  assay: UNRESOLVED:whole-body plethysmography
+  design: controlled_laboratory_experiment
+  context_id: resp
+  reported_n: 16 males in each of four groups
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

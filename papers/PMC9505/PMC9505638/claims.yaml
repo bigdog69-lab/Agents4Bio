@@ -1,0 +1,363 @@
+schema_version: '0.4'
+paper_id: PMC9505638
+claims:
+- claim_id: PMC9505638.c01
+  subject:
+    kind: rna
+    label: HEXA
+    id: ENSG00000213614
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Tay-Sachs disease
+    id: MONDO:0010100
+  direction: decrease
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tsmr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Near or below detection at baseline.
+- claim_id: PMC9505638.c02
+  subject:
+    kind: measured_outcome
+    label: Intracellular beta-hexosaminidase A activity
+    measures:
+      kind: protein
+      label: HEXA
+      id: ENSG00000213614
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Tay-Sachs disease
+    id: MONDO:0010100
+  direction: decrease
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tsact
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Very low activity relative to the normal reference.
+- claim_id: PMC9505638.c03
+  subject:
+    kind: measured_outcome
+    label: Extracellular beta-hexosaminidase A activity
+    measures:
+      kind: protein
+      label: HEXA
+      id: ENSG00000213614
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Tay-Sachs disease
+    id: MONDO:0010100
+  direction: decrease
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tsact
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. No detectable activity in the extracellular sample.
+- claim_id: PMC9505638.c04
+  subject:
+    kind: measured_outcome
+    label: Glycosaminoglycan accumulation
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Tay-Sachs disease
+    id: MONDO:0010100
+  direction: increase
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tsgag
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    quote: Untreated TSD and SD fibroblasts showed an increased GAGs amount with respect to the wild type, suggesting a global impairment
+      in the lysosomal function.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Higher across the reference observations shown in the heatmap.
+- claim_id: PMC9505638.c05
+  subject:
+    kind: measured_outcome
+    label: Lysosomal mass
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Tay-Sachs disease
+    id: MONDO:0010100
+  direction: increase
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tsly
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. The untreated fluorescence profile is right shifted against the wild-type curve.
+- claim_id: PMC9505638.c06
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial reactive oxygen species
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Tay-Sachs disease
+    id: MONDO:0010100
+  direction: increase
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tsros
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    quote: As expected, untreated GM2 fibroblasts showed higher mtROS levels than wild-type.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. No formal test displayed for this baseline contrast.
+- claim_id: PMC9505638.c07
+  subject:
+    kind: rna
+    label: HEXB
+    id: ENSG00000049860
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Sandhoff disease
+    id: MONDO:0010006
+  direction: decrease
+  context_id: sd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sdmr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Near or below detection at baseline.
+- claim_id: PMC9505638.c08
+  subject:
+    kind: measured_outcome
+    label: Intracellular beta-hexosaminidase B activity
+    measures:
+      kind: protein
+      label: HEXB
+      id: ENSG00000049860
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Sandhoff disease
+    id: MONDO:0010006
+  direction: decrease
+  context_id: sd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sdact
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Very low activity relative to the normal reference.
+- claim_id: PMC9505638.c09
+  subject:
+    kind: measured_outcome
+    label: Extracellular beta-hexosaminidase B activity
+    measures:
+      kind: protein
+      label: HEXB
+      id: ENSG00000049860
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Sandhoff disease
+    id: MONDO:0010006
+  direction: decrease
+  context_id: sd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sdact
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Very low activity relative to the normal reference.
+- claim_id: PMC9505638.c10
+  subject:
+    kind: measured_outcome
+    label: Glycosaminoglycan accumulation
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Sandhoff disease
+    id: MONDO:0010006
+  direction: increase
+  context_id: sd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sdgag
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    quote: Untreated TSD and SD fibroblasts showed an increased GAGs amount with respect to the wild type, suggesting a global impairment
+      in the lysosomal function.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. Higher across the reference observations shown in the heatmap.
+- claim_id: PMC9505638.c11
+  subject:
+    kind: measured_outcome
+    label: Lysosomal mass
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Sandhoff disease
+    id: MONDO:0010006
+  direction: increase
+  context_id: sd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sdly
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. The untreated fluorescence profile is right shifted against the wild-type curve.
+- claim_id: PMC9505638.c12
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial reactive oxygen species
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Sandhoff disease
+    id: MONDO:0010006
+  direction: increase
+  context_id: sd
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sdros
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    quote: As expected, untreated GM2 fibroblasts showed higher mtROS levels than wild-type.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type skin fibroblasts
+  notes: Untreated reference cells. No formal test displayed for this baseline contrast.
+- claim_id: PMC9505638.c13
+  subject:
+    kind: measured_outcome
+    label: Glycosaminoglycan accumulation
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Impaired lysosome function
+  direction: not_stated
+  context_id: ts
+  claim_type: interpretation
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - tsgag
+  - sdgag
+  rests_on: text
+  locator:
+    section: Results
+    quote: Untreated TSD and SD fibroblasts showed an increased GAGs amount with respect to the wild type, suggesting a global impairment
+      in the lysosomal function.
+  supported_by_claims:
+  - PMC9505638.c04
+  - PMC9505638.c10
