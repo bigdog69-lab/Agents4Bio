@@ -1,0 +1,81 @@
+schema_version: '0.4'
+paper_id: PMC13378670
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: male
+  age_or_stage: Adults aged at least 18 years
+  strain_or_population: Open-label phase 1/2 trial of valoctocogene roxaparvovec in adults with severe haemophilia A (NCT02576795).
+    Six enrolled in the main cohort. A separate seven-person cohort contributed additional quality-of-life data.
+  disease_state:
+    kind: disease
+    label: hemophilia A
+    id: MONDO:0010602
+experiments:
+- experiment_id: e1
+  locator: Safety, Table 1, annual counts of participants with adverse events
+  assay: UNRESOLVED:clinical adverse event assessment
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 6 enrolled, 5 completed seven years
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e2
+  locator: Efficacy, Figure 1A, treated bleeds
+  assay: UNRESOLVED:annualized bleeding rate assessment
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 6 through year 6, 5 in year 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e3
+  locator: Efficacy, Figure 1B, factor VIII use
+  assay: UNRESOLVED:annualized factor VIII use assessment
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 6 through year 6, 5 in year 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e4
+  locator: Efficacy, Figure 2, chromogenic activity
+  assay: UNRESOLVED:chromogenic substrate assay for factor VIII activity
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 6 enrolled, 3 evaluable at week 364
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e5
+  locator: Efficacy, Figure 2, one-stage activity
+  assay: UNRESOLVED:one-stage factor VIII activity assay
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 6 enrolled, 3 evaluable at week 364
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e6
+  locator: Haemo-QOL-A, Figure 3A and domain scores in Figure S1
+  assay: UNRESOLVED:Haemophilia-Specific Quality of Life Questionnaire for Adults
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 6 enrolled, 5 at year 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e7
+  locator: Haemo-QOL-A, Figure 3B and domain scores in Figure S2
+  assay: UNRESOLVED:Haemophilia-Specific Quality of Life Questionnaire for Adults
+  design: non_randomised_intervention
+  context_id: c1
+  reported_n: 7 enrolled, 6 at year 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

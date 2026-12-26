@@ -1,0 +1,233 @@
+schema_version: '0.4'
+paper_id: PMC13035063
+models:
+- model_id: pompe
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      id: ENSMUSG00000025579
+      label: Gaa
+    detail: Homozygous Gaa c.1826dupA
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      id: MONDO:0009290
+      label: Pompe disease
+    quote: 'Summary: This comprehensive natural history of a Pompe disease mouse model comprising a human-relevant mutation shows that it recapitulates key disease features, thereby, supporting
+      its use in preclinical therapeutic testing.'
+contexts:
+- context_id: whole
+  anatomy: []
+  cell_type: []
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  sex: mixed
+  model_id: pompe
+  age_or_stage: Longitudinal cohorts starting at 12 weeks with age-matched controls
+  strain_or_population: C57BL/6NJ background
+- context_id: heart
+  anatomy:
+  - kind: anatomy
+    id: UBERON:0000948
+    label: heart
+  cell_type: []
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  sex: mixed
+  model_id: pompe
+  age_or_stage: Longitudinal cohorts starting at 12 weeks with age-matched controls
+  strain_or_population: C57BL/6NJ background
+- context_id: diaphragm
+  anatomy:
+  - kind: anatomy
+    id: UBERON:0001103
+    label: diaphragm
+  cell_type: []
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  sex: mixed
+  model_id: pompe
+  age_or_stage: Longitudinal cohorts starting at 12 weeks with age-matched controls
+  strain_or_population: C57BL/6NJ background
+- context_id: gastrocnemius
+  anatomy:
+  - kind: anatomy
+    id: UBERON:0001388
+    label: gastrocnemius
+  cell_type: []
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  sex: mixed
+  model_id: pompe
+  age_or_stage: Longitudinal cohorts starting at 12 weeks with age-matched controls
+  strain_or_population: C57BL/6NJ background
+- context_id: brain
+  anatomy:
+  - kind: anatomy
+    id: UBERON:0000955
+    label: brain
+  cell_type: []
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  sex: mixed
+  model_id: pompe
+  age_or_stage: Longitudinal cohorts starting at 12 weeks with age-matched controls
+  strain_or_population: C57BL/6NJ background
+experiments:
+- experiment_id: echo
+  context_id: heart
+  assay: UNRESOLVED:Echocardiography
+  locator: Figures 2 and 3
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: '12 weeks: n=20/21; 24 weeks: n=18/18; 36 weeks: n=18/18; 48 weeks: n=18/18; 60 weeks: n=17/18; 72 weeks: n=17/18; 84 weeks: n=16/18 (WT/KI)'
+  data_availability:
+    kind: not_deposited
+- experiment_id: gait
+  context_id: whole
+  assay: UNRESOLVED:Longitudinal automated gait assessment
+  locator: Figure 4 and gait results
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: '12 weeks: n=24/27; 24 weeks: n=18/18; 36 weeks: n=18/18; 48 weeks: n=21/18; 60 weeks: n=17/18; 72 weeks: n=16/17; 84 weeks: n=16/14 (WT/KI)'
+  data_availability:
+    kind: not_deposited
+- experiment_id: grip
+  context_id: whole
+  assay: UNRESOLVED:Forelimb grip strength
+  locator: Figure 5A
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: '12 weeks: n=87/90; 27 weeks: n=66/69; 39 weeks: n=63/72; 51 weeks: n=54/63; 66 weeks: n=45/51; 76 weeks: n=42/54; 91 weeks: n=27/45 (WT/KI)'
+  data_availability:
+    kind: not_deposited
+- experiment_id: coord
+  context_id: whole
+  assay: UNRESOLVED:Rotarod performance
+  locator: Figure 5B
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: '12 weeks: n=18/29; 24 weeks: n=18/18; 36 weeks: n=18/18; 48 weeks: n=18/18; 60 weeks: n=17/18; 72 weeks: n=16/18; 84 weeks: n=16/18 (WT/KI)'
+  data_availability:
+    kind: not_deposited
+- experiment_id: weight
+  context_id: whole
+  assay: UNRESOLVED:Body mass measurement
+  locator: Figure 5C
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: '12 weeks: n=29/29; 27 weeks: n=23/23; 39 weeks: n=21/24; 51 weeks: n=18/21; 66 weeks: n=15/17; 76 weeks: n=14/18; 91 weeks: n=9/15 (WT/KI)'
+  data_availability:
+    kind: not_deposited
+- experiment_id: surv
+  context_id: whole
+  assay: UNRESOLVED:Kaplan-Meier analysis and log-rank test
+  locator: Figure 5D
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 18 WT in Results or 19 in caption, 38 KI
+  data_availability:
+    kind: not_deposited
+- experiment_id: b1heart
+  context_id: heart
+  assay: UNRESOLVED:Acid alpha-glucosidase activity measurement
+  locator: Table 1
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b1diaphragm
+  context_id: diaphragm
+  assay: UNRESOLVED:Acid alpha-glucosidase activity measurement
+  locator: Table 1
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b1gastrocnemius
+  context_id: gastrocnemius
+  assay: UNRESOLVED:Acid alpha-glucosidase activity measurement
+  locator: Table 1
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b1brain
+  context_id: brain
+  assay: UNRESOLVED:Acid alpha-glucosidase activity measurement
+  locator: Table 1
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b2heart
+  context_id: heart
+  assay: UNRESOLVED:Glycogen content measurement
+  locator: Table 2
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b2diaphragm
+  context_id: diaphragm
+  assay: UNRESOLVED:Glycogen content measurement
+  locator: Table 2
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b2gastrocnemius
+  context_id: gastrocnemius
+  assay: UNRESOLVED:Glycogen content measurement
+  locator: Table 2
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: b2brain
+  context_id: brain
+  assay: UNRESOLVED:Glycogen content measurement
+  locator: Table 2
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: 8 per genotype at 12 weeks, 6 per genotype at 24, 60 and 72 weeks
+  data_availability:
+    kind: not_deposited
+- experiment_id: histheart
+  context_id: heart
+  assay: UNRESOLVED:Periodic acid-Schiff staining
+  locator: Figure 6A-D and M-P
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: not reported for representative images
+  data_availability:
+    kind: not_deposited
+- experiment_id: histdiaphragm
+  context_id: diaphragm
+  assay: UNRESOLVED:Periodic acid-Schiff staining
+  locator: Figure 6E-H and Q-T
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: not reported for representative images
+  data_availability:
+    kind: not_deposited
+- experiment_id: histgastrocnemius
+  context_id: gastrocnemius
+  assay: UNRESOLVED:Periodic acid-Schiff staining
+  locator: Figure 6I-L and U-X
+  design: prospective_cohort
+  reported_unit: animal
+  reported_n: not reported for representative images
+  data_availability:
+    kind: not_deposited
