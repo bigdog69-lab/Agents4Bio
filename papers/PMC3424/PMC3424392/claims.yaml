@@ -1,0 +1,372 @@
+schema_version: '0.4'
+paper_id: PMC3424392
+claims:
+- claim_id: PMC3424392.c01
+  subject:
+    kind: measured_outcome
+    label: low ejection fraction
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: affected dogs
+  direction: present
+  context_id: lv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11A
+    short_anchor: GRMD animals used in the
+    sentence_sha256: 67dd6c0c77ca9bf609d05855644415c390eea2c03c4d3860e789b4d2dd2e03d8
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_percent: 30.4
+    reported_dispersion: 3.6
+  notes: Clinical cardiomyopathy was already present at enrollment.
+- claim_id: PMC3424392.c02
+  subject:
+    kind: measured_outcome
+    label: left ventricular ejection fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: affected dogs at follow-up
+  direction: 'null'
+  context_id: lv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11A
+    short_anchor: However, throughout the follow up
+    sentence_sha256: 276ae89dbc0922f0d7a68de97d00c422029eae225795931e9dc773fdc8ea5ce6
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: their own baseline
+    time:
+      label: 3 months
+  reported_stats:
+    read_from_figure: true
+    mean_change: -0.4
+    reported_dispersion: 0.8
+    p_value: 0.16
+  notes: Uncontrolled longitudinal comparison. The dogs grew during follow-up.
+- claim_id: PMC3424392.c03
+  subject:
+    kind: measured_outcome
+    label: left ventricular end-diastolic volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: affected dogs at follow-up
+  direction: increase
+  context_id: lv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11B
+    short_anchor: In accordance to the weight
+    sentence_sha256: f1f1f3e9a9368f53cc9c1956e76178c49bce46fd5c5dc7d0e95aaa8721c11e77
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: their own baseline
+    time:
+      label: 3 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.04
+  notes: Uncontrolled longitudinal comparison. The dogs grew during follow-up.
+- claim_id: PMC3424392.c04
+  subject:
+    kind: measured_outcome
+    label: left ventricular end-systolic volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: affected dogs at follow-up
+  direction: increase
+  context_id: lv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11C
+    short_anchor: In accordance to the weight
+    sentence_sha256: f1f1f3e9a9368f53cc9c1956e76178c49bce46fd5c5dc7d0e95aaa8721c11e77
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: their own baseline
+    time:
+      label: 3 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.04
+  notes: Uncontrolled longitudinal comparison. The dogs grew during follow-up.
+- claim_id: PMC3424392.c05
+  subject:
+    kind: measured_outcome
+    label: stroke volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: affected dogs at follow-up
+  direction: increase
+  context_id: lv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11D
+    short_anchor: In accordance to the weight
+    sentence_sha256: f1f1f3e9a9368f53cc9c1956e76178c49bce46fd5c5dc7d0e95aaa8721c11e77
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: their own baseline
+    time:
+      label: 3 months
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.07
+  notes: Uncontrolled longitudinal comparison. The dogs grew during follow-up.
+- claim_id: PMC3424392.c06
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: affected dogs at follow-up
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, ventricular function
+    short_anchor: In accordance to the weight
+    sentence_sha256: f1f1f3e9a9368f53cc9c1956e76178c49bce46fd5c5dc7d0e95aaa8721c11e77
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: their own baseline
+    time:
+      label: 3 months
+- claim_id: PMC3424392.c07
+  subject:
+    kind: measured_outcome
+    label: muscle wasting
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: affected dogs
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Discussion
+    figure_or_table: Discussion, baseline disease
+    short_anchor: The treated GRMDs were relatively
+    sentence_sha256: e98908a7265ba06d39ad6a4e506927d32708ff1dec00d1ef770ebad38beaef9b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3424392.c08
+  subject:
+    kind: measured_outcome
+    label: generalized weakness
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: affected dogs
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Discussion
+    figure_or_table: Discussion, baseline disease
+    short_anchor: The treated GRMDs were relatively
+    sentence_sha256: e98908a7265ba06d39ad6a4e506927d32708ff1dec00d1ef770ebad38beaef9b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3424392.c09
+  subject:
+    kind: measured_outcome
+    label: impaired swallowing
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: affected dogs
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Discussion
+    figure_or_table: Discussion, baseline disease
+    short_anchor: The treated GRMDs were relatively
+    sentence_sha256: e98908a7265ba06d39ad6a4e506927d32708ff1dec00d1ef770ebad38beaef9b
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The swallowing and aspiration signs applied to a subset.
+- claim_id: PMC3424392.c10
+  subject:
+    kind: measured_outcome
+    label: recurrent pulmonary aspiration
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: affected dogs
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Discussion
+    figure_or_table: Discussion, baseline disease
+    short_anchor: The treated GRMDs were relatively
+    sentence_sha256: e98908a7265ba06d39ad6a4e506927d32708ff1dec00d1ef770ebad38beaef9b
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The swallowing and aspiration signs applied to a subset.
+- claim_id: PMC3424392.c11
+  subject:
+    kind: measured_outcome
+    label: hemodynamic stability
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: pooled treated animals
+  direction: present
+  context_id: safety
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, tolerability
+    short_anchor: Both delivery methods were well
+    sentence_sha256: cfa806c3063b678aa6cac66ab8ff1039c02469f501e90ebb962b852dfeb28901
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3424392.c12
+  subject:
+    kind: measured_outcome
+    label: cardiac rhythm without significant arrhythmia
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: pooled treated animals
+  direction: present
+  context_id: safety
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, tolerability
+    short_anchor: Both delivery methods were well
+    sentence_sha256: cfa806c3063b678aa6cac66ab8ff1039c02469f501e90ebb962b852dfeb28901
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3424392.c13
+  subject:
+    kind: measured_outcome
+    label: dystrophin immunoreactivity
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: untreated affected myocardium
+  direction: absent
+  context_id: mic
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10
+    short_anchor: Control GRMD dogs had no
+    sentence_sha256: e990ec83d24fe76a0c0f0e0bdb05f127a640255cfd84e52ffb7292356c6cf3ef
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Panel 19 is the affected negative control.
+- claim_id: PMC3424392.c14
+  subject:
+    kind: measured_outcome
+    label: hematoxylin-stained myocardial nuclei
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated affected dogs
+  direction: increase
+  context_id: mic
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure 1
+    short_anchor: Treated GRMD heart sections tended
+    sentence_sha256: 2df250c2b7cb27fbbf0a0a154299390cec425233bed596f3c1047175c958f8ef
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated affected control
+  notes: Qualitative tendency, etiology unclear.

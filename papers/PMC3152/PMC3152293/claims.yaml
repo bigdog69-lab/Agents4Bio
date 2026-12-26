@@ -1,0 +1,335 @@
+schema_version: '0.4'
+paper_id: PMC3152293
+claims:
+- claim_id: PMC3152293.c01
+  subject:
+    kind: protein
+    label: F9
+    taxon: NCBITaxon:9606
+    id: ENSG00000101981
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: plasma of homozygous humanized mice
+  direction: absent
+  context_id: mut
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: We knocked in this mini-gene
+    sentence_sha256: 2633d1152a274139f5e72a82d9fb434468da8b546c3faab14a1a5e3851d5f077
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: No human factor IX detected at baseline.
+- claim_id: PMC3152293.c02
+  subject:
+    kind: measured_outcome
+    label: human factor IX concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated humanized mice
+  direction: increase
+  context_id: mut
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Plasma hF.IX levels for mice
+    sentence_sha256: 4dc5050ebb67e717dcead95da0822a1d2779a35ba4817af73c87dffad70f011a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mock controls
+    time:
+      label: before liver regeneration
+  reported_stats:
+    mean_range_min_ng_ml: 116
+    mean_range_max_ng_ml: 121
+    reference_below_ng_ml: 15
+    p_upper_inclusive: 0.006
+- claim_id: PMC3152293.c03
+  subject:
+    kind: measured_outcome
+    label: human factor IX concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated humanized mice
+  direction: increase
+  context_id: mut
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Control mice receiving ZFN alone
+    sentence_sha256: 7e00afd3aa812444e8c7acfd45c44ffff710c26f89456e8a39fdd17811bed648
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mock controls
+    time:
+      label: during follow-up after liver regeneration
+  reported_stats:
+    reference_below_ng_ml: 15
+    p_upper_inclusive: 0.01
+- claim_id: PMC3152293.c04
+  subject:
+    kind: measured_outcome
+    label: human factor IX concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: increase
+  context_id: hb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5a
+    short_anchor: Mice receiving Mock+Donor averaged <
+    sentence_sha256: aed23ba49189b1e6d01281ca5ce45bd4cbbe0342763978382a619aec0dc337ed
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mock treated hemophilic mice
+  reported_stats:
+    mean_range_min_ng_ml: 166
+    mean_range_max_ng_ml: 354
+    reference_below_ng_ml: 25
+    p_upper_inclusive: 0.04
+- claim_id: PMC3152293.c05
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: hemophilia B mice
+  direction: increase
+  context_id: hb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: The average aPTTs for wild-type
+    sentence_sha256: d5f4403b33700219c06eb5bdc011e240f3090fbba03f1a21c3eba739321c3cfa
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: week 14
+  reported_stats:
+    mean_seconds: 67
+    reference_seconds: 36
+- claim_id: PMC3152293.c06
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: decrease
+  context_id: hb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: Mice receiving Mock+Donor (n=3) averaged
+    sentence_sha256: f5c3ded57db5c78139f85252f0519b911974c523ceae74a7eacb6702d6a8b793
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mock treated hemophilic mice
+    time:
+      label: week 14
+  reported_stats:
+    mean_seconds: 44
+    reference_seconds: 60
+    p_value: 0.0014
+- claim_id: PMC3152293.c07
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilic mice
+  direction: 'null'
+  context_id: hb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: Clotting times for ZFN+Donor and
+    sentence_sha256: 7f0dc701b0cfd3027fcd6c33239b1510bd1bf0f5788f5121ebf35034d552b7fa
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: week 14
+  reported_stats:
+    mean_seconds: 44
+    reference_seconds: 36
+    p_value: 0.086
+- claim_id: PMC3152293.c08
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mock treated hemophilic mice
+  direction: 'null'
+  context_id: hb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: Mock+Donor, and Mock+Donor vs.
+    sentence_sha256: d62754598e5f9d262372887699be85a318416af4b52d2b8e5d834b30e5893dbc
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: hemophilia B mice
+    time:
+      label: week 14
+  reported_stats:
+    mean_seconds: 60
+    reference_seconds: 67
+    read_from_figure: true
+    p_value: 0.12
+- claim_id: PMC3152293.c09
+  subject:
+    kind: measured_outcome
+    label: growth trajectory
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated humanized and wild type mice
+  direction: 'null'
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, tolerability
+    short_anchor: Finally, pre-clinical evaluation of toxicity
+    sentence_sha256: c0d6b070a61bb98d5158b263cca2281aa10e88fce3406311b704a04e0dec3006
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+    time:
+      label: 8 months
+- claim_id: PMC3152293.c10
+  subject:
+    kind: measured_outcome
+    label: weight gain
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated humanized and wild type mice
+  direction: 'null'
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, tolerability
+    short_anchor: Finally, pre-clinical evaluation of toxicity
+    sentence_sha256: c0d6b070a61bb98d5158b263cca2281aa10e88fce3406311b704a04e0dec3006
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+    time:
+      label: 8 months
+- claim_id: PMC3152293.c11
+  subject:
+    kind: measured_outcome
+    label: plasma ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 12
+    short_anchor: Finally, pre-clinical evaluation of toxicity
+    sentence_sha256: c0d6b070a61bb98d5158b263cca2281aa10e88fce3406311b704a04e0dec3006
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+    time:
+      label: weeks 4, 29 and 32

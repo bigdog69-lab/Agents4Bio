@@ -1,0 +1,269 @@
+schema_version: '0.4'
+paper_id: PMC5201041
+models: []
+contexts:
+- context_id: ps
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Primitive streak and mesendoderm fates
+- context_id: som
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Presomitic mesoderm
+- context_id: cart
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Chondrocyte derivatives
+- context_id: ip
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Pluripotent cells
+- context_id: heart
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Cardiac lineage
+- context_id: pan
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Pancreatic endocrine lineage
+- context_id: liv
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Hepatic lineage
+- context_id: neur
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Neuronal lineage
+- context_id: mus
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Smooth muscle lineage
+experiments:
+- experiment_id: ps
+  locator: Figure 5D
+  assay: OBI:0000893
+  context_id: ps
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: TBXT
+      id: ENSG00000164458
+    delivery:
+      mode: in_culture
+- experiment_id: som
+  locator: Figure 5E
+  assay: OBI:0000893
+  context_id: som
+  design: controlled_laboratory_experiment
+  reported_n: Three independent clonal lines per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: TBXT
+      id: ENSG00000164458
+    delivery:
+      mode: in_culture
+- experiment_id: cart
+  locator: Figure 5F-G
+  assay: OBI:0600020
+  context_id: cart
+  design: controlled_laboratory_experiment
+  reported_n: Three independent clonal lines per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: TBXT
+      id: ENSG00000164458
+    delivery:
+      mode: in_culture
+- experiment_id: ip
+  locator: Figure 6B
+  assay: EFO:0022944
+  context_id: ip
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: pl
+  locator: Supplementary Figure 6B
+  assay: OBI:0000893
+  context_id: ip
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: heart
+  locator: Figure 6C
+  assay: OBI:0000893
+  context_id: heart
+  design: controlled_laboratory_experiment
+  reported_n: Three independent cultures per condition
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: pan
+  locator: Figure 6D
+  assay: OBI:0000893
+  context_id: pan
+  design: controlled_laboratory_experiment
+  reported_n: Three independent cultures per condition
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: liv
+  locator: Figure 6E
+  assay: UNRESOLVED:lineage phenotype assessment
+  context_id: liv
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: neur
+  locator: Figure 6E
+  assay: UNRESOLVED:lineage phenotype assessment
+  context_id: neur
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: mus
+  locator: Figure 6E
+  assay: UNRESOLVED:lineage phenotype assessment
+  context_id: mus
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture
+- experiment_id: death
+  locator: Supplementary Figure 6I
+  assay: UNRESOLVED:cell death assessment
+  context_id: liv
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: DPY30
+      id: ENSG00000162961
+    delivery:
+      mode: in_culture

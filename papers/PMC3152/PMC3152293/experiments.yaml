@@ -1,0 +1,186 @@
+schema_version: '0.4'
+paper_id: PMC3152293
+models:
+- model_id: mut
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: F9
+      taxon: NCBITaxon:9606
+      id: ENSG00000101981
+    detail: human Y155 stop transgene, no circulating human protein at baseline
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia B
+      id: MONDO:0010604
+    short_anchor: For in vivo evaluation we
+    sentence_sha256: 7f6078b82402dc93f00e0e638dfd62effd8e8941ee56295fffe93fce5d0bd90a
+- model_id: hb
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: F9
+      taxon: NCBITaxon:9606
+      id: ENSG00000101981
+    detail: human Y155 stop transgene, no circulating human protein at baseline
+  - action: knockout
+    entity:
+      kind: gene
+      label: F9
+      id: ENSMUSG00000031138
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia B
+      id: MONDO:0010604
+    short_anchor: For in vivo evaluation we
+    sentence_sha256: 7f6078b82402dc93f00e0e638dfd62effd8e8941ee56295fffe93fce5d0bd90a
+contexts:
+- context_id: mut
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: neonatal to adult follow-up
+  model_id: mut
+- context_id: hb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: neonatal to adult follow-up
+  model_id: hb
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: week 14
+- context_id: growth
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: eight months of follow-up
+experiments:
+- experiment_id: e01
+  locator: Figure 2b
+  assay: OBI:0000661
+  design: cross_sectional
+  context_id: mut
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4a
+  assay: OBI:0000661
+  design: prospective_cohort
+  context_id: mut
+  reported_n: 7 treated and 6 mock controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4a
+  assay: OBI:0000661
+  design: prospective_cohort
+  context_id: mut
+  reported_n: 7 treated and 6 mock controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5a
+  assay: OBI:0000661
+  design: prospective_cohort
+  context_id: hb
+  reported_n: initially 9 per group, later 5 treated and 3 mock controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5b
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: hb
+  reported_n: 12 affected, 5 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5b
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: hb
+  reported_n: 5 treated, 3 mock controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 5b
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: hb
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 5b
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: hb
+  reported_n: 3 mock controls and 12 hemophilic
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Results, tolerability
+  assay: UNRESOLVED:longitudinal growth assessment
+  design: prospective_cohort
+  context_id: growth
+  reported_n: 43 across both backgrounds
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Results, tolerability
+  assay: UNRESOLVED:longitudinal growth assessment
+  design: prospective_cohort
+  context_id: growth
+  reported_n: 43 across both backgrounds
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure 12
+  assay: UNRESOLVED:plasma ALT assay
+  design: prospective_cohort
+  context_id: growth
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

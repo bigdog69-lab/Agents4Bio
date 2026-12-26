@@ -1,0 +1,99 @@
+schema_version: '0.4'
+paper_id: PMC4629196
+models: []
+contexts:
+- context_id: f
+  taxon: NCBITaxon:9986
+  anatomy: []
+  cell_type: []
+  age_or_stage: birth through maturity
+  sex: female
+  model_system: animal_in_vivo
+  strain_or_population: heterozygous HPRT female rabbit cohort
+- context_id: d
+  taxon: NCBITaxon:9986
+  anatomy: []
+  cell_type: []
+  age_or_stage: offspring
+  sex: female
+  model_system: animal_in_vivo
+  strain_or_population: heterozygous HPRT daughters
+- context_id: s
+  taxon: NCBITaxon:9986
+  anatomy: []
+  cell_type: []
+  age_or_stage: offspring before two months of age
+  sex: male
+  model_system: animal_in_vivo
+  strain_or_population: HPRT-deficient sons
+experiments:
+- experiment_id: birth
+  locator: full-term female cohort
+  assay: UNRESOLVED:animal health observation
+  context_id: f
+  design: case_series
+  reported_n: 24
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: early
+  locator: liveborn female cohort
+  assay: UNRESOLVED:animal health observation
+  context_id: f
+  design: case_series
+  reported_n: 18
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wean
+  locator: liveborn female cohort
+  assay: UNRESOLVED:animal health observation
+  context_id: f
+  design: case_series
+  reported_n: 18
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adult
+  locator: female weaning survivors
+  assay: UNRESOLVED:animal health observation
+  context_id: f
+  design: case_series
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: fertile
+  locator: adult female cohort
+  assay: UNRESOLVED:animal health observation
+  context_id: f
+  design: case_series
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: female
+  locator: heterozygous daughters
+  assay: UNRESOLVED:animal health observation
+  context_id: d
+  design: case_series
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: male
+  locator: HPRT-deficient sons
+  assay: UNRESOLVED:animal health observation
+  context_id: s
+  design: case_series
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

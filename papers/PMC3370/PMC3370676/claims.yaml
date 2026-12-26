@@ -1,0 +1,1133 @@
+schema_version: '0.4'
+paper_id: PMC3370676
+claims:
+- claim_id: PMC3370676.c01
+  subject:
+    kind: measured_outcome
+    label: liver Ugt1 transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: decrease
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Northern blot analysis showed that
+    sentence_sha256: de18229356a15de64e1d2fca285682c150715016c389229f35eee482eab819fe
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  reported_stats:
+    percent_of_control: 22
+- claim_id: PMC3370676.c02
+  subject:
+    kind: measured_outcome
+    label: liver Ugt1 transcript level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: heterozygotes
+  direction: decrease
+  context_id: het
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Northern blot analysis showed that
+    sentence_sha256: de18229356a15de64e1d2fca285682c150715016c389229f35eee482eab819fe
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  reported_stats:
+    percent_of_control: 58
+- claim_id: PMC3370676.c03
+  subject:
+    kind: protein
+    label: Ugt1a1
+    id: ENSMUSG00000089960
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: mutant liver
+  direction: absent
+  context_id: liver
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Regardless of the presence of
+    sentence_sha256: 36852161458246ea5a8977d873120caa3a4315e138963be9f7b64eaae0d41869
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: No Ugt1 band was detected.
+- claim_id: PMC3370676.c04
+  subject:
+    kind: measured_outcome
+    label: bilirubin glucuronidation activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: decrease
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Moreover, enzymatic assays using UCB
+    sentence_sha256: 9730d0a4596eaa3ee6bbecf7dfdbe887c40905b35adb9a370ec2ed97c1d59db9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: No activity detected in mutant microsomes.
+- claim_id: PMC3370676.c05
+  subject:
+    kind: measured_outcome
+    label: jaundice
+    id: MP:0000611
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: newborn mutants
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Mutant mice developed jaundice as
+    sentence_sha256: 356e95a10f3a695696e7d589a37bebb884ac3b74714672e28014b123f303a0be
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    earliest_hours_after_birth: 36
+- claim_id: PMC3370676.c06
+  subject:
+    kind: measured_outcome
+    label: plasma bilirubin concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: increase
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    short_anchor: P2 0.41 ± 0.21 (9)
+    sentence_sha256: 423958a685ad9ae59dd123365de23c7b519292edcb5dbd9d49a89f6d1698b369
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: P2
+  reported_stats:
+    mean_mg_dl: 10.31
+    sd_mg_dl: 0.44
+    reference_mg_dl: 0.41
+    reference_sd_mg_dl: 0.21
+    p_upper_inclusive: 0.001
+- claim_id: PMC3370676.c07
+  subject:
+    kind: measured_outcome
+    label: plasma bilirubin concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phototherapy alone
+  direction: decrease
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    short_anchor: We observed that P2 mutant
+    sentence_sha256: 798f1309887fb4bca5e3abdfcb93a4994b80ca86d2d8e898b0938c47eeecc5f7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous mutants
+    time:
+      label: P2
+  reported_stats:
+    mean_mg_dl: 3.65
+    sd_mg_dl: 1.17
+    reference_mg_dl: 10.31
+    reference_sd_mg_dl: 0.44
+    p_upper_inclusive: 0.001
+- claim_id: PMC3370676.c08
+  subject:
+    kind: measured_outcome
+    label: plasma bilirubin concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: increase
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Within a few days after
+    sentence_sha256: 4f3b8fca0c7b1e9f06985caf4ba2cb9e69e79f8f672fb20d4d7e88b107eaad85
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: P5
+  reported_stats:
+    mean_mg_dl: 12.22
+    sd_mg_dl: 1.49
+    reference_mg_dl: 0.29
+    reference_sd_mg_dl: 0.17
+    p_upper_inclusive: 0.001
+- claim_id: PMC3370676.c09
+  subject:
+    kind: measured_outcome
+    label: plasma bilirubin concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: decrease
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    short_anchor: P15 + AAV9 - -
+    sentence_sha256: d5ade51605a75ba542cfe6e9b6f5388323350a846d8706ae199543566c97298b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous mutants
+    time:
+      label: P15 versus P5
+  reported_stats:
+    mean_mg_dl: 1.39
+    sd_mg_dl: 0.13
+    reference_mg_dl: 12.22
+    reference_sd_mg_dl: 1.49
+    p_upper_inclusive: 0.001
+  notes: Table 1 compares older survivors to untreated P5 mice.
+- claim_id: PMC3370676.c10
+  subject:
+    kind: measured_outcome
+    label: plasma bilirubin concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: decrease
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    short_anchor: P150 + AAV9 - -
+    sentence_sha256: 342e87fb9623fead79dbd55db7d73142bfe31ada8b6d840413548407b707fcc5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous mutants
+    time:
+      label: P150 versus P5
+  reported_stats:
+    mean_mg_dl: 4.76
+    sd_mg_dl: 1.4
+    reference_mg_dl: 12.22
+    reference_sd_mg_dl: 1.49
+    p_upper_inclusive: 0.001
+  notes: Table 1 compares older survivors to untreated P5 mice.
+- claim_id: PMC3370676.c11
+  subject:
+    kind: measured_outcome
+    label: postnatal survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: decrease
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Kaplan-Meier survival curve of 20
+    sentence_sha256: 7262fb2cb9ee0697cf758c30be1da9322966d836ed7ac0bc6df885100f90a195
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type and heterozygotes
+  reported_stats:
+    median_days: 5
+    no_survival_after_day: 11
+    p_upper_inclusive: 0.001
+- claim_id: PMC3370676.c12
+  subject:
+    kind: measured_outcome
+    label: postnatal survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phototherapy alone
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: Although the treatment alone improved
+    sentence_sha256: 3f5c4d78136aba196328df1067c937a0ef1a809fd4354a4b2c58abed6859a334
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous mutants
+  reported_stats:
+    median_days: 18
+    reference_median_days: 5
+    p_upper_inclusive: 0.001
+- claim_id: PMC3370676.c13
+  subject:
+    kind: measured_outcome
+    label: postnatal survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: In contrast, we observed that
+    sentence_sha256: 304ebaf0f02772af4f76d48943ca03267090cd34e03384328ebb7a743440c6bf
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated homozygous mutants
+  reported_stats:
+    surviving_treated: 12
+    surviving_control: 0
+  notes: All treated animals reached adulthood.
+- claim_id: PMC3370676.c14
+  subject:
+    kind: measured_outcome
+    label: diffuse yellow discoloration
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutant brain
+  direction: present
+  context_id: brain
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: UCB progressively accumulated in the
+    sentence_sha256: ee4aceddde0eb1791fac8ff18aaee32167b4970b8d8b892e5e80241960cd4b80
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c15
+  subject:
+    kind: measured_outcome
+    label: abnormal hindlimb posture
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P3 to P6
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Video S1
+    short_anchor: Moreover, neonatal mutant mice (P3-P6)
+    sentence_sha256: 98069719c5180676559df503b2c928c6ab695f4c0bb9920004eb77aee36c7b13
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c16
+  subject:
+    kind: measured_outcome
+    label: reduced mobility
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P3 to P6
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Video S1
+    short_anchor: Moreover, neonatal mutant mice (P3-P6)
+    sentence_sha256: 98069719c5180676559df503b2c928c6ab695f4c0bb9920004eb77aee36c7b13
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c17
+  subject:
+    kind: measured_outcome
+    label: decreased feeding
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P3 to P6
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Video S1
+    short_anchor: Moreover, neonatal mutant mice (P3-P6)
+    sentence_sha256: 98069719c5180676559df503b2c928c6ab695f4c0bb9920004eb77aee36c7b13
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c18
+  subject:
+    kind: measured_outcome
+    label: athetosis
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P7 to P11
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, second postnatal week
+    short_anchor: In mice that reached the
+    sentence_sha256: b994717d78e49149ed6af026411a1f72d433b8b8d3e4f0e38d971f20e1ccffff
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c19
+  subject:
+    kind: measured_outcome
+    label: dystonia
+    id: MP:0005323
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P7 to P11
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, second postnatal week
+    short_anchor: In mice that reached the
+    sentence_sha256: b994717d78e49149ed6af026411a1f72d433b8b8d3e4f0e38d971f20e1ccffff
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c20
+  subject:
+    kind: measured_outcome
+    label: ataxia
+    id: MP:0001393
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P7 to P11
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, second postnatal week
+    short_anchor: In mice that reached the
+    sentence_sha256: b994717d78e49149ed6af026411a1f72d433b8b8d3e4f0e38d971f20e1ccffff
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c21
+  subject:
+    kind: measured_outcome
+    label: stimulus-evoked hyperactivity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutants at P7 to P11
+  direction: present
+  context_id: growth
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, second postnatal week
+    short_anchor: In mice that reached the
+    sentence_sha256: b994717d78e49149ed6af026411a1f72d433b8b8d3e4f0e38d971f20e1ccffff
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c22
+  subject:
+    kind: measured_outcome
+    label: gross brain structure outside the cerebellum
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: 'null'
+  context_id: brain
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S1A
+    short_anchor: Gross histological analysis showed no
+    sentence_sha256: 163ba1a7e1366f81ecac7e826d218138f21c8231540cb2ebecf28ed6d2d8829e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC3370676.c23
+  subject:
+    kind: measured_outcome
+    label: poorly formed fissures
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P5 mutant cerebellum
+  direction: present
+  context_id: cb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Indeed, the cerebellar fissures were
+    sentence_sha256: 7a81017cf85e1db758bd6d6ecea1fb1767a9f91dffc2c3b22a96e0e502f7d397
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c24
+  subject:
+    kind: measured_outcome
+    label: abnormal layer organization
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P5 mutant cerebellum
+  direction: present
+  context_id: cb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Furthermore, closer examination revealed that
+    sentence_sha256: 3579f78c4bb6c4b794e281302bd57ece3f25b0b1fbcfe791d493728c0bc44173
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c25
+  subject:
+    kind: measured_outcome
+    label: disordered Purkinje cell layer
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P5 mutant cerebellum
+  direction: present
+  context_id: pu
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: A detailed observation of histological
+    sentence_sha256: 3bb4fbde6445bfc6bb00e4e812006b862accc66810a2f6b67cf47e16fcffa0b5
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c26
+  subject:
+    kind: measured_outcome
+    label: underdeveloped dendritic arbor
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P5 mutant cerebellum
+  direction: present
+  context_id: pu
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: A detailed observation of histological
+    sentence_sha256: 3bb4fbde6445bfc6bb00e4e812006b862accc66810a2f6b67cf47e16fcffa0b5
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c27
+  subject:
+    kind: measured_outcome
+    label: external germinal layer thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: decrease
+  context_id: cb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: We measured cerebellum layer thickness
+    sentence_sha256: aec1702cf3d62d8913e6ea45de3a4fa71577bded16ec7c2ddc693b111425c791
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  reported_stats:
+    mean_um: 19.3
+    reference_um: 49.6
+    sd_um: 2.9
+    reference_sd_um: 5.7
+    percent_reduction: 61
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC3370676.c28
+  subject:
+    kind: measured_outcome
+    label: internal granular layer thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: increase
+  context_id: cb
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: We also observed a significant
+    sentence_sha256: 2ccb1a3bd2ae57508c7f9b5be3f54b24848685a334503a324680a07607a60fcd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  reported_stats:
+    mean_um: 96.7
+    reference_um: 77.1
+    sd_um: 4.8
+    reference_sd_um: 7.4
+    p_upper_inclusive: 0.01
+- claim_id: PMC3370676.c29
+  subject:
+    kind: measured_outcome
+    label: Purkinje cells per millimeter
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: decrease
+  context_id: pu
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: Fluorescent immunohistochemistry analysis of cerebellum
+    sentence_sha256: dfc8a5fc11147c4d62b9efe37335f861910e3aae4adddd900aada78e696aad04
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  reported_stats:
+    percent_reduction: 37
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC3370676.c30
+  subject:
+    kind: measured_outcome
+    label: TUNEL positivity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P5 mutant cerebellum
+  direction: present
+  context_id: cb
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: Moreover, terminal deoxynucleotidyl transferase-mediated deoxyuridine
+    sentence_sha256: 7acb8726575d34fc4593f82b71c769a8c3595ee75851726bf5dcec0e098a7bc8
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The signal does not establish a specific cell death pathway.
+- claim_id: PMC3370676.c31
+  subject:
+    kind: measured_outcome
+    label: TUNEL labeling
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: mutant hippocampus
+  direction: absent
+  context_id: brain
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S1
+    short_anchor: No other brain regions of
+    sentence_sha256: aa57a06390300ad7a7a58f65481b26eb65862d0d8b4ed02e2979a640aa96a606
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c32
+  subject:
+    kind: measured_outcome
+    label: TUNEL labeling
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: mutant cortex
+  direction: absent
+  context_id: brain
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S1
+    short_anchor: No other brain regions of
+    sentence_sha256: aa57a06390300ad7a7a58f65481b26eb65862d0d8b4ed02e2979a640aa96a606
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c33
+  subject:
+    kind: measured_outcome
+    label: TUNEL labeling
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: mutant basal ganglia
+  direction: absent
+  context_id: brain
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplemental Figure S1
+    short_anchor: No other brain regions of
+    sentence_sha256: aa57a06390300ad7a7a58f65481b26eb65862d0d8b4ed02e2979a640aa96a606
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c34
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: The results obtained indicated that
+    sentence_sha256: 81548ffb110d6e0f421c483e52c819c841cfbec65f0c63621d8d958c1c164997
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: 1 to 5 months
+  notes: Repeated-measures ANOVA.
+- claim_id: PMC3370676.c35
+  subject:
+    kind: measured_outcome
+    label: colorless gallbladder
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated homozygous mutants
+  direction: present
+  context_id: gal
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9A
+    short_anchor: P5 mutant mice had a
+    sentence_sha256: 2b5f8a5dbc1f20d083be98199783d01859994e43f403793056f652011cfcf432
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c36
+  subject:
+    kind: measured_outcome
+    label: yellow gallbladder
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: present
+  context_id: gal5
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9A
+    short_anchor: 9B), and their gallbladder showed
+    sentence_sha256: fbed50a1060acdb3954de2feda07f353e94eb87f2734108b484292062c0fc256
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3370676.c37
+  subject:
+    kind: measured_outcome
+    label: liver morphology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: lv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9B
+    short_anchor: Liver histology of hUGT1A1-AAV-treated mutant
+    sentence_sha256: d6441a2fc501350c13cb07519f8cc80191d329fb9b20b3faa57712980838702b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC3370676.c38
+  subject:
+    kind: measured_outcome
+    label: architecture
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: cb5
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10A
+    short_anchor: Histological analysis of the cerebellum
+    sentence_sha256: 4448ab619547fd6c72cd1b2db87815faf62d2969c74dbbf5858cc5e63e89ad4e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC3370676.c39
+  subject:
+    kind: measured_outcome
+    label: layer stratification
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: cb5
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10B
+    short_anchor: Histological analysis of the cerebellum
+    sentence_sha256: 4448ab619547fd6c72cd1b2db87815faf62d2969c74dbbf5858cc5e63e89ad4e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC3370676.c40
+  subject:
+    kind: measured_outcome
+    label: molecular layer thickness
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: cb5
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 10C
+    short_anchor: C) Layer depth of 5-mo-old
+    sentence_sha256: 0be03de813cddbdfc06d20759c393471de00fda77d69104400411e903ac14538
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative similarity only.
+- claim_id: PMC3370676.c41
+  subject:
+    kind: measured_outcome
+    label: internal granular layer thickness
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: cb5
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 10C
+    short_anchor: C) Layer depth of 5-mo-old
+    sentence_sha256: 0be03de813cddbdfc06d20759c393471de00fda77d69104400411e903ac14538
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative similarity only.
+- claim_id: PMC3370676.c42
+  subject:
+    kind: measured_outcome
+    label: Purkinje cells per millimeter
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: pu5
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11B
+    short_anchor: Moreover, Purkinje cell count and
+    sentence_sha256: 95c1cd34a433d63a0da9ac3dd889e646f6c9306cc9bd3d3aa47fef49f69beee8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC3370676.c43
+  subject:
+    kind: measured_outcome
+    label: dendritic arbor morphology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated surviving mutants
+  direction: 'null'
+  context_id: pu5
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11C
+    short_anchor: Moreover, Purkinje cell count and
+    sentence_sha256: 95c1cd34a433d63a0da9ac3dd889e646f6c9306cc9bd3d3aa47fef49f69beee8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls

@@ -1,0 +1,508 @@
+schema_version: '0.4'
+paper_id: PMC5645412
+claims:
+- claim_id: PMC5645412.c01
+  subject:
+    kind: protein
+    label: AUNIP
+    id: ENSG00000127423
+  predicate: binds
+  object:
+    kind: protein
+    label: RBBP8
+    id: ENSG00000101773
+  direction: present
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ip
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    quote: We further carried out reciprocal co-immunoprecipitation experiments in HeLa cells and confirmed that endogenous AUNIP and CtIP
+      proteins formed a complex in vivo (Fig.
+  significance: not_tested
+  notes: Endogenous co-precipitation indicates association within a complex. Direct binding is not established by this panel.
+- claim_id: PMC5645412.c02
+  subject:
+    kind: protein
+    label: AUNIP
+    id: ENSG00000127423
+  predicate: binds
+  object:
+    kind: protein
+    label: MRE11
+    id: ENSG00000020922
+  direction: present
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ip
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+  significance: not_tested
+  notes: Endogenous co-precipitation indicates association within a complex. Direct binding is not established by this panel.
+- claim_id: PMC5645412.c03
+  subject:
+    kind: protein
+    label: AUNIP
+    id: ENSG00000127423
+  predicate: binds
+  object:
+    kind: protein
+    label: RAD50
+    id: ENSG00000113522
+  direction: present
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ip
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+  significance: not_tested
+  notes: Endogenous co-precipitation indicates association within a complex. Direct binding is not established by this panel.
+- claim_id: PMC5645412.c04
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Camptothecin
+      id: CHEBI:27656
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: AUNIP and CtIP complex formation
+  direction: 'null'
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ipC
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    quote: The complex formation was not affected by CPT treatment, and was resistant to benzonase treatment, arguing against the possibility
+      that the observed interaction was mediated by DNA/RNA (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated cells
+- claim_id: PMC5645412.c05
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: RAD51
+    id: ENSG00000051180
+  direction: 'null'
+  context_id: ost
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: Moreover, expression of RAD51 and relevant HR factors were not affected by loss of AUNIP (Fig.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control cells
+  notes: Part of a panel described as having similar overall abundance. No statistical testing of individual bands reported.
+- claim_id: PMC5645412.c06
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: RPA1
+    id: ENSG00000132383
+  direction: 'null'
+  context_id: ost
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: f The overall levels of a panel of key HR proteins are not markedly affected by AUNIP silencing.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control cells
+  notes: Part of a panel described as having similar overall abundance. No statistical testing of individual bands reported.
+- claim_id: PMC5645412.c07
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: RBBP8
+    id: ENSG00000101773
+  direction: 'null'
+  context_id: ost
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: f The overall levels of a panel of key HR proteins are not markedly affected by AUNIP silencing.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control cells
+  notes: Part of a panel described as having similar overall abundance. No statistical testing of individual bands reported.
+- claim_id: PMC5645412.c08
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: MRE11
+    id: ENSG00000020922
+  direction: 'null'
+  context_id: ost
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: f The overall levels of a panel of key HR proteins are not markedly affected by AUNIP silencing.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control cells
+  notes: Part of a panel described as having similar overall abundance. No statistical testing of individual bands reported.
+- claim_id: PMC5645412.c09
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: RAD50
+    id: ENSG00000113522
+  direction: 'null'
+  context_id: ost
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: f The overall levels of a panel of key HR proteins are not markedly affected by AUNIP silencing.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control cells
+  notes: Part of a panel described as having similar overall abundance. No statistical testing of individual bands reported.
+- claim_id: PMC5645412.c10
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: no_effect_on
+  object:
+    kind: protein
+    label: NBN
+    id: ENSG00000104320
+  direction: 'null'
+  context_id: ost
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    quote: f The overall levels of a panel of key HR proteins are not markedly affected by AUNIP silencing.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Control cells
+  notes: Part of a panel described as having similar overall abundance. No statistical testing of individual bands reported.
+- claim_id: PMC5645412.c11
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Chromosomal aberrations per cell
+  direction: increase
+  context_id: hela
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - chrom
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7a-b
+    quote: Indeed, cells deficient in AUNIP exhibited a significant increase in chromosomal aberrations as determined by metaphase chromosome
+      analyses (Fig.
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+    approximate: true
+    mean_aberrations_per_cell: 1.1
+    control_mean_aberrations_per_cell: 0.35
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells in the same condition
+  notes: Overall increase described as significant. No separate significance level given for the individual comparison.
+- claim_id: PMC5645412.c12
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Chromosomal aberrations per cell
+  direction: increase
+  context_id: hela
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - chrom
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7a-b
+    quote: Indeed, cells deficient in AUNIP exhibited a significant increase in chromosomal aberrations as determined by metaphase chromosome
+      analyses (Fig.
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Camptothecin
+        id: CHEBI:27656
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+    approximate: true
+    mean_aberrations_per_cell: 3.6
+    control_mean_aberrations_per_cell: 1.6
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells in the same condition
+  notes: Overall increase described as significant. No separate significance level given for the individual comparison.
+- claim_id: PMC5645412.c13
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Clonogenic viability
+  direction: decrease
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - survc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7c
+    quote: Moreover, loss of AUNIP resulted in cell hypersensitivity to agents that induced replication-associated DSBs, including CPT, Topotecan
+      (a CPT derivative, also known as CPT-11), and the PARP inhibitor ABT-888 (Fig.
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Camptothecin
+        id: CHEBI:27656
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells under the same exposure
+- claim_id: PMC5645412.c14
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Clonogenic viability
+  direction: decrease
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - survd
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    quote: Moreover, loss of AUNIP resulted in cell hypersensitivity to agents that induced replication-associated DSBs, including CPT, Topotecan
+      (a CPT derivative, also known as CPT-11), and the PARP inhibitor ABT-888 (Fig.
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Topotecan
+        id: CHEBI:63632
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells under the same exposure
+- claim_id: PMC5645412.c15
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Clonogenic viability
+  direction: decrease
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - surve
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7e
+    quote: Moreover, loss of AUNIP resulted in cell hypersensitivity to agents that induced replication-associated DSBs, including CPT, Topotecan
+      (a CPT derivative, also known as CPT-11), and the PARP inhibitor ABT-888 (Fig.
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Veliparib
+        id: CHEBI:62880
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells under the same exposure
+- claim_id: PMC5645412.c16
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Clonogenic viability
+  direction: decrease
+  context_id: hela
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - survf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7f
+    quote: By contrast, AUNIP knockout cells exhibited only mild sensitivity to X-rays (Fig.
+  conditions:
+  - role: under
+    entity:
+      action: other
+      entity:
+        kind: exposure
+        label: X-ray exposure
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells under the same exposure
+  notes: Modest difference with irradiation.
