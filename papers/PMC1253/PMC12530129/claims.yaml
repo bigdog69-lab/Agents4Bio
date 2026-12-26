@@ -1,0 +1,386 @@
+schema_version: '0.4'
+paper_id: PMC12530129
+claims:
+- claim_id: PMC12530129.c01
+  subject:
+    kind: rna
+    label: PRKRA
+    id: ENSG00000180228
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pact
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D–E
+    short_anchor: In human tumors, PACT expression
+    sentence_sha256: b394829510b844c092c0ba98e58132aa74897cc82f67425f1dd195321abc649a
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: PACT RNA. The figure caption assigns these panels to DepMap.
+- claim_id: PMC12530129.c02
+  subject:
+    kind: rna
+    label: PRKRA
+    id: ENSG00000180228
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pact
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: In human tumors, PACT expression
+    sentence_sha256: b394829510b844c092c0ba98e58132aa74897cc82f67425f1dd195321abc649a
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-triple-negative breast cancers
+  notes: The authors report elevation versus other subtypes. The three-star bracket links normal tissue to triple-negative tumors.
+- claim_id: PMC12530129.c03
+  subject:
+    kind: rna
+    label: PRKRA
+    id: ENSG00000180228
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: 'null'
+  context_id: all
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - allsurv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Elevated expression of PACT, however,
+    sentence_sha256: 34c7e6222d8cc091037a7cc1a2e59ad8682bfeca48143f7d25312f561bccaa69
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.073
+  comparison:
+    type: survival
+  notes: High versus low PACT transcript levels.
+- claim_id: PMC12530129.c04
+  subject:
+    kind: rna
+    label: PRKRA
+    id: ENSG00000180228
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: 'null'
+  context_id: tn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tnsurv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Elevated expression of PACT, however,
+    sentence_sha256: 34c7e6222d8cc091037a7cc1a2e59ad8682bfeca48143f7d25312f561bccaa69
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3
+  comparison:
+    type: survival
+  notes: High versus low PACT transcript levels.
+- claim_id: PMC12530129.c05
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G–H
+    short_anchor: 8F) and in human tumors,
+    sentence_sha256: 3751d25783f370fefd3a1fbc954baee31d293a2091cde61adcf91bf9079fdadb
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: PKR RNA.
+- claim_id: PMC12530129.c06
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Non-triple-negative breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    short_anchor: 8F) and in human tumors,
+    sentence_sha256: 3751d25783f370fefd3a1fbc954baee31d293a2091cde61adcf91bf9079fdadb
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+- claim_id: PMC12530129.c07
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ER+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: Receptor-defined group as labeled, compared with normal breast.
+- claim_id: PMC12530129.c08
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: PR+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: Receptor-defined group as labeled, compared with normal breast.
+- claim_id: PMC12530129.c09
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: HER2+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: Receptor-defined group as labeled, compared with normal breast.
+- claim_id: PMC12530129.c10
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ER+ PR+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: Receptor-defined group as labeled, compared with normal breast.
+- claim_id: PMC12530129.c11
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ER+ HER2+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: Receptor-defined group as labeled, compared with normal breast.
+- claim_id: PMC12530129.c12
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: PR+ HER2+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: The median is visually higher, with no significance bracket for this subgroup.
+- claim_id: PMC12530129.c13
+  subject:
+    kind: rna
+    label: EIF2AK2
+    id: ENSG00000055332
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ER+ PR+ HER2+ breast cancer
+  direction: increase
+  context_id: breast
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pkr
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast samples
+  notes: Receptor-defined group as labeled, compared with normal breast.

@@ -1,0 +1,201 @@
+schema_version: '0.4'
+paper_id: PMC7710509
+claims:
+- claim_id: PMC7710509.c01
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: insulin positive control
+  direction: decrease
+  context_id: gly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Injection of insulin caused a
+    sentence_sha256: 24ea8030280e57ee416abef17b544794b64eaec962e1924d36517dba0b6741fe
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference cohort
+    time:
+      label: 45 minutes
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Acute glucose fall.
+- claim_id: PMC7710509.c02
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: test cohort
+  direction: 'null'
+  context_id: gly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: On the other hand, blood
+    sentence_sha256: 92c72129bec11c6cb5828bb2ef02ea6843b3ff633914fd44f7bb8df1c7aa3dfc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference cohort
+    time:
+      label: 45 minutes
+  notes: No group difference in blood glucose at this time point.
+- claim_id: PMC7710509.c03
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: insulin positive control
+  direction: increase
+  context_id: gly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Injection of insulin caused a
+    sentence_sha256: 24ea8030280e57ee416abef17b544794b64eaec962e1924d36517dba0b6741fe
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference cohort
+    time:
+      label: 2 hours
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Rebound above reference.
+- claim_id: PMC7710509.c04
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: test cohort
+  direction: 'null'
+  context_id: gly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: On the other hand, blood
+    sentence_sha256: 92c72129bec11c6cb5828bb2ef02ea6843b3ff633914fd44f7bb8df1c7aa3dfc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference cohort
+    time:
+      label: 2 hours
+  notes: No group difference in blood glucose at this time point.
+- claim_id: PMC7710509.c05
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: insulin positive control
+  direction: increase
+  context_id: gly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Injection of insulin caused a
+    sentence_sha256: 24ea8030280e57ee416abef17b544794b64eaec962e1924d36517dba0b6741fe
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference cohort
+    time:
+      label: 4 hours
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Rebound above reference.
+- claim_id: PMC7710509.c06
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+    id: OBA:VT0000188
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: test cohort
+  direction: 'null'
+  context_id: gly
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: On the other hand, blood
+    sentence_sha256: 92c72129bec11c6cb5828bb2ef02ea6843b3ff633914fd44f7bb8df1c7aa3dfc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: reference cohort
+    time:
+      label: 4 hours
+  notes: No group difference in blood glucose at this time point.

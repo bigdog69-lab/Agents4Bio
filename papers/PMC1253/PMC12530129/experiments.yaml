@@ -1,0 +1,108 @@
+schema_version: '0.4'
+paper_id: PMC12530129
+models: []
+contexts:
+- context_id: breast
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Normal and neoplastic breast specimens
+- context_id: all
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: tn
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Triple-negative breast carcinoma
+    id: MONDO:0005494
+experiments:
+- experiment_id: pact
+  locator: Figure 2D–E
+  assay: OBI:0001271
+  context_id: breast
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: DepMap
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Breast tissue expression groups as attributed by the figure legend
+- experiment_id: pkr
+  locator: Figure 8G–H
+  assay: OBI:0001271
+  context_id: breast
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Breast tissue expression groups as attributed by the figure legend
+- experiment_id: allsurv
+  locator: Figure 2F
+  assay: OBI:0200194
+  context_id: all
+  design: retrospective_cohort
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Breast cancer expression and survival
+- experiment_id: tnsurv
+  locator: Figure 2G
+  assay: OBI:0200194
+  context_id: tn
+  design: retrospective_cohort
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+    described_as: Breast cancer expression and survival

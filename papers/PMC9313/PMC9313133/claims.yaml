@@ -1,0 +1,375 @@
+schema_version: '0.4'
+paper_id: PMC9313133
+claims:
+- claim_id: PMC9313133.c01
+  subject:
+    kind: measured_outcome
+    label: absence of detectable auditory brainstem response threshold
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: present
+  context_id: p28
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: e6d586f8a66f400fc6f797709b15f83eb5ad12145d26dd359b297ab6c9510be4
+    short_anchor: mice were deaf
+  significance: not_tested
+  notes: No response within the range of sound levels shown.
+- claim_id: PMC9313133.c02
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Tmc1 N193I heterozygotes
+  direction: 'null'
+  context_id: p28
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 35a6f8b20de7cd6ec74628ce4ac7b1652c83d3b08a6ee3fd833bbb6a6406146a
+    short_anchor: normal hearing
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as normal. Mean at 16 kHz was 17.2 dB.
+- claim_id: PMC9313133.c03
+  subject:
+    kind: measured_outcome
+    label: absence of detectable distortion product otoacoustic emission threshold
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: present
+  context_id: p28
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: e6d586f8a66f400fc6f797709b15f83eb5ad12145d26dd359b297ab6c9510be4
+    short_anchor: mice were deaf
+  significance: not_tested
+  notes: No response within the range of sound levels shown.
+- claim_id: PMC9313133.c04
+  subject:
+    kind: measured_outcome
+    label: distortion product otoacoustic emission threshold
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Tmc1 N193I heterozygotes
+  direction: 'null'
+  context_id: p28
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: fd55cb142126581565d4416b689fb3158502a179f2eb6046487746bd92f13ebf
+    short_anchor: normal DPOAE thresholds
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Described as normal. No statistical test reported.
+- claim_id: PMC9313133.c05
+  subject:
+    kind: measured_outcome
+    label: absence of detectable auditory brainstem response threshold
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: present
+  context_id: p16
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 986c90b4beaec80d80fd623acacb46e37e542b766c21e2c8d653de866ee545f5
+    short_anchor: had no ABR
+  significance: not_tested
+  notes: No response within the range of sound levels shown.
+- claim_id: PMC9313133.c06
+  subject:
+    kind: measured_outcome
+    label: absence of detectable distortion product otoacoustic emission threshold
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: present
+  context_id: p16
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 986c90b4beaec80d80fd623acacb46e37e542b766c21e2c8d653de866ee545f5
+    short_anchor: had no ABR
+  significance: not_tested
+  notes: No response within the range of sound levels shown.
+- claim_id: PMC9313133.c07
+  subject:
+    kind: measured_outcome
+    label: peak mechanotransduction current magnitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes lacking Tmc2
+  direction: decrease
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: d0477d738ca86aa37b1edc902e4917746e66e4d4b38051cfaaac2b5c31b0f156
+    short_anchor: had large
+  comparison:
+    type: two_group
+    comparator:
+      label: Tmc1 N193I heterozygotes lacking Tmc2
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Near-zero mean in homozygous cells compared with an inward current averaging 211.2 pA in heterozygotes.
+- claim_id: PMC9313133.c08
+  subject:
+    kind: measured_outcome
+    label: absence of dye uptake signal in inner and outer hair cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes lacking Tmc2
+  direction: present
+  context_id: dye
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: 227c761478585d4a20dcbabcb3962c7adeea89f4803efb24937c44d47cbc6672
+    short_anchor: had no FM1-43 fluorescence
+  significance: not_tested
+- claim_id: PMC9313133.c09
+  subject:
+    kind: measured_outcome
+    label: preservation of hair cells across the cochlear turns
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Tmc1 N193I heterozygotes
+  direction: present
+  context_id: p28
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G-H
+    sentence_sha256: 9d96fddd451f1fca9ed6690e3bb0c3d2b8b225885fd58bc2d800f834bb00fef1
+    short_anchor: no signs of hair
+  significance: not_tested
+- claim_id: PMC9313133.c10
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count in the middle cochlear turn
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: decrease
+  context_id: p28
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: d04357f8bcd96d96042179591eaf54f01452a5d29b52dce65d1143e056a28868
+    short_anchor: a reduced number
+  comparison:
+    type: two_group
+    comparator:
+      label: Tmc1 N193I heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0388
+- claim_id: PMC9313133.c11
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count in the basal cochlear turn
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: decrease
+  context_id: p28
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: d04357f8bcd96d96042179591eaf54f01452a5d29b52dce65d1143e056a28868
+    short_anchor: a reduced number
+  comparison:
+    type: two_group
+    comparator:
+      label: Tmc1 N193I heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0475
+- claim_id: PMC9313133.c12
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count in the middle cochlear turn
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tmc1 null mice
+  direction: decrease
+  context_id: p28
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 8e55e27e0f3f02d606ebbd8d4e89f30af620ce90f523f6624611739283bab651
+    short_anchor: significantly fewer OHCs
+  comparison:
+    type: two_group
+    comparator:
+      label: Tmc1 N193I heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0012
+- claim_id: PMC9313133.c13
+  subject:
+    kind: measured_outcome
+    label: outer hair cell count in the basal cochlear turn
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tmc1 null mice
+  direction: decrease
+  context_id: p28
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 8e55e27e0f3f02d606ebbd8d4e89f30af620ce90f523f6624611739283bab651
+    short_anchor: significantly fewer OHCs
+  comparison:
+    type: two_group
+    comparator:
+      label: Tmc1 N193I heterozygotes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0007
+- claim_id: PMC9313133.c14
+  subject:
+    kind: measured_outcome
+    label: surviving outer hair cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tmc1 N193I homozygotes
+  direction: increase
+  context_id: p28
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: fd2d945f452fb3a5525929777feabc26db121a08e71d4e60caf9823b1587ceb4
+    short_anchor: on average, more
+  comparison:
+    type: two_group
+    comparator:
+      label: Tmc1 null mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Numerical trend only.

@@ -1,0 +1,366 @@
+schema_version: '0.4'
+paper_id: PMC9587249
+claims:
+- claim_id: PMC9587249.c01
+  subject:
+    kind: measured_outcome
+    label: poly-GP dipeptide abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated BAC111 cortical neurons
+  direction: decrease
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    sentence_sha256: b79cc9cc63987976ac8e3f01b7fe497a7d5411c131cf0609ff3a67c3b076343f
+    short_anchor: reduction of GP
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control BAC111 neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Lower in both treated groups relative to the disease control.
+- claim_id: PMC9587249.c02
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei containing RNA foci
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated BAC111 cortical neurons
+  direction: decrease
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    sentence_sha256: 2998c1b05d3895cdddde81394989958f900ccc80620a118eebd01f63439bce82
+    short_anchor: percentage of nuclei
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control BAC111 neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: From 60 to 29–38 percent across groups. Nuclei are subsamples.
+- claim_id: PMC9587249.c03
+  subject:
+    kind: measured_outcome
+    label: poly-GR dipeptide abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated BAC111 mice
+  direction: decrease
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 380926b3798d8be4a3e4a292ef2ce3b28ff38509e43d799ed96640480e37c703
+    short_anchor: robust reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control BAC111 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reduced in both groups. No pooled significance value inferred.
+- claim_id: PMC9587249.c04
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei containing RNA foci
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated BAC111 mice
+  direction: decrease
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    sentence_sha256: d8133b5459b8f4f79b360e8e39ca550ca6ba6ec03f2cd78417b9da6a7f2ec793
+    short_anchor: 44% in controls
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control BAC111 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Striatal fraction changed from 44 to 17–18 percent. Mice are the biological units.
+- claim_id: PMC9587249.c05
+  subject:
+    kind: measured_outcome
+    label: poly-GP dipeptide abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated C9-500 cortical neurons
+  direction: decrease
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    sentence_sha256: b79cc9cc63987976ac8e3f01b7fe497a7d5411c131cf0609ff3a67c3b076343f
+    short_anchor: reduction of GP
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Lower in both treated groups relative to the disease control.
+- claim_id: PMC9587249.c06
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei containing RNA foci
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated C9-500 cortical neurons
+  direction: decrease
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    sentence_sha256: 42890be4019f6afc00e76544080152c4dfc28004b3071ea94010b4c0e091f1c4
+    short_anchor: percentage of nuclei
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: From 64 to 16–17 percent across groups. Nuclei are subsamples.
+- claim_id: PMC9587249.c07
+  subject:
+    kind: measured_outcome
+    label: abundance of the long C9ORF72 protein isoform
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated C9-500 cortical neurons
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    sentence_sha256: 7dd1a9c76c5557d0519d635d357511e1d356d6861fb289004e2ae4c4a48da5a5
+    short_anchor: protein isoform were unchanged
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 neurons
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9587249.c08
+  subject:
+    kind: measured_outcome
+    label: poly-GR dipeptide abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated C9-500 mice
+  direction: decrease
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 380926b3798d8be4a3e4a292ef2ce3b28ff38509e43d799ed96640480e37c703
+    short_anchor: robust reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reduced in both groups. No pooled significance value inferred.
+- claim_id: PMC9587249.c09
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei containing RNA foci
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated C9-500 mice
+  direction: decrease
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    sentence_sha256: 3b1234ba768a264007a1e249a673f649293f857495c8cd8e139c6b907d64c7c2
+    short_anchor: 86% in the untreated
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Striatal fraction changed from 86 to 20–33 percent. Mice are the biological units.
+- claim_id: PMC9587249.c10
+  subject:
+    kind: measured_outcome
+    label: poly-GP dipeptide abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: C9-500 mice in the first treated group shown
+  direction: decrease
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3c
+    sentence_sha256: f59765f45ddd2f5355a873fafec73ae9e81f8eb9b983d4b660e9ab96b0d7d4bf
+    short_anchor: P = 0.0502
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0502
+  notes: Exact legend probability retained. The main text reports both decreases as significant.
+- claim_id: PMC9587249.c11
+  subject:
+    kind: measured_outcome
+    label: poly-GP dipeptide abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: C9-500 mice in the second treated group shown
+  direction: decrease
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3c
+    sentence_sha256: f59765f45ddd2f5355a873fafec73ae9e81f8eb9b983d4b660e9ab96b0d7d4bf
+    short_anchor: P = 0.0502
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0004
+  notes: Exact legend probability retained. The main text reports both decreases as significant.
+- claim_id: PMC9587249.c12
+  subject:
+    kind: measured_outcome
+    label: abundance of the long C9ORF72 protein isoform
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated C9-500 mice
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    sentence_sha256: 7d27f551bf87bc329f0deb0a1619ba1abfb6bff5be982afa79b30d709a5608ab
+    short_anchor: protein levels remained unchanged
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control C9-500 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC9587249.c10
+  statements:
+  - sentence_sha256: de5ceef258d54df3c5b504ffb552f4112fdc80f44b3d60100f1079c2f850ff9a
+    short_anchor: significantly decreased
+    locator:
+      section: Results
+  - sentence_sha256: f59765f45ddd2f5355a873fafec73ae9e81f8eb9b983d4b660e9ab96b0d7d4bf
+    short_anchor: P = 0.0502
+    locator:
+      section: Figure legend
+      figure_or_table: Figure 3c

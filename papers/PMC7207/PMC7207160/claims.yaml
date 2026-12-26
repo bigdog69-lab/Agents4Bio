@@ -1,0 +1,156 @@
+schema_version: '0.4'
+paper_id: PMC7207160
+claims:
+- claim_id: PMC7207160.c01
+  subject:
+    kind: rna
+    label: TNFAIP3
+    id: ENSG00000118503
+  predicate: associated_with
+  object:
+    kind: variant
+    label: rs6927172 genotype
+  direction: not_stated
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    quote: Consistent with this, we found that rs6927172 genotype correlated with expression of TNFAIP3-but not other genes at this locus-in
+      CD4 T cells from patients with active IBD (Fig 4I).
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    threshold_p: 0.05
+  comparison:
+    type: multi_level
+  notes: The mean is lowest in the GG group. The reported one-way ANOVA does not supply an additive slope.
+- claim_id: PMC7207160.c02
+  subject:
+    kind: rna
+    label: PERP
+    id: ENSG00000112378
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: rs6927172 genotype
+  direction: 'null'
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    quote: Consistent with this, we found that rs6927172 genotype correlated with expression of TNFAIP3-but not other genes at this locus-in
+      CD4 T cells from patients with active IBD (Fig 4I).
+  significance: not_significant
+  comparison:
+    type: multi_level
+  notes: The text explicitly reports no association for the other detected genes at this locus.
+- claim_id: PMC7207160.c03
+  subject:
+    kind: rna
+    label: IFNGR1
+    id: ENSG00000027697
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: rs6927172 genotype
+  direction: 'null'
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    quote: Consistent with this, we found that rs6927172 genotype correlated with expression of TNFAIP3-but not other genes at this locus-in
+      CD4 T cells from patients with active IBD (Fig 4I).
+  significance: not_significant
+  comparison:
+    type: multi_level
+  notes: The text explicitly reports no association for the other detected genes at this locus.
+- claim_id: PMC7207160.c04
+  subject:
+    kind: rna
+    label: OLIG3
+    id: ENSG00000177468
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: rs6927172 genotype
+  direction: 'null'
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    quote: Consistent with this, we found that rs6927172 genotype correlated with expression of TNFAIP3-but not other genes at this locus-in
+      CD4 T cells from patients with active IBD (Fig 4I).
+  significance: not_significant
+  comparison:
+    type: multi_level
+  notes: The text explicitly reports no association for the other detected genes at this locus.
+- claim_id: PMC7207160.c05
+  subject:
+    kind: rna
+    label: IL20RA
+    id: ENSG00000016402
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: CD4-positive alpha-beta T cell
+    id: CL:0000624
+  direction: absent
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Expression of IL20RA and IL22RAR2 not detected.Data information: Data represent mean ± SEM, unless indicated.'
+  significance: not_tested
+  notes: Reported below detection in the Figure 4I caption.
+- claim_id: PMC7207160.c06
+  subject:
+    kind: rna
+    label: IL22RAR2
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: CD4-positive alpha-beta T cell
+    id: CL:0000624
+  direction: absent
+  context_id: disease
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cohort
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'Expression of IL20RA and IL22RAR2 not detected.Data information: Data represent mean ± SEM, unless indicated.'
+  significance: not_tested
+  notes: Label retained as printed in the Figure 4I caption. No gene identifier inferred.

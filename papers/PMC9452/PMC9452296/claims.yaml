@@ -1,0 +1,239 @@
+schema_version: '0.4'
+paper_id: PMC9452296
+claims:
+- claim_id: PMC9452296.c01
+  subject:
+    kind: measured_outcome
+    label: Transient reversible hematologic toxicity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: text
+  locator:
+    section: Results
+    quote: While all patients experienced transient and reversible haematological toxicity events mainly related to the chemotherapy pretreatment,
+      no other high-grade (≥3) adverse events (AEs) were found (Supplementary Table 7).
+  significance: not_tested
+  reported_stats:
+    numerator: 8
+    denominator: 8
+  notes: Attributed mainly to prior chemotherapy by the authors.
+- claim_id: PMC9452296.c02
+  subject:
+    kind: measured_outcome
+    label: Incidence of other adverse events of grade 3 or higher
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - blood
+  rests_on: text
+  locator:
+    section: Results
+    quote: While all patients experienced transient and reversible haematological toxicity events mainly related to the chemotherapy pretreatment,
+      no other high-grade (≥3) adverse events (AEs) were found (Supplementary Table 7).
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 8
+- claim_id: PMC9452296.c03
+  subject:
+    kind: measured_outcome
+    label: Cytokine release syndrome
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: Mild cytokine release syndrome (CRS) was observed in some patients, while immune effector cell-associated neurotoxicity syndrome
+      (ICANS) did not occur (Fig.
+  significance: not_tested
+  reported_stats:
+    numerator: 4
+    denominator: 8
+    grade_one: 3
+    grade_two: 1
+    read_from_figure: true
+  notes: All events in the low grades.
+- claim_id: PMC9452296.c04
+  subject:
+    kind: measured_outcome
+    label: Incidence of immune effector cell-associated neurotoxicity syndrome
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3a
+    quote: Mild cytokine release syndrome (CRS) was observed in some patients, while immune effector cell-associated neurotoxicity syndrome
+      (ICANS) did not occur (Fig.
+  significance: not_tested
+  reported_stats:
+    numerator: 0
+    denominator: 8
+    read_from_figure: true
+- claim_id: PMC9452296.c05
+  subject:
+    kind: measured_outcome
+    label: Complete remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - outcome
+  rests_on: text
+  locator:
+    section: Results
+    quote: During a median observation period of 12 months, complete remission (CR) was achieved in seven of the eight patients (87.5%),
+      as shown by positron emission tomography and computed tomography (PET-CT) scan.
+  significance: not_tested
+  reported_stats:
+    numerator: 7
+    denominator: 8
+    percent: 87.5
+  notes: Median follow-up of 12 months.
+- claim_id: PMC9452296.c06
+  subject:
+    kind: measured_outcome
+    label: Durable response at last follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - outcome
+  rests_on: text
+  locator:
+    section: Results
+    quote: Durable responses were found in five patients at the time of last follow-up, whereas disease relapse was detected in two patients
+      at 6 months (Fig.
+  significance: not_tested
+  reported_stats:
+    numerator: 5
+    denominator: 8
+- claim_id: PMC9452296.c07
+  subject:
+    kind: measured_outcome
+    label: Relapse at six months
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - outcome
+  rests_on: text
+  locator:
+    section: Results
+    quote: Durable responses were found in five patients at the time of last follow-up, whereas disease relapse was detected in two patients
+      at 6 months (Fig.
+  significance: not_tested
+  reported_stats:
+    numerator: 2
+    denominator: 8
+- claim_id: PMC9452296.c08
+  subject:
+    kind: measured_outcome
+    label: Partial remission
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - outcome
+  rests_on: text
+  locator:
+    section: Results
+    quote: Partial remission (PR) was observed in the remaining patient (1/8); thus, the best objective response rate reached was 100% in
+      all patients.
+  significance: not_tested
+  reported_stats:
+    numerator: 1
+    denominator: 8
+- claim_id: PMC9452296.c09
+  subject:
+    kind: measured_outcome
+    label: Best objective response
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: B-cell non-Hodgkin lymphoma
+    id: MONDO:0015759
+  direction: present
+  context_id: nhl
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - outcome
+  rests_on: text
+  locator:
+    section: Results
+    quote: Partial remission (PR) was observed in the remaining patient (1/8); thus, the best objective response rate reached was 100% in
+      all patients.
+  significance: not_tested
+  reported_stats:
+    numerator: 8
+    denominator: 8
+    percent: 100
