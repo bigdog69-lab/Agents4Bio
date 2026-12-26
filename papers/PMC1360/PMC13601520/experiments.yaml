@@ -1,0 +1,175 @@
+schema_version: '0.4'
+paper_id: PMC13601520
+models: []
+contexts:
+- context_id: stages
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: multistage tissue specimens
+- context_id: rna
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: bulk ESCC expression cohort
+- context_id: tp
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: integrated ESCC proteomics and genomics
+- context_id: tcga
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: TCGA esophageal carcinoma subset
+- context_id: s1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: first ESCC survival cohort
+- context_id: s2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: second ESCC survival cohort
+experiments:
+- experiment_id: e01
+  locator: Figure 1E
+  assay: OBI:0000470
+  design: in_silico_reanalysis
+  context_id: stages
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e02
+  locator: Figure 1F
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: rna
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e03
+  locator: Figure 2A
+  assay: OBI:0000470
+  design: in_silico_reanalysis
+  context_id: tp
+  reported_n: 54 mutant and 36 wild-type samples
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e04
+  locator: Figure 2C
+  assay: OBI:0000470
+  design: in_silico_reanalysis
+  context_id: tp
+  reported_n: 43 missense, 11 non-missense and 36 wild-type samples
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e05
+  locator: Figure S2B
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: rna
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e06
+  locator: Figure S2C
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: rna
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e07
+  locator: Figure S2D
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: rna
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e08
+  locator: Figure S2J
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-ESCA
+- experiment_id: e09
+  locator: Figure S2K
+  assay: EFO:0022944
+  design: cross_sectional
+  context_id: stages
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e10
+  locator: Figure 6E
+  assay: OBI:0000699
+  design: retrospective_cohort
+  context_id: s1
+  reported_n: 51 high and 194 low
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e11
+  locator: Figure 6F
+  assay: OBI:0000699
+  design: retrospective_cohort
+  context_id: s2
+  reported_n: 15 high and 126 low
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

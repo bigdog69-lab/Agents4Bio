@@ -1,0 +1,358 @@
+schema_version: '0.4'
+paper_id: PMC13601520
+claims:
+- claim_id: PMC13601520.c01
+  subject:
+    kind: measured_outcome
+    label: abundance of splicing pathway proteins
+  predicate: differs_between
+  object:
+    kind: disease
+    label: esophageal squamous cell carcinoma
+    id: MONDO:0005580
+  direction: increase
+  context_id: stages
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: 683d11a10b20139f8b77b29ddb667260a1bed349a105a49cfb1576a3d2b14648
+    short_anchor: elevation of proteins
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier stages of esophageal lesions
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13601520.c02
+  subject:
+    kind: measured_outcome
+    label: aberrant alternative splicing
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: esophageal squamous cell carcinoma
+    id: MONDO:0005580
+  direction: present
+  context_id: rna
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: 1cc1caa17ebcf9a42fa5db4edc5f851579ebffe6e21ef04788110d89888f9a73
+    short_anchor: 7329 aberrant
+  significance: not_tested
+  notes: 7329 events in 1352 genes across seven classes.
+- claim_id: PMC13601520.c03
+  subject:
+    kind: measured_outcome
+    label: RNA splicing activity score
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 mutant tumors
+  direction: increase
+  context_id: tp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 964271afa434176f8f35541fbba2f915e8f29d39bef740692133390d60d23d59
+    short_anchor: increased RNA splicing scores
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 wild-type tumors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.043
+- claim_id: PMC13601520.c04
+  subject:
+    kind: measured_outcome
+    label: RNA splicing activity score
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 missense tumors
+  direction: increase
+  context_id: tp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 6bb161be3c216b326cd0697ae289b3961e609358dd3f729ee29890802aca0a5d
+    short_anchor: significantly higher
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 non-missense tumors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.028
+- claim_id: PMC13601520.c05
+  subject:
+    kind: measured_outcome
+    label: RNA splicing activity score
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 missense tumors
+  direction: increase
+  context_id: tp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 6bb161be3c216b326cd0697ae289b3961e609358dd3f729ee29890802aca0a5d
+    short_anchor: significantly higher
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 wild-type tumors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.012
+- claim_id: PMC13601520.c06
+  subject:
+    kind: measured_outcome
+    label: RNA splicing activity score
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: TP53 non-missense tumors
+  direction: 'null'
+  context_id: tp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 wild-type tumors
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.73
+- claim_id: PMC13601520.c07
+  subject:
+    kind: measured_outcome
+    label: aberrant splicing events relative to paired normal tissue
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 mutant tumors
+  direction: increase
+  context_id: rna
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 40f4797e41dfd7a7181c9e19a1f1c337f1cf417c735d21f42af1051aea80b0a5
+    short_anchor: significantly more alternative
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 wild-type tumors
+  significance: significant
+- claim_id: PMC13601520.c08
+  subject:
+    kind: measured_outcome
+    label: aberrant splicing events
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 missense tumors
+  direction: increase
+  context_id: rna
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b0b5f248657b4e6073257436454a09c88c548607f6430b64149e99046a1521a2
+    short_anchor: affected genes
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 non-missense tumors
+  significance: significant
+  notes: Both sets of events were defined relative to wild-type tumors.
+- claim_id: PMC13601520.c09
+  subject:
+    kind: measured_outcome
+    label: genes with aberrant splicing
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 missense tumors
+  direction: increase
+  context_id: rna
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b0b5f248657b4e6073257436454a09c88c548607f6430b64149e99046a1521a2
+    short_anchor: affected genes
+  comparison:
+    type: two_group
+    comparator:
+      label: TP53 non-missense tumors
+  significance: significant
+  notes: Both sets of events were defined relative to wild-type tumors.
+- claim_id: PMC13601520.c10
+  subject:
+    kind: measured_outcome
+    label: RBM28 transcript abundance
+  predicate: differs_between
+  object:
+    kind: variant
+    label: TP53 loss of heterozygosity
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cacec7c8874b835c5998fac2c157d3891069bbac35a94a3572d95cf5db5ab076
+    short_anchor: TP53 LOH samples
+  comparison:
+    type: two_group
+    comparator:
+      label: tumors without TP53 loss of heterozygosity
+  significance: not_reported
+- claim_id: PMC13601520.c11
+  subject:
+    kind: measured_outcome
+    label: RBM28 staining intensity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: esophageal squamous cell carcinoma
+    id: MONDO:0005580
+  direction: increase
+  context_id: stages
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: e3893f1db4bdc4cbc85b0fcca7f62650bcad7b96dc3df9e139d075dbdc8c6921
+    short_anchor: increased during ESCC development
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier stages of esophageal lesions
+  significance: not_reported
+- claim_id: PMC13601520.c12
+  subject:
+    kind: measured_outcome
+    label: overall survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high tumor RBM28 RNA
+  direction: decrease
+  context_id: s1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: 0f5a6786fe96461ba89ddf9806c8906dd5d61b9b79811f27a4a93e09197007cd
+    short_anchor: significantly shorter survival
+  comparison:
+    type: survival
+    comparator:
+      label: low tumor RBM28 RNA
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.006
+  notes: Reported hazard ratio 1.28, 95% CI 1.03–1.59.
+- claim_id: PMC13601520.c13
+  subject:
+    kind: measured_outcome
+    label: overall survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high tumor RBM28 RNA
+  direction: decrease
+  context_id: s2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 0f5a6786fe96461ba89ddf9806c8906dd5d61b9b79811f27a4a93e09197007cd
+    short_anchor: significantly shorter survival
+  comparison:
+    type: survival
+    comparator:
+      label: low tumor RBM28 RNA
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: Reported log-rank P value. The separately printed hazard ratio 1.12 has 95% CI 0.99–1.26, including one.

@@ -1,0 +1,719 @@
+schema_version: '0.4'
+paper_id: PMC13561863
+claims:
+- claim_id: PMC13561863.c01
+  subject:
+    kind: measured_outcome
+    label: predominance of cardiomyocytes, endothelial cells and fibroblasts
+  predicate: occurs_in
+  object:
+    kind: other
+    label: postnatal heart
+    description: Postnatal heart atlas
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: 47312e20ab9c8b01066c93fcd5b62d3ee3a768f3e6f2363a01498b8b51c98648
+    short_anchor: most abundant populations
+  significance: not_tested
+- claim_id: PMC13561863.c02
+  subject:
+    kind: measured_outcome
+    label: left ventricular and periarteriolar enrichment
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Ankrd1-positive cardiomyocytes
+    description: Postnatal heart atlas
+  direction: present
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c23918d7c49c6fb1c5b157c277786da9428f366e85bfff8809a599720d4b9f8d
+    short_anchor: preferentially localized
+  significance: not_tested
+- claim_id: PMC13561863.c03
+  subject:
+    kind: measured_outcome
+    label: spatial enrichment of Ankrd1-positive cardiomyocytes
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 21
+  direction: decrease
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: e8d0013810b1faf3f8f1f180ef148296d32246d478c1c54d2aaf47adae585db5
+    short_anchor: less prominent in P21
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier postnatal stages
+  significance: not_tested
+- claim_id: PMC13561863.c04
+  subject:
+    kind: measured_outcome
+    label: trabecular localization
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Slit2-positive cardiomyocytes
+    description: Postnatal heart atlas
+  direction: present
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    sentence_sha256: c5e6114bfe5007f06f99798a2401f705ddfaa8ece76492cbdf308c819e237e20
+    short_anchor: trabecular layer
+  significance: not_tested
+- claim_id: PMC13561863.c05
+  subject:
+    kind: measured_outcome
+    label: intermixing with conventional capillary endothelial cells
+  predicate: occurs_in
+  object:
+    kind: other
+    label: myofiber gene-rich endothelial cluster
+    description: Postnatal heart atlas
+  direction: present
+  context_id: ec
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c71bf4c6df57485cf0269b135b50d1e4f69ef1b48f4cd51f6b1666f5a15fdbcc
+    short_anchor: spatially interspersed
+  significance: not_tested
+- claim_id: PMC13561863.c06
+  subject:
+    kind: measured_outcome
+    label: outflow tract localization
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Lsamp-positive fibroblasts
+    description: Postnatal heart atlas
+  direction: present
+  context_id: fib
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: e9dcfddfe16b8a3ed946314580531df6e18b0b4f7da0c7ea38b87e0032f3b26b
+    short_anchor: spatially restricted fibroblast
+  significance: not_tested
+- claim_id: PMC13561863.c07
+  subject:
+    kind: measured_outcome
+    label: Postn-positive fibroblast abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: birth
+  direction: increase
+  context_id: fib
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    sentence_sha256: bd39ccc8fc1021c9394ffb6560f4670d0da13504b0353830b006834dcdf91226
+    short_anchor: most abundant at P0
+  comparison:
+    type: two_group
+    comparator:
+      label: later stages
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c08
+  subject:
+    kind: measured_outcome
+    label: Col8a1-positive fibroblast abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: day 14 and later
+  direction: increase
+  context_id: fib
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    sentence_sha256: 62841d602064a18d4e75625da5f9ad8af45fe15d83511b090e8c92cc75c642a8
+    short_anchor: prominent from P14
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier stages
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c09
+  subject:
+    kind: measured_outcome
+    label: capillary endothelial cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later postnatal heart
+  direction: increase
+  context_id: ec
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    sentence_sha256: 2085690f86d0754baff75af615b781abbec5734d23d08cc6fdd288e747bc85b6
+    short_anchor: increases drastically
+  comparison:
+    type: two_group
+    comparator:
+      label: birth
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c10
+  subject:
+    kind: measured_outcome
+    label: broad distribution across atrial and ventricular chambers
+  predicate: occurs_in
+  object:
+    kind: other
+    label: proliferating cells
+    description: Postnatal heart atlas
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    sentence_sha256: 4f8ea0e4fb84e81fea46932288716171473cd1d0461174a48779c6aa2157c9b8
+    short_anchor: evenly distributed
+  significance: not_tested
+- claim_id: PMC13561863.c11
+  subject:
+    kind: measured_outcome
+    label: proliferating cardiomyocyte fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 14
+  direction: decrease
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    sentence_sha256: 18fab4ea56de5ca4ed33f66ea4a7f673d115a3c947e08b6b89945d46b752016c
+    short_anchor: diminished by P14
+  comparison:
+    type: two_group
+    comparator:
+      label: birth
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c12
+  subject:
+    kind: measured_outcome
+    label: proliferating fibroblast fraction
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 7
+  direction: increase
+  context_id: fib
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    sentence_sha256: 18fab4ea56de5ca4ed33f66ea4a7f673d115a3c947e08b6b89945d46b752016c
+    short_anchor: diminished by P14
+  comparison:
+    type: two_group
+    comparator:
+      label: birth
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c13
+  subject:
+    kind: measured_outcome
+    label: Ki67-positive endothelial cell abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 21
+  direction: decrease
+  context_id: ec
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 3a911cb4d01d12c43f8273578e49faabbde81325272b7a515dc799bcbd47d11e
+    short_anchor: overall decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: birth
+  significance: not_reported
+- claim_id: PMC13561863.c14
+  subject:
+    kind: measured_outcome
+    label: enrichment of endocardial cells and Slit2-positive cardiomyocytes
+  predicate: occurs_in
+  object:
+    kind: other
+    label: trabecular niche 1
+    description: Postnatal heart atlas
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 90394c29c5ac0217e59afcaecbde48c5a83ea1f762d94747e3dac2f4518f6641
+    short_anchor: trabecular region
+  significance: not_tested
+- claim_id: PMC13561863.c15
+  subject:
+    kind: measured_outcome
+    label: atrial localization
+  predicate: occurs_in
+  object:
+    kind: other
+    label: niches 3 and 8
+    description: Postnatal heart atlas
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: e960feebf8f68024c28ebecd891389ef2a958d6c21019dc6c12c2f3be298ac27
+    short_anchor: localize to the atrium
+  significance: not_tested
+- claim_id: PMC13561863.c16
+  subject:
+    kind: measured_outcome
+    label: periarteriolar localization
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Ankrd1-rich niche 4
+    description: Postnatal heart atlas
+  direction: present
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: e960feebf8f68024c28ebecd891389ef2a958d6c21019dc6c12c2f3be298ac27
+    short_anchor: localize to the atrium
+  significance: not_tested
+- claim_id: PMC13561863.c17
+  subject:
+    kind: measured_outcome
+    label: ventricular restriction
+  predicate: occurs_in
+  object:
+    kind: other
+    label: stage-specific niches
+    description: Postnatal heart atlas
+  direction: present
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: f2c7ae14ef2a2436218f9d6bb13009f6106fabbdc31099cf8b51062acddf583b
+    short_anchor: confined to the ventricular chamber
+  significance: not_tested
+- claim_id: PMC13561863.c18
+  subject:
+    kind: measured_outcome
+    label: fraction of niche 0 with pericytes and capillary endothelium
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal days 14 and 21
+  direction: increase
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 1ca9fdfee1fbcec1b0a2c9f2811917e396aba230b836cbdd45b22d48c55ee8f1
+    short_anchor: appears at P7
+  comparison:
+    type: two_group
+    comparator:
+      label: day 7
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c19
+  subject:
+    kind: measured_outcome
+    label: proliferating cardiomyocyte abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: early niches 2 and 9
+  direction: increase
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 270e8a330179cd5ed16170dd6137a68ffa5030d0141f4550a526b8fa89ab644c
+    short_anchor: a greater number
+  comparison:
+    type: two_group
+    comparator:
+      label: late niche 11
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13561863.c20
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte maturation index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 7
+  direction: increase
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: fc6e2ffc8dec358fa6bc04cbaac34e58dc3387518ef964baed0aa2ff24495cbd
+    short_anchor: increased maturation score
+  comparison:
+    type: two_group
+    comparator:
+      label: birth
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Cell-level comparison with a reported probability below floating point range. Two biological replicates per time point.
+- claim_id: PMC13561863.c21
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte maturation index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 14
+  direction: increase
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: fc6e2ffc8dec358fa6bc04cbaac34e58dc3387518ef964baed0aa2ff24495cbd
+    short_anchor: increased maturation score
+  comparison:
+    type: two_group
+    comparator:
+      label: day 7
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Cell-level comparison with a reported probability below floating point range. Two biological replicates per time point.
+- claim_id: PMC13561863.c22
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte maturation index
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal day 21
+  direction: not_stated
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: cd46a8ac593fd8348617bd36d914231611b454d261aed69aa14861ca8a3c3923
+    short_anchor: steady increase
+  comparison:
+    type: two_group
+    comparator:
+      label: postnatal day 14
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0042
+  notes: The group medians are close. The text reports an overall increase but does not specify the direction of this interval.
+- claim_id: PMC13561863.c23
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte maturation index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: distance to capillary endothelial cells
+  direction: decrease
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 2a480e83f40f7f3342c866d66ee479dda6c99985e8599b9a20529c07032d8722
+    short_anchor: significantly higher maturation
+  comparison:
+    type: continuous
+  significance: significant
+- claim_id: PMC13561863.c24
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte maturation index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: distance to pericytes
+  direction: decrease
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 2a480e83f40f7f3342c866d66ee479dda6c99985e8599b9a20529c07032d8722
+    short_anchor: significantly higher maturation
+  comparison:
+    type: continuous
+  significance: significant
+- claim_id: PMC13561863.c25
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte maturation index
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: distance to proliferating endothelial cells
+  direction: decrease
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 2a480e83f40f7f3342c866d66ee479dda6c99985e8599b9a20529c07032d8722
+    short_anchor: significantly higher maturation
+  comparison:
+    type: continuous
+  significance: significant
+- claim_id: PMC13561863.c26
+  subject:
+    kind: measured_outcome
+    label: average distance to the nearest endothelial cell
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: later developmental stages
+  direction: decrease
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: ca6e665348fb29acf0fcb571057da44291bf709b381e396f268b7ca1945e8b68
+    short_anchor: progressive decrease
+  comparison:
+    type: two_group
+    comparator:
+      label: early stages
+  significance: not_tested
+- claim_id: PMC13561863.c27
+  subject:
+    kind: measured_outcome
+    label: module 1 and 4 activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal maturation
+  direction: increase
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: ceec2f25fb58b1bec654d840a63d4075c38337072ebbe350ba5af912a181fb25
+    short_anchor: upregulated at P7
+  comparison:
+    type: two_group
+    comparator:
+      label: early postnatal heart
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Transcriptome program associated with developmental stage.
+- claim_id: PMC13561863.c28
+  subject:
+    kind: measured_outcome
+    label: module 2 activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postnatal maturation
+  direction: decrease
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 5c89d98f7a7b89bc2f98bad0de9c230352ae391f7264ceb5f052b26c4e151ecb
+    short_anchor: progressively repressed
+  comparison:
+    type: two_group
+    comparator:
+      label: early postnatal heart
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Transcriptome program associated with developmental stage.
