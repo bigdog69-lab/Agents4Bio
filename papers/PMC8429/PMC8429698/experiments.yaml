@@ -1,0 +1,1200 @@
+schema_version: '0.4'
+paper_id: PMC8429698
+models:
+- model_id: m
+  taxon: NCBITaxon:10116
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Galns
+      id: ENSRNOG00000014461
+    detail: homozygous missense allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mucopolysaccharidosis type 4A
+      id: MONDO:0009659
+    short_anchor: A rat model of MPSIVA
+    sentence_sha256: 6d4446cd4ed8a8f544aea1c6eda25130a20510fc04a515d59aac60c8f4f36cee
+contexts:
+- context_id: body
+  taxon: NCBITaxon:10116
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: ser
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: l
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: fat
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: white adipose tissue
+    id: UBERON:0001347
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: fe
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: femur
+    id: UBERON:0000981
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: ti
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: tibia
+    id: UBERON:0000979
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: hu
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: humerus
+    id: UBERON:0000976
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: inc
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: incisor tooth
+    id: UBERON:0001098
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: tr
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: trachea
+    id: UBERON:0003126
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: hrt
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: ao
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: aorta
+    id: UBERON:0000947
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: mv
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: mitral valve
+    id: UBERON:0002135
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+- context_id: knee
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: knee joint
+    id: UBERON:0001485
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1–12 months
+  model_id: m
+experiments:
+- experiment_id: e01
+  locator: Figure 1b
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: body
+  reported_n: 21 wild type, 26 untreated and 20 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 1b
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: body
+  reported_n: 21 wild type, 26 untreated and 20 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 1b
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: body
+  reported_n: 21 wild type, 26 untreated and 20 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e04
+  locator: Supplementary Figure 2e
+  assay: UNRESOLVED:naso-anal length measurement
+  design: cross_sectional
+  context_id: body
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1d
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: body
+  reported_n: 17 wild type, 76 untreated and 32 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e06
+  locator: Figure 1d
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: body
+  reported_n: 17 wild type, 76 untreated and 32 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 1e
+  assay: UNRESOLVED:enzyme activity assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 18 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e08
+  locator: Figure 1f
+  assay: OBI:0003930
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e09
+  locator: Figure 1f
+  assay: OBI:0003930
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 1f
+  assay: OBI:0003930
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e11
+  locator: Figure 1f
+  assay: OBI:0003930
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e12
+  locator: Figure 1g
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ser
+  reported_n: 2 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e13
+  locator: Figure 2a
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: l
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e14
+  locator: Figure 2b
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: fat
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e15
+  locator: Figure 2c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: l
+  reported_n: 4 wild type, 4 untreated and 2 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e16
+  locator: Figure 2c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: l
+  reported_n: 4 wild type, 4 untreated and 2 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e17
+  locator: Figure 2c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: l
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e18
+  locator: Figure 2c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: l
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e19
+  locator: Figure 2f
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fat
+  reported_n: 5 wild type, 4 untreated and 5 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e20
+  locator: Figure 2f
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fat
+  reported_n: 5 wild type, 4 untreated and 5 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e21
+  locator: Figure 2g
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: l
+  reported_n: 5 wild type, 5 untreated and 7 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e22
+  locator: Figure 2g
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: l
+  reported_n: 5 wild type, 5 untreated and 7 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e23
+  locator: Figure 2d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: l
+  reported_n: 7 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e24
+  locator: Figure 2e
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: l
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e25
+  locator: Figure 2e
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: l
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e26
+  locator: Figure 3c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fe
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e27
+  locator: Figure 3c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fe
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e28
+  locator: Figure 3d
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fe
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e29
+  locator: Figure 3d
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fe
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e30
+  locator: Figure 3c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e31
+  locator: Figure 3c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e32
+  locator: Figure 3d
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e33
+  locator: Figure 3d
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e34
+  locator: Supplementary Figure 3c,d
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 3e
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: 11 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e36
+  locator: Supplementary Figure 3c,d
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 3e
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: 11 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e38
+  locator: Figure 3e
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e39
+  locator: Figure 3f
+  assay: UNRESOLVED:toluidine blue staining
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e40
+  locator: Figure 3f
+  assay: UNRESOLVED:toluidine blue staining
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e41
+  locator: Figure 3g
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: ti
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e42
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e43
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e44
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e45
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e46
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e47
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e48
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e49
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e50
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e51
+  locator: Figure 3h
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e52
+  locator: Figure 3i
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e53
+  locator: Figure 3i
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e54
+  locator: Figure 3i
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e55
+  locator: Figure 3i
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 5 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e56
+  locator: Figure 3j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 3 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e57
+  locator: Figure 3j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 3 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e58
+  locator: Figure 3j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 3 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e59
+  locator: Figure 3j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 3 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e60
+  locator: Figure 3j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 3 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e61
+  locator: Figure 3j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 4 untreated, 5 treated, 3 wild types
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e62
+  locator: Figure 3h–j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e63
+  locator: Figure 3h–j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e64
+  locator: Figure 3h–j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e65
+  locator: Figure 3h–j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e66
+  locator: Figure 3h–j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: fe
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e67
+  locator: Supplementary Figure 3e–j
+  assay: UNRESOLVED:micro-computed tomography
+  design: cross_sectional
+  context_id: ti
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e68
+  locator: Supplementary Figure 3k
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: ser
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e69
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e70
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e71
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e72
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e73
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e74
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e75
+  locator: Figure 4a
+  assay: UNRESOLVED:visual assessment
+  design: cross_sectional
+  context_id: inc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e76
+  locator: Figure 4b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: inc
+  reported_n: 2 wild type, 3 untreated and 2 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e77
+  locator: Figure 4b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: inc
+  reported_n: 2 wild type, 3 untreated and 2 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e78
+  locator: Figure 4b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: inc
+  reported_n: 2 wild type, 3 untreated and 2 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e79
+  locator: Figure 4b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: inc
+  reported_n: 2 wild type, 3 untreated and 2 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e80
+  locator: Figure 4c
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: inc
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e81
+  locator: Supplementary Figure 4a–c
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: ti
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e82
+  locator: Figure 5b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hu
+  reported_n: 7 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e83
+  locator: Figure 5b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hu
+  reported_n: 6 vs 7
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e84
+  locator: Figure 5c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fe
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e85
+  locator: Figure 5c
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: fe
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e86
+  locator: Figure 5d
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e87
+  locator: Figure 5d
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: hu
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e88
+  locator: Figure 5e
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: ti
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e89
+  locator: Supplementary Figure 4d–e
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: knee
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e90
+  locator: Supplementary Figure 4d–e
+  assay: UNRESOLVED:Safranin O staining
+  design: cross_sectional
+  context_id: knee
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e91
+  locator: Supplementary Figure 4f
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: knee
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e92
+  locator: Supplementary Figure 4g
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: knee
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e93
+  locator: Figure 5f
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 9 wild types, 11 untreated and 10 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e94
+  locator: Figure 5f
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 9 wild types, 11 untreated and 10 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e95
+  locator: Figure 5f
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 6 wild types, 6 untreated and 7 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e96
+  locator: Figure 6d
+  assay: UNRESOLVED:toluidine blue staining
+  design: cross_sectional
+  context_id: tr
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e97
+  locator: Figure 6e
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: tr
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e98
+  locator: Figure 6f
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: tr
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e99
+  locator: Figure 6h
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: mv
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e100
+  locator: Figure 6i
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: ao
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e101
+  locator: Supplementary Figure 5c–f
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: hrt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e102
+  locator: Supplementary Figure 5c–f
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hrt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e103
+  locator: Supplementary Figure 5c–f
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: hrt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e104
+  locator: Figure 6j
+  assay: UNRESOLVED:heart rate monitoring
+  design: cross_sectional
+  context_id: body
+  reported_n: 4 wild types, 4 untreated and 7 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx
+- experiment_id: e105
+  locator: Figure 6j
+  assay: UNRESOLVED:heart rate monitoring
+  design: cross_sectional
+  context_id: body
+  reported_n: 4 wild types, 4 untreated and 7 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_25697_MOESM3_ESM.xlsx

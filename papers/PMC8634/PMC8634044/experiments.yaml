@@ -1,0 +1,456 @@
+schema_version: '0.4'
+paper_id: PMC8634044
+models:
+- model_id: g
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Mmut
+      id: ENSMUSG00000023921
+    detail: homozygous G715V
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: methylmalonic acidemia
+      id: MONDO:0002012
+    short_anchor: We then characterized the clinical
+    sentence_sha256: 1787d819ed4411d4bbf56c6df5733d364296b0504f8abb373b33e09add0d151b
+- model_id: r
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Mmut
+      id: ENSMUSG00000023921
+    detail: homozygous R106C
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: methylmalonic acidemia
+      id: MONDO:0002012
+    short_anchor: We then characterized the clinical
+    sentence_sha256: 1787d819ed4411d4bbf56c6df5733d364296b0504f8abb373b33e09add0d151b
+contexts:
+- context_id: g
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: birth to 9 months
+  model_id: g
+- context_id: gp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: birth to 9 months
+  model_id: g
+- context_id: r
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: birth to 9 months
+  model_id: r
+- context_id: rp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: birth to 9 months
+  model_id: r
+- context_id: rm
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: postweaning
+  model_id: r
+experiments:
+- experiment_id: e01
+  locator: Figure 1B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: g
+  reported_n: 17 vs 30
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 3 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1D
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: g
+  reported_n: 17 vs 30
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1D
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: g
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1D
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: g
+  reported_n: 3 vs 30
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1E
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: r
+  reported_n: 37 vs 39
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1E
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: r
+  reported_n: 5 vs 37
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 1F
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 1F
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 1G
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: r
+  reported_n: 9 vs 31
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 1G
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: rm
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 1G
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: rm
+  reported_n: 2 vs 31 initially
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 2B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 6 vs 14
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 2B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 6 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 2B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 6 vs 9
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 2B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 6 vs 11
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 2B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 4 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 2C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: g
+  reported_n: treated count unspecified vs 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 2C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: g
+  reported_n: treated count unspecified vs 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 2C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: g
+  reported_n: treated count unspecified vs 14
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 2C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: g
+  reported_n: treated count unspecified vs 14
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 3B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 9 vs 14
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 3B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 8 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 3B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 8 vs 9
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 3B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: gp
+  reported_n: 7 vs 11
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 3C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: g
+  reported_n: treated count unspecified vs 14
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 4B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: r
+  reported_n: 8 vs 37
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 4C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 5 untreated neonates, treated counts vary
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 4C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 5 untreated neonates, treated counts vary
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 4C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 5 untreated neonates, treated counts vary
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 4C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 5 untreated neonates, treated counts vary
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 4C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 5 untreated neonates, treated counts vary
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 4D
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: r
+  reported_n: 6 vs 9 initially
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 4D
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: r
+  reported_n: 6 vs 31 initially
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 4D
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: r
+  reported_n: 6 vs 9 initially
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 5D
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: r
+  reported_n: 6 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 5B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: r
+  reported_n: 7 vs 37
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 5B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: r
+  reported_n: 7 vs 39
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 5C
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: rp
+  reported_n: 6 vs 2
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Figure 5D
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: r
+  reported_n: 6 vs 2
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

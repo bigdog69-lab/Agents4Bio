@@ -1,0 +1,1021 @@
+schema_version: '0.4'
+paper_id: PMC8956962
+claims:
+- claim_id: PMC8956962.c01
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: decrease
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1B
+    short_anchor: In addition, corrected ΔEx44 mice
+    sentence_sha256: b41cf58e42c8ea7c3e1eb00cd566ecdbd9ba03e18e9a80aa2a10aa72977b87a7
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+    time:
+      label: baseline
+  reported_stats:
+    percent_of_control: 10
+- claim_id: PMC8956962.c02
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: decrease
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3
+    short_anchor: In addition, following downhill running,
+    sentence_sha256: ddeb9012c2e871b759efd09e3eb7fe34dbcd2d0d7136ba38bee1937ea2a5556b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+    time:
+      label: after exercise
+  reported_stats:
+    percent_of_control: 10
+- claim_id: PMC8956962.c03
+  subject:
+    kind: measured_outcome
+    label: percentage of fibers with central nuclei
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exercised exon 44 deletion mice
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: The ΔEx44 quadriceps muscle was
+    sentence_sha256: e9edce84aae0798c7e4ae084228b89a26b413ec1d7121afaf0f7775eb398d1a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sedentary exon 44 deletion mice
+  reported_stats:
+    increase_as_reported_percent: 20
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8956962.c04
+  subject:
+    kind: measured_outcome
+    label: percentage of fibers with central nuclei
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: exercised treated deletion mice
+  direction: 'null'
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: After downhill running, there was
+    sentence_sha256: 18127997216972dd159f02e4a0d5959c1756bcfbd05280999020bf116209c416
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sedentary treated deletion mice
+- claim_id: PMC8956962.c05
+  subject:
+    kind: measured_outcome
+    label: percentage of fibers with central nuclei
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: exercised wild-type mice
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: (C) Quantification of centralized nuclei
+    sentence_sha256: d5e762d3979cfd07c146ad83f5a2f10026a59850f9aa141d5362df9b5ab64344
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sedentary wild-type mice
+- claim_id: PMC8956962.c06
+  subject:
+    kind: measured_outcome
+    label: percentage of fibers with central nuclei
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: sedentary treated deletion mice
+  direction: present
+  context_id: q
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Under sedentary conditions, corrected ΔEx44
+    sentence_sha256: fa0f1173e7994184edabb050f97f53821744a85b4e537f6717a2aabcd24c4e27
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    upper_bound_exclusive_percent: 5
+- claim_id: PMC8956962.c07
+  subject:
+    kind: measured_outcome
+    label: percentage of muscle area with necrosis
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exercised exon 44 deletion mice
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: The ΔEx44 quadriceps muscle was
+    sentence_sha256: e9edce84aae0798c7e4ae084228b89a26b413ec1d7121afaf0f7775eb398d1a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sedentary exon 44 deletion mice
+  reported_stats:
+    increase_as_reported_percent: 15
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8956962.c08
+  subject:
+    kind: measured_outcome
+    label: percentage of muscle area with necrosis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: exercised treated deletion mice
+  direction: 'null'
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: After downhill running, there was
+    sentence_sha256: 18127997216972dd159f02e4a0d5959c1756bcfbd05280999020bf116209c416
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sedentary treated deletion mice
+- claim_id: PMC8956962.c09
+  subject:
+    kind: measured_outcome
+    label: percentage of muscle area with necrosis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: exercised wild-type mice
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: (D) Quantification of necrotic area
+    sentence_sha256: 92a33f8339de82fd0001789c8b80c0e6a070c6484311e731ab1b2f4e393aa0e3
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sedentary wild-type mice
+- claim_id: PMC8956962.c10
+  subject:
+    kind: measured_outcome
+    label: percentage of muscle area with necrosis
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: sedentary treated deletion mice
+  direction: present
+  context_id: q
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Under sedentary conditions, corrected ΔEx44
+    sentence_sha256: fa0f1173e7994184edabb050f97f53821744a85b4e537f6717a2aabcd24c4e27
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    upper_bound_exclusive_percent: 1
+- claim_id: PMC8956962.c11
+  subject:
+    kind: measured_outcome
+    label: body weight-normalized hindlimb grip strength
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: decrease
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Following downhill running, we observed
+    sentence_sha256: 6a08afdc64acf74899c8705367123b1f79bf1e82b75992dc0342f4ae3a597bab
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: after exercise
+  reported_stats:
+    percent_of_wild_type: 60
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8956962.c12
+  subject:
+    kind: measured_outcome
+    label: body weight-normalized hindlimb grip strength
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: However, the grip strengths of
+    sentence_sha256: e0c4b900ea6c2ac7206a680d6236560712a81ce23da535c8a3b0052e40a359c9
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: after exercise
+- claim_id: PMC8956962.c13
+  subject:
+    kind: measured_outcome
+    label: maximum specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: decrease
+  context_id: edl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Consistent with these results, following
+    sentence_sha256: c1526c27d122ae55165efcdf56181f115e6c44dd06e2743e315235b0a51f40bb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: after exercise
+  reported_stats:
+    percent_of_wild_type: 65
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8956962.c14
+  subject:
+    kind: measured_outcome
+    label: maximum specific force
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: edl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: In contrast, the maximum specific
+    sentence_sha256: 0a8e66c460af7b6ef5d51d94fe2fcc38b2dd26e171f3831f987a94c1d38582fd
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: after exercise
+- claim_id: PMC8956962.c15
+  subject:
+    kind: measured_outcome
+    label: maximum specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: decrease
+  context_id: sol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Consistent with these results, following
+    sentence_sha256: c1526c27d122ae55165efcdf56181f115e6c44dd06e2743e315235b0a51f40bb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: after exercise
+  reported_stats:
+    percent_of_wild_type: 65
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.005
+- claim_id: PMC8956962.c16
+  subject:
+    kind: measured_outcome
+    label: maximum specific force
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: sol
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: In contrast, the maximum specific
+    sentence_sha256: 0a8e66c460af7b6ef5d51d94fe2fcc38b2dd26e171f3831f987a94c1d38582fd
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+    time:
+      label: after exercise
+- claim_id: PMC8956962.c17
+  subject:
+    kind: measured_outcome
+    label: small foci of fiber necrosis
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9
+    short_anchor: In contrast, corrected ΔEx44 TA
+    sentence_sha256: 366f5c40d1c9c0b2d5e9127b75b3083cb1043c562ec3aac0a86221c89df7fdb7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+    time:
+      label: two months into recovery
+  notes: Descriptive similarity after acute injury.
+- claim_id: PMC8956962.c18
+  subject:
+    kind: measured_outcome
+    label: necrotic area
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: present
+  context_id: aged
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In corrected ΔEx44 mice, we
+    sentence_sha256: 4ac833aadbd30b22476adb15147ad58ed28f41cacdc582c81caa09b23f242b3f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    upper_bound_exclusive_percent: 1
+  notes: Each bound applies to diaphragm, tibialis anterior and quadriceps. Quantitative information comes from the text.
+- claim_id: PMC8956962.c19
+  subject:
+    kind: measured_outcome
+    label: fibers with central nuclei
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: present
+  context_id: aged
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In corrected ΔEx44 mice, we
+    sentence_sha256: 4ac833aadbd30b22476adb15147ad58ed28f41cacdc582c81caa09b23f242b3f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    upper_bound_exclusive_percent: 10
+  notes: Each bound applies to diaphragm, tibialis anterior and quadriceps. Quantitative information comes from the text.
+- claim_id: PMC8956962.c20
+  subject:
+    kind: measured_outcome
+    label: expression of the upregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: increase
+  context_id: wk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: In quadriceps muscles from 4-week-old
+    sentence_sha256: 01c6c6df00ac5ad01768c1e961e58e52b3894970d19c1ed6909089e56e0244e8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    gene_count: 1222
+  notes: More than twofold change and adjusted P below 0.01.
+- claim_id: PMC8956962.c21
+  subject:
+    kind: measured_outcome
+    label: expression of the downregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: decrease
+  context_id: wk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: In quadriceps muscles from 4-week-old
+    sentence_sha256: 01c6c6df00ac5ad01768c1e961e58e52b3894970d19c1ed6909089e56e0244e8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    gene_count: 216
+  notes: More than twofold change and adjusted P below 0.01.
+- claim_id: PMC8956962.c22
+  subject:
+    kind: measured_outcome
+    label: expression of the upregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: wk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Compared with ΔEx44 muscle, there
+    sentence_sha256: 470dc95fc8a1640141994bfdfd50f3201c2a9726c35486f81fb7f812f65ea4a7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+  reported_stats:
+    gene_count: 187
+  notes: More than twofold change and adjusted P below 0.01.
+- claim_id: PMC8956962.c23
+  subject:
+    kind: measured_outcome
+    label: expression of the downregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: decrease
+  context_id: wk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Compared with ΔEx44 muscle, there
+    sentence_sha256: 470dc95fc8a1640141994bfdfd50f3201c2a9726c35486f81fb7f812f65ea4a7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+  reported_stats:
+    gene_count: 1142
+  notes: More than twofold change and adjusted P below 0.01.
+- claim_id: PMC8956962.c24
+  subject:
+    kind: measured_outcome
+    label: expression of the upregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: increase
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Differential gene expression analysis revealed
+    sentence_sha256: a5d8afe1cdcde988a3b78687ebc6ff129f3fc59f2da9059b6e56424e79acc084
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    gene_count: 679
+  notes: More than twofold change and adjusted P below 0.05.
+- claim_id: PMC8956962.c25
+  subject:
+    kind: measured_outcome
+    label: expression of the downregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: decrease
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Differential gene expression analysis revealed
+    sentence_sha256: a5d8afe1cdcde988a3b78687ebc6ff129f3fc59f2da9059b6e56424e79acc084
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    gene_count: 149
+  notes: More than twofold change and adjusted P below 0.05.
+- claim_id: PMC8956962.c26
+  subject:
+    kind: measured_outcome
+    label: expression of the upregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: increase
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: In ΔEx44 quadriceps muscle, there
+    sentence_sha256: cdb4f7c4e267adc12d29580b63cb2aa56e734ccca762476ae3719b947a8690f4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    gene_count: 1571
+  notes: More than twofold change and P below 0.01.
+- claim_id: PMC8956962.c27
+  subject:
+    kind: measured_outcome
+    label: expression of the downregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: exon 44 deletion mice
+  direction: decrease
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: In ΔEx44 quadriceps muscle, there
+    sentence_sha256: cdb4f7c4e267adc12d29580b63cb2aa56e734ccca762476ae3719b947a8690f4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    gene_count: 524
+  notes: More than twofold change and P below 0.01.
+- claim_id: PMC8956962.c28
+  subject:
+    kind: measured_outcome
+    label: expression of the upregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Compared with ΔEx44 quadriceps muscles,
+    sentence_sha256: cbdc4f92c2d49a771cf118e7dc23e9118f3745b16fd75ed112865c8878fd0a5e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+  reported_stats:
+    gene_count: 193
+  notes: More than twofold change and P below 0.01.
+- claim_id: PMC8956962.c29
+  subject:
+    kind: measured_outcome
+    label: expression of the downregulated transcript set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: decrease
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Compared with ΔEx44 quadriceps muscles,
+    sentence_sha256: cbdc4f92c2d49a771cf118e7dc23e9118f3745b16fd75ed112865c8878fd0a5e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: exon 44 deletion mice
+  reported_stats:
+    gene_count: 526
+  notes: More than twofold change and P below 0.01.
+- claim_id: PMC8956962.c30
+  subject:
+    kind: measured_outcome
+    label: quadriceps transcriptome
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: wk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Differential gene expression analysis of
+    sentence_sha256: 6f8ecba15d32c332c26e1a077ec49a15d91d0d7a346424eb2522689df670b12c
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    differential_gene_count: 0
+- claim_id: PMC8956962.c31
+  subject:
+    kind: measured_outcome
+    label: quadriceps transcriptome
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: q
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: Differential gene expression analysis revealed
+    sentence_sha256: 15c26af4c039e77ca8c4281f7963722d6303d8beb5c0b93e5c53c4b366935d98
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    differential_gene_count: 0
+- claim_id: PMC8956962.c32
+  subject:
+    kind: measured_outcome
+    label: genes meeting differential expression criteria
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated deletion mice versus exon 44 deletion mice
+  direction: present
+  context_id: q
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Comparison of the transcriptomes of
+    sentence_sha256: c29925294bce0653dcc3ff6a99b15ea529f358fe2c5f0fcdc673e75360ad5879
+  significance: significant
+  claim_type: quantitative_result
+  reported_stats:
+    differential_gene_count: 510
+- claim_id: PMC8956962.c33
+  subject:
+    kind: measured_outcome
+    label: genes meeting differential expression criteria
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated deletion mice versus wild-type mice
+  direction: present
+  context_id: old
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Only 18 genes were dysregulated
+    sentence_sha256: 89972fa8a891ad1cb600aae823938ccb883d6593ffc09ab925d005572f75a919
+  significance: significant
+  claim_type: quantitative_result
+  reported_stats:
+    differential_gene_count: 18
+- claim_id: PMC8956962.c34
+  subject:
+    kind: measured_outcome
+    label: Myh3 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Upregulated genes were related to
+    sentence_sha256: 20461d0533fab95bc4d863acd10096ce0fc166494f4ec6af9de29b29b1824abe
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+- claim_id: PMC8956962.c35
+  subject:
+    kind: measured_outcome
+    label: Myl4 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Upregulated genes were related to
+    sentence_sha256: 20461d0533fab95bc4d863acd10096ce0fc166494f4ec6af9de29b29b1824abe
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+- claim_id: PMC8956962.c36
+  subject:
+    kind: measured_outcome
+    label: Actc1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Upregulated genes were related to
+    sentence_sha256: 20461d0533fab95bc4d863acd10096ce0fc166494f4ec6af9de29b29b1824abe
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice

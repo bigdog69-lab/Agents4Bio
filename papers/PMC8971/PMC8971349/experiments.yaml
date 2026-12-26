@@ -1,0 +1,531 @@
+schema_version: '0.4'
+paper_id: PMC8971349
+models:
+- model_id: ph1
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Agxt
+      id: ENSMUSG00000026272
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: primary hyperoxaluria type 1
+      id: MONDO:0009823
+    short_anchor: No difference in water intake
+    sentence_sha256: cbb00b20e9620d9e419b8cf59d21c480656f463d9fa5ca53b6c586968afcda5d
+- model_id: ph3
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Hoga1
+      id: ENSMUSG00000025176
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: primary hyperoxaluria type 3
+      id: MONDO:0013327
+    short_anchor: In order to evaluate our
+    sentence_sha256: e6ca227cd58e68fca1c0e95a44997069be1bc4e3fad23dfaa1ac91083b3cb3cd
+contexts:
+- context_id: ph1
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 10–14 weeks at baseline
+  model_id: ph1
+- context_id: ph1k
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 10–14 weeks at baseline
+  model_id: ph1
+- context_id: ph1l
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 10–14 weeks at baseline
+  model_id: ph1
+- context_id: ph3
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 10–14 weeks at baseline
+  model_id: ph3
+- context_id: ph3k
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 10–14 weeks at baseline
+  model_id: ph3
+- context_id: ph3l
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 10–14 weeks at baseline
+  model_id: ph3
+experiments:
+- experiment_id: e01
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:water intake measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urine volume measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3A
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3A
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph1k
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph1k
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3E
+  assay: UNRESOLVED:renal crystal microscopy
+  design: cross_sectional
+  context_id: ph1k
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 3C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 5A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph1l
+  reported_n: representative sections
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 5B
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: ph1
+  reported_n: at least 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 5C
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: ph1
+  reported_n: at least 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 3A
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 3A
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph1k
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 3D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph1k
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 3E
+  assay: UNRESOLVED:renal crystal microscopy
+  design: cross_sectional
+  context_id: ph1k
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 3B
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 3C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: ph1
+  reported_n: 6 treated, 6 and 4–5 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 5A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph1l
+  reported_n: representative sections
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 5B
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: ph1
+  reported_n: at least 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 5C
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: ph1
+  reported_n: at least 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Supplementary Figure S7
+  assay: UNRESOLVED:water intake measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Supplementary Figure S7
+  assay: UNRESOLVED:urine volume measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 4D
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 4D
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Figure 4D
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Figure 4D
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Figure 4D
+  assay: UNRESOLVED:urinary biochemical measurement
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Figure 4E
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: ph3
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 5A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph3l
+  reported_n: representative sections
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 5B
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: ph3
+  reported_n: at least 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e47
+  locator: Figure 5C
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: ph3
+  reported_n: at least 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e48
+  locator: Results, PH3 renal findings
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ph3k
+  reported_n: 8 treated, 7 and 8 controls, 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,222 @@
+schema_version: '0.4'
+paper_id: PMC8560862
+models:
+- model_id: neo
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Fah
+      id: ENSMUSG00000030630
+    detail: homozygous neo allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: tyrosinemia type I
+      id: MONDO:0010161
+    short_anchor: After NTBC withdrawal, Fahneo/neo mice
+    sentence_sha256: c685392c3eb75c55099de4aacf55d7cff7dae169315d2a1fb5e07037b1212df9
+- model_id: pm
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Fah
+      id: ENSMUSG00000030630
+    detail: exon 8 splice defect
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: tyrosinemia type I
+      id: MONDO:0010161
+    short_anchor: For these studies we used
+    sentence_sha256: ac4339d8f51f55739aab74d82318e24b630c38ebefd2fdefd58ef91a23b8d59e
+- model_id: mps
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Idua
+      id: ENSMUSG00000033540
+    detail: W392X
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mucopolysaccharidosis type 1
+      id: MONDO:0001586
+    short_anchor: We chose MPS-I mice, which
+    sentence_sha256: b9f91212f5ce71fe51a746f0b35177107881f4a7b61383469745c272a4d1a3be
+contexts:
+- context_id: neo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 8–15 weeks at baseline
+  model_id: neo
+- context_id: pm
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 8–15 weeks at baseline
+  model_id: pm
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: adult
+  model_id: pm
+- context_id: ih
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 5 weeks
+  model_id: mps
+experiments:
+- experiment_id: e01
+  locator: Figure 2b
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: neo
+  reported_n: 7 per treated group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 2b
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: neo
+  reported_n: not specified for disease controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 4c
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: pm
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e04
+  locator: Figure 4c
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: pm
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 4c
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: pm
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e06
+  locator: Supplementary Figure 3
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: pm
+  reported_n: 7 per treated group, 3 per reference group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure 3
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: pm
+  reported_n: 7 per treated group, 3 per reference group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Figure 3
+  assay: UNRESOLVED:liver histology
+  design: cross_sectional
+  context_id: liv
+  reported_n: number examined not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5c
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: ih
+  reported_n: 4 and 5 in treated cohorts, 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 5d
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: cross_sectional
+  context_id: ih
+  reported_n: 4 and 5 in treated cohorts, 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e11
+  locator: Figure 5e
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: ih
+  reported_n: 4 and 5 in treated cohorts, 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_26518_MOESM4_ESM.xlsx
+- experiment_id: e12
+  locator: Supplementary Figure 6
+  assay: UNRESOLVED:enzyme activity assay
+  design: cross_sectional
+  context_id: ih
+  reported_n: exact sample count not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Supplementary Figure 6
+  assay: UNRESOLVED:protein abundance measurement
+  design: cross_sectional
+  context_id: ih
+  reported_n: exact sample count not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

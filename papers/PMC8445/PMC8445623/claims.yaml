@@ -1,0 +1,512 @@
+schema_version: '0.4'
+paper_id: PMC8445623
+claims:
+- claim_id: PMC8445623.c01
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: e5b6c553ba4a9ae40d973848aba4386bd17d614d9d57e58a402eede1564746f8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 6 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c02
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3 supplement 1A
+    short_anchor: Figure 3-figure supplement 1.Hepatocyte-specific HyperIl6
+    sentence_sha256: 9a03916185b60f9771e0bc0b20c5482c673ee8911ffdbb38a13fe1d1dbe4de8c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 6 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c03
+  subject:
+    kind: measured_outcome
+    label: hepatic glutathione content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: decrease
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: e5b6c553ba4a9ae40d973848aba4386bd17d614d9d57e58a402eede1564746f8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 6 hours
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0009
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c04
+  subject:
+    kind: measured_outcome
+    label: centrilobular necrosis
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: e5b6c553ba4a9ae40d973848aba4386bd17d614d9d57e58a402eede1564746f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 6 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c05
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: 7d76ee9f744d2d6622f14a5ff16866c48ac96f77c3f6fe9d62572bf719a18e80
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 8 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c06
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: 7d76ee9f744d2d6622f14a5ff16866c48ac96f77c3f6fe9d62572bf719a18e80
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 8 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c07
+  subject:
+    kind: measured_outcome
+    label: hepatic glutathione content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: decrease
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: 7d76ee9f744d2d6622f14a5ff16866c48ac96f77c3f6fe9d62572bf719a18e80
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 8 hours
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0004
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c08
+  subject:
+    kind: measured_outcome
+    label: centrilobular necrosis
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: (B) Serum ALT levels, (C)
+    sentence_sha256: 7d76ee9f744d2d6622f14a5ff16866c48ac96f77c3f6fe9d62572bf719a18e80
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 8 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c09
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    short_anchor: (H) Western blots of hepatic
+    sentence_sha256: 6879de8b27c5344cf28ea8c8dffb759f4c3584d4e7e330421b0321cabff75555
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 24 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c10
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    short_anchor: (H) Western blots of hepatic
+    sentence_sha256: 6879de8b27c5344cf28ea8c8dffb759f4c3584d4e7e330421b0321cabff75555
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 24 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c11
+  subject:
+    kind: measured_outcome
+    label: hepatic glutathione content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: decrease
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2M
+    short_anchor: (H) Western blots of hepatic
+    sentence_sha256: 6879de8b27c5344cf28ea8c8dffb759f4c3584d4e7e330421b0321cabff75555
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 24 hours
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c12
+  subject:
+    kind: measured_outcome
+    label: centrilobular necrosis
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2N
+    short_anchor: Histology revealed typical centrilobular necrosis
+    sentence_sha256: ae05f9e760cadfbe710917bac00319ada585aba8e14b04d002ea349bab7411a8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 24 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c13
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    short_anchor: (G) Serum ALT levels, (H)
+    sentence_sha256: f30145fcccfdf4931c19d8430803767cf63e833531fef0b2dc4c786ad3b90470
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 48 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c14
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: s
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3 supplement 1B
+    short_anchor: (B) Mice serum AST levels
+    sentence_sha256: 96789ea01722276ef7faec1039f70ddee3c33c56ba440897b7c7efd137379ae5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 48 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c15
+  subject:
+    kind: measured_outcome
+    label: hepatic glutathione content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: decrease
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: (G) Serum ALT levels, (H)
+    sentence_sha256: f30145fcccfdf4931c19d8430803767cf63e833531fef0b2dc4c786ad3b90470
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 48 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.
+- claim_id: PMC8445623.c16
+  subject:
+    kind: measured_outcome
+    label: centrilobular necrosis
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: acute liver injury reference group
+  direction: increase
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    short_anchor: (G) Serum ALT levels, (H)
+    sentence_sha256: f30145fcccfdf4931c19d8430803767cf63e833531fef0b2dc4c786ad3b90470
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: uninjured controls
+    time:
+      label: 48 hours
+  notes: Single control contrast at this endpoint. Separate cohorts were assessed at other times.

@@ -1,0 +1,586 @@
+schema_version: '0.4'
+paper_id: PMC8956962
+models:
+- model_id: dmd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: exon 44 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: To address these issues, we
+    sentence_sha256: 32dcc750eb0c76509ed4deab89a1f0c30f95091acb64d2b52318cc8c13ba79dc
+contexts:
+- context_id: q
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+  model_id: dmd
+- context_id: wk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+- context_id: old
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 18 months
+  model_id: dmd
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+  model_id: dmd
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+- context_id: edl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+  model_id: dmd
+- context_id: sol
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: soleus muscle
+    id: UBERON:0001389
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+  model_id: dmd
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 5 months
+  model_id: dmd
+- context_id: aged
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 18 months
+  model_id: dmd
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+experiments:
+- experiment_id: e01
+  locator: Supplementary Figure S1B
+  assay: UNRESOLVED:serum creatine kinase activity measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure S3
+  assay: UNRESOLVED:serum creatine kinase activity measurement
+  design: cross_sectional
+  context_id: body
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 1E
+  assay: UNRESOLVED:hindlimb grip strength assay
+  design: cross_sectional
+  context_id: body
+  reported_n: at least 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 1E
+  assay: UNRESOLVED:hindlimb grip strength assay
+  design: cross_sectional
+  context_id: body
+  reported_n: at least 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 1F
+  assay: UNRESOLVED:isolated muscle contraction test
+  design: cross_sectional
+  context_id: edl
+  reported_n: at least 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 1F
+  assay: UNRESOLVED:isolated muscle contraction test
+  design: cross_sectional
+  context_id: edl
+  reported_n: at least 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 1F
+  assay: UNRESOLVED:isolated muscle contraction test
+  design: cross_sectional
+  context_id: sol
+  reported_n: at least 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 1F
+  assay: UNRESOLVED:isolated muscle contraction test
+  design: cross_sectional
+  context_id: sol
+  reported_n: at least 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure S9
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 5D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: aged
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 5D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: aged
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 3A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: wk
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e21
+  locator: Figure 3A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: wk
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e22
+  locator: Figure 3A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: wk
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e23
+  locator: Figure 3A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: wk
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e24
+  locator: Figure 3D
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e25
+  locator: Figure 3D
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e26
+  locator: Figure 6A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e27
+  locator: Figure 6A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e28
+  locator: Figure 6A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e29
+  locator: Figure 6A
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e30
+  locator: Figure 3C
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: wk
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e31
+  locator: Figure 3F
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e32
+  locator: Figure 3D
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e33
+  locator: Figure 6C
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e34
+  locator: Figure 6C
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e35
+  locator: Figure 6C
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles
+- experiment_id: e36
+  locator: Figure 6C
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: old
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE180771
+  datasets:
+  - dataset_id: GSE180771
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Mouse quadriceps expression profiles

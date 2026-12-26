@@ -1,0 +1,209 @@
+schema_version: '0.4'
+paper_id: PMC9065050
+models:
+- model_id: mps
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Idua
+      id: ENSMUSG00000033540
+    detail: homozygous nonsense mutation
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mucopolysaccharidosis type 1
+      id: MONDO:0001586
+    short_anchor: The recipient mice are in
+    sentence_sha256: 09d8bbb11613cbeee0e10f14ae5dd582d205eaf9714b89ab7650946dd0196fd8
+contexts:
+- context_id: ur
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 28 weeks
+  model_id: mps
+  strain_or_population: NSG-MPSI
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: mps
+  strain_or_population: NSG-MPSI
+- context_id: sp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spleen
+    id: UBERON:0002106
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: mps
+  strain_or_population: NSG-MPSI
+- context_id: br
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: mps
+  strain_or_population: NSG-MPSI
+- context_id: pc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebellum
+    id: UBERON:0002037
+  cell_type:
+  - kind: cell_type
+    label: Purkinje cell
+    id: CL:0000121
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: mps
+  strain_or_population: NSG-MPSI
+experiments:
+- experiment_id: e01
+  locator: Figure 3D
+  assay: UNRESOLVED:colorimetric glycosaminoglycan assay
+  design: cross_sectional
+  context_id: ur
+  reported_n: 7 affected and 6 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3E
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ur
+  reported_n: 7 affected and 6 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3E
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ur
+  reported_n: 7 affected and 6 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3E
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ur
+  reported_n: 7 affected and 6 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Figure S7
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ur
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure S7
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: ur
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3G
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: sp
+  reported_n: 3 affected and 7 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3G
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: sp
+  reported_n: 3 affected and 7 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3G
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: sp
+  reported_n: 3 affected and 7 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Figure S7
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: sp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure S7
+  assay: OBI:0003930
+  design: cross_sectional
+  context_id: sp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3F
+  assay: UNRESOLVED:colorimetric glycosaminoglycan assay
+  design: cross_sectional
+  context_id: liv
+  reported_n: 5 affected and 6 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4B
+  assay: UNRESOLVED:colorimetric glycosaminoglycan assay
+  design: cross_sectional
+  context_id: br
+  reported_n: 5 affected and 6 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 4C–D
+  assay: UNRESOLVED:toluidine blue histology
+  design: cross_sectional
+  context_id: pc
+  reported_n: 3 affected and 2 unaffected
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
