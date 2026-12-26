@@ -1,0 +1,163 @@
+schema_version: '0.4'
+paper_id: PMC5645412
+models: []
+contexts:
+- context_id: hela
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: HeLa
+    id: CVCL_0030
+- context_id: ost
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: U2OS
+    id: CVCL_0042
+experiments:
+- experiment_id: ip
+  locator: Figure 1e
+  assay: OBI:0001700
+  context_id: hela
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ipC
+  locator: Figure 1e
+  assay: OBI:0001700
+  context_id: hela
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Camptothecin
+      id: CHEBI:27656
+    delivery:
+      mode: in_culture
+- experiment_id: ab
+  locator: Figure 3f
+  assay: OBI:0000854
+  context_id: ost
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+    delivery:
+      mode: in_culture
+- experiment_id: chrom
+  locator: Figure 7a-b
+  assay: OBI:0003854
+  context_id: hela
+  design: controlled_laboratory_experiment
+  reported_n: Two independent experiments of at least 50 metaphases each
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+    delivery:
+      mode: in_culture
+- experiment_id: survc
+  locator: Figure 7c
+  assay: UNRESOLVED:colony formation assay
+  context_id: hela
+  design: controlled_laboratory_experiment
+  reported_n: Three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+    delivery:
+      mode: in_culture
+- experiment_id: survd
+  locator: Figure 7d
+  assay: UNRESOLVED:colony formation assay
+  context_id: hela
+  design: controlled_laboratory_experiment
+  reported_n: Three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+    delivery:
+      mode: in_culture
+- experiment_id: surve
+  locator: Figure 7e
+  assay: UNRESOLVED:colony formation assay
+  context_id: hela
+  design: controlled_laboratory_experiment
+  reported_n: Three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+    delivery:
+      mode: in_culture
+- experiment_id: survf
+  locator: Figure 7f
+  assay: UNRESOLVED:colony formation assay
+  context_id: hela
+  design: controlled_laboratory_experiment
+  reported_n: Three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: AUNIP
+      id: ENSG00000127423
+    delivery:
+      mode: in_culture

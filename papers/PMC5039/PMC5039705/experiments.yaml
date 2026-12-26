@@ -1,0 +1,296 @@
+schema_version: '0.4'
+paper_id: PMC5039705
+models: []
+contexts:
+- context_id: emb
+  taxon: NCBITaxon:8090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: Embryonic stages through hatching
+- context_id: ad
+  taxon: NCBITaxon:8090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: Adult
+- context_id: ov
+  taxon: NCBITaxon:8090
+  anatomy:
+  - kind: anatomy
+    label: Ovary
+    id: UBERON:0000992
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: Adult
+- context_id: te
+  taxon: NCBITaxon:8090
+  anatomy:
+  - kind: anatomy
+    label: Testis
+    id: UBERON:0000473
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: Adult
+- context_id: juv
+  taxon: NCBITaxon:8090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 1 to 30 days after hatching
+- context_id: ex
+  taxon: NCBITaxon:8090
+  anatomy:
+  - kind: anatomy
+    label: Testis
+    id: UBERON:0000473
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: Adult
+experiments:
+- experiment_id: time
+  locator: Figure 1A
+  assay: OBI:0000893
+  context_id: emb
+  design: cross_sectional
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: loc
+  locator: Figure 1B-G
+  assay: OBI:0001686
+  context_id: emb
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: early
+  locator: Figure 2F-G
+  assay: OBI:0001686
+  context_id: emb
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ad
+  locator: Figure 3A-D
+  assay: OBI:0000893
+  context_id: ad
+  design: cross_sectional
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: o
+  locator: Figure 4A-B
+  assay: OBI:0001686
+  context_id: ov
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: t
+  locator: Figure 4D
+  assay: OBI:0001686
+  context_id: te
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ra
+  locator: Figure 5A
+  assay: OBI:0000893
+  context_id: emb
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: All-trans-retinoic acid
+      id: CHEBI:15367
+    delivery:
+      mode: systemic
+- experiment_id: de
+  locator: Figure 5B
+  assay: OBI:0000893
+  context_id: emb
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: 4-(diethylamino)benzaldehyde
+      id: CHEBI:86194
+    delivery:
+      mode: systemic
+- experiment_id: juv
+  locator: Figure 6A
+  assay: OBI:0000893
+  context_id: juv
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Citral
+      id: CHEBI:23316
+    delivery:
+      mode: systemic
+- experiment_id: ova
+  locator: Figure 6B-G
+  assay: OBI:0600020
+  context_id: juv
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Citral
+      id: CHEBI:23316
+    delivery:
+      mode: systemic
+- experiment_id: exra
+  locator: Figure 7
+  assay: OBI:0000893
+  context_id: ex
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: All-trans-retinoic acid
+      id: CHEBI:15367
+    delivery:
+      mode: in_culture
+- experiment_id: exde
+  locator: Figure 7
+  assay: OBI:0000893
+  context_id: ex
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: 4-(diethylamino)benzaldehyde
+      id: CHEBI:86194
+    delivery:
+      mode: in_culture
+- experiment_id: exci
+  locator: Figure 7
+  assay: OBI:0000893
+  context_id: ex
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Citral
+      id: CHEBI:23316
+    delivery:
+      mode: in_culture
+- experiment_id: exam
+  locator: Figure 7
+  assay: OBI:0000893
+  context_id: ex
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: AM580
+      id: CHEBI:64210
+    delivery:
+      mode: in_culture
+- experiment_id: exta
+  locator: Figure 7
+  assay: OBI:0000893
+  context_id: ex
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Talarozole
+      id: CHEBI:101854
+    delivery:
+      mode: in_culture
+- experiment_id: exata
+  locator: Figure 7
+  assay: OBI:0000893
+  context_id: ex
+  design: controlled_laboratory_experiment
+  reported_n: Three separate RNA preparations reported for transcript analyses
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Talarozole
+      id: CHEBI:101854
+    delivery:
+      mode: in_culture

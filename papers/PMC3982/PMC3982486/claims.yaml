@@ -1,0 +1,547 @@
+schema_version: '0.4'
+paper_id: PMC3982486
+claims:
+- claim_id: PMC3982486.c01
+  subject:
+    kind: measured_outcome
+    label: substrate adhesion
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant keratinocytes
+  direction: decrease
+  context_id: mono
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1b
+    short_anchor: To determine recombination frequencies, we
+    sentence_sha256: 4b74d8b10e4a2e38b3717bd81e1552c492411ab1cec3de4dd55d32e79c3f7efc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: The micrographs are in panel b, although the prose points to c.
+- claim_id: PMC3982486.c02
+  subject:
+    kind: measured_outcome
+    label: cell growth
+    id: GO:0016049
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant keratinocytes
+  direction: decrease
+  context_id: mono
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1b
+    short_anchor: To determine recombination frequencies, we
+    sentence_sha256: 4b74d8b10e4a2e38b3717bd81e1552c492411ab1cec3de4dd55d32e79c3f7efc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: The micrographs are in panel b, although the prose points to c.
+- claim_id: PMC3982486.c03
+  subject:
+    kind: measured_outcome
+    label: assembled extracellular laminin-332
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: increase
+  context_id: primary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: DNA sequencing confirmed correction of
+    sentence_sha256: 158f04370b10428caf23fbad3fe986c93235943048b83001afb7e3fc666a4607
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant keratinocytes
+- claim_id: PMC3982486.c04
+  subject:
+    kind: protein
+    label: LAMA3
+    taxon: NCBITaxon:9606
+    id: ENSG00000053747
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: extracellular matrix around corrected keratinocytes
+  direction: present
+  context_id: primary
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: To determine whether our corrected
+    sentence_sha256: 8d6f8ca38b851e43115eba092de72c6aee1931fe2bc73bb760bc23b74a7e257f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3982486.c05
+  subject:
+    kind: protein
+    label: Laminin_332
+    id: FPLX:Laminin_332
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: extracellular matrix around corrected keratinocytes
+  direction: present
+  context_id: primary
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: To determine whether our corrected
+    sentence_sha256: 8d6f8ca38b851e43115eba092de72c6aee1931fe2bc73bb760bc23b74a7e257f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3982486.c06
+  subject:
+    kind: measured_outcome
+    label: epidermal blistering
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: To determine if targeted primary
+    sentence_sha256: a1d5377062c9839c91f875c904a28a6e8bace48d03a62db8d92c862cb7465eed
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant keratinocytes
+  notes: The separation seen in the mutant culture was reversed.
+- claim_id: PMC3982486.c07
+  subject:
+    kind: measured_outcome
+    label: laminin alpha-3 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Immunofluorescence staining showed that corrected
+    sentence_sha256: 22c5684419be93d593aeef3e884818d7d68cfffc0f0fd7905500ec60166c38c4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c08
+  subject:
+    kind: measured_outcome
+    label: laminin-332 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Immunofluorescence staining showed that corrected
+    sentence_sha256: 22c5684419be93d593aeef3e884818d7d68cfffc0f0fd7905500ec60166c38c4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c09
+  subject:
+    kind: measured_outcome
+    label: integrin alpha-6 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mutant keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c10
+  subject:
+    kind: measured_outcome
+    label: integrin alpha-6 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c11
+  subject:
+    kind: measured_outcome
+    label: keratin-14 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mutant keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c12
+  subject:
+    kind: measured_outcome
+    label: keratin-14 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c13
+  subject:
+    kind: measured_outcome
+    label: keratin-10 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mutant keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c14
+  subject:
+    kind: measured_outcome
+    label: keratin-10 staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Qualitative immunostaining comparison.
+- claim_id: PMC3982486.c15
+  subject:
+    kind: measured_outcome
+    label: epidermal stratification
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected keratinocytes
+  direction: 'null'
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Staining with the differentiation markers
+    sentence_sha256: d9b48c31e348911bc90f9885372eccbd2ce6de76cee94d487df2e700e4fce11c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC3982486.c16
+  subject:
+    kind: measured_outcome
+    label: epidermal stratification
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected grafts
+  direction: 'null'
+  context_id: graft
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: To test if the primary
+    sentence_sha256: 576dca9e45df656e10a86c5f81de1cb2fac165071fb0dc98148c1154e4726bcc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: normal control grafts
+    time:
+      label: 5 weeks
+- claim_id: PMC3982486.c17
+  subject:
+    kind: measured_outcome
+    label: continuity of dermal-epidermal junction staining
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected grafts
+  direction: 'null'
+  context_id: graft
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: To test if the primary
+    sentence_sha256: 576dca9e45df656e10a86c5f81de1cb2fac165071fb0dc98148c1154e4726bcc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: normal control grafts
+    time:
+      label: 5 weeks
+- claim_id: PMC3982486.c18
+  subject:
+    kind: measured_outcome
+    label: missing basement membrane zone
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutant grafts
+  direction: present
+  context_id: graft
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: By contrast, mutant grafts lacked
+    sentence_sha256: 3ef683ef2a6a49d78de79309a59d184be6eb1211f3230f6b38bd8c86d5682946
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3982486.c19
+  subject:
+    kind: measured_outcome
+    label: early tissue sloughing
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: mutant grafts
+  direction: present
+  context_id: graft
+  asserted_strength: descriptive
+  author_certainty: suggested
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, graft viability
+    short_anchor: By contrast, mutant grafts lacked
+    sentence_sha256: 3ef683ef2a6a49d78de79309a59d184be6eb1211f3230f6b38bd8c86d5682946
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Qualitative tendency only.
+- claim_id: PMC3982486.c20
+  subject:
+    kind: protein
+    label: LAMA3
+    taxon: NCBITaxon:9606
+    id: ENSG00000053747
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: anchoring filaments of corrected grafts
+  direction: present
+  context_id: graft
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b-c
+    short_anchor: Immunoelectron micrographs of grafted skin
+    sentence_sha256: faf357a0a7ddcf33b4ac5cc103fe034ec79e0fe5e54baf5b0495c2981ee0d1e3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC3982486.c21
+  subject:
+    kind: measured_outcome
+    label: normal basement membrane ultrastructure
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: corrected grafts
+  direction: present
+  context_id: graft
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b-c
+    short_anchor: Immunoelectron micrographs of grafted skin
+    sentence_sha256: faf357a0a7ddcf33b4ac5cc103fe034ec79e0fe5e54baf5b0495c2981ee0d1e3
+  significance: not_tested
+  claim_type: qualitative_result

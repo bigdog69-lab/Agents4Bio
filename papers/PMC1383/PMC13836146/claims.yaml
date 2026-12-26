@@ -1,0 +1,404 @@
+schema_version: '0.4'
+paper_id: PMC13836146
+claims:
+- claim_id: PMC13836146.c01
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: body
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: f4206baf82eabfbeb5b23ec800efbb2abed16b30172d006ef4ad52abd339265d
+    short_anchor: trend towards reduced body mass
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant longitudinal difference despite a lower trend during the first 90 days.
+- claim_id: PMC13836146.c02
+  subject:
+    kind: measured_outcome
+    label: serum glucose concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The treated mean exceeded the reference range at week 26.
+- claim_id: PMC13836146.c03
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13836146.c04
+  subject:
+    kind: measured_outcome
+    label: serum creatinine concentration
+    id: OBA:2050096
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13836146.c05
+  subject:
+    kind: measured_outcome
+    label: serum alkaline phosphatase activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13836146.c06
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13836146.c07
+  subject:
+    kind: measured_outcome
+    label: serum albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: One treated sample was unavailable for these two analytes.
+- claim_id: PMC13836146.c08
+  subject:
+    kind: measured_outcome
+    label: serum cholesterol concentration
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: serum
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 1b22dfe17aefa49b6ecfdf4c7901e1f93f265903c72cc8573c7d51310b707f9e
+    short_anchor: mean serum glucose concentration
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: One treated sample was unavailable for these two analytes.
+- claim_id: PMC13836146.c09
+  subject:
+    kind: measured_outcome
+    label: cardiac tissue abnormalities
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: cardiac
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 9f254f6d65dcddeb7c2353baea08ae0d254cd2ebf5cac38e2fd3c9206735d199
+    short_anchor: significant histopathological abnormalities
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_tested
+  notes: No significant abnormalities reported in either group.
+- claim_id: PMC13836146.c10
+  subject:
+    kind: measured_outcome
+    label: quadriceps abnormalities
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 8874f266a0b629637a8810bccf9b477ae7f266d0aaac302e3702383c151464e4
+    short_anchor: no significant histopathological abnormalities
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_tested
+  notes: No significant abnormalities reported in either group.
+- claim_id: PMC13836146.c11
+  subject:
+    kind: measured_outcome
+    label: attributable liver injury
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 2b4feef1fe017a361775522581178c050bec96fe207caab9dded1ab3175543e0
+    short_anchor: single hepatocyte necrosis
+  comparison:
+    type: two_group
+    comparator:
+      label: saline-treated emerin-deficient mice
+  significance: not_tested
+  notes: Rare or mild findings in both groups interpreted as background.
+- claim_id: PMC13836146.c12
+  subject:
+    kind: measured_outcome
+    label: Gm12250 transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated emerin deficiency
+  direction: decrease
+  context_id: rna
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: b8b97486e5fe7344d1723d262dd9b3baa0bc026731f81b3310a3a72af410a20a
+    short_anchor: Only two genes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.011097
+  notes: Adjusted P value as printed, log2 fold change -1.32.
+- claim_id: PMC13836146.c13
+  subject:
+    kind: measured_outcome
+    label: Gm12185 transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: untreated emerin deficiency
+  direction: decrease
+  context_id: rna
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: b8b97486e5fe7344d1723d262dd9b3baa0bc026731f81b3310a3a72af410a20a
+    short_anchor: Only two genes
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.041729
+  notes: Adjusted P value as printed, log2 fold change -1.04.
+- claim_id: PMC13836146.c14
+  subject:
+    kind: measured_outcome
+    label: Gm12185 transcript abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated emerin-deficient mice
+  direction: increase
+  context_id: rna
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: d34cf790c7ea76f145708d22ec23255c9c9de0ffff79ec7dc9d7042e70af78ce
+    short_anchor: downregulated in hearts
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated emerin-deficient mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true

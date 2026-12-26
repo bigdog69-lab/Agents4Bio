@@ -1,0 +1,430 @@
+schema_version: '0.4'
+paper_id: PMC13587475
+claims:
+- claim_id: PMC13587475.c01
+  subject:
+    kind: measured_outcome
+    label: histopathological injury score
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: increase
+  context_id: acute
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 1F
+    sentence_sha256: 7917bbdf4f0519efc8c0a03efa2df4c46025143b54ec0ace0816b05077b29c63
+    short_anchor: quantification of histopathological score
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC13587475.c02
+  subject:
+    kind: measured_outcome
+    label: neuronal swelling and tissue disorganization
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: increase
+  context_id: acute
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: 6139c32b4b68a9a836a013fadd6f866f41c2274028637b3238f67148e07086c1
+    short_anchor: typical histopathological changes
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13587475.c03
+  subject:
+    kind: measured_outcome
+    label: surviving peri-infarct neuron fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: acute
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 1H
+    sentence_sha256: 023407dde0de702dd2ac00e46767e957a028d145b1f102bb5df4fcfdd172e30e
+    short_anchor: surviving neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC13587475.c04
+  subject:
+    kind: measured_outcome
+    label: area of overlapping PSD95 and synaptophysin puncta
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: acute
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3H
+    sentence_sha256: 4fbbbd259a4f27f551459183a859aeef761ae53f335a2332f5c4c47267be2228
+    short_anchor: peri-infarct cortex
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Synaptic marker colocalization relative to sham.
+- claim_id: PMC13587475.c05
+  subject:
+    kind: measured_outcome
+    label: survival through day 21
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: 'null'
+  context_id: recovery
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4B
+    sentence_sha256: 080ee4b019313bf10e03eaa750b2cd41b78f8add1622260a309615f4a38b73d2
+    short_anchor: Survival curve
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Both curves remain at 100%. No pairwise probability is indicated.
+- claim_id: PMC13587475.c06
+  subject:
+    kind: measured_outcome
+    label: brain tissue loss
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: increase
+  context_id: recovery
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4D
+    sentence_sha256: 55e2efcafd8f7e9d3e28f0649f0564684849e96d609d2d3a6955da5616ef5641
+    short_anchor: tissue loss and surviving neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Numerical increase at day 21. Panel D provides no pairwise test result.
+- claim_id: PMC13587475.c07
+  subject:
+    kind: measured_outcome
+    label: surviving peri-infarct neuron fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4E
+    sentence_sha256: 55e2efcafd8f7e9d3e28f0649f0564684849e96d609d2d3a6955da5616ef5641
+    short_anchor: tissue loss and surviving neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Day 21.
+- claim_id: PMC13587475.c08
+  subject:
+    kind: measured_outcome
+    label: regional cerebral blood flow relative to baseline
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4G
+    sentence_sha256: 48c8f929188fc11f5fb2eb90c9f3819615dbd38fcbbcffd003bd61ebeb7ab503
+    short_anchor: different time points
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Control-background stroke cohort immediately after stroke.
+- claim_id: PMC13587475.c09
+  subject:
+    kind: measured_outcome
+    label: regional cerebral blood flow relative to baseline
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4G
+    sentence_sha256: 48c8f929188fc11f5fb2eb90c9f3819615dbd38fcbbcffd003bd61ebeb7ab503
+    short_anchor: different time points
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Control-background stroke cohort at day 21.
+- claim_id: PMC13587475.c10
+  subject:
+    kind: measured_outcome
+    label: adhesive removal latency
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: increase
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4H
+    sentence_sha256: 2ce82edc1f93105983e42f40c0d8966e40262abec9c3a4e09d8fde671e2d8ea0
+    short_anchor: Neurological functions
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Only the control-background stroke versus sham contrast, days 3, 7, 14 and 21.
+- claim_id: PMC13587475.c11
+  subject:
+    kind: measured_outcome
+    label: left paw contact fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4I
+    sentence_sha256: 2ce82edc1f93105983e42f40c0d8966e40262abec9c3a4e09d8fde671e2d8ea0
+    short_anchor: Neurological functions
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Only the control-background stroke versus sham contrast, days 3, 7, 14 and 21.
+- claim_id: PMC13587475.c12
+  subject:
+    kind: measured_outcome
+    label: time on rotarod
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: decrease
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4J
+    sentence_sha256: 2ce82edc1f93105983e42f40c0d8966e40262abec9c3a4e09d8fde671e2d8ea0
+    short_anchor: Neurological functions
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Only the control-background stroke versus sham contrast, day 7.
+- claim_id: PMC13587475.c13
+  subject:
+    kind: measured_outcome
+    label: left foot fault rate
+  predicate: differs_between
+  object:
+    kind: disease
+    label: ischemic stroke
+    id: MONDO:1060198
+  direction: increase
+  context_id: recovery
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4K
+    sentence_sha256: 2ce82edc1f93105983e42f40c0d8966e40262abec9c3a4e09d8fde671e2d8ea0
+    short_anchor: Neurological functions
+  comparison:
+    type: two_group
+    comparator:
+      label: sham group on the same control background
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Only the control-background stroke versus sham contrast, days 3, 7, 14 and 21.
