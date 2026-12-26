@@ -1,0 +1,477 @@
+schema_version: '0.4'
+paper_id: PMC9941048
+models:
+- model_id: rq
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Myh6
+      id: ENSMUSG00000040752
+    detail: heterozygous R403Q
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hypertrophic cardiomyopathy
+      id: MONDO:0005045
+    short_anchor: R403Q-129SvEv male mice develop LVH
+    sentence_sha256: f9cda7bba5817a01d3103d3d07e2550ce061e3d52ccd905a4fbfd6f89ec5858b
+contexts:
+- context_id: sv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 14–34 weeks
+  model_id: rq
+  strain_or_population: 129SvEv
+- context_id: svf
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 34 weeks
+  model_id: rq
+  strain_or_population: 129SvEv
+- context_id: hy
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 8–32 weeks
+  model_id: rq
+  strain_or_population: 129SvEv/S4
+- context_id: hm
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8–32 weeks
+  model_id: rq
+  strain_or_population: 129SvEv/S4
+- context_id: hmf
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 32 weeks
+  model_id: rq
+  strain_or_population: 129SvEv/S4
+- context_id: li
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: rq
+- context_id: lu
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: rq
+- context_id: sy
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: rq
+experiments:
+- experiment_id: e01
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 10 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e02
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 6 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e03
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e04
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 12 versus 11
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e05
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 10 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e06
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 10 versus 11
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e07
+  locator: Figure 3a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 3
+- experiment_id: e08
+  locator: Figure 4c
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 5 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e09
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 10 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e10
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 6 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e11
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e12
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 12 versus 11
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e13
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 10 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e14
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 10 versus 11
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e15
+  locator: Figure 3a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 3
+- experiment_id: e16
+  locator: Figure 4c
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 5 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e17
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 10 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e18
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 6 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e19
+  locator: Figure 2a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e20
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 12 versus 11
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e21
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 10 versus 12
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e22
+  locator: Figure 2b
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hy
+  reported_n: 10 versus 11
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e23
+  locator: Figure 3a
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: hm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 3
+- experiment_id: e24
+  locator: Figure 4c
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 5 versus 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e25
+  locator: Figure 4c
+  assay: UNRESOLVED:echocardiography
+  design: prospective_cohort
+  context_id: sv
+  reported_n: 5 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e26
+  locator: Figure 2c
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: svf
+  reported_n: 6 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e27
+  locator: Figure 2c
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: svf
+  reported_n: 6 treated, wild-type count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 2
+- experiment_id: e28
+  locator: Extended Data Figure 3
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: svf
+  reported_n: 4 untreated, wild-type count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 3b
+  assay: UNRESOLVED:Masson trichrome staining
+  design: cross_sectional
+  context_id: hmf
+  reported_n: 3 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 3
+- experiment_id: e30
+  locator: Results, Figure 3 cohort
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: hm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Results, Figure 3 cohort
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: hm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Results, Figure 3 cohort
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: hm
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Extended Data Figure 5
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: li
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Extended Data Figure 5
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: lu
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Supplementary Table 2
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: sy
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 2
+- experiment_id: e36
+  locator: Supplementary Table 2
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: sy
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 2
+- experiment_id: e37
+  locator: Supplementary Table 2
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: sy
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 2

@@ -1,0 +1,631 @@
+schema_version: '0.4'
+paper_id: PMC9445023
+claims:
+- claim_id: PMC9445023.c01
+  subject:
+    kind: measured_outcome
+    label: hepatic iron staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Hfe mutant mice
+  direction: increase
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Wt (129S6/SvEvTac) 0.04088 ± 0.0046,
+    sentence_sha256: ee9d2812b1f4a421514fe1e6acd2b7efb1e4ea456abc6cd86f64242ad01a2e36
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    mean: 0.3102
+    sem: 0.08446
+    reference_mean: 0.04088
+    reference_sem: 0.0046
+    units: staining intensity
+    p_value: 0.0043
+- claim_id: PMC9445023.c02
+  subject:
+    kind: measured_outcome
+    label: transferrin saturation measurement
+    id: EFO:0006333
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Hfe mutant mice
+  direction: increase
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: WT (129S6/SvEvTac) 34.04 ± 2.639,
+    sentence_sha256: 12c9c04c76ab7a2a110c1944fb6faa591fefd12b3dc5f0571e266e6152ead476
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+    time:
+      label: 60 weeks
+  reported_stats:
+    mean: 75
+    sem: 6.116
+    reference_mean: 34.04
+    reference_sem: 2.639
+    units: '%'
+    p_value: 0.0003
+- claim_id: PMC9445023.c03
+  subject:
+    kind: measured_outcome
+    label: unsaturated iron binding capacity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Hfe mutant mice
+  direction: decrease
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: WT (129S6/SvEvTac) 54.89 ± 3.054,
+    sentence_sha256: f64febc8021bd2db598597738776adb91a7ec3977dd46f083a88e836824890a1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+    time:
+      label: 60 weeks
+  reported_stats:
+    mean: 18.77
+    sem: 4.742
+    reference_mean: 54.89
+    reference_sem: 3.054
+    units: µmol/L
+    p_value: 0.0002
+  notes: Numerical caption and plot show lower values despite the Results sentence describing higher binding capacity.
+- claim_id: PMC9445023.c04
+  subject:
+    kind: measured_outcome
+    label: hepatic non-heme iron
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Hfe mutant mice
+  direction: increase
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: WT (129S6/SvEvTac) 0.8636 ± 0.06055,
+    sentence_sha256: 3e2f39276406adc702d72fec88720d8e7aafdba0de16911157150725722cd2bf
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    mean: 3.093
+    sem: 0.4745
+    reference_mean: 0.8636
+    reference_sem: 0.06055
+    units: µg/mg
+    p_value: 0.0004
+- claim_id: PMC9445023.c05
+  subject:
+    kind: measured_outcome
+    label: serum hepcidin amount
+    id: OBA:2050089
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Hfe mutant mice
+  direction: decrease
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: WT (129S6/SvEvTac) 433.3 ± 37.13,
+    sentence_sha256: d6732077cea84a2fe58d544c44aeb2ad67958d9f7466da6e523d7795aa9ecc79
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    mean: 272.8
+    sem: 35.6
+    reference_mean: 433.3
+    reference_sem: 37.13
+    units: ng/mL
+    p_value: 0.0183
+- claim_id: PMC9445023.c06
+  subject:
+    kind: measured_outcome
+    label: liver fibrosis
+    id: MP:0003333
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: Hfe mutant mice
+  direction: absent
+  context_id: l
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: 2B), without developing liver fibrosis.
+    sentence_sha256: d33ffccd56b2ced913aaa5d0d379da404e16c2f716eb4909256efe297cf9b44c
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9445023.c07
+  subject:
+    kind: measured_outcome
+    label: transferrin saturation measurement
+    id: EFO:0006333
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 3
+  direction: decrease
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: TS% Day 28 85.80 ±
+    sentence_sha256: fa88fdbc49877beb24a9a79353e4d99120be3c015ca4c521a7e2e0bece827a9a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort at day 28
+    time:
+      label: day 112
+  reported_stats:
+    mean: 70.21
+    sem: 3.29
+    reference_mean: 85.8
+    reference_sem: 3.731
+    units: '%'
+    p_value: 0.0106
+- claim_id: PMC9445023.c08
+  subject:
+    kind: measured_outcome
+    label: transferrin saturation measurement
+    id: EFO:0006333
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mutant control mice
+  direction: 'null'
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In contrast, these parameters remained
+    sentence_sha256: bb01d3d25b67a886df937ebb9cfeff70d97be5817aa318c09df40315795ab6dc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort at day 28
+    time:
+      label: day 112
+- claim_id: PMC9445023.c09
+  subject:
+    kind: measured_outcome
+    label: unsaturated iron binding capacity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 3
+  direction: increase
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: 'UIBC Day 28: 8.700 ±'
+    sentence_sha256: a27334c5a399f1bf27b09889928a568935c1744c4a435ff8b7cd661c0e9273f0
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort at day 28
+    time:
+      label: day 112
+  reported_stats:
+    mean: 22.84
+    sem: 3.798
+    reference_mean: 8.7
+    reference_sem: 2.852
+    units: µmol/L
+    p_value: 0.0147
+- claim_id: PMC9445023.c10
+  subject:
+    kind: measured_outcome
+    label: unsaturated iron binding capacity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mutant control mice
+  direction: 'null'
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In contrast, these parameters remained
+    sentence_sha256: bb01d3d25b67a886df937ebb9cfeff70d97be5817aa318c09df40315795ab6dc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort at day 28
+    time:
+      label: day 112
+- claim_id: PMC9445023.c11
+  subject:
+    kind: measured_outcome
+    label: serum hepcidin amount
+    id: OBA:2050089
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 3
+  direction: increase
+  context_id: sr
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: 'AAV8 Split vector: 451.7 ±'
+    sentence_sha256: 8a344e1b439201df94f3625f46cf5711ebd4872908001a9e6c6958427272d3ef
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant control mice
+    time:
+      label: endpoint
+  reported_stats:
+    mean: 451.7
+    sem: 54.06
+    reference_mean: 254.2
+    reference_sem: 33.45
+    units: ng/mL
+    p_value: 0.0199
+- claim_id: PMC9445023.c12
+  subject:
+    kind: measured_outcome
+    label: hepatic iron staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 3
+  direction: decrease
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    short_anchor: 'AAV8 Split vector: 0.1909 ±'
+    sentence_sha256: e7fd434d696cdb0eef7c2f1f9277c99e39cdf178077687c49fb72e3ac740fae8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant control mice
+    time:
+      label: 4 months
+  reported_stats:
+    mean: 0.1909
+    sem: 0.02375
+    reference_mean: 0.4191
+    reference_sem: 0.0925
+    units: staining intensity
+    p_value: 0.0251
+- claim_id: PMC9445023.c13
+  subject:
+    kind: measured_outcome
+    label: normal liver architecture
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 3
+  direction: present
+  context_id: l
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    short_anchor: Prussian Blue staining of representative
+    sentence_sha256: 2a9e6be9c2aea42bfe4bbe847b1a46a9dfb91f14c959f4c83b4035aeaa4fa184
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9445023.c14
+  subject:
+    kind: measured_outcome
+    label: hepatic iron staining intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 4
+  direction: decrease
+  context_id: l
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: 'AAV8 Split vector: 0.1088 ±'
+    sentence_sha256: 24e3d33f2b2c59fcef791b63443400e91018f80ac3a26e7f06c92e12c86b5ac1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant control mice
+    time:
+      label: 4 months
+  reported_stats:
+    mean: 0.1088
+    sem: 0.02585
+    reference_mean: 0.3586
+    reference_sem: 0.07858
+    units: staining intensity
+    p_value: 0.0049
+- claim_id: PMC9445023.c15
+  subject:
+    kind: measured_outcome
+    label: normal liver architecture
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 4
+  direction: present
+  context_id: l
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: 4A, B) as well as
+    sentence_sha256: ea31b7eceadaff611fd69a111ee79054e02d2544f879123b225f089b6d1ed571
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9445023.c16
+  subject:
+    kind: measured_outcome
+    label: expression of upregulated hepatic gene set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: iron-overloaded control mice
+  direction: increase
+  context_id: hep
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: More precisely, iron supplementation has
+    sentence_sha256: 2fa34cecbfde3740c179a42f7dbd31cde096b985040ef07611f7fae43bd22a14
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant reference mice without iron loading
+  reported_stats:
+    gene_count: 1514
+- claim_id: PMC9445023.c17
+  subject:
+    kind: measured_outcome
+    label: expression of downregulated hepatic gene set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: iron-overloaded control mice
+  direction: decrease
+  context_id: hep
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: More precisely, iron supplementation has
+    sentence_sha256: 2fa34cecbfde3740c179a42f7dbd31cde096b985040ef07611f7fae43bd22a14
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant reference mice without iron loading
+  reported_stats:
+    gene_count: 1579
+- claim_id: PMC9445023.c18
+  subject:
+    kind: measured_outcome
+    label: expression of upregulated hepatic gene set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 4
+  direction: increase
+  context_id: hep
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: However, upon high-dose treatment with
+    sentence_sha256: c339d63d021000fcc23f06b713444a4390c72c0c63240700b08d22e24ea21b08
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant reference mice without iron loading
+  reported_stats:
+    gene_count: 540
+- claim_id: PMC9445023.c19
+  subject:
+    kind: measured_outcome
+    label: expression of downregulated hepatic gene set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 4
+  direction: decrease
+  context_id: hep
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: However, upon high-dose treatment with
+    sentence_sha256: c339d63d021000fcc23f06b713444a4390c72c0c63240700b08d22e24ea21b08
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant reference mice without iron loading
+  reported_stats:
+    gene_count: 435
+- claim_id: PMC9445023.c20
+  subject:
+    kind: measured_outcome
+    label: global expression profile
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutants in Figure 4
+  direction: 'null'
+  context_id: hep
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: 4F), where AAV8_ABE7.10-treated animals, which
+    sentence_sha256: 06220a55d07b08c96f4c8d8292665bb96fa3d1044025f6523c2e08801d184aa3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant reference mice without iron loading
+  notes: Qualitative PCA similarity. Sex also separated samples.
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC9445023.c03
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 2D
+    short_anchor: Furthermore, the mice showed a
+    sentence_sha256: deada5f3221a4d96ba54eb5ee45fa73bb62227825b33f2e5f5d926c6085cacec
+  - locator:
+      section: Results
+      figure_or_table: Figure 2D
+    short_anchor: WT (129S6/SvEvTac) 54.89 ± 3.054,
+    sentence_sha256: f64febc8021bd2db598597738776adb91a7ec3977dd46f083a88e836824890a1

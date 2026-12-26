@@ -1,0 +1,297 @@
+schema_version: '0.4'
+paper_id: PMC9445023
+models:
+- model_id: hh
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Hfe
+      id: ENSMUSG00000006611
+    detail: C282Y model
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemochromatosis type 1
+      id: MONDO:0021001
+    short_anchor: '# In vivo adenine base'
+    sentence_sha256: 59ce2baa51fb3229924f0031042296f14ea3f37f496e7a13122011f605c2fc10
+contexts:
+- context_id: l
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: adult
+  model_id: hh
+  strain_or_population: 129-Hfe mutant
+- context_id: sr
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: adult
+  model_id: hh
+  strain_or_population: 129-Hfe mutant
+- context_id: hep
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type:
+  - kind: cell_type
+    label: hepatocyte
+    id: CL:0000182
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 4 months of follow-up
+  model_id: hh
+  strain_or_population: 129-Hfe mutant
+experiments:
+- experiment_id: e01
+  locator: Figure 2B
+  assay: UNRESOLVED:Prussian blue histology
+  design: cross_sectional
+  context_id: l
+  reported_n: 12
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 2C
+  assay: UNRESOLVED:serum iron binding assay
+  design: cross_sectional
+  context_id: sr
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 2D
+  assay: UNRESOLVED:serum iron binding assay
+  design: cross_sectional
+  context_id: sr
+  reported_n: 6 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e04
+  locator: Figure 2E
+  assay: UNRESOLVED:non-heme iron assay
+  design: cross_sectional
+  context_id: l
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 2F
+  assay: OBI:0000661
+  design: cross_sectional
+  context_id: sr
+  reported_n: 4 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e06
+  locator: Figure 2B
+  assay: UNRESOLVED:hepatic histopathology
+  design: cross_sectional
+  context_id: l
+  reported_n: 12
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 3D
+  assay: UNRESOLVED:serum iron binding assay
+  design: prospective_cohort
+  context_id: sr
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e08
+  locator: Figure 3D
+  assay: UNRESOLVED:serum iron binding assay
+  design: prospective_cohort
+  context_id: sr
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e09
+  locator: Figure 3E
+  assay: UNRESOLVED:serum iron binding assay
+  design: prospective_cohort
+  context_id: sr
+  reported_n: 7 versus 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 3E
+  assay: UNRESOLVED:serum iron binding assay
+  design: prospective_cohort
+  context_id: sr
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e11
+  locator: Figure 3F
+  assay: OBI:0000661
+  design: cross_sectional
+  context_id: sr
+  reported_n: 10 versus 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e12
+  locator: Figure 3G
+  assay: UNRESOLVED:Prussian blue histology
+  design: cross_sectional
+  context_id: l
+  reported_n: 13
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e13
+  locator: Figure 3G
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: l
+  reported_n: representative sections
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e14
+  locator: Figure 4C
+  assay: UNRESOLVED:Prussian blue histology
+  design: cross_sectional
+  context_id: l
+  reported_n: 17
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e15
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: l
+  reported_n: representative sections
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_32906_MOESM6_ESM.xlsx
+- experiment_id: e16
+  locator: Figure 4E
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: hep
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: CRA011170
+  datasets:
+  - dataset_id: CRA011170
+    repository: Genome Sequence Archive
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Hepatocyte expression data
+- experiment_id: e17
+  locator: Figure 4E
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: hep
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: CRA011170
+  datasets:
+  - dataset_id: CRA011170
+    repository: Genome Sequence Archive
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Hepatocyte expression data
+- experiment_id: e18
+  locator: Figure 4E
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: hep
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: CRA011170
+  datasets:
+  - dataset_id: CRA011170
+    repository: Genome Sequence Archive
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Hepatocyte expression data
+- experiment_id: e19
+  locator: Figure 4E
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: hep
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: CRA011170
+  datasets:
+  - dataset_id: CRA011170
+    repository: Genome Sequence Archive
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Hepatocyte expression data
+- experiment_id: e20
+  locator: Figure 4F
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: hep
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: CRA011170
+  datasets:
+  - dataset_id: CRA011170
+    repository: Genome Sequence Archive
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Hepatocyte expression data
