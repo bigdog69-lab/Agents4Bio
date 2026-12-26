@@ -1,0 +1,209 @@
+schema_version: '0.4'
+paper_id: PMC12804732
+models:
+- model_id: rett
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Mecp2
+      id: ENSMUSG00000031393
+    detail: heterozygous loss of function
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Rett syndrome
+      id: MONDO:0010726
+    short_anchor: To assess if targeted DNA
+    sentence_sha256: da722b8afb4cf5d8bd86c6e9fff76a927d51badeb3cc134d144dcbcd4c9811ad
+contexts:
+- context_id: liv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 6 to 8 weeks at entry
+  strain_or_population: C57BL/6 background
+- context_id: ser
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 6 to 8 weeks at entry
+  strain_or_population: C57BL/6 background
+- context_id: rett
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: postnatal
+  model_id: rett
+experiments:
+- experiment_id: e01
+  locator: Figure 3H
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: 7 vs 6 mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 3I-J
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: liv
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 3H
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: liv
+  reported_n: 7 vs 6 mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e04
+  locator: Figure 3L
+  assay: UNRESOLVED:serum protein measurement
+  design: cross_sectional
+  context_id: ser
+  reported_n: 6 vs 5 mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 3L
+  assay: UNRESOLVED:serum protein measurement
+  design: cross_sectional
+  context_id: ser
+  reported_n: 6 vs 5 mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e06
+  locator: Figure 3K
+  assay: UNRESOLVED:serum lipid assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 9 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 3K
+  assay: UNRESOLVED:serum lipid assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 9 animals
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e08
+  locator: Figure 3K
+  assay: UNRESOLVED:serum lipid assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: 9 animals
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e09
+  locator: Supplementary Figure S3A-D
+  assay: UNRESOLVED:serum lipid assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e10
+  locator: Supplementary Figure S3A-D
+  assay: UNRESOLVED:serum lipid assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e11
+  locator: Supplementary Figure S3A-D
+  assay: UNRESOLVED:serum lipid assay
+  design: prospective_cohort
+  context_id: ser
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e12
+  locator: Figure 5H-I
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rett
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e13
+  locator: Figure 5J
+  assay: OBI:0000916
+  design: cross_sectional
+  context_id: rett
+  reported_n: 6 vs 5 animals
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e14
+  locator: Figure 5K
+  assay: OBI:0000916
+  design: cross_sectional
+  context_id: rett
+  reported_n: 6 vs 5 animals
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx
+- experiment_id: e15
+  locator: Figure 5L
+  assay: OBI:0000916
+  design: cross_sectional
+  context_id: rett
+  reported_n: 6 vs 5 animals
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2025_67222_MOESM16_ESM.xlsx

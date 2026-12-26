@@ -1,0 +1,821 @@
+schema_version: '0.4'
+paper_id: PMC13547231
+claims:
+- claim_id: PMC13547231.c01
+  subject:
+    kind: measured_outcome
+    label: Parent-of-origin differences in chromatin organization
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  direction: present
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - map
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A-P
+    short_anchor: Across the eight imprinted domains
+    sentence_sha256: 2d290a409107a0a830248fdcd491026946337d3c6f4f4ee440ed0a0af7c0f2c1
+  significance: not_tested
+  notes: Observed across most of the eight imprinted regions with variation in magnitude.
+- claim_id: PMC13547231.c02
+  subject:
+    kind: measured_outcome
+    label: Allele-specific contact patterns
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Reversed parental strain assignment
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - map
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S10
+    short_anchor: Importantly, the interaction patterns were
+    sentence_sha256: cd3a68c7611f73bb1cc228ec10a1ea17f4c99ff717eb8d75cfcf4b976cf4b48c
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Original reciprocal cross
+- claim_id: PMC13547231.c03
+  subject:
+    kind: measured_outcome
+    label: Paternal allele-biased CTCF peaks
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cerebral cortex neuron
+    id: CL:0010012
+  direction: present
+  context_id: neuron
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - bind
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: We observed strong allele-specific CTCF
+    sentence_sha256: fb250efa8ab784e2b1fe68c6cdb4bb53424dbbfb4fad06d27ce22bd2912cdb51
+  significance: not_tested
+  reported_stats:
+    peak_count: 17
+- claim_id: PMC13547231.c04
+  subject:
+    kind: measured_outcome
+    label: Maternal allele-biased CTCF peaks
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cerebral cortex neuron
+    id: CL:0010012
+  direction: present
+  context_id: neuron
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - bind
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: We observed strong allele-specific CTCF
+    sentence_sha256: fb250efa8ab784e2b1fe68c6cdb4bb53424dbbfb4fad06d27ce22bd2912cdb51
+  significance: not_tested
+  reported_stats:
+    peak_count: 4
+- claim_id: PMC13547231.c05
+  subject:
+    kind: measured_outcome
+    label: Germline differential region insulation score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - g
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Methylated alleles at gDMRs displayed
+    sentence_sha256: 065b2780c688c29f423acfdb2d6aeb76459df3c2dfc96b623c5c422539d4160e
+  significance: not_reported
+  reported_stats:
+    unmethylated_score: 1.87
+    methylated_score: 0.9
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c06
+  subject:
+    kind: measured_outcome
+    label: Germline differential region CTCF signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Notably, allele-specific CTCF binding was
+    sentence_sha256: 0a8784b1b49bc933fb2b92022b5b706bcaa8d1e7a41289c6c476147133beffd3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c07
+  subject:
+    kind: measured_outcome
+    label: Secondary differential region insulation score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: 'null'
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - s
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In contrast, pile-up analysis across
+    sentence_sha256: bbde02251f6f23014721fce4a6f4ed89a38db2094365c63c6477155c7de199ab
+  significance: not_reported
+  reported_stats:
+    unmethylated_score: 1.42
+    methylated_score: 1.21
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+  notes: The authors describe the secondary region scores as similar despite a small numerical difference.
+- claim_id: PMC13547231.c08
+  subject:
+    kind: measured_outcome
+    label: Secondary differential region CTCF signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Notably, allele-specific CTCF binding was
+    sentence_sha256: 0a8784b1b49bc933fb2b92022b5b706bcaa8d1e7a41289c6c476147133beffd3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c09
+  subject:
+    kind: measured_outcome
+    label: H3K27ac signal at germline differential regions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - frontal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: Active histone marks, including H3K27ac,
+    sentence_sha256: e39b734055e24459e3ac0b579a406fefb09eaf6f9f5aa79988d08ef85005926a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c10
+  subject:
+    kind: measured_outcome
+    label: H3K4me3 signal at germline differential regions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - frontal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: Active histone marks, including H3K27ac,
+    sentence_sha256: e39b734055e24459e3ac0b579a406fefb09eaf6f9f5aa79988d08ef85005926a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c11
+  subject:
+    kind: measured_outcome
+    label: H3K36me3 signal at germline differential regions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: Active histone marks, including H3K27ac,
+    sentence_sha256: e39b734055e24459e3ac0b579a406fefb09eaf6f9f5aa79988d08ef85005926a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c12
+  subject:
+    kind: measured_outcome
+    label: H3K27me3 signal at germline differential regions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - poly
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: H3K27me3 was also enriched at
+    sentence_sha256: f01d5dbbea0e0d9630cd0202d9f8c4148455a3d54ab44bdabaca0ec3f10363da
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c13
+  subject:
+    kind: measured_outcome
+    label: H3K9me3 signal at germline differential regions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Unmethylated allele
+  direction: decrease
+  context_id: diff
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - npc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: Active histone marks, including H3K27ac,
+    sentence_sha256: e39b734055e24459e3ac0b579a406fefb09eaf6f9f5aa79988d08ef85005926a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Methylated allele
+- claim_id: PMC13547231.c14
+  subject:
+    kind: measured_outcome
+    label: Long-range contacts across Meg3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: decrease
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - meg
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: At the Meg3-Dio3 imprinted domain,
+    sentence_sha256: 3088bf89e383f3f47d8e753807cc2ec9dba319360ccc0dbedfbbc379d6e12aba
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c15
+  subject:
+    kind: measured_outcome
+    label: Long-range contacts across Meg3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: decrease
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mneur
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: A similar maternal-specific depletion of
+    sentence_sha256: 26cb5070796c0e352a4fac4dc0b374db5f43a0f6d99e934bf8f868a88fc04c17
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c16
+  subject:
+    kind: measured_outcome
+    label: Defined chromatin domain around Meg3
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  direction: present
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mes
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: 3b), whereas a more defined
+    sentence_sha256: ea4810919f44e79c393c5ea876fce9357a3a74cde07dce3d4785702239a7274a
+  significance: not_tested
+- claim_id: PMC13547231.c17
+  subject:
+    kind: measured_outcome
+    label: Meg3 gene body H3K36me3 signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mod
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Instead, we observed maternal-specific enrichment
+    sentence_sha256: f4670e6a030a5d34913a3102ee6c916c9ca1f0140c26c5ad95d4bc55a48c6dde
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c18
+  subject:
+    kind: measured_outcome
+    label: Modified cytosine signal across Meg3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: decrease
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - meth
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Instead, we observed maternal-specific enrichment
+    sentence_sha256: f4670e6a030a5d34913a3102ee6c916c9ca1f0140c26c5ad95d4bc55a48c6dde
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+  notes: This readout combines methylation and hydroxymethylation.
+- claim_id: PMC13547231.c19
+  subject:
+    kind: measured_outcome
+    label: Distal contacts at nonimprinted genes
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Non-imprinted genes exhibited similar TSS-anchored
+    sentence_sha256: c40b4495929fe23b35095dd3e1a9dfc560e5c1001a984a7606ef20cdd1b070de
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c20
+  subject:
+    kind: measured_outcome
+    label: Distal contacts at imprinted genes
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: In contrast, imprinted genes showed
+    sentence_sha256: 9b1b3ac9d25106541b401ec7b36879801b01dd7f98a9a47a62522218c991522f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c21
+  subject:
+    kind: measured_outcome
+    label: Distal contacts at imprinted genes with germline methylation differences
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: This difference was most pronounced
+    sentence_sha256: 384aac37f9e353aee9eddff4ee391d6747a4d3e21f314486a00140e94c3a28de
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c22
+  subject:
+    kind: measured_outcome
+    label: Distal contacts at imprinted genes with secondary methylation differences
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: This difference was most pronounced
+    sentence_sha256: 384aac37f9e353aee9eddff4ee391d6747a4d3e21f314486a00140e94c3a28de
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c23
+  subject:
+    kind: measured_outcome
+    label: Distal contacts without differential methylation at imprinted starts
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: 4c), whereas imprinted genes lacking
+    sentence_sha256: e470e11c49ad504700066b04e55e2e067df4b8a6ea5ae4eff6838ee3bb582fcb
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c24
+  subject:
+    kind: measured_outcome
+    label: Active chromatin contacts at nonimprinted genes
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Non-imprinted genes exhibited minimal allelic
+    sentence_sha256: 839d0feb6edb0a34e3d38678acbe542c883297a194ea66640a1835d8f80e9d26
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c25
+  subject:
+    kind: measured_outcome
+    label: Repressive chromatin contacts at nonimprinted genes
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Non-imprinted genes exhibited minimal allelic
+    sentence_sha256: 839d0feb6edb0a34e3d38678acbe542c883297a194ea66640a1835d8f80e9d26
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c26
+  subject:
+    kind: measured_outcome
+    label: Repressive contacts at imprinted genes lacking local methylation bias
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: 'null'
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c27
+  subject:
+    kind: measured_outcome
+    label: Active chromatin contacts at imprinted genes lacking local methylation bias
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: increase
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - contacts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: In contrast, for non-DMR imprinted
+    sentence_sha256: 730a114cda6ec91f9178727348b9c8cea8e3017e114875036adeb2c4f6228f9a
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.029
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c28
+  subject:
+    kind: measured_outcome
+    label: Active chromatin contacts at imprinted genes lacking local methylation bias
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Active allele at imprinted genes
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ncontacts
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S12D
+    short_anchor: In contrast, for non-DMR imprinted
+    sentence_sha256: 730a114cda6ec91f9178727348b9c8cea8e3017e114875036adeb2c4f6228f9a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Inactive allele
+- claim_id: PMC13547231.c29
+  subject:
+    kind: rna
+    label: Mest
+    id: ENSMUSG00000051855
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: decrease
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - levels
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Mest is exclusively expressed from
+    sentence_sha256: 09f1b4e614d068f750793aae2473c943a957eb715b368762b978795ed1b2c821
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+  notes: Expression confined to the paternal allele.
+- claim_id: PMC13547231.c30
+  subject:
+    kind: rna
+    label: Copg2
+    id: ENSMUSG00000025607
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Maternal allele
+  direction: increase
+  context_id: neuron
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - levels
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: In contrast, Copg2 is biallelically
+    sentence_sha256: 204f86aa5bd35a40633eeeaea7ac068172108eb33c731be14734062700214cb3
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Paternal allele
+- claim_id: PMC13547231.c31
+  subject:
+    kind: measured_outcome
+    label: Nuclear to cytoplasmic RNA ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: MestXL isoform
+  direction: increase
+  context_id: diff
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - local
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: In nuclear fractionation experiments, MestXL
+    sentence_sha256: 78a8c6a45388c43a722abe4a79c96ff8694c39195f7348556a036bcb0b3f4c38
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.026
+      relation: equal
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Total Mest RNA

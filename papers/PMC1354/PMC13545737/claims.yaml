@@ -1,0 +1,569 @@
+schema_version: '0.4'
+paper_id: PMC13545737
+claims:
+- claim_id: PMC13545737.c01
+  subject:
+    kind: measured_outcome
+    label: visual acuity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 8 months
+  direction: decrease
+  context_id: vision
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Visual acuity at 8 months
+    sentence_sha256: a7b66d7a4701b2d928bc47b70e515107f48db27134ebd87444f11686902601d4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 4 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13545737.c02
+  subject:
+    kind: measured_outcome
+    label: visual acuity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 8 months
+  direction: decrease
+  context_id: vision
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Visual acuity at 8 months
+    sentence_sha256: a7b66d7a4701b2d928bc47b70e515107f48db27134ebd87444f11686902601d4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 5 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13545737.c03
+  subject:
+    kind: measured_outcome
+    label: visual acuity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 8 months
+  direction: 'null'
+  context_id: vision
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: (C) Optokinetic testing results between
+    sentence_sha256: 35a28409c7ef6082ff7227ae1ac0f024a6b4ff46471c7b35e02ee965d7647f70
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6 months
+- claim_id: PMC13545737.c04
+  subject:
+    kind: measured_outcome
+    label: visual acuity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: 8 months
+  direction: 'null'
+  context_id: vision
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: (C) Optokinetic testing results between
+    sentence_sha256: 35a28409c7ef6082ff7227ae1ac0f024a6b4ff46471c7b35e02ee965d7647f70
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 7 months
+- claim_id: PMC13545737.c05
+  subject:
+    kind: measured_outcome
+    label: thin outer nuclear layer
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P19 RTP retina
+  direction: present
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6B2
+    short_anchor: At this age, there is
+    sentence_sha256: 66c83b620339f08c75cfc3aaf98625a38bab17571629fd305ab29ec901c0e3df
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    min_rows: 2
+    max_rows: 4
+- claim_id: PMC13545737.c06
+  subject:
+    kind: measured_outcome
+    label: photoreceptor abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: P67
+  direction: decrease
+  context_id: rd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A-B
+    short_anchor: (B, D, F) At 67
+    sentence_sha256: 6ff49bd8762510fdcae7451fb62d82e73671796ec0e47b146defbc6d2c9cca93
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: P21
+  notes: Scattered profiles remain at P67.
+- claim_id: PMC13545737.c07
+  subject:
+    kind: protein
+    label: Pcp2
+    id: ENSRNOG00000000993
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: labeled recoverin-positive photoreceptor subset
+  direction: absent
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A-B
+    short_anchor: The subpopulation of recoverin-positive and
+    sentence_sha256: dbaaa7ca8710013bb85fbd64c87cd35321fc3710c0d59e629ee019078dc6c435
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13545737.c08
+  subject:
+    kind: protein
+    label: Pcp2
+    id: ENSRNOG00000000993
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: labeled calretinin-positive subset
+  direction: absent
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7C-D
+    short_anchor: Some TdTomato-labeled cells were labeled
+    sentence_sha256: ef2b91428a36ed70cea3338a2d1f0519579a7bcba869cd1e64ed2c82ad53a9ed
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13545737.c09
+  subject:
+    kind: protein
+    label: Pcp2
+    id: ENSRNOG00000000993
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: subset of PKC-alpha positive bipolar cells
+  direction: present
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E-F
+    short_anchor: Some cells co-expressing PKCα and
+    sentence_sha256: 020477add25764ef920ba8ca32d691b94bee6c9c3d3960047c3c07958d3a7beb
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13545737.c10
+  subject:
+    kind: protein
+    label: Pcp2
+    id: ENSRNOG00000000993
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: remaining unlabeled PKC-alpha positive bipolar cells
+  direction: absent
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E-F
+    short_anchor: However, many PKCα positive cells
+    sentence_sha256: 7c0426e377bd900db621d20be77b4f42fa1e10e3c016870247f0f394880f4216
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13545737.c11
+  subject:
+    kind: measured_outcome
+    label: outer nuclear layer rows
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: P35
+  direction: decrease
+  context_id: rd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A-B
+    short_anchor: The ONL was reduced from
+    sentence_sha256: 2b5b90421df6e8cddaebb1fef3ec13401a41a7a92b68947250323559109c977e
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: P19
+  reported_stats:
+    earlier_rows: 2.5
+    later_rows: 1
+  notes: The caption gives a rounded baseline of about two rows.
+- claim_id: PMC13545737.c12
+  subject:
+    kind: protein
+    label: Rho
+    id: ENSRNOG00000011144
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: rod somata at P19
+  direction: present
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8A
+    short_anchor: Abnormal rhodopsin staining in cell
+    sentence_sha256: cf4508b3bbeb30c93db641e32a893d618ff933f32401ab35b24ae70bf968551f
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Abnormal intracellular distribution.
+- claim_id: PMC13545737.c13
+  subject:
+    kind: measured_outcome
+    label: abbreviated outer segments
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: P19 cones
+  direction: present
+  context_id: rd
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E,G
+    short_anchor: Cones still presented with short
+    sentence_sha256: b128b49a6313d08da9b14634415d9a8a17bf177b1b0db3404864fb53de109528
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13545737.c14
+  subject:
+    kind: measured_outcome
+    label: cone outer segment distortion
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: P35
+  direction: increase
+  context_id: rd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8E-H
+    short_anchor: 8E, 8G) which looked very
+    sentence_sha256: c362b56968ae2b3c6177ea9c2268fc79e6f9a820e44d289b25407c4fc9424120
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: P19
+- claim_id: PMC13545737.c15
+  subject:
+    kind: measured_outcome
+    label: recoverin-labeled photoreceptor abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: P61
+  direction: decrease
+  context_id: rd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11C-D
+    short_anchor: Note the extensive photoreceptor degeneration
+    sentence_sha256: 9c8ad04502075ee9d84e8769371816d7e1d9c0174ce7093ec6ae34dd1de264bc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: P20
+  notes: Ages follow the panel labels. The caption heading names earlier ages.
+- claim_id: PMC13545737.c16
+  subject:
+    kind: measured_outcome
+    label: intermingling of host and graft cells
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 37 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12A
+    short_anchor: The transplant to a rat
+    sentence_sha256: 74bc2124bedbed9d1224c0bd079175119edc77bac173aa705342dd10540df16e
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+- claim_id: PMC13545737.c17
+  subject:
+    kind: measured_outcome
+    label: graft processes entering the host inner nuclear layer
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 37 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12A-B
+    short_anchor: The transplant to a rat
+    sentence_sha256: 74bc2124bedbed9d1224c0bd079175119edc77bac173aa705342dd10540df16e
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+- claim_id: PMC13545737.c18
+  subject:
+    kind: measured_outcome
+    label: host processes entering the graft
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 37 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12A-B
+    short_anchor: The transplant to a rat
+    sentence_sha256: 74bc2124bedbed9d1224c0bd079175119edc77bac173aa705342dd10540df16e
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+- claim_id: PMC13545737.c19
+  subject:
+    kind: measured_outcome
+    label: host pigment epithelium contacting photoreceptor outer segments
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 77 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12C
+    short_anchor: 12C, 12D, 77 dps) had
+    sentence_sha256: cf54619134a32739dcd3599f6ab265a7e0b81b88507f1d8afbf76a18e5e233bd
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+- claim_id: PMC13545737.c20
+  subject:
+    kind: measured_outcome
+    label: host vascular extension into graft tissue
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 77 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12D
+    short_anchor: The enlargement showed host cell
+    sentence_sha256: 0c1110ca04100fcb0e16fd9ddf61fa4d3185a951f1cec9304a83f50b0714ba45
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+- claim_id: PMC13545737.c21
+  subject:
+    kind: measured_outcome
+    label: host neural processes within graft tissue
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 77 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12D
+    short_anchor: The enlargement showed host cell
+    sentence_sha256: 0c1110ca04100fcb0e16fd9ddf61fa4d3185a951f1cec9304a83f50b0714ba45
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+- claim_id: PMC13545737.c22
+  subject:
+    kind: measured_outcome
+    label: donor cells within host retina
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: retinal interface at 77 days
+  direction: present
+  context_id: pilot
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12C
+    short_anchor: Donor cells had migrated into
+    sentence_sha256: c6900b920808f4977d92da0a6c1abf96bc0ff6cb9989dfaa73fa7069717e8d17
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Pilot morphology alone does not establish functional connectivity.
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13545737.c15
+  statements:
+  - locator:
+      section: Figure 11 legend
+      figure_or_table: Figure 11C-D
+    short_anchor: RTP rats with targeted gene
+    sentence_sha256: 26088e2987f4069ab689ce5d4e26e1ad9c6b49348994c8fd133c21f978625a72
+  - locator:
+      section: Figure 11 legend
+      figure_or_table: Figure 11C-D
+    short_anchor: Note the extensive photoreceptor degeneration
+    sentence_sha256: 9c8ad04502075ee9d84e8769371816d7e1d9c0174ce7093ec6ae34dd1de264bc

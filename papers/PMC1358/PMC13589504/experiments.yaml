@@ -1,0 +1,321 @@
+schema_version: '0.4'
+paper_id: PMC13589504
+models: []
+contexts:
+- context_id: db
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung cancer
+    id: MONDO:0008903
+- context_id: cohort
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Cancer
+    id: MONDO:0004992
+- context_id: atlas
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Non-small cell lung carcinoma
+    id: MONDO:0005233
+- context_id: serum
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Cancer
+    id: MONDO:0004992
+- context_id: co
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Colon
+    id: UBERON:0001155
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Colon adenocarcinoma
+    id: MONDO:0002271
+- context_id: re
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Rectum
+    id: UBERON:0001052
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Rectal adenocarcinoma
+    id: MONDO:0002169
+- context_id: pa
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Pancreatic cancer
+    id: MONDO:0009831
+- context_id: ov
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Ovary
+    id: UBERON:0000992
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Ovarian cancer
+    id: MONDO:0008170
+- context_id: gbm
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Glioblastoma
+    id: MONDO:0018177
+- context_id: ki
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Papillary renal cell carcinoma
+    id: MONDO:0017884
+experiments:
+- experiment_id: score
+  locator: Figure 1A
+  assay: OBI:0001271
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: 1121 lung samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA lung adenocarcinoma and squamous tumors
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: diff
+  locator: Figure 1B
+  assay: OBI:0001271
+  context_id: db
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA paired lung tumors and reference tissues
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: outcome
+  locator: Figure 1B
+  assay: OBI:0001271
+  context_id: cohort
+  design: in_silico_reanalysis
+  reported_n: 520
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: External checkpoint therapy cohort
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: cell
+  locator: Supplementary Figure 2M
+  assay: EFO:0008913
+  context_id: atlas
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: Zenodo
+    dataset_id: zenodo_7227571
+    described_as: Published lung cancer single-cell atlas
+- experiment_id: state
+  locator: Supplementary Figure 7U
+  assay: EFO:0008913
+  context_id: atlas
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: repository
+    locatable: true
+    repository: Zenodo
+    dataset_id: zenodo_7227571
+    described_as: Published lung cancer single-cell atlas
+- experiment_id: ser
+  locator: Figure 7K-M
+  assay: OBI:0000661
+  context_id: serum
+  design: cross_sectional
+  reported_n: 26 healthy donors and 59 patients
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: co
+  locator: Supplementary Figure 6P
+  assay: OBI:0001271
+  context_id: co
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Colon adenocarcinoma profiles
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: re
+  locator: Supplementary Figure 6P
+  assay: OBI:0001271
+  context_id: re
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Rectal adenocarcinoma profiles
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: pa
+  locator: Supplementary Figure 6P
+  assay: OBI:0001271
+  context_id: pa
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Pancreatic cancer profiles
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: ov
+  locator: Supplementary Figure 6P
+  assay: OBI:0001271
+  context_id: ov
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Ovarian cancer profiles
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: gbm
+  locator: Supplementary Figure 6P
+  assay: OBI:0001271
+  context_id: gbm
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Glioblastoma profiles
+    source_kind: consortium
+    use: reused
+    locatable: false
+- experiment_id: ki
+  locator: Supplementary Figure 6P
+  assay: OBI:0001271
+  context_id: ki
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Papillary renal cell carcinoma profiles
+    source_kind: consortium
+    use: reused
+    locatable: false

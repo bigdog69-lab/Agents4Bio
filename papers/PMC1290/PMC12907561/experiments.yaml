@@ -1,0 +1,197 @@
+schema_version: '0.4'
+paper_id: PMC12907561
+models:
+- model_id: ds
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Scn1a
+      id: ENSMUSG00000064329
+    detail: heterozygous loss of function
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Dravet syndrome
+      id: MONDO:0100135
+    sentence_sha256: 2ae09e6d743eb4803e518d52b468cb95c06b285290cf4fbb0226d77ab5b427ef
+    short_anchor: faithfully recapitulates
+contexts:
+- context_id: protein
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: F1, postnatal day 20
+  model_id: ds
+- context_id: mrna
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: F1, postnatal day 20
+  model_id: ds
+- context_id: mrnawt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: wild-type F1, postnatal day 20
+- context_id: surv
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: F1 through day 50
+  model_id: ds
+- context_id: sex
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: vehicle F1 through day 50
+  model_id: ds
+- context_id: male
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: F1, postnatal day 50
+  model_id: ds
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: wild-type F1 through day 50
+- context_id: wtseiz
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: wild-type F1, seizure cohort
+experiments:
+- experiment_id: e01
+  locator: Figure 5C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: protein
+  reported_n: 6 mutants and 2 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Scn1a
+      id: ENSMUSG00000064329
+    detail: heterozygous loss of function
+- experiment_id: e02
+  locator: Figure 5C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: protein
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5D
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: mrna
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Scn1a
+      id: ENSMUSG00000064329
+    detail: heterozygous loss of function
+- experiment_id: e04
+  locator: Figure 5D
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: mrna
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5D
+  assay: OBI:0000893
+  design: controlled_laboratory_experiment
+  context_id: mrnawt
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5E
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: surv
+  reported_n: 15 treated and 18 vehicle
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 5E and S5B
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: sex
+  reported_n: 18 female and 9 male
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 5F
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: male
+  reported_n: 9 treated and 8 evaluable vehicle
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure S5
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: wt
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure S5D
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: wtseiz
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

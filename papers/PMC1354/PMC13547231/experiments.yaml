@@ -1,0 +1,253 @@
+schema_version: '0.4'
+paper_id: PMC13547231
+models: []
+contexts:
+- context_id: cortex
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Reciprocal F1 mouse hybrids
+- context_id: neuron
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Cerebral cortex neuron
+    id: CL:0010012
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: stem
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: diff
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Neural precursor derivatives
+experiments:
+- experiment_id: map
+  locator: Figure 1A-P
+  assay: EFO:0007693
+  context_id: cortex
+  design: cross_sectional
+  reported_n: Two biological replicates for each reciprocal cross
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 1 source data
+- experiment_id: bind
+  locator: Figure 2C
+  assay: EFO:0920004
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: g
+  locator: Figure 2A
+  assay: EFO:0007693
+  context_id: cortex
+  design: cross_sectional
+  reported_n: 8 differentially methylated regions
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: gn
+  locator: Figure 2A
+  assay: EFO:0920004
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: s
+  locator: Figure 2B
+  assay: EFO:0007693
+  context_id: cortex
+  design: cross_sectional
+  reported_n: 21 differentially methylated regions
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: sn
+  locator: Figure 2B
+  assay: EFO:0920004
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: frontal
+  locator: Figure 2H
+  assay: EFO:0002692
+  context_id: cortex
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+  datasets:
+  - dataset_id: GSE30199
+    repository: GEO
+    source_kind: repository
+    use: reused
+    locatable: true
+    described_as: Mouse neural chromatin marks
+- experiment_id: primary
+  locator: Figure 2H
+  assay: EFO:0920004
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: poly
+  locator: Figure 2H
+  assay: EFO:0002692
+  context_id: neuron
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+  datasets:
+  - dataset_id: GSE118399
+    repository: GEO
+    source_kind: repository
+    use: reused
+    locatable: true
+    described_as: Mouse neural chromatin marks
+- experiment_id: npc
+  locator: Figure 2H
+  assay: EFO:0920004
+  context_id: diff
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 2 source data
+- experiment_id: meg
+  locator: Figure 3A
+  assay: EFO:0007693
+  context_id: cortex
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 3 source data
+- experiment_id: mneur
+  locator: Figure 3B
+  assay: EFO:0007693
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 3 source data
+- experiment_id: mes
+  locator: Figure 3C
+  assay: EFO:0007693
+  context_id: stem
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 3 source data
+- experiment_id: mod
+  locator: Figure 3A
+  assay: EFO:0920004
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 3 source data
+- experiment_id: meth
+  locator: Figure 3A
+  assay: UNRESOLVED:MethylC sequencing
+  context_id: cortex
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 3 source data
+- experiment_id: contacts
+  locator: Figure 4B-E
+  assay: EFO:0007693
+  context_id: cortex
+  design: cross_sectional
+  reported_n: Four biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 4 source data
+- experiment_id: ncontacts
+  locator: Supplementary Figure 12B-D
+  assay: EFO:0007693
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure S source data
+- experiment_id: local
+  locator: Figure 6D
+  assay: OBI:0000893
+  context_id: diff
+  design: cross_sectional
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 6 source data
+- experiment_id: levels
+  locator: Figure 6C
+  assay: OBI:0001271
+  context_id: neuron
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Figure 6 source data

@@ -1,0 +1,465 @@
+schema_version: '0.4'
+paper_id: PMC12804732
+claims:
+- claim_id: PMC12804732.c01
+  subject:
+    kind: protein
+    label: Ldlr
+    id: ENSMUSG00000032193
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: increase
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: Western blot result showed a
+    sentence_sha256: bea314674cf2978bb92ba6d0bc305b4b73b50f4b6a368c6b02af6fc0573772fd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    p_value: 0.0292
+- claim_id: PMC12804732.c02
+  subject:
+    kind: measured_outcome
+    label: membrane LDL receptor staining
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I-J
+    short_anchor: 3J, the expression of LDLR
+    sentence_sha256: 65de99a5c729a947ffaaf22e5b0d289cb9aaa23ff719a05e006dd3636fa31423
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    p_value: 0.0093
+  notes: Direction follows Results. The area plot appears to point the other way.
+- claim_id: PMC12804732.c03
+  subject:
+    kind: protein
+    label: Pcsk9
+    id: ENSMUSG00000044254
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    short_anchor: Western blot result showed a
+    sentence_sha256: bea314674cf2978bb92ba6d0bc305b4b73b50f4b6a368c6b02af6fc0573772fd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    p_value: 0.04
+- claim_id: PMC12804732.c04
+  subject:
+    kind: protein
+    label: Pcsk9
+    id: ENSMUSG00000044254
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3L
+    short_anchor: Further, serum PCSK9 levels in
+    sentence_sha256: 7c73839c81609cf782a214343b3227bc0cbbb6b65e6bc0763cc583f973d73321
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+    time:
+      label: 6 weeks
+  reported_stats:
+    p_value: 0.0032
+- claim_id: PMC12804732.c05
+  subject:
+    kind: measured_outcome
+    label: relative circulating PCSK9
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3L
+    short_anchor: Further, serum PCSK9 levels in
+    sentence_sha256: 7c73839c81609cf782a214343b3227bc0cbbb6b65e6bc0763cc583f973d73321
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+    time:
+      label: 6 weeks
+  reported_stats:
+    percent_decrease_from_baseline: 60
+    p_value: 0.00078
+- claim_id: PMC12804732.c06
+  subject:
+    kind: measured_outcome
+    label: LDL cholesterol change measurement
+    id: EFO:0007804
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3K
+    short_anchor: While LDL cholesterol was significantly
+    sentence_sha256: b10238c9eb06fed07f20378a6376ca9242ccbf1c349956ab1099f2d500bb6a6a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+    time:
+      label: 2 through 6 weeks
+  reported_stats:
+    p_value: 2.1e-05
+  notes: Repeated-measures group comparison.
+- claim_id: PMC12804732.c07
+  subject:
+    kind: measured_outcome
+    label: LDL cholesterol change measurement
+    id: EFO:0007804
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3K
+    short_anchor: We observed a 33% decrease
+    sentence_sha256: 28e2ea6cb1dc261c02288d3138b1881375a9f3b6844fabb9a1d20d239bd5a67e
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: own baseline
+    time:
+      label: 2 weeks
+  reported_stats:
+    percent_decrease: 33
+- claim_id: PMC12804732.c08
+  subject:
+    kind: measured_outcome
+    label: LDL cholesterol change measurement
+    id: EFO:0007804
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: decrease
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3K
+    short_anchor: We observed a 33% decrease
+    sentence_sha256: 28e2ea6cb1dc261c02288d3138b1881375a9f3b6844fabb9a1d20d239bd5a67e
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: own baseline
+    time:
+      label: 6 weeks
+  reported_stats:
+    percent_decrease: 59
+- claim_id: PMC12804732.c09
+  subject:
+    kind: measured_outcome
+    label: HDL cholesterol change measurement
+    id: EFO:0007805
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3A-D
+    short_anchor: While LDL cholesterol was significantly
+    sentence_sha256: b10238c9eb06fed07f20378a6376ca9242ccbf1c349956ab1099f2d500bb6a6a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+    time:
+      label: biweekly through week six
+- claim_id: PMC12804732.c10
+  subject:
+    kind: measured_outcome
+    label: blood VLDL cholesterol amount
+    id: OBA:VT0005144
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3A-D
+    short_anchor: While LDL cholesterol was significantly
+    sentence_sha256: b10238c9eb06fed07f20378a6376ca9242ccbf1c349956ab1099f2d500bb6a6a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+    time:
+      label: biweekly through week six
+  notes: Initial downward trend resolved by week four.
+- claim_id: PMC12804732.c11
+  subject:
+    kind: measured_outcome
+    label: total cholesterol measurement
+    id: EFO:0004574
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: reduced PCSK9 group
+  direction: 'null'
+  context_id: ser
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3A-D
+    short_anchor: While LDL cholesterol was significantly
+    sentence_sha256: b10238c9eb06fed07f20378a6376ca9242ccbf1c349956ab1099f2d500bb6a6a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+    time:
+      label: biweekly through week six
+  notes: Initial downward trend resolved by week four.
+- claim_id: PMC12804732.c12
+  subject:
+    kind: measured_outcome
+    label: fraction of cortical neurons positive for MeCP2
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rett syndrome treatment group
+  direction: increase
+  context_id: rett
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H-I
+    short_anchor: We found the percentage of
+    sentence_sha256: 66d8be14daa7d1f6b0fbcef3ee096a2b602a2be63e606beecd0ecf55439f9b53
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    percent_positive: 67.5
+    reference_percent: 50.7
+    p_value: 0.0309
+- claim_id: PMC12804732.c13
+  subject:
+    kind: measured_outcome
+    label: neuronal nuclear size in marker-negative cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Rett syndrome treatment group
+  direction: 'null'
+  context_id: rett
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    short_anchor: We analyzed cortical neuronal nuclei
+    sentence_sha256: b6891eabed5a736f2ee27bb907f0343ac3ca4ac51df97c17d8c6cd949087824f
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    p_value: 0.49
+- claim_id: PMC12804732.c14
+  subject:
+    kind: measured_outcome
+    label: neuronal nuclear size in marker-positive cells
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rett syndrome treatment group
+  direction: increase
+  context_id: rett
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5K
+    short_anchor: In contrast, we observed a
+    sentence_sha256: 26a75b29219f1bb8ab46a7475c910322bd4fb46c3789a8a03aad7d255d3515d8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    p_value: 0.013
+- claim_id: PMC12804732.c15
+  subject:
+    kind: measured_outcome
+    label: within-mouse nuclear size ratio for positive versus negative cells
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Rett syndrome treatment group
+  direction: increase
+  context_id: rett
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5L
+    short_anchor: To control for variation between
+    sentence_sha256: a5a4c1c623f322ade3c6ab09da9ab583eb38cbef7c963fe49347243da67fdec6
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control arm
+  reported_stats:
+    p_value: 0.0017
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC12804732.c02
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 3I-J
+    short_anchor: 3J, the expression of LDLR
+    sentence_sha256: 65de99a5c729a947ffaaf22e5b0d289cb9aaa23ff719a05e006dd3636fa31423
+  - locator:
+      section: Results
+      figure_or_table: Figure 3I-J
+    read_from_figure: true
+    quote: The right-hand group has a higher mean stained area than the control group in 3J.

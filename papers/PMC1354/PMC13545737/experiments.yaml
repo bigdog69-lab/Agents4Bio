@@ -1,0 +1,257 @@
+schema_version: '0.4'
+paper_id: PMC13545737
+models:
+- model_id: rd
+  taxon: NCBITaxon:10116
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Rho
+      id: ENSRNOG00000011144
+    detail: S334ter-3 rhodopsin model
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: retinal degeneration
+      id: MONDO:0004580
+    short_anchor: The purpose of this study
+    sentence_sha256: 6e56debfe6649878e2180df3b60fdb1fabb0230492b612248585b7996b7034b9
+contexts:
+- context_id: vision
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 4 to 8 months
+  model_id: rd
+  strain_or_population: RNT
+- context_id: rd
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P19 to P67
+  model_id: rd
+  strain_or_population: RTP
+- context_id: pilot
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 37 and 77 days after transplant
+  model_id: rd
+  strain_or_population: RTP retinal graft recipients
+experiments:
+- experiment_id: e01
+  locator: Figure 3C
+  assay: UNRESOLVED:optokinetic testing
+  design: cross_sectional
+  context_id: vision
+  reported_n: 5 versus 9 animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3C
+  assay: UNRESOLVED:optokinetic testing
+  design: cross_sectional
+  context_id: vision
+  reported_n: 5 versus 9 animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3C
+  assay: UNRESOLVED:optokinetic testing
+  design: cross_sectional
+  context_id: vision
+  reported_n: 5 versus 3 animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3C
+  assay: UNRESOLVED:optokinetic testing
+  design: cross_sectional
+  context_id: vision
+  reported_n: 5 versus 5 animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 6B2
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 7A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 7A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 7C-D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 7E-F
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 7E-F
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 8A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 8A
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 8E,G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 8E-H
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 11C-D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: rd
+  reported_n: representative retinal sections, animal count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 12A
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 12A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 12A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 12C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 12D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 12D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 12C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: pilot
+  reported_n: one illustrated recipient at this interval
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
