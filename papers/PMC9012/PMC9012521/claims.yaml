@@ -1,0 +1,1195 @@
+schema_version: '0.4'
+paper_id: PMC9012521
+claims:
+- claim_id: PMC9012521.c01
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: decrease
+  context_id: v
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: The high dose-treated P1-injected mice
+    sentence_sha256: 01836c5569a88b7ac4d0d1b05a0d910d07a46f5468b962733af8353bf52892b1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+    time:
+      label: third week after birth
+  reported_stats:
+    numerator: 0
+    denominator: 4
+    control_survivors: 3
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC9012521.c02
+  subject:
+    kind: measured_outcome
+    label: fractional shortening
+    id: EFO:0009285
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: decrease
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Echocardiogram analysis demonstrated reduced fraction
+    sentence_sha256: 04a535ec859cedb7fb8a41fef7c811482377c7ff84f93d0bedf941e4106012b8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9012521.c03
+  subject:
+    kind: measured_outcome
+    label: end-diastolic left ventricular internal diameter
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Echocardiogram analysis demonstrated reduced fraction
+    sentence_sha256: 04a535ec859cedb7fb8a41fef7c811482377c7ff84f93d0bedf941e4106012b8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9012521.c04
+  subject:
+    kind: measured_outcome
+    label: end-systolic left ventricular internal diameter
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Echocardiogram analysis demonstrated reduced fraction
+    sentence_sha256: 04a535ec859cedb7fb8a41fef7c811482377c7ff84f93d0bedf941e4106012b8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9012521.c05
+  subject:
+    kind: measured_outcome
+    label: posterior wall thickness in diastole
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: decrease
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Echocardiogram analysis demonstrated reduced fraction
+    sentence_sha256: 04a535ec859cedb7fb8a41fef7c811482377c7ff84f93d0bedf941e4106012b8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC9012521.c06
+  subject:
+    kind: measured_outcome
+    label: posterior wall thickness in systole
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: 'null'
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: FS, fractional shortening; LVIDd, left
+    sentence_sha256: 5c4913bce05538b3815a43dc2f9371bff55dab53a37438816afd45396779a951
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.17
+- claim_id: PMC9012521.c07
+  subject:
+    kind: measured_outcome
+    label: ST segment elevation
+    id: MP:0031732
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: We also performed electrocardiogram analysis
+    sentence_sha256: e26dfe3cccd27d2476538234be0643464ffb0623cd92bfcf104f495133e29719
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+- claim_id: PMC9012521.c08
+  subject:
+    kind: measured_outcome
+    label: P wave duration
+    id: EFO:0005094
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: 'null'
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: This phenotype was specifically associated
+    sentence_sha256: fec5f108a050ff4fd96f8e44a36ba0ef18d7c448d8c780f76a4243e23e5a4a05
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.86
+- claim_id: PMC9012521.c09
+  subject:
+    kind: measured_outcome
+    label: QRS duration
+    id: OBA:1001086
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: 'null'
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: This phenotype was specifically associated
+    sentence_sha256: fec5f108a050ff4fd96f8e44a36ba0ef18d7c448d8c780f76a4243e23e5a4a05
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.79
+- claim_id: PMC9012521.c10
+  subject:
+    kind: measured_outcome
+    label: QT interval
+    id: EFO:0004682
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: This phenotype was specifically associated
+    sentence_sha256: fec5f108a050ff4fd96f8e44a36ba0ef18d7c448d8c780f76a4243e23e5a4a05
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC9012521.c11
+  subject:
+    kind: measured_outcome
+    label: PR interval
+    id: EFO:0004462
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: 'null'
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: This phenotype was specifically associated
+    sentence_sha256: fec5f108a050ff4fd96f8e44a36ba0ef18d7c448d8c780f76a4243e23e5a4a05
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.71
+- claim_id: PMC9012521.c12
+  subject:
+    kind: measured_outcome
+    label: heart rate
+    id: OBA:1001087
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: cardiac Atp2a2 knockout mice
+  direction: 'null'
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: This phenotype was specifically associated
+    sentence_sha256: fec5f108a050ff4fd96f8e44a36ba0ef18d7c448d8c780f76a4243e23e5a4a05
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.47
+- claim_id: PMC9012521.c13
+  subject:
+    kind: measured_outcome
+    label: fractional shortening
+    id: EFO:0009285
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mosaic Atp2a2 knockout mice
+  direction: 'null'
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Low-dose AAV treated Atp2a2 knockout
+    sentence_sha256: aaccdeb66e9a4b6871b43b87271618d2e4e5d6a97d6bf019a2e4c107f712f34b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.34
+- claim_id: PMC9012521.c14
+  subject:
+    kind: measured_outcome
+    label: end-diastolic left ventricular internal diameter
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mosaic Atp2a2 knockout mice
+  direction: 'null'
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Low-dose AAV treated Atp2a2 knockout
+    sentence_sha256: aaccdeb66e9a4b6871b43b87271618d2e4e5d6a97d6bf019a2e4c107f712f34b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.18
+- claim_id: PMC9012521.c15
+  subject:
+    kind: measured_outcome
+    label: end-systolic left ventricular internal diameter
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mosaic Atp2a2 knockout mice
+  direction: 'null'
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Low-dose AAV treated Atp2a2 knockout
+    sentence_sha256: aaccdeb66e9a4b6871b43b87271618d2e4e5d6a97d6bf019a2e4c107f712f34b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.28
+- claim_id: PMC9012521.c16
+  subject:
+    kind: measured_outcome
+    label: QT interval
+    id: EFO:0004682
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: mosaic Atp2a2 knockout mice
+  direction: 'null'
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: B, Representative electrocardiogram traces of
+    sentence_sha256: 3381b86ae6066aaf31921e9809a56f7694073066bc8bf1b3457501f4f8495b7b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.54
+- claim_id: PMC9012521.c17
+  subject:
+    kind: measured_outcome
+    label: transverse tubule content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: AutoTT software (Guo and Song,
+    sentence_sha256: 8a7914e911c6e727650b52e41467c59cb862d8ab9ddc28dbd9f61977c6f3d514
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring control cardiomyocytes
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Plotted counts represent cells, with the mutant group listed first.
+- claim_id: PMC9012521.c18
+  subject:
+    kind: measured_outcome
+    label: Z-line spacing
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: This work demonstrated reduced ACTN2
+    sentence_sha256: d0bfa0264883e562108aac6c9acb6539dd0b4ebf1b80b4c1b02754d3a7f0a2cd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring control cardiomyocytes
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Plotted counts represent cells, with the mutant group listed first.
+- claim_id: PMC9012521.c19
+  subject:
+    kind: measured_outcome
+    label: projected cardiomyocyte area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: We also measured the projected
+    sentence_sha256: a7a004a83615ecda6cdc4d0bba0dfb289bb696b70c4b979d88e906bff7bfb3ab
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring control cardiomyocytes
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Plotted counts represent cells, with the mutant group listed first.
+- claim_id: PMC9012521.c20
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte length
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: We also measured the projected
+    sentence_sha256: a7a004a83615ecda6cdc4d0bba0dfb289bb696b70c4b979d88e906bff7bfb3ab
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring control cardiomyocytes
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Plotted counts represent cells, with the mutant group listed first.
+- claim_id: PMC9012521.c21
+  subject:
+    kind: measured_outcome
+    label: cardiomyocyte width
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: We also measured the projected
+    sentence_sha256: a7a004a83615ecda6cdc4d0bba0dfb289bb696b70c4b979d88e906bff7bfb3ab
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring control cardiomyocytes
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Plotted counts represent cells, with the mutant group listed first.
+- claim_id: PMC9012521.c22
+  subject:
+    kind: measured_outcome
+    label: cell length to width ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: 'null'
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: 'However, the length: width ratios'
+    sentence_sha256: d49bb580160c21957616c57b6fbeac7a1fcdc3b2f7127a4b0dfad7ff4b9ace2f
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring control cardiomyocytes
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.391
+  notes: Plotted counts represent cells, with the mutant group listed first.
+- claim_id: PMC9012521.c23
+  subject:
+    kind: measured_outcome
+    label: sarcomeric ACTN2 signal
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: c
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: This work demonstrated reduced ACTN2
+    sentence_sha256: d0bfa0264883e562108aac6c9acb6539dd0b4ebf1b80b4c1b02754d3a7f0a2cd
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c24
+  subject:
+    kind: measured_outcome
+    label: expression of the upregulated gene set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Using adjusted p value (Padj)
+    sentence_sha256: 35a1b7cc57e170f75fcd342ecbf3a0cda9fa8a59f241113a0c0703497a2c7c7a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+  reported_stats:
+    gene_count: 69
+  notes: Adjusted P below 0.05.
+- claim_id: PMC9012521.c25
+  subject:
+    kind: measured_outcome
+    label: expression of the downregulated gene set
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Using adjusted p value (Padj)
+    sentence_sha256: 35a1b7cc57e170f75fcd342ecbf3a0cda9fa8a59f241113a0c0703497a2c7c7a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+  reported_stats:
+    gene_count: 160
+  notes: Adjusted P below 0.05.
+- claim_id: PMC9012521.c26
+  subject:
+    kind: measured_outcome
+    label: oxidative phosphorylation gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: Among the Hallmark gene sets,
+    sentence_sha256: 2a7ae8cae62001edd42179765c313c19930a2df27c8edb6840e04954f89262f5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c27
+  subject:
+    kind: measured_outcome
+    label: fatty acid metabolism gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: Among the Hallmark gene sets,
+    sentence_sha256: 2a7ae8cae62001edd42179765c313c19930a2df27c8edb6840e04954f89262f5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c28
+  subject:
+    kind: measured_outcome
+    label: adipogenesis gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: (A-B), GSEA of the top
+    sentence_sha256: 6ec2e8529d036f24619648a9d7e2d974d50adad12ccd6b1d699bdcfc5994f6fb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c29
+  subject:
+    kind: measured_outcome
+    label: mTORC1 signaling gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: (A-B), GSEA of the top
+    sentence_sha256: 6ec2e8529d036f24619648a9d7e2d974d50adad12ccd6b1d699bdcfc5994f6fb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c30
+  subject:
+    kind: measured_outcome
+    label: MYC targets v1 gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7A
+    short_anchor: (A-B), GSEA of the top
+    sentence_sha256: 6ec2e8529d036f24619648a9d7e2d974d50adad12ccd6b1d699bdcfc5994f6fb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c31
+  subject:
+    kind: measured_outcome
+    label: mitotic spindle gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: (A-B), GSEA of the top
+    sentence_sha256: 6ec2e8529d036f24619648a9d7e2d974d50adad12ccd6b1d699bdcfc5994f6fb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c32
+  subject:
+    kind: measured_outcome
+    label: TGF beta signaling gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7B
+    short_anchor: (A-B), GSEA of the top
+    sentence_sha256: 6ec2e8529d036f24619648a9d7e2d974d50adad12ccd6b1d699bdcfc5994f6fb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c33
+  subject:
+    kind: measured_outcome
+    label: proliferation gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3A
+    short_anchor: Thus, we performed GSEA of
+    sentence_sha256: fb86803de1d1b7dc9be9b1c4beff4fa6f999ea115149767c10cdb094c384000c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c34
+  subject:
+    kind: measured_outcome
+    label: cell death gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3C
+    short_anchor: We performed GSEA and observed
+    sentence_sha256: eec6419aeba35fa4817bbb8642cebad993ff430e5be581ee6ef00cffd6633cf2
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c35
+  subject:
+    kind: measured_outcome
+    label: postnatal day 30 cardiomyocyte gene set enrichment
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    short_anchor: GSEA revealed P30-specific genes were
+    sentence_sha256: 9881fa0ebb84087d97eb0678288b1a2f6b96f6968df53019c41de715b96a2729
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+  reported_stats:
+    normalized_enrichment_score: -1.78
+    fdr_upper_bound: 1.0e-06
+    read_from_figure: true
+  notes: Reference gene list from the earlier Guo study.
+- claim_id: PMC9012521.c36
+  subject:
+    kind: measured_outcome
+    label: reactive oxygen species fluorescence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: increase
+  context_id: c2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    short_anchor: Agreeing to this notion, we
+    sentence_sha256: ce2b303d8a480877d54c7692ca05df534220f8fb67d113354390a5328f5a068b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9012521.c37
+  subject:
+    kind: measured_outcome
+    label: Myh6 to Myh7 RNA ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: In the SERCA2-depleted cardiomyocytes, we
+    sentence_sha256: 943346b25fc22a32d090ac5684f1d3d69619da070aceedd575be388eb889a26a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c38
+  subject:
+    kind: measured_outcome
+    label: Tnni3 to Tnni1 RNA ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: In the SERCA2-depleted cardiomyocytes, we
+    sentence_sha256: 943346b25fc22a32d090ac5684f1d3d69619da070aceedd575be388eb889a26a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+- claim_id: PMC9012521.c39
+  subject:
+    kind: measured_outcome
+    label: Ki67-positive cardiomyocytes
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: 'null'
+  context_id: c2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3B
+    short_anchor: However, immunostaining of Ki67 in
+    sentence_sha256: 78ce19bdb1399b7d2ca0c3b1602cdc40dff0bcb9e5ca2940d35248bb66836800
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiomyocytes
+  notes: No observed increase in staining despite enrichment of a cell proliferation signature.
+- claim_id: PMC9012521.c40
+  subject:
+    kind: measured_outcome
+    label: TUNEL labeling
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: Atp2a2-deficient cardiomyocytes
+  direction: present
+  context_id: c2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3D
+    short_anchor: The terminal deoxynucleotidyl transferase dUTP
+    sentence_sha256: 684344cbaf57ed80b2b2ef41f15376af23d989248443425e7a5451562d914131
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9012521.c41
+  subject:
+    kind: measured_outcome
+    label: TUNEL labeling
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: control cardiomyocytes
+  direction: absent
+  context_id: c2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3D
+    short_anchor: The terminal deoxynucleotidyl transferase dUTP
+    sentence_sha256: 684344cbaf57ed80b2b2ef41f15376af23d989248443425e7a5451562d914131
+  significance: not_tested
+  claim_type: qualitative_result

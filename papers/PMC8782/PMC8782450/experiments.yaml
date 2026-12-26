@@ -1,0 +1,561 @@
+schema_version: '0.4'
+paper_id: PMC8782450
+models:
+- model_id: A
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: F8
+      id: ENSMUSG00000031196
+    detail: intron 22 inversion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia A
+      id: MONDO:0010602
+    short_anchor: Hemophilia A, the most common
+    sentence_sha256: 12516b34c1effbb31acfba7dca63264d88cb1bc3aed1be4670d35b171f8f384c
+- model_id: B
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: F9
+      id: ENSMUSG00000031138
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia B
+      id: MONDO:0010604
+    short_anchor: On the other hand, hemophilia
+    sentence_sha256: ebe90c9c7266503d43373ac3f110ad72e99f76439407e775f147fb41ced271b7
+contexts:
+- context_id: Ap
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: A
+  strain_or_population: C57BL/6
+- context_id: Ak
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: A
+  strain_or_population: C57BL/6
+- context_id: Al
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: A
+  strain_or_population: C57BL/6
+- context_id: Ab
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: A
+  strain_or_population: C57BL/6
+- context_id: Bp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: B
+  strain_or_population: C57BL/6
+- context_id: Bk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: B
+  strain_or_population: C57BL/6
+- context_id: Bl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: B
+  strain_or_population: C57BL/6
+- context_id: Bb
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+  model_id: B
+  strain_or_population: C57BL/6
+- context_id: mixed
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7–9 weeks at baseline
+experiments:
+- experiment_id: e01
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4A
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Ap
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5A
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Al
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 5A
+  assay: UNRESOLVED:red blood cell autofluorescence
+  design: cross_sectional
+  context_id: Al
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 5A
+  assay: UNRESOLVED:red blood cell autofluorescence
+  design: cross_sectional
+  context_id: Al
+  reported_n: 4 vs 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Ak
+  reported_n: 4 vs 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Ak
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Ak
+  reported_n: 4 vs 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 4B
+  assay: UNRESOLVED:calibrated automated thrombogram
+  design: cross_sectional
+  context_id: Bp
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 5A
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Bl
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 5A
+  assay: UNRESOLVED:red blood cell autofluorescence
+  design: cross_sectional
+  context_id: Bl
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 5A
+  assay: UNRESOLVED:red blood cell autofluorescence
+  design: cross_sectional
+  context_id: Bl
+  reported_n: 4 vs 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Bk
+  reported_n: 4 vs 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Bk
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: Bk
+  reported_n: 4 vs 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure S4
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: mixed
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure S4
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: mixed
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 5A
+  assay: UNRESOLVED:red blood cell autofluorescence
+  design: cross_sectional
+  context_id: mixed
+  reported_n: 4 per hemophilia group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 5B
+  assay: UNRESOLVED:hematoxylin and eosin staining
+  design: cross_sectional
+  context_id: mixed
+  reported_n: 4 per hemophilia group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Figure 6C
+  assay: UNRESOLVED:transaminase activity assay
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Figure 6C
+  assay: UNRESOLVED:transaminase activity assay
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Figure 6C
+  assay: UNRESOLVED:transaminase activity assay
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Figure 6C
+  assay: UNRESOLVED:transaminase activity assay
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 6C
+  assay: UNRESOLVED:transaminase activity assay
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 6C
+  assay: UNRESOLVED:transaminase activity assay
+  design: cross_sectional
+  context_id: wt
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

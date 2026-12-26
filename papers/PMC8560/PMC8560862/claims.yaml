@@ -1,0 +1,359 @@
+schema_version: '0.4'
+paper_id: PMC8560862
+claims:
+- claim_id: PMC8560862.c01
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated Fah neo groups
+  direction: 'null'
+  context_id: neo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: After NTBC withdrawal, Fahneo/neo mice
+    sentence_sha256: c685392c3eb75c55099de4aacf55d7cff7dae169315d2a1fb5e07037b1212df9
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+    time:
+      label: three-week follow-up
+  notes: Stable weight by author description. Both plotted means end above baseline.
+- claim_id: PMC8560862.c02
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Fah neo reference cohort
+  direction: decrease
+  context_id: neo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: In contrast, PBS-injected Fahneo/neo mice
+    sentence_sha256: 8e9583613d11d3bd2177766f6812b53519a51af8c6b318b75af84878e547d57e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+    time:
+      label: early follow-up
+  notes: Loss exceeded ten percent before humane endpoints.
+- claim_id: PMC8560862.c03
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Fah PM disease reference groups
+  direction: decrease
+  context_id: pm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Mice injected with PBS, rAAV:FahDonor:ncSpacer,
+    sentence_sha256: 1fdbb4e3aef82506c198b15822c1f289e0ef6b7c5f2e1f4f8cfccd6ca05aa494
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+  notes: Progressive loss before humane endpoints.
+- claim_id: PMC8560862.c04
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah PM groups
+  direction: decrease
+  context_id: pm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Strikingly, cohorts injected with rAAV:HDR:uncleaved
+    sentence_sha256: 89cc9af2e757b723aed9d3945d5da522839b21bfd32b469e3f0d924e347a1406
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+    time:
+      label: initial decline
+- claim_id: PMC8560862.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah PM groups
+  direction: increase
+  context_id: pm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Strikingly, cohorts injected with rAAV:HDR:uncleaved
+    sentence_sha256: 89cc9af2e757b723aed9d3945d5da522839b21bfd32b469e3f0d924e347a1406
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier nadir
+    time:
+      label: day 41
+  notes: Both cohorts regained weight. Some animals received temporary supportive care.
+- claim_id: PMC8560862.c06
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah PM groups
+  direction: decrease
+  context_id: pm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 3
+    short_anchor: As expected by body weights,
+    sentence_sha256: 845fa327c8d04b3cc2ac1b56f0157dbb955d23d2d960ccbbe17cb5601925adb8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Fah PM disease reference groups
+- claim_id: PMC8560862.c07
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Fah PM groups
+  direction: decrease
+  context_id: pm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 3
+    short_anchor: As expected by body weights,
+    sentence_sha256: 845fa327c8d04b3cc2ac1b56f0157dbb955d23d2d960ccbbe17cb5601925adb8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Fah PM disease reference groups
+- claim_id: PMC8560862.c08
+  subject:
+    kind: measured_outcome
+    label: normal hepatocyte morphology
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated Fah PM groups
+  direction: present
+  context_id: liv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 3
+    short_anchor: 3), as well as normalization
+    sentence_sha256: 721442b590326459fd4ee8d6ea07fcbe72f147f38ee776828e99c009e2be9113
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8560862.c09
+  subject:
+    kind: measured_outcome
+    label: α-L-iduronidase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated MPS I cohorts
+  direction: increase
+  context_id: ih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    short_anchor: We observed significant increases in
+    sentence_sha256: 432824a4019746e788b3b780769a66e574086d17ad789243b2297788740df5b4
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: MPS I reference cohort
+  notes: Cohort means 2.3–3.0% of wild type. Both P values at or below 0.0002. The caption repeats one cohort label,
+    so sample sizes are reported as a range.
+- claim_id: PMC8560862.c10
+  subject:
+    kind: measured_outcome
+    label: hepatic glycosaminoglycan burden
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated MPS I cohorts
+  direction: decrease
+  context_id: ih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: This increase was above the
+    sentence_sha256: 8b78970dc2b4056413ebe10409d1bdbe02399de711252392264bf7a70d78adee
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: MPS I reference cohort
+  notes: Both P values at or below 0.009. The caption repeats one cohort label, so sample sizes are reported as a range.
+- claim_id: PMC8560862.c11
+  subject:
+    kind: measured_outcome
+    label: β-D-glucuronidase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated MPS I cohorts
+  direction: decrease
+  context_id: ih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    short_anchor: We found that the level
+    sentence_sha256: db86da98f60fbc09d3b4d0ede1073532264983ee32a1711ec8bd499ce41422d1
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: MPS I reference cohort
+  notes: Both P values at or below 0.0064. The caption repeats one cohort label, so sample sizes are reported as a range.
+- claim_id: PMC8560862.c12
+  subject:
+    kind: measured_outcome
+    label: D-hexosaminidase activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated MPS I cohorts
+  direction: 'null'
+  context_id: ih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 6
+    short_anchor: We found that the level
+    sentence_sha256: db86da98f60fbc09d3b4d0ede1073532264983ee32a1711ec8bd499ce41422d1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: MPS I reference cohort
+- claim_id: PMC8560862.c13
+  subject:
+    kind: measured_outcome
+    label: LAMP1 abundance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated MPS I cohorts
+  direction: 'null'
+  context_id: ih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 6
+    short_anchor: We found that the level
+    sentence_sha256: db86da98f60fbc09d3b4d0ede1073532264983ee32a1711ec8bd499ce41422d1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: MPS I reference cohort

@@ -1,0 +1,1339 @@
+schema_version: '0.4'
+paper_id: PMC8634044
+claims:
+- claim_id: PMC8634044.c01
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: untreated G715V homozygotes
+  direction: 'null'
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: At 111 days, no significant
+    sentence_sha256: db90b625c0945862c821d6297ccb6e72d34ad3cfe233e401114c7a84d5f6d056
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: day 111
+- claim_id: PMC8634044.c02
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated G715V homozygotes
+  direction: increase
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: In comparison, methylmalonic acid levels
+    sentence_sha256: af2dde4de19aee33ee72d5bcf291b63fcf124141e241a6284a87df177a59b2d3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: 16 weeks
+  reported_stats:
+    mean: 802.5
+    sd: 218.7
+    control_mean: 5.66
+    control_sd: 1.6
+    units: µM
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8634044.c03
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V mice in Figure 1
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: A brisk metabolic response also
+    sentence_sha256: 7468311d070b63247778581e2a58b0bc810effab8179b2ee476b3c3bcaba3793
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 3-week follow-up
+  reported_stats:
+    mean: 71.57
+    sd: 22.09
+    control_mean: 802.5
+    control_sd: 218.7
+    units: µM
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC8634044.c04
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated G715V homozygotes
+  direction: decrease
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Throughout the first 6 months
+    sentence_sha256: bb2f328db74cec77940a6a3ef20944c2942dccfd4a21f108b5a763fe885f37a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: first six months
+  reported_stats:
+    approximate: true
+    percent_of_control: 70
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC8634044.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V mice in Figure 1
+  direction: increase
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: AAV8-treated Mmutp.G715V/p.G715V mice increased their
+    sentence_sha256: 8ae61b8daeebe56f115d990759cea302345037ce6b2cb9c3726b8ebf8cc8adb5
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+    time:
+      label: one week
+  reported_stats:
+    increase_percent: 45
+- claim_id: PMC8634044.c06
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated G715V mice in Figure 1
+  direction: 'null'
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: AAV8-treated Mmutp.G715V/p.G715V mice increased their
+    sentence_sha256: 8ae61b8daeebe56f115d990759cea302345037ce6b2cb9c3726b8ebf8cc8adb5
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: by day 60
+- claim_id: PMC8634044.c07
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated R106C homozygotes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Less than 10% of Mmutp.R106C/p.R106C
+    sentence_sha256: 22b9b0939fcdafdd4698aef85ee05d4f9e8104d33da46fd95fcc82c77ca831e9
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: day 57
+  reported_stats:
+    survival_percent: 6
+  notes: Over half died within the first two weeks.
+- claim_id: PMC8634044.c08
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 1
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: After treatment at birth with
+    sentence_sha256: f24f02350f706041f88aceb27998eafd8094dd4dc42c110c8737d5f8029b8567
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC8634044.c09
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated R106C homozygotes
+  direction: increase
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Indeed, we observed that plasma
+    sentence_sha256: af4bd3d1cf4e7083f7eeddda4eaee96beed057ffa1dbc09805d76bab855efdc9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: birth
+  reported_stats:
+    mean: 2931
+    sd: 820.5
+    control_mean: 11.07
+    control_sd: 1.63
+    units: µM
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8634044.c10
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 1
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Indeed, we observed that plasma
+    sentence_sha256: af4bd3d1cf4e7083f7eeddda4eaee96beed057ffa1dbc09805d76bab855efdc9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal untreated R106C homozygotes
+    time:
+      label: 5 months
+  reported_stats:
+    mean: 588
+    sd: 49
+    control_mean: 2931
+    control_sd: 820.5
+    units: µM
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Control samples are from newborns.
+- claim_id: PMC8634044.c11
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated R106C homozygotes
+  direction: decrease
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: At age 1 month, untreated
+    sentence_sha256: f7493decd99ce455e4dbb36307c7056ec6aa53b9f32fde55d609f3aa51ca767d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: 1 month
+  reported_stats:
+    mean_g: 7.35
+    sd_g: 0.79
+    control_mean_g: 18.72
+    control_sd_g: 2.66
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8634044.c12
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated postweaning R106C males
+  direction: increase
+  context_id: rm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: By 15 days post-treatment, both
+    sentence_sha256: 000864191ebebd39e4279deb85c044a3503005bb402d08bba415abf92b22c51b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline
+    time:
+      label: 15 days of follow-up
+  reported_stats:
+    fold: 2
+- claim_id: PMC8634044.c13
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated postweaning R106C males
+  direction: 'null'
+  context_id: rm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: By 15 days post-treatment, both
+    sentence_sha256: 000864191ebebd39e4279deb85c044a3503005bb402d08bba415abf92b22c51b
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: 15 days of follow-up
+- claim_id: PMC8634044.c14
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: 'null'
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: 8625c98fbf285042f7407f51d528b2ebee61a3b200846d4080af29861ac894f5
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 1 month
+  reported_stats:
+    mean: 848.3
+    sd: 99.38
+    control_mean: 820.3
+    control_sd: 92.6
+    units: µM
+- claim_id: PMC8634044.c15
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: 8625c98fbf285042f7407f51d528b2ebee61a3b200846d4080af29861ac894f5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 2 months
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC8634044.c16
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: 8625c98fbf285042f7407f51d528b2ebee61a3b200846d4080af29861ac894f5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 3 months
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC8634044.c17
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: 8625c98fbf285042f7407f51d528b2ebee61a3b200846d4080af29861ac894f5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 6 months
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8634044.c18
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: At 2 months, a significant
+    sentence_sha256: a29aa0b51ff7019bc5e15b5c4bb6f1f63562bec09137511be1b5eb8aef561a58
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 9 months
+  notes: Significance follows Results. The nine-month pair has no bracket in the figure.
+- claim_id: PMC8634044.c19
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: increase
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: At 1 month, treated Mmutp.G715V/p.G715V
+    sentence_sha256: 07ed07ee053f3a67c71b1a29660e568d03d4cc379f88d5d6367032718876d306
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 1 month
+  reported_stats:
+    p_value: 0.0001
+- claim_id: PMC8634044.c20
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: 'null'
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: At 1 month, weights of
+    sentence_sha256: dfe2a25c0be4fd9468b0df27ed494d0c6264055e00edbcd25a7866fee5192963
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 2 months
+- claim_id: PMC8634044.c21
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: decrease
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: At 1 month, weights of
+    sentence_sha256: dfe2a25c0be4fd9468b0df27ed494d0c6264055e00edbcd25a7866fee5192963
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: after two months
+- claim_id: PMC8634044.c22
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 2
+  direction: 'null'
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: One month after editing, treated
+    sentence_sha256: a1cefb76e5df12b452de803ad115733c4ea3593468ac1cb8a1a7d5d699402e4c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: 1 month
+- claim_id: PMC8634044.c23
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 3
+  direction: 'null'
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: a1e899e734d8ce4f443c22bdead1f03bfebdba20555b8fba373b91a5c7c6f044
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 1 month
+  reported_stats:
+    mean: 690.5
+    sd: 130.9
+    control_mean: 820.3
+    control_sd: 92.6
+    units: µM
+- claim_id: PMC8634044.c24
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 3
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: a1e899e734d8ce4f443c22bdead1f03bfebdba20555b8fba373b91a5c7c6f044
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 2 months
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC8634044.c25
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 3
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: a1e899e734d8ce4f443c22bdead1f03bfebdba20555b8fba373b91a5c7c6f044
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 3 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8634044.c26
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 3
+  direction: decrease
+  context_id: gp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Methylmalonic acid values at 1
+    sentence_sha256: a1e899e734d8ce4f443c22bdead1f03bfebdba20555b8fba373b91a5c7c6f044
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated G715V homozygotes
+    time:
+      label: 6 months
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8634044.c27
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated G715V cohort in Figure 3
+  direction: 'null'
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Treated Mmutp.G715V/p.G715V were comparable in
+    sentence_sha256: bd1a9167bce139ff2c3ba641cd55b0fc4ff802781bc8be0c3d871f1b43f83ead
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: G715V heterozygotes
+    time:
+      label: observed follow-up
+- claim_id: PMC8634044.c28
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Strikingly, 75% of mutant Mmutp.R106C/p.R106C
+    sentence_sha256: 650897b4c00c3fa8bc2a39865d2bf66117e54f149d9fbd94574c6efe81d2c11e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+    time:
+      label: 9 months
+  reported_stats:
+    survival_percent: 75
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: The nine-month percentage comes from the text. The panel shows early survival.
+- claim_id: PMC8634044.c29
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Methylmalonic acid values were significantly
+    sentence_sha256: 5da70e24fe9aceb7d2e8d8cf74dd1da776beeed8fd33b2e97e40fce833861288
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal untreated R106C homozygotes
+    time:
+      label: month 1
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: The later time points share a significance label.
+- claim_id: PMC8634044.c30
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Methylmalonic acid values were significantly
+    sentence_sha256: 5da70e24fe9aceb7d2e8d8cf74dd1da776beeed8fd33b2e97e40fce833861288
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal untreated R106C homozygotes
+    time:
+      label: month 2
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The later time points share a significance label.
+- claim_id: PMC8634044.c31
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Methylmalonic acid values were significantly
+    sentence_sha256: 5da70e24fe9aceb7d2e8d8cf74dd1da776beeed8fd33b2e97e40fce833861288
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal untreated R106C homozygotes
+    time:
+      label: month 3
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The later time points share a significance label.
+- claim_id: PMC8634044.c32
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Methylmalonic acid values were significantly
+    sentence_sha256: 5da70e24fe9aceb7d2e8d8cf74dd1da776beeed8fd33b2e97e40fce833861288
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal untreated R106C homozygotes
+    time:
+      label: month 6
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The later time points share a significance label.
+- claim_id: PMC8634044.c33
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Methylmalonic acid values were significantly
+    sentence_sha256: 5da70e24fe9aceb7d2e8d8cf74dd1da776beeed8fd33b2e97e40fce833861288
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal untreated R106C homozygotes
+    time:
+      label: month 9
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: The later time points share a significance label.
+- claim_id: PMC8634044.c34
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Treated Mmutp.R106C/p.R106C were significantly larger
+    sentence_sha256: 903126aa8a523ba6bb0ea01a9afac208ff7f16e7ce7bd45fdfab24a2c1a3ee96
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+    time:
+      label: 1 month
+- claim_id: PMC8634044.c35
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: 'null'
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Treated Mmutp.R106C/p.R106C were significantly larger
+    sentence_sha256: 903126aa8a523ba6bb0ea01a9afac208ff7f16e7ce7bd45fdfab24a2c1a3ee96
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: 1 month
+- claim_id: PMC8634044.c36
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Treated Mmutp.R106C/p.R106C were significantly larger
+    sentence_sha256: 903126aa8a523ba6bb0ea01a9afac208ff7f16e7ce7bd45fdfab24a2c1a3ee96
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+    time:
+      label: 2 months
+- claim_id: PMC8634044.c37
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated R106C mice in Figure 4
+  direction: 'null'
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In (D), weight values are
+    sentence_sha256: 3afce544c93346242ff588b2725e24e92b38c6911e7c0089c72ec8d5caee12d2
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: 2 months
+- claim_id: PMC8634044.c38
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: additional treated R106C cohort in Figure 5
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: We observed significant rescue from
+    sentence_sha256: c9c15a26cc6a0cc70a3592f633089603c7a0df4f83ca1e3661f310fc4ab8a1e0
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+    time:
+      label: day 78
+  reported_stats:
+    numerator: 6
+    denominator: 7
+- claim_id: PMC8634044.c39
+  subject:
+    kind: measured_outcome
+    label: survival probability
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: additional treated R106C cohort in Figure 5
+  direction: 'null'
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In (B), 85.71% (n =
+    sentence_sha256: 66bb8b22f5ab13fc8aa6bdf1cc5a83428d2dc3bd6cd44cdb3b08ad2745f68fc7
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: R106C heterozygotes
+    time:
+      label: day 78
+- claim_id: PMC8634044.c40
+  subject:
+    kind: measured_outcome
+    label: methylmalonic acid concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: additional treated R106C cohort in Figure 5
+  direction: decrease
+  context_id: rp
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Methylmalonic acid values in donor-only-treated
+    sentence_sha256: 23d061b1b4d9e0ff8fa7c4f70d61486c1258fb947e1db7e3a023546b632155d6
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+    time:
+      label: 2 months
+  reported_stats:
+    p_value: 0.0006
+- claim_id: PMC8634044.c41
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: additional treated R106C cohort in Figure 5
+  direction: increase
+  context_id: r
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Donor-only-treated Mmutp.R106C/p.R106C were significantly larger
+    sentence_sha256: 28e3ccf241a95e87d2f3b009655d75a0c73aec7dddc3bd1fd8aa88586289ca67
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R106C homozygotes
+    time:
+      label: 2 months
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.05

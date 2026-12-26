@@ -1,0 +1,412 @@
+schema_version: '0.4'
+paper_id: PMC8885854
+models:
+- model_id: apo
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Apoe
+      id: ENSMUSG00000002985
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: abdominal aortic aneurysm
+      id: MONDO:0005350
+    short_anchor: The combined endpoint of aneurysm
+    sentence_sha256: 268868a2a5d889ee65b264d216c9be4c4cb7795c3b131df3204e5b9d71f2e764
+contexts:
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 12 weeks at baseline
+- context_id: wtao
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: abdominal aorta
+    id: UBERON:0001516
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 12 weeks at baseline
+- context_id: wtp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 12 weeks at baseline
+- context_id: apo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 4 months at baseline
+  model_id: apo
+- context_id: apoao
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: abdominal aorta
+    id: UBERON:0001516
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 months at baseline
+  model_id: apo
+- context_id: apop
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 months at baseline
+  model_id: apo
+experiments:
+- experiment_id: e01
+  locator: Supplementary Table S2
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: wt
+  reported_n: 12–15 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Table S2
+  assay: UNRESOLVED:blood pressure measurement
+  design: cross_sectional
+  context_id: wt
+  reported_n: 12–15 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Supplementary Table S2
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: wtp
+  reported_n: 12–15 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supplementary Table S2
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: wtp
+  reported_n: 12–15 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Table S3
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: apo
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Table S3
+  assay: UNRESOLVED:blood pressure measurement
+  design: cross_sectional
+  context_id: apo
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Table S3
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Table S4
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 21 per group at allocation
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Supplementary Table S3
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Table S4
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 21 per group at allocation
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Table S3
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Supplementary Table S4
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 21 per group at allocation
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Supplementary Table S3
+  assay: UNRESOLVED:plasma lipid measurement
+  design: cross_sectional
+  context_id: apop
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 1c
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: wtao
+  reported_n: 15 vs 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 1c
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: wtao
+  reported_n: 13 vs 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 1c
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: wtao
+  reported_n: 13 vs 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure S1g
+  assay: UNRESOLVED:elastin Van Gieson staining
+  design: cross_sectional
+  context_id: wtao
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Supplementary Figure S1h–l
+  assay: UNRESOLVED:elastin Van Gieson staining
+  design: cross_sectional
+  context_id: apoao
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Supplementary Figure S1a–c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: wtao
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Supplementary Figure S1a–c
+  assay: UNRESOLVED:gelatin zymography
+  design: cross_sectional
+  context_id: wtao
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Supplementary Figure S1a–c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: wtao
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Supplementary Figure S1a–c
+  assay: UNRESOLVED:gelatin zymography
+  design: cross_sectional
+  context_id: wtao
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 1d
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: apo
+  reported_n: 17
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 1d
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: apo
+  reported_n: 17
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 1d
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: apo
+  reported_n: 13
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 1d
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: apo
+  reported_n: 13
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 1d
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: apoao
+  reported_n: 13 treated, 17 controls assigned
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 1d
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: apoao
+  reported_n: 12 per group per caption
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 2a
+  assay: OBI:0000699
+  design: cross_sectional
+  context_id: apo
+  reported_n: 70
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 2a
+  assay: UNRESOLVED:ultrasonography
+  design: cross_sectional
+  context_id: apo
+  reported_n: 62
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 2b
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: apo
+  reported_n: 21
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 2b
+  assay: UNRESOLVED:ultrasonography
+  design: prospective_cohort
+  context_id: apo
+  reported_n: 18–20 per legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 2b
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: apo
+  reported_n: 21
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 2b
+  assay: UNRESOLVED:ultrasonography
+  design: prospective_cohort
+  context_id: apo
+  reported_n: 18–20 per legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 2d
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: apoao
+  reported_n: 21
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 2e
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: apoao
+  reported_n: 21 vs 17
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 2g
+  assay: UNRESOLVED:ex vivo aortic measurement
+  design: cross_sectional
+  context_id: wtao
+  reported_n: 15
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
