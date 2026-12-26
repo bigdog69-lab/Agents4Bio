@@ -1,0 +1,183 @@
+schema_version: '0.4'
+paper_id: PMC7519772
+models: []
+contexts:
+- context_id: ips
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: Undifferentiated macaque iPSCs
+  strain_or_population: Rhesus macaque iPSC line and derivatives
+- context_id: day20
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: Day 20
+  strain_or_population: Rhesus macaque iPSC line and derivatives
+- context_id: ap
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: Days 20 to 25
+  strain_or_population: Rhesus macaque iPSC line and derivatives
+- context_id: vent
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Ventricular cardiac muscle cell
+    id: CL:2000046
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: Ventricular-like
+  strain_or_population: Rhesus macaque iPSC line and derivatives
+- context_id: all
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: Cardiac lineage
+  strain_or_population: Rhesus macaque iPSC line and derivatives
+- context_id: ref
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: Cardiac lineage, parental control line
+  strain_or_population: Rhesus macaque iPSC line and derivatives
+experiments:
+- experiment_id: k
+  locator: Figure 1C
+  assay: UNRESOLVED:karyotyping
+  context_id: ips
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: marker
+  locator: Figure 3A
+  assay: EFO:0022944
+  context_id: day20
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: profile
+  locator: Figure 4A-B
+  assay: OBI:0002185
+  context_id: ap
+  design: cross_sectional
+  reported_n: 52 cells from the study line and 34 parental controls
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: coupled
+  locator: Figure 4A
+  assay: OBI:0003855
+  context_id: ap
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: patch
+  locator: Figure 5A-D
+  assay: OBI:0002185
+  context_id: vent
+  design: controlled_laboratory_experiment
+  reported_n: 5 cells
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Sodium iodide
+      id: CHEBI:33167
+    delivery:
+      mode: in_culture
+- experiment_id: cal
+  locator: Figure 5E-G
+  assay: OBI:0003855
+  context_id: vent
+  design: controlled_laboratory_experiment
+  reported_n: 3 cells
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Sodium iodide
+      id: CHEBI:33167
+    delivery:
+      mode: in_culture
+- experiment_id: opt
+  locator: Figure 5H
+  assay: OBI:0003855
+  context_id: all
+  design: controlled_laboratory_experiment
+  reported_n: 96 cells
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Sodium iodide
+      id: CHEBI:33167
+    delivery:
+      mode: in_culture
+- experiment_id: ref
+  locator: Figure 5H
+  assay: OBI:0003855
+  context_id: ref
+  design: controlled_laboratory_experiment
+  reported_n: 107 cells
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Sodium iodide
+      id: CHEBI:33167
+    delivery:
+      mode: in_culture

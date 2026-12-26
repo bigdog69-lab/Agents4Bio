@@ -1,0 +1,365 @@
+schema_version: '0.4'
+paper_id: PMC9025795
+claims:
+- claim_id: PMC9025795.c01
+  subject:
+    kind: measured_outcome
+    label: Compact colonies characteristic of undifferentiated cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  direction: present
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - aa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: typical hPSC morphology co-expressing OCT4 (Figure 1C).
+  significance: not_tested
+- claim_id: PMC9025795.c02
+  subject:
+    kind: protein
+    label: POU5F1
+    id: ENSG00000204531
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  direction: present
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - aa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: typical hPSC morphology co-expressing OCT4 (Figure 1C).
+  significance: not_tested
+- claim_id: PMC9025795.c03
+  subject:
+    kind: measured_outcome
+    label: Compact colonies characteristic of undifferentiated cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  direction: present
+  context_id: b
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - bb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: typical hPSC morphology co-expressing OCT4 (Figure 3B, Figure S2B).
+  significance: not_tested
+- claim_id: PMC9025795.c04
+  subject:
+    kind: protein
+    label: POU5F1
+    id: ENSG00000204531
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  direction: present
+  context_id: b
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - bb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: typical hPSC morphology co-expressing OCT4 (Figure 3B, Figure S2B).
+  significance: not_tested
+- claim_id: PMC9025795.c05
+  subject:
+    kind: measured_outcome
+    label: SSEA-3 positive fraction
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Passage 10
+  direction: 'null'
+  context_id: a
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - flow
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: SSEA-3 level remained steady, 35.8% to 37.7%, after 10+ weeks of passaging.
+  significance: not_tested
+  reported_stats:
+    passage_2_percent: 35.8
+    passage_10_percent: 37.7
+  comparison:
+    type: two_group
+    comparator:
+      label: Passage 2
+  notes: Described as stable over passage.
+- claim_id: PMC9025795.c06
+  subject:
+    kind: measured_outcome
+    label: OCT4 nuclear intensity
+    measures:
+      kind: protein
+      label: POU5F1
+      id: ENSG00000204531
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Passage 10
+  direction: 'null'
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - intensity
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: Moreover, the endogenous OCT4 level, OCT4 expression intensity, and OCT4+ cell number monitored during continuous culture were
+      stable at passages 2 and 10 (Figure 1F).
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Passage 2
+  notes: The authors describe stability. The nucleus intensity peak does appear somewhat left shifted at passage 10.
+- claim_id: PMC9025795.c07
+  subject:
+    kind: measured_outcome
+    label: Number of OCT4-positive cells
+    measures:
+      kind: protein
+      label: POU5F1
+      id: ENSG00000204531
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Passage 10
+  direction: 'null'
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - intensity
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: Moreover, the endogenous OCT4 level, OCT4 expression intensity, and OCT4+ cell number monitored during continuous culture were
+      stable at passages 2 and 10 (Figure 1F).
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: Passage 2
+  notes: The authors describe stability. The nucleus intensity peak does appear somewhat left shifted at passage 10.
+- claim_id: PMC9025795.c08
+  subject:
+    kind: measured_outcome
+    label: Rounded, nonadherent forms over an adherent layer at day 10
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic progenitor cell
+  direction: present
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hem
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: By day 10 of differentiation, round and nonadherent hematopoietic cells were observed above the adherent cell layer (Figure 3D)
+      expressing hematopoietic progenitor markers, CD34 and CD45 (Figure 3E).
+  significance: not_tested
+- claim_id: PMC9025795.c09
+  subject:
+    kind: protein
+    label: CD34
+    id: ENSG00000174059
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Hematopoietic progenitor cell
+  direction: present
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - markers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: By day 10 of differentiation, round and nonadherent hematopoietic cells were observed above the adherent cell layer (Figure 3D)
+      expressing hematopoietic progenitor markers, CD34 and CD45 (Figure 3E).
+  significance: not_tested
+- claim_id: PMC9025795.c10
+  subject:
+    kind: protein
+    label: PTPRC
+    id: ENSG00000081237
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Hematopoietic progenitor cell
+  direction: present
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - markers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: By day 10 of differentiation, round and nonadherent hematopoietic cells were observed above the adherent cell layer (Figure 3D)
+      expressing hematopoietic progenitor markers, CD34 and CD45 (Figure 3E).
+  significance: not_tested
+- claim_id: PMC9025795.c11
+  subject:
+    kind: measured_outcome
+    label: CD34 and CD45 double positivity
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic progenitor cell
+  direction: present
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - markers
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+  significance: not_tested
+  reported_stats:
+    percent_of_plotted_population: 14.75
+    read_from_figure: true
+- claim_id: PMC9025795.c12
+  subject:
+    kind: measured_outcome
+    label: Myeloid colony formation
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic progenitor cell
+  direction: present
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cfu
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: The hPSC-AAVS1-EGFP-derived progenitors presented robust functionality by producing myelo-erythroid colonies (Figure 3F)
+  significance: not_tested
+- claim_id: PMC9025795.c13
+  subject:
+    kind: measured_outcome
+    label: Erythroid colony formation
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic progenitor cell
+  direction: present
+  context_id: blood
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cfu
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: The hPSC-AAVS1-EGFP-derived progenitors presented robust functionality by producing myelo-erythroid colonies (Figure 3F)
+  significance: not_tested
+- claim_id: PMC9025795.c14
+  subject:
+    kind: measured_outcome
+    label: Neurite networks in maturing sensory cultures
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Nociceptor
+    id: CL:0000198
+  direction: present
+  context_id: neural
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    quote: Following differentiation and maturation, SN in 96-well plates showed typical morphology and phenotype for nociceptors expressing
+      the purinergic receptor P2RX3
+  significance: not_tested
+- claim_id: PMC9025795.c15
+  subject:
+    kind: protein
+    label: P2RX3
+    id: ENSG00000109991
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Nociceptor
+    id: CL:0000198
+  direction: present
+  context_id: neural
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    quote: Following differentiation and maturation, SN in 96-well plates showed typical morphology and phenotype for nociceptors expressing
+      the purinergic receptor P2RX3
+  significance: not_tested
+  notes: Signal at day 66.

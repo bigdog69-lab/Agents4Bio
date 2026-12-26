@@ -1,0 +1,125 @@
+schema_version: '0.4'
+paper_id: PMC7085224
+models: []
+contexts:
+- context_id: trajectory
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  - kind: cell_type
+    label: Keratinocyte
+    id: CL:0000312
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Differentiation time course
+- context_id: late
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Keratinocyte
+    id: CL:0000312
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Days 24 to 32
+- context_id: lines
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Keratinocyte
+    id: CL:0000312
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Day 20 across cell lines
+- context_id: org
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Keratinocyte
+    id: CL:0000312
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Organotypic epidermis
+experiments:
+- experiment_id: morph
+  locator: Figure 4B
+  assay: OBI:0003854
+  context_id: trajectory
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rna
+  locator: Figure 4C
+  assay: OBI:0000893
+  context_id: trajectory
+  design: cross_sectional
+  reported_n: Three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: marker
+  locator: Figure 4D
+  assay: EFO:0022944
+  context_id: late
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: pos
+  locator: Figure 4E
+  assay: OBI:0000916
+  context_id: late
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: multiple
+  locator: Figure 4F
+  assay: OBI:0000893
+  context_id: lines
+  design: cross_sectional
+  reported_n: Three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mature
+  locator: Supplementary Figure 5A
+  assay: EFO:0022944
+  context_id: org
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: array
+  locator: Figure 5A-B
+  assay: UNRESOLVED:expression microarray
+  context_id: trajectory
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE144241
+  datasets:
+  - dataset_id: GSE144241
+    repository: GEO
+    use: deposited
+    described_as: Keratinocyte differentiation expression series
+    source_kind: repository
+    locatable: true

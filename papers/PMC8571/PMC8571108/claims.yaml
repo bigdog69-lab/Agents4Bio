@@ -1,0 +1,323 @@
+schema_version: '0.4'
+paper_id: PMC8571108
+claims:
+- claim_id: PMC8571108.c01
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous PERK deficiency
+  direction: increase
+  context_id: gly
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+  significance: not_reported
+  reported_stats:
+    age_days: 21
+    mg_per_dl: 220
+    control_mg_per_dl: 150
+    approximate: true
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Animals carrying at least one normal allele
+  notes: No pairwise P value reported for this contrast.
+- claim_id: PMC8571108.c02
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous PERK deficiency
+  direction: increase
+  context_id: gly
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+  significance: not_reported
+  reported_stats:
+    age_days: 28
+    mg_per_dl: 540
+    control_mg_per_dl: 175
+    approximate: true
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Animals carrying at least one normal allele
+  notes: No pairwise P value reported for this contrast.
+- claim_id: PMC8571108.c03
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous PERK deficiency
+  direction: increase
+  context_id: gly
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+  significance: not_reported
+  reported_stats:
+    age_days: 42
+    mg_per_dl: 600
+    control_mg_per_dl: 155
+    approximate: true
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Animals carrying at least one normal allele
+  notes: Reading is at the upper limit of the meter.
+- claim_id: PMC8571108.c04
+  subject:
+    kind: measured_outcome
+    label: Diabetes onset before four weeks of age
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Homozygous PERK deficiency
+  direction: present
+  context_id: gly
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Only Perk KO mice (C528X/C528X,
+    sentence_sha256: 6bb13a125c491a756ea70da93a5627f1788ac5fcb903c23959bc5bc1cb40b829
+  significance: not_tested
+- claim_id: PMC8571108.c05
+  subject:
+    kind: measured_outcome
+    label: Small islets
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  direction: present
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - islet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The PerkC528X/C528X pancreas had typical
+    sentence_sha256: 51da5a09a340efb4f07b1dd1fcd5b5fa667eec540c6f06cf2a7fc3318f1e34f7
+  significance: not_tested
+- claim_id: PMC8571108.c06
+  subject:
+    kind: measured_outcome
+    label: Diminished mass of insulin-producing cells
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  direction: present
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - islet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The PerkC528X/C528X pancreas had typical
+    sentence_sha256: 51da5a09a340efb4f07b1dd1fcd5b5fa667eec540c6f06cf2a7fc3318f1e34f7
+  significance: not_tested
+- claim_id: PMC8571108.c07
+  subject:
+    kind: measured_outcome
+    label: Disturbed acinar architecture
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Pancreatic acinus
+    id: UBERON:0001263
+  direction: present
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - islet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The disorganized acinus structure contained
+    sentence_sha256: 5ae9f06f0ecebe661c5691ec93e3b2cf21ee3ce751c460cf2cd947938091c378
+  significance: not_tested
+- claim_id: PMC8571108.c08
+  subject:
+    kind: measured_outcome
+    label: Focal degranulation
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Pancreatic acinus
+    id: UBERON:0001263
+  direction: present
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - islet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The disorganized acinus structure contained
+    sentence_sha256: 5ae9f06f0ecebe661c5691ec93e3b2cf21ee3ce751c460cf2cd947938091c378
+  significance: not_tested
+- claim_id: PMC8571108.c09
+  subject:
+    kind: measured_outcome
+    label: Perinuclear clearing
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Pancreatic acinus
+    id: UBERON:0001263
+  direction: present
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - islet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The disorganized acinus structure contained
+    sentence_sha256: 5ae9f06f0ecebe661c5691ec93e3b2cf21ee3ce751c460cf2cd947938091c378
+  significance: not_tested
+- claim_id: PMC8571108.c10
+  subject:
+    kind: measured_outcome
+    label: Spaces between adjacent acinar cells
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Pancreatic acinus
+    id: UBERON:0001263
+  direction: present
+  context_id: pan
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - islet
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: The disorganized acinus structure contained
+    sentence_sha256: 5ae9f06f0ecebe661c5691ec93e3b2cf21ee3ce751c460cf2cd947938091c378
+  significance: not_tested
+- claim_id: PMC8571108.c11
+  subject:
+    kind: rna
+    label: Eif2ak3
+    id: ENSMUSG00000031668
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Heterozygous PERK deficiency
+  direction: decrease
+  context_id: p
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - p
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Similarly, mPerk expression was seen
+    sentence_sha256: c5cde6ada3de2a1eb148be2fdde3f4878ff4826eeaaabbc32ec27431ab021cf9
+  significance: not_reported
+  reported_stats:
+    relative_level: 0.14
+    control_relative_level: 0.374
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type
+  notes: Endogenous mouse transcript relative to actin.
+- claim_id: PMC8571108.c12
+  subject:
+    kind: rna
+    label: Eif2ak3
+    id: ENSMUSG00000031668
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Heterozygous PERK deficiency
+  direction: decrease
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - b
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Similarly, mPerk expression was seen
+    sentence_sha256: c5cde6ada3de2a1eb148be2fdde3f4878ff4826eeaaabbc32ec27431ab021cf9
+  significance: not_reported
+  reported_stats:
+    relative_level: 0.0052
+    control_relative_level: 0.0073
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild type
+  notes: Endogenous mouse transcript relative to actin.

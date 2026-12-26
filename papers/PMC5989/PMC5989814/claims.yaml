@@ -1,0 +1,196 @@
+schema_version: '0.4'
+paper_id: PMC5989814
+claims:
+- claim_id: PMC5989814.c01
+  subject:
+    kind: measured_outcome
+    label: Characteristic colony morphology
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Induced pluripotent cells
+    id: CL:0002248
+  direction: present
+  context_id: ips
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - look
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: These cells showed typical morphology
+    sentence_sha256: 00db56e7462213682fcb20d1ab97a615d79ed57c4dbdc7e9930ff08ea75b1f60
+  significance: not_tested
+- claim_id: PMC5989814.c02
+  subject:
+    kind: protein
+    label: NANOG
+    id: ENSG00000111704
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Induced pluripotent cells
+    id: CL:0002248
+  direction: present
+  context_id: ips
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: These cells showed typical morphology
+    sentence_sha256: 00db56e7462213682fcb20d1ab97a615d79ed57c4dbdc7e9930ff08ea75b1f60
+  significance: not_tested
+- claim_id: PMC5989814.c03
+  subject:
+    kind: protein
+    label: POU5F1
+    id: ENSG00000204531
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Induced pluripotent cells
+    id: CL:0002248
+  direction: present
+  context_id: ips
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: These cells showed typical morphology
+    sentence_sha256: 00db56e7462213682fcb20d1ab97a615d79ed57c4dbdc7e9930ff08ea75b1f60
+  significance: not_tested
+- claim_id: PMC5989814.c04
+  subject:
+    kind: measured_outcome
+    label: Normal karyotype
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Induced pluripotent cells
+    id: CL:0002248
+  direction: present
+  context_id: ips
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - kary
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: In addition, 10 out of
+    sentence_sha256: c1d4f701042343753ec9bf27b30d0858737fbc9228e5831b60eee2a0abb51080
+  significance: not_tested
+  reported_stats:
+    normal_count: 10
+    clone_count: 11
+  notes: Test lines. Nine of nine reference clones also had a normal result.
+- claim_id: PMC5989814.c05
+  subject:
+    kind: measured_outcome
+    label: Chromosome 5 alteration
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Induced pluripotent cells
+    id: CL:0002248
+  direction: present
+  context_id: ips
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - kary
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5
+    short_anchor: In addition, 10 out of
+    sentence_sha256: c1d4f701042343753ec9bf27b30d0858737fbc9228e5831b60eee2a0abb51080
+  significance: not_tested
+  reported_stats:
+    affected_count: 1
+    clone_count: 11
+- claim_id: PMC5989814.c06
+  subject:
+    kind: cell_type
+    label: Ectodermal cell
+    id: CL:0000221
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Histological sections of pluripotent-cell derivatives
+  direction: present
+  context_id: diff
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Both types of iPSCs were
+    sentence_sha256: 48ab40ba7f2d24413bf5f7bd017fd7fbbf744804890b308a7962752800f97754
+  significance: not_tested
+- claim_id: PMC5989814.c07
+  subject:
+    kind: cell_type
+    label: Mesodermal cell
+    id: CL:0000222
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Histological sections of pluripotent-cell derivatives
+  direction: present
+  context_id: diff
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Both types of iPSCs were
+    sentence_sha256: 48ab40ba7f2d24413bf5f7bd017fd7fbbf744804890b308a7962752800f97754
+  significance: not_tested
+- claim_id: PMC5989814.c08
+  subject:
+    kind: cell_type
+    label: Endodermal cell
+    id: CL:0000223
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Histological sections of pluripotent-cell derivatives
+  direction: present
+  context_id: diff
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Both types of iPSCs were
+    sentence_sha256: 48ab40ba7f2d24413bf5f7bd017fd7fbbf744804890b308a7962752800f97754
+  significance: not_tested

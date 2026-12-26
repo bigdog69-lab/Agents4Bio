@@ -1,0 +1,533 @@
+schema_version: '0.4'
+paper_id: PMC7956254
+claims:
+- claim_id: PMC7956254.c01
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in PTEN
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Lung cancer
+    id: MONDO:0008903
+  direction: present
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - freq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The data set revealed that STK11, PTEN, TP53, and KRAS were mutated in between nine and 68 percent of lung cancers, with TP53
+      mutations having the highest incidence and PTEN the lowest in a cohort of 1144 lung cancer samples (of which 660 were adenocarcinomas
+      and 484 SCC).
+  significance: not_tested
+  reported_stats:
+    percent: 9
+    read_from_figure: true
+  notes: Alteration frequency across the pooled cohort.
+- claim_id: PMC7956254.c02
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in STK11
+    measures:
+      kind: gene
+      label: STK11
+      id: ENSG00000118046
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Lung cancer
+    id: MONDO:0008903
+  direction: present
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - freq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The data set revealed that STK11, PTEN, TP53, and KRAS were mutated in between nine and 68 percent of lung cancers, with TP53
+      mutations having the highest incidence and PTEN the lowest in a cohort of 1144 lung cancer samples (of which 660 were adenocarcinomas
+      and 484 SCC).
+  significance: not_tested
+  reported_stats:
+    percent: 10
+    read_from_figure: true
+  notes: Alteration frequency across the pooled cohort.
+- claim_id: PMC7956254.c03
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in TP53
+    measures:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Lung cancer
+    id: MONDO:0008903
+  direction: present
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - freq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The data set revealed that STK11, PTEN, TP53, and KRAS were mutated in between nine and 68 percent of lung cancers, with TP53
+      mutations having the highest incidence and PTEN the lowest in a cohort of 1144 lung cancer samples (of which 660 were adenocarcinomas
+      and 484 SCC).
+  significance: not_tested
+  reported_stats:
+    percent: 68
+    read_from_figure: true
+  notes: Alteration frequency across the pooled cohort.
+- claim_id: PMC7956254.c04
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in KRAS
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Lung cancer
+    id: MONDO:0008903
+  direction: present
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - freq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: The data set revealed that STK11, PTEN, TP53, and KRAS were mutated in between nine and 68 percent of lung cancers, with TP53
+      mutations having the highest incidence and PTEN the lowest in a cohort of 1144 lung cancer samples (of which 660 were adenocarcinomas
+      and 484 SCC).
+  significance: not_tested
+  reported_stats:
+    percent: 23
+    read_from_figure: true
+  notes: Alteration frequency across the pooled cohort.
+- claim_id: PMC7956254.c05
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in STK11
+    measures:
+      kind: gene
+      label: STK11
+      id: ENSG00000118046
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: increase
+  context_id: cohort
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - freq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Mutation analysis for STK11 and PTEN shows a differential preference with loss of STK11 predominately seen in adenocarcinoma and
+      loss of PTEN in SCC (Figure 1).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Squamous cell lung carcinoma
+- claim_id: PMC7956254.c06
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in PTEN
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: increase
+  context_id: cohort
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - freq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Mutation analysis for STK11 and PTEN shows a differential preference with loss of STK11 predominately seen in adenocarcinoma and
+      loss of PTEN in SCC (Figure 1).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Lung adenocarcinoma
+- claim_id: PMC7956254.c07
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in STK11
+    measures:
+      kind: gene
+      label: STK11
+      id: ENSG00000118046
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in PTEN
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  direction: decrease
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: STK11 PTEN 926 116 100 2 −2.647 <0.001 <0.001 Mutual exclusivity
+  significance: significant
+  reported_stats:
+    coincident_count: 2
+    log2_odds_ratio: -2.647
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples without PTEN alterations
+  notes: Pooled lung cancers. Adjusted q below 0.001. Inverse association does not imply complete exclusion.
+- claim_id: PMC7956254.c08
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in TP53
+    measures:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in PTEN
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  direction: increase
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: TP53 PTEN 354 688 14 88 1.693 <0.001 <0.001 Co-occurrence
+  significance: significant
+  reported_stats:
+    coincident_count: 88
+    log2_odds_ratio: 1.693
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples without PTEN alterations
+  notes: Pooled lung cancers. Adjusted q below 0.001. Inverse association does not imply complete exclusion.
+- claim_id: PMC7956254.c09
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in KRAS
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in PTEN
+    measures:
+      kind: gene
+      label: PTEN
+      id: ENSG00000171862
+  direction: decrease
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: KRAS PTEN 787 255 98 4 −2.989 <0.001 <0.001 Mutual exclusivity
+  significance: significant
+  reported_stats:
+    coincident_count: 4
+    log2_odds_ratio: -2.989
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples without PTEN alterations
+  notes: Pooled lung cancers. Adjusted q below 0.001. Inverse association does not imply complete exclusion.
+- claim_id: PMC7956254.c10
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in TP53
+    measures:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in STK11
+    measures:
+      kind: gene
+      label: STK11
+      id: ENSG00000118046
+  direction: decrease
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: TP53 STK11 300 726 68 50 −1.719 <0.001 <0.001 Mutual exclusivity
+  significance: significant
+  reported_stats:
+    coincident_count: 50
+    log2_odds_ratio: -1.719
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples without STK11 alterations
+  notes: Pooled lung cancers. Adjusted q below 0.001. Inverse association does not imply complete exclusion.
+- claim_id: PMC7956254.c11
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in STK11
+    measures:
+      kind: gene
+      label: STK11
+      id: ENSG00000118046
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in KRAS
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: increase
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: STK11 KRAS 830 55 196 63 2.278 <0.001 <0.001 Co-occurrence
+  significance: significant
+  reported_stats:
+    coincident_count: 63
+    log2_odds_ratio: 2.278
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples without KRAS alterations
+  notes: Pooled lung cancers. Adjusted q below 0.001. Inverse association does not imply complete exclusion.
+- claim_id: PMC7956254.c12
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in TP53
+    measures:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in KRAS
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: decrease
+  context_id: cohort
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - joint
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 1
+    quote: TP53 KRAS 226 659 142 117 −1.823 <0.001 <0.001 Mutual exclusivity
+  significance: significant
+  reported_stats:
+    coincident_count: 117
+    log2_odds_ratio: -1.823
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Samples without KRAS alterations
+  notes: Pooled lung cancers. Adjusted q below 0.001. Inverse association does not imply complete exclusion.
+- claim_id: PMC7956254.c13
+  subject:
+    kind: measured_outcome
+    label: Genomic alteration in STK11
+    measures:
+      kind: gene
+      label: STK11
+      id: ENSG00000118046
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Genomic alteration in KRAS
+    measures:
+      kind: gene
+      label: KRAS
+      id: ENSG00000133703
+  direction: not_stated
+  context_id: ad
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ad
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: Analysis for these gain-of-function mutations in KRAS showed concomitant KRAS mutations with loss of STK11 in adenocarcinoma.
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Adenocarcinomas without KRAS alterations
+  notes: Co-occurrence in the adenocarcinoma subset. The table tests the pooled sample.
+- claim_id: PMC7956254.c14
+  subject:
+    kind: measured_outcome
+    label: No observed overlap of KRAS and STK11 alterations
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: present
+  context_id: sq
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In contrast, KRAS mutations in SCC did not co-occur with either STK11 or PTEN mutations (Figure 1, Table 1).
+  significance: not_tested
+  notes: Author statement restricted to the squamous subset.
+- claim_id: PMC7956254.c15
+  subject:
+    kind: measured_outcome
+    label: No observed overlap of KRAS and PTEN alterations
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+  direction: present
+  context_id: sq
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1
+    quote: In contrast, KRAS mutations in SCC did not co-occur with either STK11 or PTEN mutations (Figure 1, Table 1).
+  significance: not_tested
+  notes: Author statement restricted to the squamous subset.
+discrepancies:
+- discrepancy_id: PMC7956254.d01
+  kind: within_paper
+  statements:
+  - quote: The data set revealed that STK11, PTEN, TP53, and KRAS were mutated in between nine and 68 percent of lung cancers, with TP53
+      mutations having the highest incidence and PTEN the lowest in a cohort of 1144 lung cancer samples (of which 660 were adenocarcinomas
+      and 484 SCC).
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  - quote: Genomic alterations of STK11, PTEN, KRAS, and TP53 in The Pan-Lung Cancer gene set by The Cancer Genome Atlas (total n = 1184;
+      adenocarcinoma = 660, squamous cell carcinoma = 484).
+    locator:
+      section: Results
+      figure_or_table: Figure 1
+  claim_ids:
+  - PMC7956254.c01
+  - PMC7956254.c02
+  - PMC7956254.c03
+  - PMC7956254.c04

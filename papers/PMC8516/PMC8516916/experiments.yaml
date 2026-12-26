@@ -1,0 +1,279 @@
+schema_version: '0.4'
+paper_id: PMC8516916
+models: []
+contexts:
+- context_id: emb
+  taxon: NCBITaxon:47724
+  anatomy:
+  - kind: anatomy
+    label: Tail
+    id: UBERON:0002415
+  - kind: anatomy
+    label: Neural tube
+    id: UBERON:0001049
+  cell_type:
+  - kind: cell_type
+    label: Neural stem cell
+    id: CL:0000047
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: Embryonic
+  strain_or_population: Lepidodactylus lugubris
+- context_id: adult
+  taxon: NCBITaxon:47724
+  anatomy:
+  - kind: anatomy
+    label: Tail
+    id: UBERON:0002415
+  - kind: anatomy
+    label: Spinal cord
+    id: UBERON:0002240
+  cell_type:
+  - kind: cell_type
+    label: Neural stem cell
+    id: CL:0000047
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: Adult
+  strain_or_population: Lepidodactylus lugubris
+- context_id: reg
+  taxon: NCBITaxon:47724
+  anatomy:
+  - kind: anatomy
+    label: Tail
+    id: UBERON:0002415
+  - kind: anatomy
+    label: Regenerated ependymal tube
+  cell_type:
+  - kind: cell_type
+    label: Neural stem cell
+    id: CL:0000047
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: Regenerated adult tail
+  strain_or_population: Lepidodactylus lugubris
+- context_id: embex
+  taxon: NCBITaxon:47724
+  anatomy:
+  - kind: anatomy
+    label: Tail
+    id: UBERON:0002415
+  - kind: anatomy
+    label: Neural tube
+    id: UBERON:0001049
+  cell_type:
+  - kind: cell_type
+    label: Neural stem cell
+    id: CL:0000047
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: Embryonic
+  strain_or_population: Lepidodactylus lugubris
+- context_id: adultex
+  taxon: NCBITaxon:47724
+  anatomy:
+  - kind: anatomy
+    label: Tail
+    id: UBERON:0002415
+  - kind: anatomy
+    label: Spinal cord
+    id: UBERON:0002240
+  cell_type:
+  - kind: cell_type
+    label: Neural stem cell
+    id: CL:0000047
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: Adult
+  strain_or_population: Lepidodactylus lugubris
+experiments:
+- experiment_id: emb
+  locator: Figure 1A
+  assay: EFO:0022944
+  context_id: emb
+  design: cross_sectional
+  reported_n: Ten tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embmarks
+  locator: Figure 1D-G
+  assay: EFO:0022944
+  context_id: emb
+  design: cross_sectional
+  reported_n: Ten tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embne
+  locator: Supplementary Figure 4A
+  assay: EFO:0022944
+  context_id: emb
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adult
+  locator: Figure 1B
+  assay: EFO:0022944
+  context_id: adult
+  design: cross_sectional
+  reported_n: Ten tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultmarks
+  locator: Figure 1H-K
+  assay: EFO:0022944
+  context_id: adult
+  design: cross_sectional
+  reported_n: Ten tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultne
+  locator: Supplementary Figure 4B
+  assay: EFO:0022944
+  context_id: adult
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: reg
+  locator: Figure 1C
+  assay: EFO:0022944
+  context_id: reg
+  design: cross_sectional
+  reported_n: Ten tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: regmarks
+  locator: Figure 1L-O
+  assay: EFO:0022944
+  context_id: reg
+  design: cross_sectional
+  reported_n: Ten tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: regne
+  locator: Supplementary Figure 4C
+  assay: EFO:0022944
+  context_id: reg
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embin
+  locator: Figure 2E-G
+  assay: EFO:0022944
+  context_id: emb
+  design: cross_sectional
+  reported_n: Six tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embexns
+  locator: Figure 2B
+  assay: OBI:0003854
+  context_id: embex
+  design: cross_sectional
+  reported_n: 250 neurospheres per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embexif
+  locator: Figure 2K-M
+  assay: EFO:0022944
+  context_id: embex
+  design: cross_sectional
+  reported_n: 250 neurospheres per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embexpre
+  locator: Figure 4A
+  assay: EFO:0022944
+  context_id: embex
+  design: cross_sectional
+  reported_n: 20 neurospheres per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: embexpost
+  locator: Figure 4C
+  assay: EFO:0022944
+  context_id: embex
+  design: cross_sectional
+  reported_n: 20 neurospheres per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultin
+  locator: Figure 2H-J
+  assay: EFO:0022944
+  context_id: adult
+  design: cross_sectional
+  reported_n: Six tails per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultexns
+  locator: Figure 2D
+  assay: OBI:0003854
+  context_id: adultex
+  design: cross_sectional
+  reported_n: 250 neurospheres per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultexif
+  locator: Figure 2N-P
+  assay: EFO:0022944
+  context_id: adultex
+  design: cross_sectional
+  reported_n: 250 neurospheres per stage
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultexpre
+  locator: Figure 4B
+  assay: EFO:0022944
+  context_id: adultex
+  design: cross_sectional
+  reported_n: 20 neurospheres per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adultexpost
+  locator: Figure 4D
+  assay: EFO:0022944
+  context_id: adultex
+  design: cross_sectional
+  reported_n: 20 neurospheres per condition
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

@@ -1,0 +1,93 @@
+schema_version: '0.4'
+paper_id: PMC8710797
+models: []
+contexts:
+- context_id: tissue
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Primary cancer samples from several institutions
+- context_id: line
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: 27 human cell lines
+- context_id: colon
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Malignant colon neoplasm
+    id: MONDO:0021063
+- context_id: lung
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Non-small cell lung carcinoma
+    id: MONDO:0005233
+experiments:
+- experiment_id: panel
+  locator: Figure 1C
+  assay: UNRESOLVED:fusion status assessment
+  context_id: line
+  design: cross_sectional
+  reported_n: 27 cell lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: case
+  locator: Figure 1D
+  assay: UNRESOLVED:fusion status assessment
+  context_id: tissue
+  design: cross_sectional
+  reported_n: 799 primary samples across ten groups
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: grade
+  locator: Results, clinical correlates of positivity
+  assay: UNRESOLVED:clinicopathological association analysis
+  context_id: colon
+  design: cross_sectional
+  reported_n: 59 samples with differentiation status
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: stage
+  locator: Results, clinical correlates of positivity
+  assay: UNRESOLVED:clinicopathological association analysis
+  context_id: lung
+  design: cross_sectional
+  reported_n: University of Iowa cohort of 28
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: os
+  locator: Results, clinical correlates of positivity
+  assay: OBI:0200194
+  context_id: lung
+  design: retrospective_cohort
+  reported_n: 66 patients with survival results
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
