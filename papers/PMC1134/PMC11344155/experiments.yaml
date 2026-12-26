@@ -1,0 +1,119 @@
+schema_version: '0.4'
+paper_id: PMC11344155
+models: []
+contexts:
+- context_id: y
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  age_or_stage: 16 weeks
+  sex: mixed
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 mice, reporter cohort
+- context_id: o
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  age_or_stage: 32 weeks
+  sex: mixed
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 mice, reporter cohort
+- context_id: a
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  age_or_stage: 16 and 32 weeks
+  sex: mixed
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 mice, reporter cohort
+- context_id: b
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  age_or_stage: 16 weeks
+  sex: mixed
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 mice, Apoe cohort
+- context_id: health
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  age_or_stage: adult
+  sex: mixed
+  model_system: animal_in_vivo
+  strain_or_population: C57BL/6 welfare observations, no arm breakdown
+experiments:
+- experiment_id: obsy
+  locator: Figure S3a
+  assay: CHMO:0002827
+  context_id: y
+  design: prospective_cohort
+  reported_n: 11
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: obso
+  locator: Figure S3a
+  assay: CHMO:0002827
+  context_id: o
+  design: prospective_cohort
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: timea
+  locator: Figure S3a
+  assay: CHMO:0002827
+  context_id: a
+  design: controlled_laboratory_experiment
+  reported_n: 11 young adults and 10 middle-aged mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: reporter study group
+    delivery:
+      mode: not_stated
+- experiment_id: obsb
+  locator: Figure S3b
+  assay: CHMO:0002827
+  context_id: b
+  design: prospective_cohort
+  reported_n: 8 per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: timeb
+  locator: Figure S3b
+  assay: CHMO:0002827
+  context_id: b
+  design: controlled_laboratory_experiment
+  reported_n: 8 per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Apoe study group
+    delivery:
+      mode: not_stated
+- experiment_id: health
+  locator: Results, pilot welfare observations
+  assay: UNRESOLVED:daily animal welfare observation
+  context_id: health
+  design: prospective_cohort
+  reported_n: not specified separately
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

@@ -1,0 +1,1829 @@
+schema_version: '0.4'
+paper_id: PMC13464136
+claims:
+- claim_id: PMC13464136.c01
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gluc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: The metabolic status of the
+    sentence_sha256: 2eef2469bc6900f503e2268bed7bb7ee1376b1160e1edf73383fc4c625681f3f
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c02
+  subject:
+    kind: measured_outcome
+    label: Daily weight gain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: male
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - male
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: While the AAT-EGFP-treated mutants lost
+    sentence_sha256: 674ab01b701a2f7d801d2c24641cb1d4293c08af4406d0439b3a559b21b77728
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Postnatal days 25 to 28. The mutant control group lost weight on average.
+- claim_id: PMC13464136.c03
+  subject:
+    kind: measured_outcome
+    label: Daily weight gain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: female
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - female
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: While the AAT-EGFP-treated mutants lost
+    sentence_sha256: 674ab01b701a2f7d801d2c24641cb1d4293c08af4406d0439b3a559b21b77728
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0015
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Postnatal days 25 to 28. The mutant control group lost weight on average.
+- claim_id: PMC13464136.c04
+  subject:
+    kind: measured_outcome
+    label: Daytime respiratory exchange ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rer
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: Indirect calorimetry revealed a significant
+    sentence_sha256: a166b576a22e6146983dd1fc9d8d495803e2b8ec1bbcd0289e1a01d9fa40beda
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0071
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Postnatal days 26 and 27.
+- claim_id: PMC13464136.c05
+  subject:
+    kind: measured_outcome
+    label: Nighttime respiratory exchange ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: body
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rer
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: Indirect calorimetry revealed a significant
+    sentence_sha256: a166b576a22e6146983dd1fc9d8d495803e2b8ec1bbcd0289e1a01d9fa40beda
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Postnatal days 26 and 27.
+- claim_id: PMC13464136.c06
+  subject:
+    kind: measured_outcome
+    label: Fully assembled complex III dimer abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - assembly
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Control mutants had a decreased
+    sentence_sha256: 93978905b20fca6cf1e565b57d825202c2c51cec8c2043d58bb294eeda78a115
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Descriptive contrast to the healthy lane. No statistical test of this specific comparison is shown.
+- claim_id: PMC13464136.c07
+  subject:
+    kind: measured_outcome
+    label: Residual assembled complex III dimers in supercomplexes
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: present
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - assembly
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Almost all the residual fully
+    sentence_sha256: 3323885b7a21ab45653907de8d7d523f4dad2cd5c5f4a6654e223b26efa4aa4a
+  significance: not_tested
+- claim_id: PMC13464136.c08
+  subject:
+    kind: measured_outcome
+    label: Free mature complex III dimers
+  predicate: localizes_to
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: absent
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - assembly
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Almost all the residual fully
+    sentence_sha256: 3323885b7a21ab45653907de8d7d523f4dad2cd5c5f4a6654e223b26efa4aa4a
+  significance: not_tested
+- claim_id: PMC13464136.c09
+  subject:
+    kind: measured_outcome
+    label: Mitochondrial complex III activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - c3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: In the liver mitochondria of
+    sentence_sha256: e213611fcb66f3e984e4776e210c19794fd680cf645537e6eb6645714d0879f3
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: equal
+    fold_change: 0.26
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c10
+  subject:
+    kind: measured_outcome
+    label: Hepatic ATP concentration
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - atp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0023
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c11
+  subject:
+    kind: rna
+    label: Ppargc1a
+    id: ENSMUSG00000029167
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Mitochondrial dysfunction can lead to
+    sentence_sha256: 04620260042535ae4ed6d99df614fe394b64d9697a02814083828f9f6e90419a
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.021
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c12
+  subject:
+    kind: protein
+    label: Vdac1
+    id: ENSMUSG00000020402
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mass
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: Mitochondrial dysfunction can lead to
+    sentence_sha256: 04620260042535ae4ed6d99df614fe394b64d9697a02814083828f9f6e90419a
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c13
+  subject:
+    kind: protein
+    label: Hspd1
+    id: ENSMUSG00000025980
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mass
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: Mitochondrial dysfunction can lead to
+    sentence_sha256: 04620260042535ae4ed6d99df614fe394b64d9697a02814083828f9f6e90419a
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0026
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c14
+  subject:
+    kind: measured_outcome
+    label: Hepatocytes with intense irregular HSP60 staining
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Immunohistochemistry showed frequent hepatocytes with
+    sentence_sha256: 8605754e80df4ff6c6b30352dfa3af6e9368059caa3ace0de95cd2abeadd9759
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c15
+  subject:
+    kind: measured_outcome
+    label: Portal tract expansion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - morph
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Histopathological analysis of the P28
+    sentence_sha256: 12afa189e5e21c31e470eae08953001c1f499d577e21ed3e54af0d9cd3a64212
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c16
+  subject:
+    kind: measured_outcome
+    label: Ductular reactions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - morph
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Histopathological analysis of the P28
+    sentence_sha256: 12afa189e5e21c31e470eae08953001c1f499d577e21ed3e54af0d9cd3a64212
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0017
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c17
+  subject:
+    kind: measured_outcome
+    label: Cleaved caspase 3 positive cells
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - death
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Histopathological analysis of the P28
+    sentence_sha256: 12afa189e5e21c31e470eae08953001c1f499d577e21ed3e54af0d9cd3a64212
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.029
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c18
+  subject:
+    kind: rna
+    label: Gdf15
+    id: ENSMUSG00000038508
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gdf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: AAT-Bcs1l fully prevented these changes
+    sentence_sha256: 8623f9815f2322b9e35807f35da98d0dee225d090a0d5e5bc1222361a128dff0
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0003
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c19
+  subject:
+    kind: measured_outcome
+    label: Renal cortex thickness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: k
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kid
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    short_anchor: Proximal tubulopathy with loss of
+    sentence_sha256: fa52bbc6f353a2db125d84954c61bf129bada99e105e71b41a1852d857c3ce1e
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0011
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c20
+  subject:
+    kind: measured_outcome
+    label: Cleaved caspase 3 positive cells
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: k
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - kdeath
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0013
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c21
+  subject:
+    kind: measured_outcome
+    label: Hepatocyte glycogen stores
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gly
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: The metabolic status of the
+    sentence_sha256: 2eef2469bc6900f503e2268bed7bb7ee1376b1160e1edf73383fc4c625681f3f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c22
+  subject:
+    kind: protein
+    label: AMPK_alpha
+    id: FPLX:AMPK_alpha
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ampk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: The level of the AMPK
+    sentence_sha256: ae5fda66162c1ff84b064be26b96fab91b92a17e69e39bf6f07aeccbbcf95378
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c23
+  subject:
+    kind: protein
+    label: AMPK_alpha
+    id: FPLX:AMPK_alpha
+    form:
+      modifications:
+      - type: phosphorylation
+        residue: T
+        position: 172
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ampk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: The level of the AMPK
+    sentence_sha256: ae5fda66162c1ff84b064be26b96fab91b92a17e69e39bf6f07aeccbbcf95378
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c24
+  subject:
+    kind: protein
+    label: AMPK_alpha
+    id: FPLX:AMPK_alpha
+    form:
+      modifications:
+      - type: phosphorylation
+        residue: T
+        position: 172
+      relative_to_total: true
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ampk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: The level of the AMPK
+    sentence_sha256: ae5fda66162c1ff84b064be26b96fab91b92a17e69e39bf6f07aeccbbcf95378
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.011
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c25
+  subject:
+    kind: gene_set
+    label: Tricarboxylic acid cycle transcripts
+    defined_as: Ten genes selected by differential expression within the tricarboxylic acid cycle process in liver
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: For example, gene-expression changes related
+    sentence_sha256: 67ff79defa87667fd1020f7251c802987f69565dfae2cc7269d546d5eff68b1c
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall expression tendency. There is heterogeneity among the individual genes.
+- claim_id: PMC13464136.c26
+  subject:
+    kind: gene_set
+    label: Mitochondrial fatty acid oxidation transcripts
+    defined_as: Ten genes selected by differential expression within the mitochondrial fatty acid oxidation process in liver
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: For example, gene-expression changes related
+    sentence_sha256: 67ff79defa87667fd1020f7251c802987f69565dfae2cc7269d546d5eff68b1c
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall expression tendency. There is heterogeneity among the individual genes.
+- claim_id: PMC13464136.c27
+  subject:
+    kind: rna
+    label: Pdk4
+    id: ENSMUSG00000019577
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: The upregulation of Pdk4 (inhibition
+    sentence_sha256: 16316c4eb3be70927190795a012b2a2bb378c637910e54ab7ffbcdbbe3fda030
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0025
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c28
+  subject:
+    kind: rna
+    label: Cd36
+    id: ENSMUSG00000002944
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    short_anchor: The upregulation of Pdk4 (inhibition
+    sentence_sha256: 16316c4eb3be70927190795a012b2a2bb378c637910e54ab7ffbcdbbe3fda030
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0002
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c29
+  subject:
+    kind: rna
+    label: Cpt1a
+    id: ENSMUSG00000024900
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: Despite the Cd36 upregulation in
+    sentence_sha256: b5d50c44020d1bacc483457555784e4211dfd86ecdb902ee9e5cd75843bc3211
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.002
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c30
+  subject:
+    kind: rna
+    label: Ppara
+    id: ENSMUSG00000022383
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fa
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    short_anchor: Despite the Cd36 upregulation in
+    sentence_sha256: b5d50c44020d1bacc483457555784e4211dfd86ecdb902ee9e5cd75843bc3211
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c31
+  subject:
+    kind: measured_outcome
+    label: Neutral lipid accumulation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    short_anchor: Together with the microvesicular steatosis
+    sentence_sha256: 9154d2863474eab446fd1c6cebaf1dccc2b031971f146855db4986466f987b05
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c32
+  subject:
+    kind: protein
+    label: H2ax
+    id: ENSMUSG00000049932
+    form:
+      modifications:
+      - type: phosphorylation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sen
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: The Bcs1lp.S78G mice show regenerative
+    sentence_sha256: 8d4f9c3fbdada333e7baaa6fe2c38abfb8a27d58a965ed08592fa14e2a752a33
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0003
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c33
+  subject:
+    kind: protein
+    label: Cdkn1a
+    id: ENSMUSG00000023067
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sen
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The Bcs1lp.S78G mice show regenerative
+    sentence_sha256: 8d4f9c3fbdada333e7baaa6fe2c38abfb8a27d58a965ed08592fa14e2a752a33
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0006
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c34
+  subject:
+    kind: protein
+    label: Myc
+    id: ENSMUSG00000022346
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sen
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: AAT-Bcs1l also fully prevented hepatic
+    sentence_sha256: bad03d4d692588613a762e8ed85543d6ecc4fc8cd59c981187ac62578facd79f
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0024
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c35
+  subject:
+    kind: protein
+    label: Pcna
+    id: ENSMUSG00000027342
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sen
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: AAT-Bcs1l also fully prevented hepatic
+    sentence_sha256: bad03d4d692588613a762e8ed85543d6ecc4fc8cd59c981187ac62578facd79f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Visually higher average. The significance marker in this panel does not test the disease versus healthy comparison.
+- claim_id: PMC13464136.c36
+  subject:
+    kind: protein
+    label: Ccna2
+    id: ENSMUSG00000027715
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sen
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: AAT-Bcs1l also fully prevented hepatic
+    sentence_sha256: bad03d4d692588613a762e8ed85543d6ecc4fc8cd59c981187ac62578facd79f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Visually higher average. The significance marker in this panel does not test the disease versus healthy comparison.
+- claim_id: PMC13464136.c37
+  subject:
+    kind: gene_set
+    label: Replication stress response transcripts
+    defined_as: Ten genes selected by differential expression within the replication stress response panel
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - damage
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: In line with the c-MYC-driven
+    sentence_sha256: fb25a791a49193cb1222a4d54a55bb50817abc0350288d0be7365c78079d27eb
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall expression tendency across the selected panel.
+- claim_id: PMC13464136.c38
+  subject:
+    kind: gene_set
+    label: Fanconi anemia pathway transcripts
+    defined_as: Ten genes selected by differential expression within the fanconi anemia pathway panel
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - damage
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: In line with the c-MYC-driven
+    sentence_sha256: fb25a791a49193cb1222a4d54a55bb50817abc0350288d0be7365c78079d27eb
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall expression tendency across the selected panel.
+- claim_id: PMC13464136.c39
+  subject:
+    kind: rna
+    label: Ctsl
+    id: ENSMUSG00000021477
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sasp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: The upregulation of cathepsin L
+    sentence_sha256: b435f40158aa2b08841221f0b711a7b49ebd6e89ecf56b2613d9673ff14c6c62
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c40
+  subject:
+    kind: rna
+    label: Areg
+    id: ENSMUSG00000029378
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sasp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Gene-expression analyses of senescence-associated secretory
+    sentence_sha256: e04b136091f94861814ca1d294efa9df18918115a450be1734c6908003fe8f38
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0003
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c41
+  subject:
+    kind: rna
+    label: Btc
+    id: ENSMUSG00000082361
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sasp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Gene-expression analyses of senescence-associated secretory
+    sentence_sha256: e04b136091f94861814ca1d294efa9df18918115a450be1734c6908003fe8f38
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0087
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c42
+  subject:
+    kind: rna
+    label: Ccl3
+    id: ENSMUSG00000000982
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sasp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Gene-expression analyses of senescence-associated secretory
+    sentence_sha256: e04b136091f94861814ca1d294efa9df18918115a450be1734c6908003fe8f38
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.014
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c43
+  subject:
+    kind: rna
+    label: Il1rn
+    id: ENSMUSG00000026981
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sasp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Gene-expression analyses of senescence-associated secretory
+    sentence_sha256: e04b136091f94861814ca1d294efa9df18918115a450be1734c6908003fe8f38
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0006
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c44
+  subject:
+    kind: rna
+    label: Gpnmb
+    id: ENSMUSG00000029816
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    short_anchor: As part of the tissue
+    sentence_sha256: 64a0327e86da29a21d0d66c67ad7e99dd5d981434a2e96bb5f64431cb4d4dd78
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c45
+  subject:
+    kind: rna
+    label: Cd63
+    id: ENSMUSG00000025351
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    short_anchor: As part of the tissue
+    sentence_sha256: 64a0327e86da29a21d0d66c67ad7e99dd5d981434a2e96bb5f64431cb4d4dd78
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c46
+  subject:
+    kind: rna
+    label: Trem2
+    id: ENSMUSG00000023992
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    short_anchor: As part of the tissue
+    sentence_sha256: 64a0327e86da29a21d0d66c67ad7e99dd5d981434a2e96bb5f64431cb4d4dd78
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c47
+  subject:
+    kind: rna
+    label: Spp1
+    id: ENSMUSG00000029304
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    short_anchor: As part of the tissue
+    sentence_sha256: 64a0327e86da29a21d0d66c67ad7e99dd5d981434a2e96bb5f64431cb4d4dd78
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c48
+  subject:
+    kind: rna
+    label: Cd9
+    id: ENSMUSG00000030342
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    short_anchor: As part of the tissue
+    sentence_sha256: 64a0327e86da29a21d0d66c67ad7e99dd5d981434a2e96bb5f64431cb4d4dd78
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c49
+  subject:
+    kind: rna
+    label: Cx3cr1
+    id: ENSMUSG00000052336
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c50
+  subject:
+    kind: rna
+    label: Ahsg
+    id: ENSMUSG00000022868
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c51
+  subject:
+    kind: rna
+    label: Smoc1
+    id: ENSMUSG00000021136
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c52
+  subject:
+    kind: rna
+    label: Fgl1
+    id: ENSMUSG00000031594
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c53
+  subject:
+    kind: rna
+    label: Lect2
+    id: ENSMUSG00000021539
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c54
+  subject:
+    kind: rna
+    label: Selenop
+    id: ENSMUSG00000064373
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: decrease
+  context_id: l
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fab
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c55
+  subject:
+    kind: protein
+    label: AMPK_alpha
+    id: FPLX:AMPK_alpha
+    form:
+      modifications:
+      - type: phosphorylation
+      relative_to_total: true
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: 'null'
+  context_id: m
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - amp
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S6A
+    short_anchor: The p-AMPKα/AMPKα ratio was not
+    sentence_sha256: 4f26ab087f7f77ea206745d2fed05b2b48c25343973993387810a48b9e5c830d
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: No increase was observed in resting muscle.
+- claim_id: PMC13464136.c56
+  subject:
+    kind: gene_set
+    label: Lipid metabolism transcripts
+    defined_as: Ten most differentially expressed genes related to lipid metabolism in skeletal muscle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: m
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - muscle
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall heatmap trend. Individual genes vary.
+- claim_id: PMC13464136.c57
+  subject:
+    kind: gene_set
+    label: Carbohydrate metabolism transcripts
+    defined_as: Ten most differentially expressed genes related to carbohydrate metabolism in skeletal muscle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: m
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - muscle
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Gene set enrichment analysis of
+    sentence_sha256: 23e03c260ccec5f6a58b2a97f1b89dff235caac6144d8b9d092207c9c610dc5a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall heatmap trend. Individual genes vary.
+- claim_id: PMC13464136.c58
+  subject:
+    kind: gene_set
+    label: Amino acid metabolism transcripts
+    defined_as: Ten most differentially expressed genes related to amino acid metabolism in skeletal muscle
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: m
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - muscle
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: Gene set enrichment analysis of
+    sentence_sha256: 23e03c260ccec5f6a58b2a97f1b89dff235caac6144d8b9d092207c9c610dc5a
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+  notes: Overall heatmap trend. Individual genes vary.
+- claim_id: PMC13464136.c59
+  subject:
+    kind: rna
+    label: Ppargc1a
+    id: ENSMUSG00000029167
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - q
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Similarly to the liver, the
+    sentence_sha256: 46de990a2446c192d61b34fd59ea013fb24757de8667f033fc2d6cfcaa399f57
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.026
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c60
+  subject:
+    kind: rna
+    label: Pdk4
+    id: ENSMUSG00000019577
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - q
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Consistent with this, the expression
+    sentence_sha256: 44674ec455593b0b83c2bad19df9547e01ea0880992b90ad5e7b45cc31806746
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.013
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice
+- claim_id: PMC13464136.c61
+  subject:
+    kind: rna
+    label: Cd36
+    id: ENSMUSG00000002944
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: GRACILE disease model control arm
+  direction: increase
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - q
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: Consistent with this, the expression
+    sentence_sha256: 44674ec455593b0b83c2bad19df9547e01ea0880992b90ad5e7b45cc31806746
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0007
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Phenotypically healthy controls including wild type and heterozygous mice

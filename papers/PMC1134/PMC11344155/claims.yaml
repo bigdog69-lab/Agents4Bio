@@ -1,0 +1,205 @@
+schema_version: '0.4'
+paper_id: PMC11344155
+claims:
+- claim_id: PMC11344155.c01
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: male mice
+  direction: increase
+  context_id: y
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - obsy
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    short_anchor: In the GFP reporter experiment,
+    sentence_sha256: c1defc6577b30dccdc45da3143abe809a9ff81550f8a33725cff6afcbeeef0d7
+  significance: significant
+  reported_stats:
+    p_value: 0.0003
+    male_mean_g: 26.09
+    female_mean_g: 22.37
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched female mice
+  notes: Age-specific means and two-way ANOVA from Results. Total sample from the supplementary legend, without a reported split by sex.
+- claim_id: PMC11344155.c02
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: male mice
+  direction: increase
+  context_id: o
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - obso
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    short_anchor: In the GFP reporter experiment,
+    sentence_sha256: c1defc6577b30dccdc45da3143abe809a9ff81550f8a33725cff6afcbeeef0d7
+  significance: significant
+  reported_stats:
+    p_value: 0.0001
+    male_mean_g: 32.17
+    female_mean_g: 25.43
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched female mice
+  notes: Age-specific means and two-way ANOVA from Results. Total sample from the supplementary legend, without a reported split by sex.
+- claim_id: PMC11344155.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: reporter study group
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  direction: 'null'
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - timea
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    short_anchor: In the GFP reporter experiment,
+    sentence_sha256: c1defc6577b30dccdc45da3143abe809a9ff81550f8a33725cff6afcbeeef0d7
+  significance: not_significant
+  comparison:
+    type: time_course
+    comparator:
+      label: initial weight
+    time:
+      min: 0
+      max: 42
+      unit: days
+  notes: Authors report no significant effect on weight during follow-up. Modest shifts in the group means are visible.
+- claim_id: PMC11344155.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Apoe study group
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  direction: 'null'
+  context_id: b
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - timeb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3b
+    short_anchor: Similarly, in the endogenous Apoe
+    sentence_sha256: 35af4ea3a499960515dc871483a9e843b810363359d405838de56f6811e07363
+  significance: not_significant
+  comparison:
+    type: time_course
+    comparator:
+      label: initial weight
+    time:
+      min: 0
+      max: 42
+      unit: days
+  notes: Authors report no significant effect on weight during follow-up. Modest shifts in the group means are visible.
+- claim_id: PMC11344155.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: measured_outcome
+    label: male mice
+  direction: increase
+  context_id: b
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - obsb
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S3b
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: female mice
+  notes: Male mean lies above female mean in panel b. The sex-specific P values from the separate reporter study do not apply here.
+- claim_id: PMC11344155.c06
+  subject:
+    kind: measured_outcome
+    label: normal grooming
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: monitored mice
+  direction: present
+  context_id: health
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - health
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: In addition, the mice displayed
+    sentence_sha256: 161d450ec53045e584cfba93207a2a6ec134787e3e7fb1c7e199fd0acf8ddadd
+  significance: asserted_without_test
+  notes: Narrative welfare observation without quantitative behavior scoring.
+- claim_id: PMC11344155.c07
+  subject:
+    kind: measured_outcome
+    label: normal feeding and drinking
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: monitored mice
+  direction: present
+  context_id: health
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - health
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: In addition, the mice displayed
+    sentence_sha256: 161d450ec53045e584cfba93207a2a6ec134787e3e7fb1c7e199fd0acf8ddadd
+  significance: asserted_without_test
+  notes: Narrative welfare observation without quantitative behavior scoring.

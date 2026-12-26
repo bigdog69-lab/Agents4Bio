@@ -1,0 +1,362 @@
+schema_version: '0.4'
+paper_id: PMC13464136
+models:
+- model_id: gracile
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Bcs1l
+      id: ENSMUSG00000026172
+    detail: Homozygous S78G
+  - action: mutation
+    entity:
+      kind: gene
+      label: mt-Cytb
+      id: ENSMUSG00000064370
+    detail: D254N mitochondrial background
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: GRACILE syndrome
+      id: MONDO:0011308
+    short_anchor: CIII deficiencies constitute a relatively
+    sentence_sha256: d10fe3e3832d54e295cdacf3bd014c06f3310d8ffd15d7e40c7192e3e4d97bf5
+contexts:
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: Postnatal days 25 to 28
+  strain_or_population: C57BL/6JCrl
+  model_id: gracile
+- context_id: male
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: Postnatal days 25 to 28
+  strain_or_population: C57BL/6JCrl
+  model_id: gracile
+- context_id: female
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: Postnatal days 25 to 28
+  strain_or_population: C57BL/6JCrl
+  model_id: gracile
+- context_id: l
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: Postnatal day 28
+  strain_or_population: C57BL/6JCrl
+  model_id: gracile
+- context_id: k
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: Postnatal day 28
+  strain_or_population: C57BL/6JCrl
+  model_id: gracile
+- context_id: m
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: Postnatal day 28
+  strain_or_population: C57BL/6JCrl
+  model_id: gracile
+experiments:
+- experiment_id: gluc
+  locator: Figure 1C
+  assay: UNRESOLVED:blood glucose assay
+  context_id: body
+  design: cross_sectional
+  reported_n: 9 to 17 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: male
+  locator: Figure 1D
+  assay: UNRESOLVED:body weight measurement
+  context_id: male
+  design: cross_sectional
+  reported_n: 6 to 13 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: female
+  locator: Figure 1D
+  assay: UNRESOLVED:body weight measurement
+  context_id: female
+  design: cross_sectional
+  reported_n: 6 to 13 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rer
+  locator: Figure 1F-G
+  assay: UNRESOLVED:indirect calorimetry
+  context_id: body
+  design: cross_sectional
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: assembly
+  locator: Figure 2A
+  assay: OBI:0000854
+  context_id: l
+  design: cross_sectional
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: c3
+  locator: Figure 2B
+  assay: EFO:0022947
+  context_id: l
+  design: cross_sectional
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: atp
+  locator: Figure 2C
+  assay: UNRESOLVED:ATP quantification
+  context_id: l
+  design: cross_sectional
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: r
+  locator: Figure 2D
+  assay: OBI:0000893
+  context_id: l
+  design: cross_sectional
+  reported_n: 7 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mass
+  locator: Figure 2E
+  assay: OBI:0000854
+  context_id: l
+  design: cross_sectional
+  reported_n: 6 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: stain
+  locator: Figure 2F
+  assay: OBI:0001986
+  context_id: l
+  design: cross_sectional
+  reported_n: 3 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: morph
+  locator: Figure 3A,C
+  assay: OBI:0600020
+  context_id: l
+  design: cross_sectional
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: death
+  locator: Figure 3B,D
+  assay: OBI:0001986
+  context_id: l
+  design: cross_sectional
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: gdf
+  locator: Figure 3E
+  assay: OBI:0000893
+  context_id: l
+  design: cross_sectional
+  reported_n: 7 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: kid
+  locator: Figure 3G,I
+  assay: OBI:0600020
+  context_id: k
+  design: cross_sectional
+  reported_n: 4 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: kdeath
+  locator: Figure 3H,J
+  assay: OBI:0001986
+  context_id: k
+  design: cross_sectional
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: gly
+  locator: Figure 4A
+  assay: OBI:0600020
+  context_id: l
+  design: cross_sectional
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ampk
+  locator: Figure 4B
+  assay: OBI:0000854
+  context_id: l
+  design: cross_sectional
+  reported_n: 6 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: met
+  locator: Figure 4D-E
+  assay: OBI:0001271
+  context_id: l
+  design: cross_sectional
+  reported_n: 5 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: fa
+  locator: Figure 4F-I
+  assay: OBI:0000893
+  context_id: l
+  design: cross_sectional
+  reported_n: 7 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lip
+  locator: Figure 4J
+  assay: OBI:0600020
+  context_id: l
+  design: cross_sectional
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sen
+  locator: Figure 5A-D
+  assay: OBI:0000854
+  context_id: l
+  design: cross_sectional
+  reported_n: 5 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: damage
+  locator: Figure 5E-F
+  assay: OBI:0001271
+  context_id: l
+  design: cross_sectional
+  reported_n: 5 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sasp
+  locator: Figure 5G-H
+  assay: OBI:0000893
+  context_id: l
+  design: cross_sectional
+  reported_n: 7 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: fab
+  locator: Figure 5I-J
+  assay: OBI:0001271
+  context_id: l
+  design: cross_sectional
+  reported_n: 5 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: amp
+  locator: Supplementary Figure 6A
+  assay: OBI:0000854
+  context_id: m
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: muscle
+  locator: Figure 6C-E
+  assay: OBI:0001271
+  context_id: m
+  design: cross_sectional
+  reported_n: 5 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: q
+  locator: Figure 6F-H
+  assay: OBI:0000893
+  context_id: m
+  design: cross_sectional
+  reported_n: 6 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

@@ -1,0 +1,962 @@
+schema_version: '0.4'
+paper_id: PMC12925802
+models:
+- model_id: d
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Mpzl2
+      id: ENSMUSG00000032092
+    detail: homozygous Q74X
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: DFNB111 hearing loss
+    short_anchor: To evaluate the pathogenesis of
+    sentence_sha256: 93340e913fb423b75715f6f7283c0e949e94f990032e79c8b3e3e902dd81468d
+- model_id: h
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Mpzl2
+      id: ENSMUSG00000032092
+    detail: heterozygous Q74X
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: d
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 4 to 24 weeks
+  model_id: d
+  strain_or_population: C57BL/6N background
+- context_id: h
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: h
+  strain_or_population: C57BL/6N background
+- context_id: dc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: postnatal
+  model_id: d
+  strain_or_population: C57BL/6N background
+- context_id: hc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: postnatal
+  model_id: h
+  strain_or_population: C57BL/6N background
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: postnatal
+  strain_or_population: C57BL/6N background
+- context_id: hist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spiral organ of cochlea
+    id: UBERON:0002227
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 to 24 weeks
+  model_id: d
+  strain_or_population: C57BL/6N background
+- context_id: cohort
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: multiple age groups
+  strain_or_population: MPZL2-associated hearing loss
+experiments:
+- experiment_id: e01
+  locator: Figure 1A
+  assay: UNRESOLVED:genetic association analysis
+  design: cross_sectional
+  context_id: cohort
+  reported_n: 613 tested families
+  reported_unit: population
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1B
+  assay: UNRESOLVED:pure-tone audiometry
+  design: cross_sectional
+  context_id: cohort
+  reported_n: ten families
+  reported_unit: population
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1C
+  assay: UNRESOLVED:pure-tone audiometry
+  design: cross_sectional
+  context_id: cohort
+  reported_n: not separately specified
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supplementary Figure S4C-D
+  assay: OBI:0001271
+  design: in_silico_reanalysis
+  context_id: wt
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Figure S4C-D
+  assay: OBI:0001271
+  design: in_silico_reanalysis
+  context_id: wt
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure S4C-D
+  assay: OBI:0001271
+  design: in_silico_reanalysis
+  context_id: wt
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure S4C-D
+  assay: OBI:0001271
+  design: in_silico_reanalysis
+  context_id: wt
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: wt
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: dc
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2C
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: dc
+  reported_n: 4 versus 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 2C
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: hc
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: h
+  reported_n: 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 17 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 17 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 17 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 17 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 17 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 16 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 17 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e47
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e48
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e49
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 7 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e50
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e51
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e52
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e53
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e54
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e55
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e56
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e57
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e58
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e59
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e60
+  locator: Figure 2D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e61
+  locator: Figure 4B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e62
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e63
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e64
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e65
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e66
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e67
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e68
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e69
+  locator: Figure 4C
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 5 vs 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e70
+  locator: Figure 2E
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: d
+  reported_n: 10 vs 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e71
+  locator: Supplementary Figure S6A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e72
+  locator: Supplementary Figure S6A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e73
+  locator: Supplementary Figure S6A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e74
+  locator: Supplementary Figure S6A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e75
+  locator: Supplementary Figure S6C-D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e76
+  locator: Figure 2G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e77
+  locator: Supplementary Figure S6C-D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e78
+  locator: Figure 2G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e79
+  locator: Supplementary Figure S6C-D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e80
+  locator: Figure 2G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e81
+  locator: Supplementary Figure S6C-D
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e82
+  locator: Figure 2G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e83
+  locator: Supplementary Figure S7A
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e84
+  locator: Supplementary Figure S7A
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e85
+  locator: Supplementary Figure S7B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e86
+  locator: Figure 2G
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e87
+  locator: Figure 2H
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e88
+  locator: Figure 4E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e89
+  locator: Figure 4F
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e90
+  locator: Supplementary Figure S14A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e91
+  locator: Supplementary Figure S14A-B
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e92
+  locator: Figure 4E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e93
+  locator: Figure 4E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e94
+  locator: Figure 4E
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hist
+  reported_n: three plotted samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
