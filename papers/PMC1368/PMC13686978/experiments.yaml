@@ -1,0 +1,94 @@
+schema_version: '0.4'
+paper_id: PMC13686978
+models: []
+contexts:
+- context_id: dev
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Embryo
+    id: UBERON:0000922
+  cell_type:
+  - kind: cell_type
+    label: Oocyte
+    id: CL:0000023
+  - kind: cell_type
+    label: Zygote
+    id: CL:0010017
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: From germinal vesicle oocyte to morula
+- context_id: origin
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Embryo
+    id: UBERON:0000922
+  cell_type:
+  - kind: cell_type
+    label: Zygote
+    id: CL:0010017
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Pronuclear stages through early two-cell stage
+experiments:
+- experiment_id: stage
+  locator: Figure 1g-h
+  assay: OBI:0001271
+  context_id: dev
+  design: cross_sectional
+  reported_n: Three replicates per developmental stage in ordination
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: pol
+  locator: Figure 1i
+  assay: UNRESOLVED:RNA polymerase II occupancy analysis
+  context_id: dev
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: let
+  locator: Figure 1j
+  assay: OBI:0001271
+  context_id: dev
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: signal
+  locator: Supplementary Figure 3d-e
+  assay: OBI:0003855
+  context_id: dev
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: waves
+  locator: Figure 2a-c
+  assay: OBI:0001271
+  context_id: dev
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: both
+  locator: Figure 2g-i
+  assay: OBI:0001271
+  context_id: origin
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

@@ -1,0 +1,218 @@
+schema_version: '0.4'
+paper_id: PMC13752315
+models: []
+contexts:
+- context_id: br
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: hcc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Hepatocellular carcinoma
+    id: MONDO:0007256
+- context_id: ov
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Ovarian cancer
+    id: MONDO:0008170
+- context_id: paad
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Pancreatic adenocarcinoma
+    id: MONDO:0006047
+- context_id: gbm
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Glioblastoma
+    id: MONDO:0018177
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Hepatocellular carcinoma
+    id: MONDO:0007256
+- context_id: ccle
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Solid tumor cell lines
+experiments:
+- experiment_id: br
+  locator: Figure 1b-c,h
+  assay: UNRESOLVED:gene expression analysis
+  context_id: br
+  design: in_silico_reanalysis
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Paired breast tumor profiles
+    use: reused
+    source_kind: repository
+    repository: GEO
+    locatable: true
+    dataset_id: GSE191127
+- experiment_id: hcc
+  locator: Figure 1f, 7d
+  assay: UNRESOLVED:gene expression analysis
+  context_id: hcc
+  design: in_silico_reanalysis
+  reported_n: 371
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Hepatocellular carcinoma transcriptome cohort
+    use: reused
+    source_kind: repository
+    repository: TCGA
+    locatable: false
+- experiment_id: ov
+  locator: Figure 1f, 7d
+  assay: UNRESOLVED:gene expression analysis
+  context_id: ov
+  design: in_silico_reanalysis
+  reported_n: 303
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Ovarian cancer transcriptome cohort
+    use: reused
+    source_kind: repository
+    repository: TCGA
+    locatable: false
+- experiment_id: paad
+  locator: Figure 1f, 7d
+  assay: UNRESOLVED:gene expression analysis
+  context_id: paad
+  design: in_silico_reanalysis
+  reported_n: 178
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Pancreatic adenocarcinoma transcriptome cohort
+    use: reused
+    source_kind: repository
+    repository: TCGA
+    locatable: false
+- experiment_id: gbm
+  locator: Figure 1f, 7d,i
+  assay: UNRESOLVED:gene expression analysis
+  context_id: gbm
+  design: in_silico_reanalysis
+  reported_n: 153
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Glioblastoma transcriptome cohort
+    use: reused
+    source_kind: repository
+    repository: TCGA
+    locatable: false
+- experiment_id: ccle
+  locator: Figure 1g, 7e
+  assay: UNRESOLVED:gene expression analysis
+  context_id: ccle
+  design: in_silico_reanalysis
+  reported_n: 1193
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Solid tumor lines
+    use: reused
+    source_kind: repository
+    repository: CCLE
+    locatable: false
+- experiment_id: pre
+  locator: Supplementary Figure 1a
+  assay: UNRESOLVED:tumor expression assessment
+  context_id: h
+  design: retrospective_cohort
+  reported_n: No exact sample size provided for this panel
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: paired
+  locator: Figure 1e
+  assay: OBI:0001986
+  context_id: h
+  design: retrospective_cohort
+  reported_n: 15
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: tissue
+  locator: Figure 7a-c,h
+  assay: OBI:0001986
+  context_id: h
+  design: retrospective_cohort
+  reported_n: 98
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: spatial
+  locator: Figure 7k-n
+  assay: EFO:0008994
+  context_id: h
+  design: retrospective_cohort
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

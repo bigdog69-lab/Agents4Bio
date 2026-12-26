@@ -1,0 +1,277 @@
+schema_version: '0.4'
+paper_id: PMC13381860
+claims:
+- claim_id: PMC13381860.c01
+  subject:
+    kind: measured_outcome
+    label: DNA damage response score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CRTC2-high liver tumors
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: eaaad194d8f23e48e83f85665c2253ed7b281855e5c22845f6a6f2ef1b5ba65f
+    short_anchor: higher DDR scores
+  comparison:
+    type: two_group
+    comparator:
+      label: CRTC2-low liver tumors
+  significance: significant
+- claim_id: PMC13381860.c02
+  subject:
+    kind: measured_outcome
+    label: homologous recombination deficiency score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: CRTC2-high liver tumors
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f8224716ea281034d53a0e3d2d8b57d762de8446c95055d690666a8bf7762008
+    short_anchor: elevated HRD scores
+  comparison:
+    type: two_group
+    comparator:
+      label: CRTC2-low liver tumors
+  significance: significant
+- claim_id: PMC13381860.c03
+  subject:
+    kind: measured_outcome
+    label: CRTC2 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: frequency of loss of heterozygosity
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d5157731f86518a7b07136047a903e47ff09bd9f0ae812cf9fd656d49eaf37ef
+    short_anchor: increased frequencies of LOH
+  comparison:
+    type: continuous
+  significance: significant
+- claim_id: PMC13381860.c04
+  subject:
+    kind: measured_outcome
+    label: CRTC2 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: frequency of large-scale state transitions
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d5157731f86518a7b07136047a903e47ff09bd9f0ae812cf9fd656d49eaf37ef
+    short_anchor: increased frequencies of LOH
+  comparison:
+    type: continuous
+  significance: significant
+- claim_id: PMC13381860.c05
+  subject:
+    kind: measured_outcome
+    label: CRTC2 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: frequency of telomeric allelic imbalance
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d5157731f86518a7b07136047a903e47ff09bd9f0ae812cf9fd656d49eaf37ef
+    short_anchor: increased frequencies of LOH
+  comparison:
+    type: continuous
+  significance: significant
+- claim_id: PMC13381860.c06
+  subject:
+    kind: measured_outcome
+    label: CRTC2 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: whole-genome instability index
+  direction: increase
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d5157731f86518a7b07136047a903e47ff09bd9f0ae812cf9fd656d49eaf37ef
+    short_anchor: increased frequencies of LOH
+  comparison:
+    type: continuous
+  significance: not_reported
+- claim_id: PMC13381860.c07
+  subject:
+    kind: measured_outcome
+    label: CRTC2 abundance
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: γH2AX abundance
+  direction: decrease
+  context_id: local
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 923002c751d73f1713acd8a90149080c409eb1225271b999d22fe0ac04302e12
+    short_anchor: inverse relationship
+  comparison:
+    type: continuous
+  significance: not_reported
+- claim_id: PMC13381860.c08
+  subject:
+    kind: measured_outcome
+    label: CRTC2 abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: DNA-PKcs Ser2056 phosphorylation
+  direction: increase
+  context_id: local
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: 00ed73a3df480e0fa46574bcc7ebe5dc8e8aeb627d3a769423b6323a1590bb58
+    short_anchor: positive correlation
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0003
+  notes: Reported R = 0.73.
+- claim_id: PMC13381860.c09
+  subject:
+    kind: measured_outcome
+    label: CRTC2 Ser433 phosphorylation
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: DNA-PKcs Ser2056 phosphorylation
+  direction: increase
+  context_id: local
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    sentence_sha256: 17d2665a921c3fb746590f67f57dd42b78fd1b3044e7c500ab5bd2cc77c46867
+    short_anchor: significantly associated
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.007
+  notes: Reported R = 0.58.
+- claim_id: PMC13381860.c10
+  subject:
+    kind: measured_outcome
+    label: proportion with nonprogression after radiotherapy
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: low tumor CRTC2 staining
+  direction: increase
+  context_id: response
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 544a81e687ecc690fc3cb92d4c03b7887b8385b55a67cb5da1365b1709848770
+    short_anchor: improved therapeutic responses
+  comparison:
+    type: two_group
+    comparator:
+      label: high tumor CRTC2 staining
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0499
+  notes: Partial remission or stable disease in 9 of 13 versus 4 of 13. The test pools both outcomes.
+- claim_id: PMC13381860.c11
+  subject:
+    kind: measured_outcome
+    label: CRTC2 Ser433 phosphorylation
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: radiotherapy resistance
+  direction: increase
+  context_id: response
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: dec1b287dc10a6e1135d99e52c737ac867b805fed4403913150f9b6179d99dab
+    short_anchor: correlated with radiotherapy resistance
+  comparison:
+    type: continuous
+  significance: not_reported

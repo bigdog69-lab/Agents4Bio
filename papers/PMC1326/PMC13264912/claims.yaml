@@ -1,0 +1,544 @@
+schema_version: '0.4'
+paper_id: PMC13264912
+claims:
+- claim_id: PMC13264912.c01
+  subject:
+    kind: measured_outcome
+    label: 161 differentially abundant metabolites
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cholangiocarcinoma
+    id: MONDO:0019087
+  direction: present
+  context_id: met
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: de1ab12f2b6650c9c39e781c3d29fed158b4defaa971fded1c22d9b7d1015b2f
+    short_anchor: 161 metabolites
+  significance: not_tested
+  notes: 90 higher and 71 lower compared to adjacent tissue.
+- claim_id: PMC13264912.c02
+  subject:
+    kind: measured_outcome
+    label: oleic acid as the most abundant long-chain unsaturated fatty acid
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cholangiocarcinoma
+    id: MONDO:0019087
+  direction: present
+  context_id: met
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: f841e86f71d820d031afa01399894e2e615024fb449b78b26857667889ba53a2
+    short_anchor: most abundant LCUFA
+  significance: not_tested
+- claim_id: PMC13264912.c03
+  subject:
+    kind: measured_outcome
+    label: glycerophospholipid metabolism signature
+  predicate: differs_between
+  object:
+    kind: disease
+    label: cholangiocarcinoma
+    id: MONDO:0019087
+  direction: increase
+  context_id: met
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 6c5412a800c79f7659e965fca02f9fe720efce571a6757d0b30b7ca7f735998b
+    short_anchor: glycerophospholipid metabolism pathway
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacent nonmalignant tissue
+  significance: not_reported
+- claim_id: PMC13264912.c04
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: well differentiated tumors
+  direction: decrease
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 51557b1976ad66b040df150686b8278ab3a2e1beac34e2e33e6f360f17de2244
+    short_anchor: greater in normal tissue
+  comparison:
+    type: two_group
+    comparator:
+      label: normal tissue
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.09
+- claim_id: PMC13264912.c05
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: moderately differentiated tumors
+  direction: increase
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 59f3bcf53e8b783f9b81d51a39dd7e4b5d51417a33521674531e5410973baee6
+    short_anchor: increased with tumor progression
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated tumors
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.054
+- claim_id: PMC13264912.c06
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: poorly differentiated tumors
+  direction: increase
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 59f3bcf53e8b783f9b81d51a39dd7e4b5d51417a33521674531e5410973baee6
+    short_anchor: increased with tumor progression
+  comparison:
+    type: two_group
+    comparator:
+      label: well differentiated tumors
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.003
+- claim_id: PMC13264912.c07
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lymph node involvement
+  direction: increase
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    sentence_sha256: 982ef11dd86392f3d3def1d8d8f7ecb5d14ccdc19520d4ef8f0efd22f2935f53
+    short_anchor: lymph node metastasis
+  comparison:
+    type: two_group
+    comparator:
+      label: tumors without lymph node involvement
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.004
+- claim_id: PMC13264912.c08
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: liver invasion
+  direction: increase
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    sentence_sha256: 982ef11dd86392f3d3def1d8d8f7ecb5d14ccdc19520d4ef8f0efd22f2935f53
+    short_anchor: lymph node metastasis
+  comparison:
+    type: two_group
+    comparator:
+      label: tumors without liver invasion
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.037
+- claim_id: PMC13264912.c09
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neural invasion
+  direction: 'null'
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+  comparison:
+    type: two_group
+    comparator:
+      label: tumors without neural invasion
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.105
+- claim_id: PMC13264912.c10
+  subject:
+    kind: measured_outcome
+    label: tissue oleic acid abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  direction: increase
+  context_id: met
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    sentence_sha256: 177f62b1080a890b9f3408f45a96fab556fae30179e4e10970e1328588602651
+    short_anchor: tumor size
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.014
+  notes: Reported r = 0.443.
+- claim_id: PMC13264912.c11
+  subject:
+    kind: measured_outcome
+    label: differential expression of 1244 genes
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cholangiocarcinoma
+    id: MONDO:0019087
+  direction: present
+  context_id: seq
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    sentence_sha256: 174f86385da1f1f7a2db2748820697ee3abadfe4bbcdc5bbe9fbf133e12c237e
+    short_anchor: 1,244 DEGs
+  significance: not_tested
+  notes: 936 transcripts were higher and 308 lower in the selected tumor samples than in adjacent tissue.
+- claim_id: PMC13264912.c12
+  subject:
+    kind: measured_outcome
+    label: USP1 protein abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: cholangiocarcinoma
+    id: MONDO:0019087
+  direction: increase
+  context_id: tissue
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: e3fa7e3d84be3294459f044dffc1169495d48e9fb083a48340e4fcda0554b5df
+    short_anchor: a significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacent nonmalignant tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13264912.c13
+  subject:
+    kind: measured_outcome
+    label: USP1 staining intensity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: cholangiocarcinoma
+    id: MONDO:0019087
+  direction: increase
+  context_id: array
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: b3150d1cc5c5887d99c9ab011efd025eb0317d6c8d1c64e7bcb8014d96705072
+    short_anchor: significantly increased expression
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacent nonmalignant tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13264912.c14
+  subject:
+    kind: measured_outcome
+    label: disease-free survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high tumor USP1 expression
+  direction: decrease
+  context_id: prognosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 5e5f4830aba9077e8f2c0e91eccd63a2dd28c13020ac8e751895f805d143d7a6
+    short_anchor: significantly worse prognosis
+  comparison:
+    type: survival
+    comparator:
+      label: low tumor USP1 expression
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC13264912.c15
+  subject:
+    kind: measured_outcome
+    label: overall survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high tumor USP1 expression
+  direction: decrease
+  context_id: prognosis
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 5e5f4830aba9077e8f2c0e91eccd63a2dd28c13020ac8e751895f805d143d7a6
+    short_anchor: significantly worse prognosis
+  comparison:
+    type: survival
+    comparator:
+      label: low tumor USP1 expression
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC13264912.c16
+  subject:
+    kind: measured_outcome
+    label: tumor size
+    id: EFO:0004134
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative mortality hazard
+  direction: 'null'
+  context_id: prognosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 15686b541210dca22719c14508d13a0d8c16e17911c443db1ba49012e43018ef
+    short_anchor: 0.898 to 2.559
+    figure_or_table: Table 1
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    p_value: 0.12
+  notes: Adjusted model in Table 1. The unadjusted association was significant.
+- claim_id: PMC13264912.c17
+  subject:
+    kind: measured_outcome
+    label: histological differentiation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative mortality hazard
+  direction: 'null'
+  context_id: prognosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c53fd09a2684fbca5c253a9f74c4dd878a6f7f1a1ed21047b1a72fb5802d1954
+    short_anchor: 0.678 to 1.992
+    figure_or_table: Table 1
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    p_value: 0.586
+  notes: Adjusted model in Table 1. The unadjusted association was significant.
+- claim_id: PMC13264912.c18
+  subject:
+    kind: measured_outcome
+    label: lymphatic metastasis
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative mortality hazard
+  direction: 'null'
+  context_id: prognosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 8c8c947fd0fdf3a493709212eeefff22459b782103c6dd95570448446e76e05a
+    short_anchor: 0.845 to 2.311
+    figure_or_table: Table 1
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    p_value: 0.192
+  notes: Adjusted model in Table 1. The unadjusted association was significant.
+- claim_id: PMC13264912.c19
+  subject:
+    kind: measured_outcome
+    label: tumor USP1 expression
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: postoperative mortality hazard
+  direction: increase
+  context_id: prognosis
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: fee39cc729ae5042441bc9777194c6f6aac89a0d563e69872ecc0f673b8c67e0
+    short_anchor: USP1 expression
+    figure_or_table: Table 1
+  comparison:
+    type: continuous
+  significance: not_reported
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  notes: The table gives adjusted HR 1.725 and P<0.001, but its reported 95% CI of 0.925–3.218 includes one. The inference is internally inconsistent.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC13264912.c19
+  statements:
+  - sentence_sha256: ee3c6aadbf64d1d569546377ca89e2fde4a7567ac11999bdebe0820c594bab93
+    short_anchor: independent predictor
+    locator:
+      section: Results
+  - sentence_sha256: fee39cc729ae5042441bc9777194c6f6aac89a0d563e69872ecc0f673b8c67e0
+    short_anchor: USP1 expression
+    locator:
+      section: Results
+      figure_or_table: Table 1

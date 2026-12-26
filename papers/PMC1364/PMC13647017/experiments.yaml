@@ -1,0 +1,224 @@
+schema_version: '0.4'
+paper_id: PMC13647017
+models: []
+contexts:
+- context_id: t
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+- context_id: re
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: H460
+    id: CVCL_0459
+- context_id: a
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: A549
+    id: CVCL_0023
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: H1299
+    id: CVCL_0060
+experiments:
+- experiment_id: ihc
+  locator: Figure 1A-B
+  assay: OBI:0001986
+  context_id: t
+  design: cross_sectional
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: wb
+  locator: Figure 1C
+  assay: OBI:0000854
+  context_id: t
+  design: cross_sectional
+  reported_n: 8
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: myc
+  locator: Figure 2H-I
+  assay: OBI:0001986
+  context_id: t
+  design: cross_sectional
+  reported_n: 22
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: loc
+  locator: Supplementary Figure 2F-G
+  assay: EFO:0022944
+  context_id: t
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: geo
+  locator: Figure 1D
+  assay: UNRESOLVED:expression microarray
+  context_id: re
+  design: in_silico_reanalysis
+  reported_n: 58
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - dataset_id: GSE32863
+    repository: GEO
+    described_as: Lung tumor expression panel
+    use: reused
+    source_kind: repository
+    locatable: true
+- experiment_id: hblot
+  locator: Figure 1E
+  assay: OBI:0000854
+  context_id: h
+  design: cross_sectional
+  reported_n: Three experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hrna
+  locator: Figure 1F
+  assay: OBI:0000893
+  context_id: h
+  design: cross_sectional
+  reported_n: Three experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ablot
+  locator: Figure 1E
+  assay: OBI:0000854
+  context_id: a
+  design: cross_sectional
+  reported_n: Three experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: arna
+  locator: Figure 1F
+  assay: OBI:0000893
+  context_id: a
+  design: cross_sectional
+  reported_n: Three experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bblot
+  locator: Figure 1E
+  assay: OBI:0000854
+  context_id: b
+  design: cross_sectional
+  reported_n: Three experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: brna
+  locator: Figure 1F
+  assay: OBI:0000893
+  context_id: b
+  design: cross_sectional
+  reported_n: Three experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: surv
+  locator: Figure 1H
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  context_id: re
+  design: in_silico_reanalysis
+  reported_n: 500
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA lung adenocarcinoma cohort
+    repository: TCGA
+    use: reused
+    source_kind: repository
+    locatable: false
+- experiment_id: sig
+  locator: Figure 4A-B
+  assay: OBI:0001271
+  context_id: re
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA lung adenocarcinoma cohort
+    repository: TCGA
+    use: reused
+    source_kind: repository
+    locatable: false
