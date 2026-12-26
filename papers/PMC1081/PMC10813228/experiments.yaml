@@ -1,0 +1,144 @@
+schema_version: '0.4'
+paper_id: PMC10813228
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 2–51 years
+  disease_state:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  strain_or_population: PERCEIVE registry of voretigene neparvovec recipients with biallelic RPE65-associated retinal
+    dystrophy. 103 patients and 183 eyes.
+- context_id: cra
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 9–33 years
+  disease_state:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  strain_or_population: PERCEIVE participants who developed chorioretinal atrophy
+experiments:
+- experiment_id: study
+  locator: Results
+  assay: UNRESOLVED:duration of registry follow-up
+  design: prospective_cohort
+  context_id: study
+  reported_n: 103
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: fst
+  locator: Figure 1
+  assay: UNRESOLVED:full-field light-sensitivity threshold testing
+  design: prospective_cohort
+  context_id: study
+  reported_n: 127 eyes at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: va
+  locator: Figure 2
+  assay: UNRESOLVED:logMAR visual acuity
+  design: prospective_cohort
+  context_id: study
+  reported_n: 148 eyes at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: thick
+  locator: Figure 3
+  assay: UNRESOLVED:optical coherence tomography of foveal thickness
+  design: prospective_cohort
+  context_id: study
+  reported_n: 117 eyes at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: oct
+  locator: Effectiveness
+  assay: UNRESOLVED:optical coherence tomography
+  design: prospective_cohort
+  context_id: study
+  reported_n: 135 eyes with outer nuclear layer data and 138 with subretinal fluid data at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: vf
+  locator: Effectiveness
+  assay: UNRESOLVED:kinetic perimetry
+  design: prospective_cohort
+  context_id: study
+  reported_n: 59 eyes at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: safety
+  locator: Table 2
+  assay: UNRESOLVED:ocular treatment-emergent adverse events
+  design: prospective_cohort
+  context_id: study
+  reported_n: 103
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: special
+  locator: Table 3
+  assay: UNRESOLVED:ocular events of special interest
+  design: prospective_cohort
+  context_id: study
+  reported_n: 103
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: other
+  locator: Safety
+  assay: UNRESOLVED:nonocular adverse events
+  design: prospective_cohort
+  context_id: study
+  reported_n: 103
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: cra
+  locator: Results of Patients with CRAs
+  assay: UNRESOLVED:clinical status of patients with chorioretinal atrophy
+  design: prospective_cohort
+  context_id: cra
+  reported_n: 13
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: cfst
+  locator: Figure 4
+  assay: UNRESOLVED:light sensitivity by chorioretinal atrophy status
+  design: prospective_cohort
+  context_id: study
+  reported_n: 15 eyes with atrophy and 112 without at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: cva
+  locator: Figure 5
+  assay: UNRESOLVED:visual acuity by chorioretinal atrophy status
+  design: prospective_cohort
+  context_id: study
+  reported_n: 19 eyes with atrophy and 129 without at baseline
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
