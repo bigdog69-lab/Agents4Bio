@@ -1,0 +1,453 @@
+schema_version: '0.4'
+paper_id: PMC7080442
+claims:
+- claim_id: PMC7080442.c01
+  subject:
+    kind: measured_outcome
+    label: postsynaptic density protein 95 signal
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: decrease
+  context_id: pre
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    sentence_sha256: a928b644dbab95877a3200a39202da070b0ad14e74be97d1baf2dc57ad069e2e
+    short_anchor: decreased density of dendritic spines
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7080442.c02
+  subject:
+    kind: measured_outcome
+    label: dendritic spine density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: decrease
+  context_id: pre
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2M
+    sentence_sha256: a928b644dbab95877a3200a39202da070b0ad14e74be97d1baf2dc57ad069e2e
+    short_anchor: decreased density of dendritic spines
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Slice observations within rats.
+- claim_id: PMC7080442.c03
+  subject:
+    kind: measured_outcome
+    label: evoked spike count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: decrease
+  context_id: pre
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2O
+    sentence_sha256: 730ddf6bd85cf139d31f3b83ffe1bc89fa2101082f1b70e4fa5e2bbd80b81e57
+    short_anchor: rightward shift
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Lower excitability, significant group effect in two-way ANOVA.
+- claim_id: PMC7080442.c04
+  subject:
+    kind: measured_outcome
+    label: group by current interaction for spike count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: 'null'
+  context_id: pre
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2O
+    sentence_sha256: a98ffdbb9a29ed40af4a84cd7406f33bbff47f7123024e498e4829f4543d690c
+    short_anchor: Group effect
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Interaction p > 0.05.
+- claim_id: PMC7080442.c05
+  subject:
+    kind: measured_outcome
+    label: freezing during remote recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: decrease
+  context_id: recall
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: 95a7a98c470742f40caf79be7f475dc090fe89c0d092b7fa383369f0c24cb60f
+    short_anchor: significantly reduced level of freezing
+  comparison:
+    type: two_group
+    comparator:
+      label: matched conditioned controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Pairwise test distinct from the overall three-group ANOVA.
+- claim_id: PMC7080442.c06
+  subject:
+    kind: measured_outcome
+    label: freezing during initial context exposure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: context B group
+  direction: 'null'
+  context_id: recall
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3J
+    sentence_sha256: 898100f084007b65177093769ffe570af208f5b4efe5b055fdbafab48d1b336f
+    short_anchor: Context exposure
+  comparison:
+    type: two_group
+    comparator:
+      label: context A group
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reported t = 0.20 and p > 0.05.
+- claim_id: PMC7080442.c07
+  subject:
+    kind: measured_outcome
+    label: freezing during subsequent recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: context B group
+  direction: decrease
+  context_id: recall
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3J
+    sentence_sha256: 8f77c1e65c77f148873be8a864c50fbb0338ab14f2e48a3842ba7f657c2db49d
+    short_anchor: less freezing
+  comparison:
+    type: two_group
+    comparator:
+      label: context A group
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC7080442.c08
+  subject:
+    kind: measured_outcome
+    label: freezing at memory probe
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: decrease
+  context_id: recall
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: e6f69cd2122d73507e858e638ec1ccdb514afab8eb97c3e581e7160fd549f7b8
+    short_anchor: significantly reduced levels of freezing
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Separate prelimbic ensemble cohort, t = 2.31.
+- claim_id: PMC7080442.c09
+  subject:
+    kind: measured_outcome
+    label: c-Fos-positive neuron count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: extinction context exposure
+  direction: increase
+  context_id: act
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 820ff0ad26d19431f65a68b3c7398a03a8f6c97e936208209ae2a6f07069c144
+    short_anchor: increased number
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7080442.c10
+  subject:
+    kind: measured_outcome
+    label: c-Fos positivity
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: amygdala-projecting infralimbic neuron
+  direction: present
+  context_id: act
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 34ac85ca6a6fb35edb0f9b05e68b20b5fe8df8746cb9b05042fc104977336f6f
+    short_anchor: Fourteen percent
+  significance: not_tested
+  notes: 14% of the projection population.
+- claim_id: PMC7080442.c11
+  subject:
+    kind: measured_outcome
+    label: projection to the amygdala
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: c-Fos-positive infralimbic neuron
+  direction: present
+  context_id: act
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5F
+    sentence_sha256: 1034a7710695ecff93c7a5123fd9d85eb415185354c544c379c9ce287903de78
+    short_anchor: neurons projected to amygdala
+  significance: not_tested
+  notes: 12% of the activated population.
+- claim_id: PMC7080442.c12
+  subject:
+    kind: measured_outcome
+    label: freezing during extinction recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: increase
+  context_id: extinction
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 0eb5805efa84529b875a908fcf4509103c692814b1b04601cdb95df9a3b99a3c
+    short_anchor: impaired extinction learning
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Higher residual freezing in the infralimbic cohort. Group effect in two-way ANOVA.
+- claim_id: PMC7080442.c13
+  subject:
+    kind: measured_outcome
+    label: group by time interaction for freezing
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: 'null'
+  context_id: extinction
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5E
+    sentence_sha256: 37d26b17b1790a2c458562c1baf6626a1627469654bf2c1b6b0b0b2abe1b8fa4
+    short_anchor: Group effect
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant interaction in the infralimbic cohort.
+- claim_id: PMC7080442.c14
+  subject:
+    kind: measured_outcome
+    label: freezing during extinction recall
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: increase
+  context_id: extinction
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5K
+    sentence_sha256: 530bf109016275484190add36a392d2f22d73059e8e43013f828f05220f457ab
+    short_anchor: impaired extinction learning
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Higher residual freezing in the projection-defined infralimbic cohort. Group effect in two-way ANOVA.
+- claim_id: PMC7080442.c15
+  subject:
+    kind: measured_outcome
+    label: group by time interaction for freezing
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced neuronal CBP
+  direction: 'null'
+  context_id: extinction
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 5K
+    sentence_sha256: f4095093594b4678ab6cc67c0319aac3e2c3879cc1c87f4d22cc35ec7b6b64ab
+    short_anchor: Group effect
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant interaction in the projection-defined infralimbic cohort.

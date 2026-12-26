@@ -1,0 +1,112 @@
+schema_version: '0.4'
+paper_id: PMC5738228
+models:
+- model_id: als
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: amyotrophic lateral sclerosis
+      id: MONDO:0004976
+    sentence_sha256: c4eaa4c8b761ad163d0ceca0bda3f2125353de9d2c414372f33ceba92473355f
+    short_anchor: mouse model of ALS
+contexts:
+- context_id: clinical
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: followed until disease end point
+  model_id: als
+- context_id: lumbar
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lumbar spinal cord
+    id: UBERON:0002792
+  cell_type:
+  - kind: cell_type
+    label: spinal cord motor neuron
+    id: CL:0011001
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: end stage
+  model_id: als
+- context_id: thoracic
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: thoracic spinal cord
+    id: UBERON:0003038
+  cell_type:
+  - kind: cell_type
+    label: spinal cord motor neuron
+    id: CL:0011001
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: end stage
+  model_id: als
+experiments:
+- experiment_id: e01
+  locator: Figure 2A
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: clinical
+  reported_n: 7 per study group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2C
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: clinical
+  reported_n: 7 per study group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2E
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: clinical
+  reported_n: 7 per study group, 6 wild-type reference mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2F
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: clinical
+  reported_n: 7 per study group, 6 wild-type reference mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3B
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: lumbar
+  reported_n: 4 reported in the legend. Hemisections within mice.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3B
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: thoracic
+  reported_n: 4 reported in the legend. Hemisections within mice.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

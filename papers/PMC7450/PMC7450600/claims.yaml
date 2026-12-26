@@ -1,0 +1,452 @@
+schema_version: '0.4'
+paper_id: PMC7450600
+claims:
+- claim_id: PMC7450600.c01
+  subject:
+    kind: measured_outcome
+    label: KIAA1522 protein score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung adenocarcinoma
+  direction: increase
+  context_id: samples
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 2312fb582849bace569927ce88740a8f1fcdc52743f1f931bc4f2bcbf6b4101f
+    short_anchor: significantly elevated
+  comparison:
+    type: two_group
+    comparator:
+      label: paired non-tumor tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7450600.c02
+  subject:
+    kind: measured_outcome
+    label: KIAA1522 protein score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung squamous cell carcinoma
+  direction: increase
+  context_id: samples
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 2312fb582849bace569927ce88740a8f1fcdc52743f1f931bc4f2bcbf6b4101f
+    short_anchor: significantly elevated
+  comparison:
+    type: two_group
+    comparator:
+      label: paired non-tumor tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7450600.c03
+  subject:
+    kind: measured_outcome
+    label: overall mortality hazard
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: higher KIAA1522 protein expression
+  direction: increase
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 514f5d639887af442915fd530447243bdaa5739e7d28610576c8f658c5a330cf
+    short_anchor: an independent prognostic factor
+  comparison:
+    type: two_group
+    comparator:
+      label: lower expression
+  significance: significant
+  notes: Reported independent prognostic association in the overall cohort and in the chemotherapy subgroup.
+- claim_id: PMC7450600.c04
+  subject:
+    kind: measured_outcome
+    label: overall mortality hazard
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: higher KIAA1522 protein expression
+  direction: increase
+  context_id: adc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 5379ec0d8bd2b098601670caca79a03dbd22fa1c4b569889fd862f26fecb6a11
+    short_anchor: significant effect in adenocarcinoma
+  comparison:
+    type: two_group
+    comparator:
+      label: lower expression
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.008
+  notes: Adjusted hazard ratio 2.085, 95% CI 1.207–3.601.
+- claim_id: PMC7450600.c05
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: expression and treatment strata
+  direction: not_stated
+  context_id: adc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: e489a689930be8f55d19e688d6d7700be401692befe85616b5d315c24000adc7
+    short_anchor: most favorable outcomes
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0011
+  notes: Global survival test across four strata. No causal treatment inference.
+- claim_id: PMC7450600.c06
+  subject:
+    kind: measured_outcome
+    label: overall survival in the low expression subgroup
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: postoperative platinum chemotherapy
+  direction: increase
+  context_id: adc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: dc9dc81b5b1e83a5f4fe80c6a0e4a654029b9f866d495138a5f953626072162f
+    short_anchor: low expression group
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative chemotherapy
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.023
+  notes: Observational subgroup comparison.
+- claim_id: PMC7450600.c07
+  subject:
+    kind: measured_outcome
+    label: overall survival in the high expression subgroup
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative platinum chemotherapy
+  direction: 'null'
+  context_id: adc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative chemotherapy
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.68
+  notes: Observational subgroup comparison.
+- claim_id: PMC7450600.c08
+  subject:
+    kind: measured_outcome
+    label: KIAA1522 RNA abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung adenocarcinoma
+  direction: increase
+  context_id: adc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d4a14a00d868be211a4a92e0c8249b6f2e1727bcc18c3a1c7f2b949f3c0f2124
+    short_anchor: elevated in both
+  comparison:
+    type: two_group
+    comparator:
+      label: non-tumor lung tissue
+  significance: not_reported
+- claim_id: PMC7450600.c09
+  subject:
+    kind: measured_outcome
+    label: poor prognosis
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: higher KIAA1522 RNA expression
+  direction: increase
+  context_id: adc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 88d91d8bc167f51b76711ed013db21dfede0c1c715164c0bff020ade5fc28feb
+    short_anchor: connected with poor prognosis
+  comparison:
+    type: two_group
+    comparator:
+      label: lower expression
+  significance: not_reported
+- claim_id: PMC7450600.c10
+  subject:
+    kind: measured_outcome
+    label: overall mortality hazard
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: higher KIAA1522 protein expression
+  direction: 'null'
+  context_id: scc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 5379ec0d8bd2b098601670caca79a03dbd22fa1c4b569889fd862f26fecb6a11
+    short_anchor: significant effect in adenocarcinoma
+  comparison:
+    type: two_group
+    comparator:
+      label: lower expression
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.198
+  notes: Adjusted hazard ratio 1.369, 95% CI 0.848–2.209.
+- claim_id: PMC7450600.c11
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: expression and treatment strata
+  direction: not_stated
+  context_id: scc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: e489a689930be8f55d19e688d6d7700be401692befe85616b5d315c24000adc7
+    short_anchor: most favorable outcomes
+  comparison:
+    type: multi_level
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.014
+  notes: Global survival test across four strata. No causal treatment inference.
+- claim_id: PMC7450600.c12
+  subject:
+    kind: measured_outcome
+    label: overall survival in the low expression subgroup
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative platinum chemotherapy
+  direction: 'null'
+  context_id: scc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative chemotherapy
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.33
+  notes: Observational subgroup comparison.
+- claim_id: PMC7450600.c13
+  subject:
+    kind: measured_outcome
+    label: overall survival in the high expression subgroup
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: postoperative platinum chemotherapy
+  direction: 'null'
+  context_id: scc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  comparison:
+    type: two_group
+    comparator:
+      label: no postoperative chemotherapy
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.2
+  notes: Observational subgroup comparison.
+- claim_id: PMC7450600.c14
+  subject:
+    kind: measured_outcome
+    label: KIAA1522 RNA abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: lung squamous cell carcinoma
+  direction: increase
+  context_id: scc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d4a14a00d868be211a4a92e0c8249b6f2e1727bcc18c3a1c7f2b949f3c0f2124
+    short_anchor: elevated in both
+  comparison:
+    type: two_group
+    comparator:
+      label: non-tumor lung tissue
+  significance: not_reported
+- claim_id: PMC7450600.c15
+  subject:
+    kind: measured_outcome
+    label: poor prognosis
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: higher KIAA1522 RNA expression
+  direction: 'null'
+  context_id: scc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 88d91d8bc167f51b76711ed013db21dfede0c1c715164c0bff020ade5fc28feb
+    short_anchor: connected with poor prognosis
+  comparison:
+    type: two_group
+    comparator:
+      label: lower expression
+  significance: not_significant
+- claim_id: PMC7450600.c16
+  subject:
+    kind: measured_outcome
+    label: overall survival
+    id: EFO:0000638
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adenocarcinoma
+  direction: 'null'
+  context_id: all
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 9629166033616e215f3f510bea46d77fd090af9cbff8198b4746dcce7bfed992
+    short_anchor: no difference in survival rate
+  comparison:
+    type: two_group
+    comparator:
+      label: squamous cell carcinoma
+  significance: not_significant
+  notes: No reported histology difference in either chemotherapy stratum.

@@ -1,0 +1,327 @@
+schema_version: '0.4'
+paper_id: PMC6731271
+models:
+- model_id: mpsi
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Idua
+      id: ENSMUSG00000033540
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mucopolysaccharidosis type 1
+      id: MONDO:0001586
+    sentence_sha256: 1599d5209e11016307749f4c3ab01f0de80f3dcef2247ef46eccfcc59a8097d0
+    short_anchor: Mucopolysaccharidosis type I
+contexts:
+- context_id: urine
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: urine
+    id: UBERON:0001088
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: liver
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: spleen
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spleen
+    id: UBERON:0002106
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: plasma
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: skull
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skull
+    id: UBERON:0003129
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: femur
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: femur
+    id: UBERON:0000981
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+- context_id: beh
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: mouse MPS I follow-up
+  model_id: mpsi
+experiments:
+- experiment_id: e01
+  locator: Figure 4B
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: urine
+  reported_n: 5 mice per cohort, two measurements per mouse
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e02
+  locator: Figure 4C
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: liver
+  reported_n: 5 mice per cohort
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e03
+  locator: Figure 4C
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: spleen
+  reported_n: 5 mice per cohort
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e04
+  locator: Figure 4C
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: 5 mice per cohort
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e05
+  locator: Results, plasma and brain glycosaminoglycans
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: plasma
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e06
+  locator: Results, plasma and brain glycosaminoglycans
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e07
+  locator: Figure 4F
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: urine
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e08
+  locator: Figure 4F
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: liver
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e09
+  locator: Figure 4F
+  assay: UNRESOLVED:glycosaminoglycan assay
+  design: controlled_laboratory_experiment
+  context_id: spleen
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e10
+  locator: Figure 5B
+  assay: UNRESOLVED:computed tomography
+  design: controlled_laboratory_experiment
+  context_id: skull
+  reported_n: 5 mice per cohort
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e11
+  locator: Figure 5B
+  assay: UNRESOLVED:computed tomography
+  design: controlled_laboratory_experiment
+  context_id: skull
+  reported_n: 5 mice per cohort
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e12
+  locator: Figure 5B
+  assay: UNRESOLVED:computed tomography
+  design: controlled_laboratory_experiment
+  context_id: femur
+  reported_n: 5 mice per cohort
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e13
+  locator: Figure 5C
+  assay: UNRESOLVED:computed tomography
+  design: controlled_laboratory_experiment
+  context_id: skull
+  reported_n: 11 heterozygotes, 10 deficient sham and 11 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e14
+  locator: Figure 5C
+  assay: UNRESOLVED:computed tomography
+  design: controlled_laboratory_experiment
+  context_id: skull
+  reported_n: 11 heterozygotes, 10 deficient sham and 11 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e15
+  locator: Figure 5C
+  assay: UNRESOLVED:computed tomography
+  design: controlled_laboratory_experiment
+  context_id: femur
+  reported_n: 11 heterozygotes, 10 deficient sham and 11 treated
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e16
+  locator: Figure 5D
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e17
+  locator: Figure 5E
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e18
+  locator: Figure 5F
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e19
+  locator: Figure 5G
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e20
+  locator: Figure S10
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e21
+  locator: Figure S10
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e22
+  locator: Figure S9
+  assay: UNRESOLVED:growth assessment
+  design: controlled_laboratory_experiment
+  context_id: beh
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

@@ -1,0 +1,387 @@
+schema_version: '0.4'
+paper_id: PMC7054720
+claims:
+- claim_id: PMC7054720.c01
+  subject:
+    kind: measured_outcome
+    label: intraocular pressure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: normal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 009b8cb5bffc753a25fe5868dc2df6f045d518e95397a4c8f7796212cad8cd3e
+    short_anchor: each contralateral eye
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Mean paired reduction of 2.9 mmHg. The authors excluded two eyes with severe ocular findings.
+- claim_id: PMC7054720.c02
+  subject:
+    kind: measured_outcome
+    label: baseline intraocular pressure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: eyes later assigned to treatment
+  direction: 'null'
+  context_id: normal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 080d3c9b34147cec42ee09df2fd8d21858d5253a9afce73bcc145b783d7d4b3d
+    short_anchor: between eyes was identified at baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: not_significant
+- claim_id: PMC7054720.c03
+  subject:
+    kind: measured_outcome
+    label: intraocular pressure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: mild
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4A
+    sentence_sha256: c173fc800adabbf38e2ad1bbfeee264c6d104b9730a7041db23eee15a59f7eb7
+    short_anchor: reduced in treated eyes
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 'Mean paired reduction of 2.88 mmHg. '
+- claim_id: PMC7054720.c04
+  subject:
+    kind: measured_outcome
+    label: intraocular pressure
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: high
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: d63f8ee6fd326bdc4abb6acefa94a3ac0bd7fb8730d4e7ee2cab8fdf1d6c8503
+    short_anchor: sustained reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: 'Mean paired reduction of 3.9 mmHg. '
+- claim_id: PMC7054720.c05
+  subject:
+    kind: measured_outcome
+    label: intraocular pressure trajectory
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: high
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: d63f8ee6fd326bdc4abb6acefa94a3ac0bd7fb8730d4e7ee2cab8fdf1d6c8503
+    short_anchor: sustained reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0003
+  notes: Two-way ANOVA over follow-up.
+- claim_id: PMC7054720.c06
+  subject:
+    kind: measured_outcome
+    label: ciliary body aquaporin 1 protein abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: normal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: 6dae7132f2083712dd24a61e75f1f8330a8cb0305779cd85eec3ce2a486b9b6e
+    short_anchor: reduced in the ciliary body
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.01
+- claim_id: PMC7054720.c07
+  subject:
+    kind: measured_outcome
+    label: ciliary body aquaporin 1 protein abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: mild
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4C
+    sentence_sha256: c0db73e9f226203424b2027b3c0be3864f82d202c5e283b2147491877de2b380
+    short_anchor: reduced mAQP1 protein levels
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7054720.c08
+  subject:
+    kind: measured_outcome
+    label: ciliary body aquaporin 1 protein abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: decrease
+  context_id: high
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 4F
+    sentence_sha256: 08738bd2e9b29260cf1537c2941073a8d41006bd1c1a893b3d1886dc07a5761b
+    short_anchor: was reduced in treated eyes
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0008
+- claim_id: PMC7054720.c09
+  subject:
+    kind: measured_outcome
+    label: gross ciliary body structure
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: 'null'
+  context_id: normal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    sentence_sha256: e10fc04723734beb5ef1998328a3650bd0d6f6bcb944ccf5fdd8a6743ad63895
+    short_anchor: No structural abnormalities
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: No apparent abnormalities in representative sections.
+- claim_id: PMC7054720.c10
+  subject:
+    kind: measured_outcome
+    label: secondary ciliary epithelial proliferation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: 'null'
+  context_id: normal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 683b1b0e8022044aac02067087b8bb89d0627e350e8c4a6a6db0a1a627b6eee1
+    short_anchor: did not show secondary epithelial cell proliferation
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline low epithelial turnover
+  significance: not_tested
+  notes: No secondary proliferation was observed in the Results account.
+- claim_id: PMC7054720.c11
+  subject:
+    kind: measured_outcome
+    label: corneal thickness
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: 'null'
+  context_id: normal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    sentence_sha256: b5ecdb15bd688335a2fa67de1981b3d5ef0c5280fb878be1b7d3f677ae3b5c04
+    short_anchor: no significant corneal or retinal thickening
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7054720.c12
+  subject:
+    kind: measured_outcome
+    label: retinal thickness
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: 'null'
+  context_id: normal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    sentence_sha256: b5ecdb15bd688335a2fa67de1981b3d5ef0c5280fb878be1b7d3f677ae3b5c04
+    short_anchor: no significant corneal or retinal thickening
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7054720.c13
+  subject:
+    kind: measured_outcome
+    label: retinal ganglion cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ocular Aqp1 reduction
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: c76b23388236ff7cfafcbe0a9bfaae8f9e4ef89a0504066a92f373beb8dcfa1a
+    short_anchor: prevented the ganglion cell loss
+  comparison:
+    type: two_group
+    comparator:
+      label: paired untreated fellow eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The wild-type group was a reference only.

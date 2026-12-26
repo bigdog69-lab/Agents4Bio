@@ -1,0 +1,155 @@
+schema_version: '0.4'
+paper_id: PMC7260097
+models:
+- model_id: sd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Hexb
+      id: ENSMUSG00000021665
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Sandhoff disease
+      id: MONDO:0010006
+    sentence_sha256: 83b05fb5ccff0dd8ac06c22e1bbce6781a1d15be3b5ef889ab715411c1810c14
+    short_anchor: Sandhoff mice
+contexts:
+- context_id: motor
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: three months of follow-up
+  model_id: sd
+- context_id: hepatic
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: four months of follow-up
+  model_id: sd
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: four months of follow-up
+  model_id: sd
+- context_id: spleen
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spleen
+    id: UBERON:0002106
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: four months of follow-up
+  model_id: sd
+- context_id: heart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: four months of follow-up
+  model_id: sd
+experiments:
+- experiment_id: e01
+  locator: Results, behavior tests
+  assay: UNRESOLVED:pole test
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Results, behavior tests
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: 10 treated, 10 untreated and 11 normal mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: hepatic
+  reported_n: 3 treated animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: 3 treated animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 6A
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: hepatic
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 6B
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: heart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 6C
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: spleen
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 6D
+  assay: OBI:0003097
+  design: controlled_laboratory_experiment
+  context_id: brain
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

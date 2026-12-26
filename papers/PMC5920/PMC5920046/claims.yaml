@@ -1,0 +1,224 @@
+schema_version: '0.4'
+paper_id: PMC5920046
+claims:
+- claim_id: PMC5920046.c01
+  subject:
+    kind: measured_outcome
+    label: serum LDL cholesterol
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: decrease
+  context_id: short
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 4e3b820752d84432ac593e9135e170f1050c7f7a054f22943477583cd9e8b159
+    short_anchor: LDL and total cholesterol
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Serial measurements over six weeks.
+- claim_id: PMC5920046.c02
+  subject:
+    kind: measured_outcome
+    label: serum total cholesterol
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: decrease
+  context_id: short
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 4e3b820752d84432ac593e9135e170f1050c7f7a054f22943477583cd9e8b159
+    short_anchor: LDL and total cholesterol
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: significant
+- claim_id: PMC5920046.c03
+  subject:
+    kind: measured_outcome
+    label: hepatic LDL receptor abundance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: increase
+  context_id: hepatic
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 5d282591371d623f100f5b4a5682a49fb2feab7c979eec52529e62f0225ad4c7
+    short_anchor: increases in LDL receptor expression
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: not_reported
+- claim_id: PMC5920046.c04
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: increase
+  context_id: short
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 87324dba38c9f33a06bb1aaa5ddebb09b4b5fc30f7309aec42ca0430af934637
+    short_anchor: increased ALT serum levels
+  comparison:
+    type: two_group
+    comparator:
+      label: same group at baseline
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Peak at four weeks. Symbols refer to baseline, while the narrative also compares vehicle controls.
+- claim_id: PMC5920046.c05
+  subject:
+    kind: measured_outcome
+    label: serum ALT within the physiological range at six weeks
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: present
+  context_id: short
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 08ff226364638565ad2ecd59e32eb66f7262eb90aebd796d4432b775f02869d6
+    short_anchor: within physiological ranges
+  significance: not_tested
+  notes: The six-week value remained above baseline despite falling below the reference limit.
+- claim_id: PMC5920046.c06
+  subject:
+    kind: measured_outcome
+    label: liver tissue morphology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: 'null'
+  context_id: hepatic
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 0da29f17607f5fcd26ba5b03ab1946212b1ce11652fb6f3b1de4551e295f2952
+    short_anchor: similar normal tissue morphology
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Representative liver histology appeared normal at six weeks.
+- claim_id: PMC5920046.c07
+  subject:
+    kind: measured_outcome
+    label: return of serum ALT to the physiological range
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 4168ab363df583507f0c58e90ac667d19b6dea4286bead49001537fd13956535
+    short_anchor: dissipated past 6 weeks
+  significance: not_tested
+  notes: After six weeks the acute elevation subsided. A reference range does not imply equality with controls.
+- claim_id: PMC5920046.c08
+  subject:
+    kind: measured_outcome
+    label: serum LDL cholesterol
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: PCSK9 lowering
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 9a9e964207bed3702cef4c23c85c1fe0ff6092af60ac95a2a8b51a80524088fd
+    short_anchor: Reduction in LDL-cholesterol levels
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Reduced through week ten in the extended cohort. The panel marks selected timepoints only.

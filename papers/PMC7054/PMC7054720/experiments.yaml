@@ -1,0 +1,138 @@
+schema_version: '0.4'
+paper_id: PMC7054720
+models: []
+contexts:
+- context_id: normal
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: normotensive eyes, three weeks
+- context_id: mild
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: steroid-associated ocular hypertension, three weeks
+- context_id: high
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: obstructive ocular hypertension, three weeks after treatment
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type:
+  - kind: cell_type
+    label: retinal ganglion cell
+    id: CL:0000740
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: obstructive ocular hypertension at seven weeks
+experiments:
+- experiment_id: e01
+  locator: Figure 3C
+  assay: UNRESOLVED:tonometry
+  design: controlled_laboratory_experiment
+  context_id: normal
+  reported_n: 18 pairs of eyes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4A
+  assay: UNRESOLVED:tonometry
+  design: controlled_laboratory_experiment
+  context_id: mild
+  reported_n: 11 pairs of eyes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4E
+  assay: UNRESOLVED:tonometry
+  design: controlled_laboratory_experiment
+  context_id: high
+  reported_n: 12 pairs of eyes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3F
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: normal
+  reported_n: 7 pairs
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: mild
+  reported_n: 11 pairs
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4F
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: high
+  reported_n: 12 pairs
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3G
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: normal
+  reported_n: 6 as reported
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Figure 2E
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: normal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3I
+  assay: UNRESOLVED:optical coherence tomography
+  design: controlled_laboratory_experiment
+  context_id: normal
+  reported_n: 9 pairs of eyes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4H
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: 9 pairs of eyes, six fields per eye
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

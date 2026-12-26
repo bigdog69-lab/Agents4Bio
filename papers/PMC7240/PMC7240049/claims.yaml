@@ -1,0 +1,671 @@
+schema_version: '0.4'
+paper_id: PMC7240049
+claims:
+- claim_id: PMC7240049.c01
+  subject:
+    kind: measured_outcome
+    label: equilibrium on stationary rod
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: mdx52 genotype
+  direction: 'null'
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 36d1aaf5a5ba8d6313ab46215268bf05bccaa8932c4e040eec8d6fc95b326aa6
+    short_anchor: unaffected equilibrium
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+- claim_id: PMC7240049.c02
+  subject:
+    kind: measured_outcome
+    label: walking on constant-speed rod
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: mdx52 genotype
+  direction: 'null'
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 36d1aaf5a5ba8d6313ab46215268bf05bccaa8932c4e040eec8d6fc95b326aa6
+    short_anchor: unaffected equilibrium
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+- claim_id: PMC7240049.c03
+  subject:
+    kind: measured_outcome
+    label: accelerating rotarod fall latency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: mdx52 genotype
+  direction: decrease
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: ebe2d84d3d046bc28c6ca1ccfd003c3896d6421fbc93f51fa04957026a910c5b
+    short_anchor: fell off rapidly
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+  notes: Mean 116.7 versus 196.1 seconds.
+- claim_id: PMC7240049.c04
+  subject:
+    kind: measured_outcome
+    label: accelerating rotarod fall latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 5e9aaa76a9cfad3e991a4adb376cea64192badcc450ef30ebae509b1902e976b
+    short_anchor: performed as well
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7240049.c05
+  subject:
+    kind: measured_outcome
+    label: accelerating rotarod fall latency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 5e9aaa76a9cfad3e991a4adb376cea64192badcc450ef30ebae509b1902e976b
+    short_anchor: performed as well
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.7427
+- claim_id: PMC7240049.c06
+  subject:
+    kind: measured_outcome
+    label: time spent freezing
+  predicate: differs_between
+  object:
+    kind: variant
+    label: mdx52 genotype
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 0caec445c5d5f5d6fe9ce14fccf1ffe357ecd7a764614fe7a3524cfecbc4e0a3
+    short_anchor: time freezing
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC7240049.c07
+  subject:
+    kind: measured_outcome
+    label: time spent freezing
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 12985e12b2891bebe4dd1834aac808d0c760d73dce373ac411397f8891fbebd5
+    short_anchor: did not detect any significant improvement
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7240049.c08
+  subject:
+    kind: measured_outcome
+    label: inverted grid fall latency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: mdx52 genotype
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 02a9f3db7126e6024b19de88d32cb47ad984b9cfed2c9c60400a1ddbbfa4827f
+    short_anchor: rapidly fell off
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7240049.c09
+  subject:
+    kind: measured_outcome
+    label: inverted grid fall latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: 3bbe8bd583a3d4c3281e646d5e964c86f5883ac685e752da15b351af43499a9b
+    short_anchor: maximal fall latency
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC7240049.c10
+  subject:
+    kind: measured_outcome
+    label: inverted grid fall latency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Bracket between wild type and treatment in the panel.
+- claim_id: PMC7240049.c11
+  subject:
+    kind: measured_outcome
+    label: wire suspension fall latency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: mdx52 genotype
+  direction: decrease
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 6bb364bf38df9d089666737b25ff0eb0626970cf8fed13a1d947324213f4f689
+    short_anchor: could not sustain their grip
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7240049.c12
+  subject:
+    kind: measured_outcome
+    label: wire suspension fall latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: increase
+  context_id: late
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 6bb364bf38df9d089666737b25ff0eb0626970cf8fed13a1d947324213f4f689
+    short_anchor: could not sustain their grip
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC7240049.c13
+  subject:
+    kind: measured_outcome
+    label: wire suspension fall latency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Bracket between wild type and treatment in the panel.
+- claim_id: PMC7240049.c14
+  subject:
+    kind: measured_outcome
+    label: wire traction score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: increase
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 0b50408c4f3f5f1cda3b0bb605035c1830bcd5d4a066d9639401559a323df943
+    short_anchor: reached higher scores
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_reported
+- claim_id: PMC7240049.c15
+  subject:
+    kind: measured_outcome
+    label: serum myomesin 3
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: decrease
+  context_id: labs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: d8aecd03d3a9d922fe0e42d718d3151f4638823646fe94946f7e280cea80e039
+    short_anchor: at both time points
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Both the eight-week and six-month comparisons were significant.
+- claim_id: PMC7240049.c16
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: e363d9a830ead77931348e6df9edea41b748baceb0a5b9abb7b1785e64f2ba74
+    short_anchor: not statistically different
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Numerically lower at both times without statistical significance.
+- claim_id: PMC7240049.c17
+  subject:
+    kind: measured_outcome
+    label: serum urea
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only. Panel D shows a lower eight-week
+    value with two stars but no explicit comparison bracket.
+- claim_id: PMC7240049.c18
+  subject:
+    kind: measured_outcome
+    label: serum creatinine
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only.
+- claim_id: PMC7240049.c19
+  subject:
+    kind: measured_outcome
+    label: serum albumin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only.
+- claim_id: PMC7240049.c20
+  subject:
+    kind: measured_outcome
+    label: serum alkaline phosphatase
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only.
+- claim_id: PMC7240049.c21
+  subject:
+    kind: measured_outcome
+    label: serum bilirubin
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only.
+- claim_id: PMC7240049.c22
+  subject:
+    kind: measured_outcome
+    label: blood alanine aminotransferase
+    id: OBA:VT0001573
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only.
+- claim_id: PMC7240049.c23
+  subject:
+    kind: measured_outcome
+    label: blood aspartate aminotransferase
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: dystrophin restoration therapy
+  direction: 'null'
+  context_id: labs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 999fec0181ae31641bf24980cbfdbdbc7a09ea8c218205860fd773938dfb4b7b
+    short_anchor: no significant increase
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated mdx52 mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant increase at either time according to the Results. This statement addresses elevations only.

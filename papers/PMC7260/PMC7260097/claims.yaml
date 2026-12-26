@@ -1,0 +1,343 @@
+schema_version: '0.4'
+paper_id: PMC7260097
+claims:
+- claim_id: PMC7260097.c01
+  subject:
+    kind: measured_outcome
+    label: bradykinesia
+    id: MP:0005156
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Hexb deficiency
+  direction: 'null'
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 983d02ba695916d181651cbb56ce3fe48faab34a6dcac680dc7563a60ad8da01
+    short_anchor: no significant differences were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: normal mice
+  significance: not_significant
+- claim_id: PMC7260097.c02
+  subject:
+    kind: measured_outcome
+    label: associative learning and memory
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Hexb deficiency
+  direction: 'null'
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 983d02ba695916d181651cbb56ce3fe48faab34a6dcac680dc7563a60ad8da01
+    short_anchor: no significant differences were observed
+  comparison:
+    type: two_group
+    comparator:
+      label: normal mice
+  significance: not_significant
+- claim_id: PMC7260097.c03
+  subject:
+    kind: measured_outcome
+    label: rotarod fall latency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Hexb deficiency
+  direction: decrease
+  context_id: motor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    sentence_sha256: f4d5a0fe6b155b55fef3272dbc59e3ac5d2e808613e70be80260ec30608d47b3
+    short_anchor: a significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: normal mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC7260097.c04
+  subject:
+    kind: measured_outcome
+    label: rotarod fall latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    sentence_sha256: 63b730732e2370625f8613a1a8f1f8b194ffdb097c95f53a3a24a216406bb1e8
+    short_anchor: significantly improved performance
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Significance marker at the third test day.
+- claim_id: PMC7260097.c05
+  subject:
+    kind: measured_outcome
+    label: Kupffer cell vacuolation
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: Hexb deficiency
+  direction: present
+  context_id: hepatic
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    sentence_sha256: 92c1e25a1059405ab6fde53ba5ad07331412ed5c7cd83f4256e89b84ce1ada61
+    short_anchor: typical hepatic and cerebral lesions
+  significance: not_tested
+  notes: The figure itself labels the upper row liver and the lower row brain. The caption reverses the order.
+- claim_id: PMC7260097.c06
+  subject:
+    kind: measured_outcome
+    label: Kupffer cell vacuolation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: decrease
+  context_id: hepatic
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    sentence_sha256: 521191a29b35c25537d539468da335c90dff5504110f66aee592d52541371361
+    short_anchor: absence of Kupffer cell vacuolation
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Absent in all three treated mice.
+- claim_id: PMC7260097.c07
+  subject:
+    kind: measured_outcome
+    label: neuronal vacuolation
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: Hexb deficiency
+  direction: present
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    sentence_sha256: 92c1e25a1059405ab6fde53ba5ad07331412ed5c7cd83f4256e89b84ce1ada61
+    short_anchor: typical hepatic and cerebral lesions
+  significance: not_tested
+  notes: The figure itself labels the upper row liver and the lower row brain. The caption reverses the order.
+- claim_id: PMC7260097.c08
+  subject:
+    kind: measured_outcome
+    label: neuronal vacuolation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: decrease
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    sentence_sha256: 088adf61cc5884dcb1c6fdbecc8b50f6e18fb3f0a54f3dba06087f5ec32728c2
+    short_anchor: reduced in 1 of 3
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Reduced in only one of three treated mice. A group effect cannot be inferred.
+- claim_id: PMC7260097.c09
+  subject:
+    kind: measured_outcome
+    label: GM2 ganglioside content
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: decrease
+  context_id: hepatic
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    sentence_sha256: 1b4a90e0d0371f715478fe71788edc2101a7ccf50c021e4c1f7616b470c39d45
+    short_anchor: significantly reduced in the liver
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7260097.c10
+  subject:
+    kind: measured_outcome
+    label: GM2 ganglioside content
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: decrease
+  context_id: heart
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 1b4a90e0d0371f715478fe71788edc2101a7ccf50c021e4c1f7616b470c39d45
+    short_anchor: significantly reduced in the liver
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7260097.c11
+  subject:
+    kind: measured_outcome
+    label: GM2 ganglioside content
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: decrease
+  context_id: spleen
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: 1b4a90e0d0371f715478fe71788edc2101a7ccf50c021e4c1f7616b470c39d45
+    short_anchor: significantly reduced in the liver
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC7260097.c12
+  subject:
+    kind: measured_outcome
+    label: GM2 ganglioside content
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sandhoff disease therapy
+  direction: 'null'
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: 62b9b8826752038c2920364bb62c7b1baac856f56f962a9235bfdc734fb462b0
+    short_anchor: were not significantly reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Sandhoff mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true

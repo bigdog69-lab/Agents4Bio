@@ -1,0 +1,596 @@
+schema_version: '0.4'
+paper_id: PMC6249685
+claims:
+- claim_id: PMC6249685.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating PCSK9 protein
+  direction: decrease
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip0
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.02
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 1
+      unit: days
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: circulating PCSK9 protein
+  direction: 'null'
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.1
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 2
+      unit: weeks
+  notes: The axes specify serum and the caption specifies plasma. The lower study mean was nonsignificant at two weeks.
+- claim_id: PMC6249685.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating PCSK9 protein
+  direction: decrease
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Compared with a control Ad
+    sentence_sha256: 4f3f9f3a615235c9f106457e336996062096b42168eb1ac666ca2c3130ace792
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 4.0e-05
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 1
+      unit: months
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating PCSK9 protein
+  direction: decrease
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: Compared with a control Ad
+    sentence_sha256: 4f3f9f3a615235c9f106457e336996062096b42168eb1ac666ca2c3130ace792
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0002
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 3
+      unit: months
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating total cholesterol
+  direction: decrease
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Compared with a control Ad
+    sentence_sha256: 4f3f9f3a615235c9f106457e336996062096b42168eb1ac666ca2c3130ace792
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 1
+      unit: months
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating total cholesterol
+  direction: decrease
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: Compared with a control Ad
+    sentence_sha256: 4f3f9f3a615235c9f106457e336996062096b42168eb1ac666ca2c3130ace792
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.004
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 3
+      unit: months
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: circulating ALT activity
+  direction: 'null'
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip6
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: Compared with a control Ad
+    sentence_sha256: 4f3f9f3a615235c9f106457e336996062096b42168eb1ac666ca2c3130ace792
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.7
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 1
+      unit: months
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: PCSK9 study group
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: circulating ALT activity
+  direction: 'null'
+  context_id: lip
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lip7
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: Compared with a control Ad
+    sentence_sha256: 4f3f9f3a615235c9f106457e336996062096b42168eb1ac666ca2c3130ace792
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.9
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control group in Figure 2
+    time:
+      value: 3
+      unit: months
+  notes: The axes specify serum and the caption specifies plasma. Significance taken from the individual panel.
+- claim_id: PMC6249685.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: survival through three months
+  direction: increase
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - survival
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: In contrast to recipients of
+    sentence_sha256: ee3da2d3e43e4d474f9d2e48987605d79fe383c2c8b7152323edecaf85943498
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 8.0e-11
+      relation: equal
+    read_from_figure: true
+    study_survival_percent: 89
+    control_survival_percent: 0
+  comparison:
+    type: two_group
+    comparator:
+      label: affected null control group
+  notes: Log-rank test from the caption. No null control mouse survived past day 21.
+- claim_id: PMC6249685.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: early weight gain
+  direction: increase
+  context_id: ht
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight0
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: In contrast to recipients of
+    sentence_sha256: ee3da2d3e43e4d474f9d2e48987605d79fe383c2c8b7152323edecaf85943498
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: affected null control group
+  notes: The plotted weights are ratios. Controls lost weight before death, limiting comparison to early life.
+- claim_id: PMC6249685.c11
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: late body weight ratio
+  direction: increase
+  context_id: ht
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - weight1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Notably, weights of Ad.BE3.Hpd-injected mice
+    sentence_sha256: 39ebf0719819136fed257bef0d3d2cbc058a94568f2c0ef22384398b331d4a2d
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: affected mice maintained on nitisinone
+  notes: The plotted weights are ratios. The trajectories diverge later in follow-up.
+- claim_id: PMC6249685.c12
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating ALT activity
+  direction: decrease
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood00
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Additionally, liver function of Ad.BE3.Hpd-injected
+    sentence_sha256: fa3f7ee0b376f2f09587eed3738eccad1088fe627c62e7c180ee6492862f2806
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.002
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected null control group
+  notes: The caption calls the specimen plasma, the axis serum. One-month study measurements are compared with preterminal values in the
+    controls.
+- claim_id: PMC6249685.c13
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: circulating ALT activity
+  direction: 'null'
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Additionally, liver function of Ad.BE3.Hpd-injected
+    sentence_sha256: fa3f7ee0b376f2f09587eed3738eccad1088fe627c62e7c180ee6492862f2806
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.9
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected mice maintained on nitisinone
+  notes: The caption calls the specimen plasma, the axis serum. At one month. Lack of significance does not prove equivalence.
+- claim_id: PMC6249685.c14
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating total bilirubin
+  direction: decrease
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: Additionally, liver function of Ad.BE3.Hpd-injected
+    sentence_sha256: fa3f7ee0b376f2f09587eed3738eccad1088fe627c62e7c180ee6492862f2806
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected null control group
+  notes: The caption calls the specimen plasma, the axis serum. One-month study measurements are compared with preterminal values in the
+    controls.
+- claim_id: PMC6249685.c15
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: circulating total bilirubin
+  direction: 'null'
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: Additionally, liver function of Ad.BE3.Hpd-injected
+    sentence_sha256: fa3f7ee0b376f2f09587eed3738eccad1088fe627c62e7c180ee6492862f2806
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.8
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected mice maintained on nitisinone
+  notes: The caption calls the specimen plasma, the axis serum. At one month. Lack of significance does not prove equivalence.
+- claim_id: PMC6249685.c16
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: circulating AST activity
+  direction: decrease
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Additionally, liver function of Ad.BE3.Hpd-injected
+    sentence_sha256: fa3f7ee0b376f2f09587eed3738eccad1088fe627c62e7c180ee6492862f2806
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.003
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected null control group
+  notes: The caption calls the specimen plasma, the axis serum. One-month study measurements are compared with preterminal values in the
+    controls.
+- claim_id: PMC6249685.c17
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Hpd study group with tyrosinemia
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: circulating AST activity
+  direction: 'null'
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - blood21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: Additionally, liver function of Ad.BE3.Hpd-injected
+    sentence_sha256: fa3f7ee0b376f2f09587eed3738eccad1088fe627c62e7c180ee6492862f2806
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.4
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: affected mice maintained on nitisinone
+  notes: The caption calls the specimen plasma, the axis serum. At one month. Lack of significance does not prove equivalence.
