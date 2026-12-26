@@ -1,0 +1,143 @@
+schema_version: '0.4'
+paper_id: PMC6856096
+models:
+- model_id: f8
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: F8
+      id: ENSMUSG00000031196
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia A
+      id: MONDO:0010602
+    short_anchor: To evaluate the therapeutic effects
+    sentence_sha256: 187b50334e99c33c46178081d97c36c04cccd027a1d87c4e113af4ff1edd0fcf
+contexts:
+- context_id: b
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 6–8 weeks at baseline
+  model_id: f8
+- context_id: h
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 6–8 weeks at baseline
+  model_id: f8
+experiments:
+- experiment_id: e01
+  locator: Supplementary Figure 2C
+  assay: UNRESOLVED:chromogenic factor VIII activity assay
+  design: cross_sectional
+  context_id: b
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure 2D
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: b
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4B
+  assay: UNRESOLVED:chromogenic factor VIII activity assay
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 mice per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4C
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 mice per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4D
+  assay: UNRESOLVED:bleeding assessment
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 mice per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5F
+  assay: UNRESOLVED:chromogenic factor VIII activity assay
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 per time point
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure 5A–C
+  assay: UNRESOLVED:plasma biochemistry
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 at each time point and 12 pooled vehicle controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Supplementary Figure 5A–C
+  assay: UNRESOLVED:plasma biochemistry
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 at each time point and 12 pooled vehicle controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Supplementary Figure 5A–C
+  assay: UNRESOLVED:plasma biochemistry
+  design: cross_sectional
+  context_id: b
+  reported_n: 3–5 at each time point and 12 pooled vehicle controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplementary Figure 5D
+  assay: UNRESOLVED:liver histopathology
+  design: cross_sectional
+  context_id: h
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplementary Figure 5E
+  assay: UNRESOLVED:liver histopathology
+  design: cross_sectional
+  context_id: h
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,66 @@
+schema_version: '0.4'
+paper_id: PMC5478232
+models:
+- model_id: fah
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Fah
+      id: ENSMUSG00000030630
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: tyrosinemia type I
+      id: MONDO:0010161
+    short_anchor: To explore the possibility of
+    sentence_sha256: 84c6f8dd62fb4addc3b620ab4eff8dbffd145bb6ea75b03a7fb08aadb66bf079
+contexts:
+- context_id: m
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 8 weeks at baseline
+  model_id: fah
+experiments:
+- experiment_id: e01
+  locator: Figure 3e
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: m
+  reported_n: 6 per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4b
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: m
+  reported_n: 6 per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4c
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: m
+  reported_n: 6 per arm initially, blood sample count not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4d
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: m
+  reported_n: 6 per arm initially, blood sample count not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

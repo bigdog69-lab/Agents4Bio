@@ -1,0 +1,331 @@
+schema_version: '0.4'
+paper_id: PMC8983752
+claims:
+- claim_id: PMC8983752.c01
+  subject:
+    kind: measured_outcome
+    label: RNA foci
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: expansion cortical culture
+  direction: present
+  context_id: cx
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 11
+    short_anchor: Similar to a previous report37,
+    sentence_sha256: 078e699ed871dface58852cbdbfc7e8653d19daac2be621d5778f8628e08e3a0
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8983752.c02
+  subject:
+    kind: measured_outcome
+    label: RNA foci
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: wild-type cortical culture
+  direction: absent
+  context_id: wc
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 11
+    short_anchor: Similar to a previous report37,
+    sentence_sha256: 078e699ed871dface58852cbdbfc7e8653d19daac2be621d5778f8628e08e3a0
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8983752.c03
+  subject:
+    kind: measured_outcome
+    label: sense RNA foci
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: expansion CA1 neurons
+  direction: present
+  context_id: hp
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 13
+    short_anchor: In agreement with a previous
+    sentence_sha256: 43dbea1e21f06b67f2da0d7047bcf1920080fd0de1198d5e2d75188cd8af5ee9
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8983752.c04
+  subject:
+    kind: measured_outcome
+    label: sense RNA foci
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: wild-type CA1 neurons
+  direction: absent
+  context_id: wh
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 13
+    short_anchor: In agreement with a previous
+    sentence_sha256: 43dbea1e21f06b67f2da0d7047bcf1920080fd0de1198d5e2d75188cd8af5ee9
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8983752.c05
+  subject:
+    kind: measured_outcome
+    label: fraction of neurons with sense RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated expansion group
+  direction: decrease
+  context_id: brain
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Remarkably, AAV expressing gRNA1-2 significantly
+    sentence_sha256: ea3a48ebcba63e9dd244cc3053e1e4d9860d781dc0c951b0105383e4fa1f4321
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control expansion group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Identified neuronal subset in CA1. Individual nuclei are nested in animals.
+- claim_id: PMC8983752.c06
+  subject:
+    kind: measured_outcome
+    label: fraction of neurons with sense RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated expansion group
+  direction: decrease
+  context_id: cx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Both the percentage of cells
+    sentence_sha256: 9369c09d646405804bb767c9e9dad9a947cae4b17f7a153ea40d1c9b427e87fd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control expansion group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8983752.c07
+  subject:
+    kind: measured_outcome
+    label: sense RNA focus count per nucleus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated expansion group
+  direction: decrease
+  context_id: brain
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Remarkably, AAV expressing gRNA1-2 significantly
+    sentence_sha256: ea3a48ebcba63e9dd244cc3053e1e4d9860d781dc0c951b0105383e4fa1f4321
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control expansion group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Identified neuronal subset in CA1. Individual nuclei are nested in animals.
+- claim_id: PMC8983752.c08
+  subject:
+    kind: measured_outcome
+    label: sense RNA focus count per nucleus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated expansion group
+  direction: decrease
+  context_id: cx
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: Both the percentage of cells
+    sentence_sha256: 9369c09d646405804bb767c9e9dad9a947cae4b17f7a153ea40d1c9b427e87fd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control expansion group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC8983752.c09
+  subject:
+    kind: measured_outcome
+    label: antisense RNA foci
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: expansion CA1 neurons
+  direction: present
+  context_id: hp
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 13
+    short_anchor: In agreement with a previous
+    sentence_sha256: 43dbea1e21f06b67f2da0d7047bcf1920080fd0de1198d5e2d75188cd8af5ee9
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8983752.c10
+  subject:
+    kind: measured_outcome
+    label: antisense RNA foci
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: wild-type CA1 neurons
+  direction: absent
+  context_id: wh
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 13
+    short_anchor: In agreement with a previous
+    sentence_sha256: 43dbea1e21f06b67f2da0d7047bcf1920080fd0de1198d5e2d75188cd8af5ee9
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8983752.c11
+  subject:
+    kind: measured_outcome
+    label: fraction of neurons with antisense RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated expansion group
+  direction: decrease
+  context_id: brain
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: Remarkably, AAV expressing gRNA1-2 significantly
+    sentence_sha256: ea3a48ebcba63e9dd244cc3053e1e4d9860d781dc0c951b0105383e4fa1f4321
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control expansion group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Identified neuronal subset in CA1. Individual nuclei are nested in animals.
+- claim_id: PMC8983752.c12
+  subject:
+    kind: measured_outcome
+    label: antisense RNA focus count per nucleus
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated expansion group
+  direction: decrease
+  context_id: brain
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6G
+    short_anchor: Remarkably, AAV expressing gRNA1-2 significantly
+    sentence_sha256: ea3a48ebcba63e9dd244cc3053e1e4d9860d781dc0c951b0105383e4fa1f4321
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control expansion group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Identified neuronal subset in CA1. Individual nuclei are nested in animals.

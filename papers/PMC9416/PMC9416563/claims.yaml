@@ -1,0 +1,127 @@
+schema_version: '0.4'
+paper_id: PMC9416563
+claims:
+- claim_id: PMC9416563.c01
+  subject:
+    kind: rna
+    label: RPGR transcript lacking exon 9a
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: HEK293T
+    id: CVCL_0063
+  direction: present
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: We showed that, in both
+    sentence_sha256: 5f6da23c918b2734edbda4dae4986ebd077c7da338c45554fc0c7a059a29316d
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Endogenous transcript detection in the cultured line.
+- claim_id: PMC9416563.c02
+  subject:
+    kind: rna
+    label: RPGR transcript including exon 9a
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: HEK293T
+    id: CVCL_0063
+  direction: absent
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: We showed that, in both
+    sentence_sha256: 5f6da23c918b2734edbda4dae4986ebd077c7da338c45554fc0c7a059a29316d
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Endogenous transcript detection in the cultured line.
+- claim_id: PMC9416563.c03
+  subject:
+    kind: rna
+    label: RPGR transcript lacking exon 9a
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: PC12
+    id: CVCL_0481
+  direction: present
+  context_id: r
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: We showed that, in both
+    sentence_sha256: 5f6da23c918b2734edbda4dae4986ebd077c7da338c45554fc0c7a059a29316d
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Endogenous transcript detection in the cultured line.
+- claim_id: PMC9416563.c04
+  subject:
+    kind: rna
+    label: RPGR transcript including exon 9a
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: PC12
+    id: CVCL_0481
+  direction: absent
+  context_id: r
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: We showed that, in both
+    sentence_sha256: 5f6da23c918b2734edbda4dae4986ebd077c7da338c45554fc0c7a059a29316d
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Endogenous transcript detection in the cultured line.
+- claim_id: PMC9416563.c05
+  subject:
+    kind: measured_outcome
+    label: relative endogenous RPGR RNA abundance
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: HEK293T
+    id: CVCL_0063
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: RPGR mRNA was more abundant
+    sentence_sha256: 2761c0331d8823e970d8c953cfb8bbe43b3acdd466a0dba1863243dff4ee72e5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: rat PC12 cells
+  notes: Species and cell line differ together.

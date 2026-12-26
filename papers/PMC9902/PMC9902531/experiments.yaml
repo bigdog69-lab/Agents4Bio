@@ -1,0 +1,1029 @@
+schema_version: '0.4'
+paper_id: PMC9902531
+models:
+- model_id: tg
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: AR
+      taxon: NCBITaxon:9606
+      id: ENSG00000169083
+    detail: AR100Q
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Kennedy disease
+      id: MONDO:0010735
+    short_anchor: To address this question, we
+    sentence_sha256: 39900b443e858f056a8d89fda375846261d5c05c8b2ec8e96d58eb70c4d1e199
+- model_id: df
+  taxon: NCBITaxon:7227
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: AR
+      taxon: NCBITaxon:9606
+      id: ENSG00000169083
+    detail: AR52Q
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Kennedy disease
+      id: MONDO:0010735
+    short_anchor: To model SBMA, we used
+    sentence_sha256: ab72d2b7f103dfbd51895cd5af55499c97abcdeabbebf39db604ab52e3d3d523
+- model_id: ki
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Ar
+      id: ENSMUSG00000046532
+    detail: humanized AR113Q allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Kennedy disease
+      id: MONDO:0010735
+    short_anchor: To address this question, we
+    sentence_sha256: 39900b443e858f056a8d89fda375846261d5c05c8b2ec8e96d58eb70c4d1e199
+contexts:
+- context_id: q
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: l
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: br
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brainstem
+    id: UBERON:0002298
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: sc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spinal cord
+    id: UBERON:0002240
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: h
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: edl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: ki
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 24 weeks
+  model_id: ki
+- context_id: f
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: female
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: mus
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle organ
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4–13 weeks
+  model_id: tg
+- context_id: tg
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 5–13 weeks
+  model_id: tg
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 5–13 weeks
+- context_id: fly
+  taxon: NCBITaxon:7227
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: df
+- context_id: pat
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  disease_state:
+    kind: disease
+    label: Kennedy disease
+    id: MONDO:0010735
+- context_id: hep
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+  disease_state:
+    kind: disease
+    label: Kennedy disease
+    id: MONDO:0010735
+- context_id: mn
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: motor neuron
+    id: CL:0000100
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: differentiated
+  disease_state:
+    kind: disease
+    label: Kennedy disease
+    id: MONDO:0010735
+- context_id: myo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: myotubes
+  cell_line:
+    kind: cell_line
+    label: C2C12
+    id: CVCL_0188
+- context_id: mn1
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: MN1
+    id: CVCL_U508
+- context_id: hek
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: HEK293T
+    id: CVCL_0063
+- context_id: ln
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: cultured cells
+  cell_line:
+    kind: cell_line
+    label: LNCaP
+    id: CVCL_0395
+experiments:
+- experiment_id: e01
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e02
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e03
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e04
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: l
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e05
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: l
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e06
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: br
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e07
+  locator: Figure 1c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: f
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e08
+  locator: Figure 1d
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: edl
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e09
+  locator: Figure 1e
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: ki
+  reported_n: 4 mutants and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e10
+  locator: Figure 1d
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: edl
+  reported_n: 4 versus 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e11
+  locator: Figure 1b
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e12
+  locator: Supplementary Figure 1a
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: sc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e13
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: sc
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e14
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: h
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e15
+  locator: Figure 1c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: f
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e16
+  locator: Figure 1f
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: myo
+  reported_n: 6 versus 4 replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e17
+  locator: Figure 1g
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: pat
+  reported_n: 5 per group
+  reported_unit: donor
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e18
+  locator: Supplementary Figure 1b
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mn
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e19
+  locator: Supplementary Figure 1b
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: hep
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e20
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: q
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e21
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e22
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e23
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: l
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e24
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: l
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e25
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: br
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e26
+  locator: Figure 1c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: f
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e27
+  locator: Figure 1d
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: edl
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e28
+  locator: Figure 1e
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: ki
+  reported_n: 4 mutants and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e29
+  locator: Figure 1d
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: edl
+  reported_n: 4 versus 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e30
+  locator: Figure 1b
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: q
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e31
+  locator: Supplementary Figure 1a
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: sc
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e32
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: sc
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e33
+  locator: Figure 1a
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: h
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e34
+  locator: Figure 1c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: f
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e35
+  locator: Figure 1f
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: myo
+  reported_n: 5 per group
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e36
+  locator: Figure 1g
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: pat
+  reported_n: 5 per group
+  reported_unit: donor
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e37
+  locator: Supplementary Figure 1b
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mn
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e38
+  locator: Supplementary Figure 1b
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: hep
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e39
+  locator: Figure 2a
+  assay: UNRESOLVED:proximity ligation assay
+  design: cross_sectional
+  context_id: mn1
+  reported_n: 43 versus 26 nuclei in three experiments
+  reported_unit: cell
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e40
+  locator: Figure 4a
+  assay: UNRESOLVED:proximity ligation assay
+  design: cross_sectional
+  context_id: mn1
+  reported_n: 22 versus 12 nuclei in three experiments
+  reported_unit: cell
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e41
+  locator: Figure 2a
+  assay: UNRESOLVED:proximity ligation assay
+  design: cross_sectional
+  context_id: mn1
+  reported_n: 61 versus 76 nuclei in three experiments
+  reported_unit: cell
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e42
+  locator: Figure 4a
+  assay: UNRESOLVED:proximity ligation assay
+  design: cross_sectional
+  context_id: mn1
+  reported_n: 116 versus 79 nuclei in three experiments
+  reported_unit: cell
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e43
+  locator: Figure 3f
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: myo
+  reported_n: four biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e44
+  locator: Figure 4c
+  assay: UNRESOLVED:immunoprecipitation
+  design: cross_sectional
+  context_id: ki
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e45
+  locator: Figure 5a
+  assay: UNRESOLVED:eye phenotype scoring
+  design: cross_sectional
+  context_id: fly
+  reported_n: 10–15 per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e46
+  locator: Figure 5c
+  assay: UNRESOLVED:eye phenotype scoring
+  design: cross_sectional
+  context_id: fly
+  reported_n: 16 versus 15 control flies
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e47
+  locator: Figure 5c
+  assay: UNRESOLVED:eye phenotype scoring
+  design: cross_sectional
+  context_id: fly
+  reported_n: 16 versus 15 control flies
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e48
+  locator: Figure 5c
+  assay: UNRESOLVED:eye phenotype scoring
+  design: cross_sectional
+  context_id: fly
+  reported_n: 12 versus 15 control flies
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e49
+  locator: Figure 7a
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE193539
+- experiment_id: e50
+  locator: Figure 7a
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE193539
+- experiment_id: e51
+  locator: Figure 7b
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE193539
+- experiment_id: e52
+  locator: Figure 7a
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE193539
+- experiment_id: e53
+  locator: Figure 8a
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10 versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e54
+  locator: Figure 8a
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e55
+  locator: Figure 8a
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e56
+  locator: Figure 8a
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e57
+  locator: Figure 8a
+  assay: UNRESOLVED:wire hang test
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10 versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e58
+  locator: Figure 8a
+  assay: UNRESOLVED:wire hang test
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e59
+  locator: Figure 8a
+  assay: UNRESOLVED:wire hang test
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e60
+  locator: Figure 8a
+  assay: UNRESOLVED:rotarod assay
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10 versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e61
+  locator: Figure 8a
+  assay: UNRESOLVED:rotarod assay
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e62
+  locator: Figure 8a
+  assay: UNRESOLVED:rotarod assay
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e63
+  locator: Figure 8a
+  assay: UNRESOLVED:rotarod assay
+  design: prospective_cohort
+  context_id: tg
+  reported_n: 8 versus 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e64
+  locator: Figure 8b
+  assay: UNRESOLVED:NADH histochemistry
+  design: cross_sectional
+  context_id: mus
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e65
+  locator: Figure 8c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mus
+  reported_n: 9 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e66
+  locator: Figure 8c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mus
+  reported_n: 8 versus 9
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e67
+  locator: Figure 8c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mus
+  reported_n: 9 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e68
+  locator: Figure 8c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mus
+  reported_n: 8 versus 9
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e69
+  locator: Figure 8c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mus
+  reported_n: 9 versus 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e70
+  locator: Figure 8c
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: mus
+  reported_n: 8 versus 9
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e71
+  locator: Figure 8d
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: mus
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e72
+  locator: Figure 8d
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: mus
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e73
+  locator: Figure 9b
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: hek
+  reported_n: three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e74
+  locator: Figure 9b
+  assay: OBI:0000911
+  design: cross_sectional
+  context_id: hek
+  reported_n: three biological replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e75
+  locator: Figure 9c
+  assay: UNRESOLVED:EdU proliferation assay
+  design: cross_sectional
+  context_id: ln
+  reported_n: 15 versus 19 fields across three experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip
+- experiment_id: e76
+  locator: Figure 9c
+  assay: UNRESOLVED:EdU proliferation assay
+  design: cross_sectional
+  context_id: ln
+  reported_n: 15 versus 19 fields across three experiments
+  reported_unit: independent_culture
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2023_36186_MOESM6_ESM.zip

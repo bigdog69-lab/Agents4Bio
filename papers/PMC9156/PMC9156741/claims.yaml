@@ -1,0 +1,300 @@
+schema_version: '0.4'
+paper_id: PMC9156741
+claims:
+- claim_id: PMC9156741.c01
+  subject:
+    kind: measured_outcome
+    label: maximal ventricular pressure rise rate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated MLP-deficient mice
+  direction: increase
+  context_id: hf
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6c
+    short_anchor: The intrabody treated group showed
+    sentence_sha256: d0d1273b67f25f64daff6d6a5678d7f9c2dd4e7aa50f371157ce507f0b7a62d2
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control MLP-deficient mice
+    time:
+      label: day 14
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.037
+- claim_id: PMC9156741.c02
+  subject:
+    kind: measured_outcome
+    label: ventricular pressure decay rate magnitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated MLP-deficient mice
+  direction: increase
+  context_id: hf
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: 6d, Supplementary Table 5) compared
+    sentence_sha256: fc8b37a0d5bf209c7c3556daeef1b6ae5c0186a5850c6a8a02e2c86e471133b6
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control MLP-deficient mice
+    time:
+      label: day 14
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value: 0.0038
+  notes: Faster pressure decay corresponds to a more negative minimum derivative.
+- claim_id: PMC9156741.c03
+  subject:
+    kind: measured_outcome
+    label: ventricular relaxation time constant
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated MLP-deficient mice
+  direction: decrease
+  context_id: hf
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6e
+    short_anchor: The relaxation time (τ), was
+    sentence_sha256: 8283040830568cd298a383be918d0eb4fbdcc88358f8fa0edb4e66ea7f10c01d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control MLP-deficient mice
+    time:
+      label: day 14
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.011
+- claim_id: PMC9156741.c04
+  subject:
+    kind: measured_outcome
+    label: calcium decay rate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phospholamban blockade group
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    short_anchor: Even more significantly, the average
+    sentence_sha256: c2675b151440fc0b7ab047e448926cee3dee24aa6c0edb6bee0de65a516479a4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated cardiomyocytes
+    time:
+      label: lower pacing frequency
+  reported_stats:
+    fold_low: 2
+    fold_high: 2.4
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Fold range spans both controls. Significance here is relative to untreated cells.
+- claim_id: PMC9156741.c05
+  subject:
+    kind: measured_outcome
+    label: calcium transient half duration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phospholamban blockade group
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: At 1 Hz electrical pacing,
+    sentence_sha256: 2f8824bdc7ae3121f2d5ca4cca0a8da20931b3400eb5364f8bbd915a1f260f00
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated cardiomyocytes
+    time:
+      label: lower pacing frequency
+  reported_stats:
+    fold_reduction_low: 1.5
+    fold_reduction_high: 1.7
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Fold range spans both controls. Significance here is relative to untreated cells.
+- claim_id: PMC9156741.c06
+  subject:
+    kind: measured_outcome
+    label: calcium transient peak amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: phospholamban blockade group
+  direction: 'null'
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: We did not observe any
+    sentence_sha256: ffe8fc73bc404687c4cf4d65e114b2af49976905d80d485090964dae9bcac57c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated cardiomyocytes
+    time:
+      label: lower pacing frequency
+- claim_id: PMC9156741.c07
+  subject:
+    kind: measured_outcome
+    label: calcium decay rate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phospholamban blockade group
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    short_anchor: We observed similar significant differences
+    sentence_sha256: d7f7f84e11864a34aae3b49198c6b42585a5b9dd9e0b42eb18f4a9d16cc2df19
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated cardiomyocytes
+    time:
+      label: higher pacing frequency
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9156741.c08
+  subject:
+    kind: measured_outcome
+    label: calcium transient half duration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phospholamban blockade group
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: We observed similar significant differences
+    sentence_sha256: d7f7f84e11864a34aae3b49198c6b42585a5b9dd9e0b42eb18f4a9d16cc2df19
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated cardiomyocytes
+    time:
+      label: higher pacing frequency
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9156741.c09
+  subject:
+    kind: measured_outcome
+    label: calcium transient peak amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: phospholamban blockade group
+  direction: 'null'
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: We did not observe any
+    sentence_sha256: ffe8fc73bc404687c4cf4d65e114b2af49976905d80d485090964dae9bcac57c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated cardiomyocytes
+    time:
+      label: higher pacing frequency

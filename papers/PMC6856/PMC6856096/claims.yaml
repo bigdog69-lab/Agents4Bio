@@ -1,0 +1,294 @@
+schema_version: '0.4'
+paper_id: PMC6856096
+claims:
+- claim_id: PMC6856096.c01
+  subject:
+    kind: measured_outcome
+    label: plasma factor VIII activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: F8-null plasma
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2C
+    short_anchor: In comparison, F8KO mice had
+    sentence_sha256: 33fc391e1602e4ee9ee4cffa42ef8bc06e06a04e0b80863627509fad5c89fd49
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type plasma
+  notes: Below detection in knockout plasma. Wild-type mouse plasma was about 30% as active as the pooled human reference.
+- claim_id: PMC6856096.c02
+  subject:
+    kind: measured_outcome
+    label: detectable clot
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: F8-null plasma
+  direction: absent
+  context_id: b
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 2D
+    short_anchor: 2C) and exhibited no coagulation,
+    sentence_sha256: 97b8af35976758af973865de1236783e6fd27f2978960e738dd0acd28079e8fa
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6856096.c03
+  subject:
+    kind: measured_outcome
+    label: plasma factor VIII activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: increase
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Plasma FVIII activity, measured by
+    sentence_sha256: c451369e02b8b0dfe2ad8b01534a89062ac2038e1c99c46c111d65dbc3b5562e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle F8-null mice
+    time:
+      label: 4 weeks
+  notes: Common direction, significance varied between groups.
+- claim_id: PMC6856096.c04
+  subject:
+    kind: measured_outcome
+    label: activated partial thromboplastin time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Consistent with these findings, aPTT
+    sentence_sha256: 4a199596f6d5b1331d795102b5927c738c819d2b5476afa9f7b0d19cc5bad97a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle F8-null mice
+    time:
+      label: 4 weeks
+  notes: The reference group did not clot in the observation window.
+- claim_id: PMC6856096.c05
+  subject:
+    kind: measured_outcome
+    label: total blood loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: A tail bleeding time assay,
+    sentence_sha256: ade2677b9e89668fde5f0d297a4320a7e9447068dc1b4023b2ae00badac39433
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle F8-null mice
+    time:
+      label: 4 weeks
+- claim_id: PMC6856096.c06
+  subject:
+    kind: measured_outcome
+    label: plasma factor VIII activity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: present
+  context_id: b
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: In accordance with these changes,
+    sentence_sha256: 3e3555f68cf42f9a8a06af1688080bf74f2f67de36b0272ee413b7ea98f58c90
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    peak_percent_of_reference: 13
+    approximate: true
+  notes: Relative to human plasma. Activity was still detectable at month seven. The plot locates the activity measurement
+    in F despite a panel-letter offset in the caption.
+- claim_id: PMC6856096.c07
+  subject:
+    kind: measured_outcome
+    label: plasma albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: 'null'
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5A–C
+    short_anchor: At all time points, there
+    sentence_sha256: 35b908b00b1321e89627ed2ca1305244baa7ac76b7fa5dfb2b8f960ef23fafd1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle F8-null mice
+    time:
+      label: 0.5 to 7 months
+- claim_id: PMC6856096.c08
+  subject:
+    kind: measured_outcome
+    label: plasma ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: 'null'
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5A–C
+    short_anchor: At all time points, there
+    sentence_sha256: 35b908b00b1321e89627ed2ca1305244baa7ac76b7fa5dfb2b8f960ef23fafd1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle F8-null mice
+    time:
+      label: 0.5 to 7 months
+- claim_id: PMC6856096.c09
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: 'null'
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5A–C
+    short_anchor: At all time points, there
+    sentence_sha256: 35b908b00b1321e89627ed2ca1305244baa7ac76b7fa5dfb2b8f960ef23fafd1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle F8-null mice
+    time:
+      label: 0.5 to 7 months
+- claim_id: PMC6856096.c10
+  subject:
+    kind: measured_outcome
+    label: gross liver abnormalities
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: treated and control livers after two months
+  direction: absent
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5D
+    short_anchor: At 2 months, liver histology
+    sentence_sha256: 2a560c9ad7d00db1ac1946c47671c4106357cdeb1cacd40c009f6f861b73a361
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6856096.c11
+  subject:
+    kind: measured_outcome
+    label: mild periportal lymphocyte accumulation
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated F8-null mice
+  direction: present
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5E
+    short_anchor: Mild lymphocyte infiltration around hepatic
+    sentence_sha256: d4bbc5bdb04d795689fac3864ead0bdeca3a10d1cd2d85485fe7bc9d70b81abd
+  significance: not_tested
+  claim_type: qualitative_result

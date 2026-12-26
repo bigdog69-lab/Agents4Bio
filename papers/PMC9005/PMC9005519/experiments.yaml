@@ -1,0 +1,513 @@
+schema_version: '0.4'
+paper_id: PMC9005519
+models:
+- model_id: rp
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Rho
+      id: ENSMUSG00000030324
+    detail: heterozygous P23H
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: autosomal dominant retinitis pigmentosa
+      id: MONDO:0013395
+    short_anchor: '## AAV-HITI improves the retinal'
+    sentence_sha256: ddff696bd20c16c849162624f6ddee3cd205ba8a9c41e8e541159596b6d1ab13
+- model_id: mps
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Arsb
+      id: ENSMUSG00000042082
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mucopolysaccharidosis type 6
+      id: MONDO:0009661
+    short_anchor: As a therapeutic transgene we
+    sentence_sha256: 253879950a2b8e064219cca40027b6188b15c0f943620a551df67d24fbb4c153
+contexts:
+- context_id: vis
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: approximately P120
+  model_id: rp
+- context_id: ret
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: approximately P120
+  model_id: rp
+- context_id: liver
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P360
+  model_id: mps
+- context_id: kidney
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P360
+  model_id: mps
+- context_id: spleen
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spleen
+    id: UBERON:0002106
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P360
+  model_id: mps
+- context_id: bone
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cortical bone tissue
+    id: UBERON:0002308
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P360
+  model_id: mps
+- context_id: muscle
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P360
+  model_id: mps
+- context_id: urine
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: P30 to P360
+  model_id: mps
+- context_id: serum
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: P360
+  model_id: mps
+experiments:
+- experiment_id: e01
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e04
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e06
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e08
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e09
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e11
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e12
+  locator: Figure 2c
+  assay: UNRESOLVED:electroretinography
+  design: cross_sectional
+  context_id: vis
+  reported_n: 7 versus 9 eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e13
+  locator: Figure 2d
+  assay: UNRESOLVED:optomotor response
+  design: cross_sectional
+  context_id: vis
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e14
+  locator: Figure 2e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ret
+  reported_n: 6 eyes per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e15
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 5 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e16
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 5 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e17
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 5 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e18
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 6 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e19
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 6 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e20
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 6 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e21
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 5 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e22
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 5 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e23
+  locator: Figure 3d
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: urine
+  reported_n: 5 treated, 3 affected and 7 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e24
+  locator: Figure 3e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: muscle
+  reported_n: 4 treated, 2 affected and 3 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e25
+  locator: Figure 3e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: 4 treated, 2 affected and 3 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e26
+  locator: Figure 3e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bone
+  reported_n: 4 treated, 4 affected and 5 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e27
+  locator: Figure 3e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bone
+  reported_n: 4 treated, 4 affected and 5 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e28
+  locator: Figure 3e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bone
+  reported_n: 4 treated, 4 affected and 5 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e29
+  locator: Figure 3f
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: liver
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e30
+  locator: Figure 3f
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: liver
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e31
+  locator: Figure 3f
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: liver
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e32
+  locator: Figure 3g
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: kidney
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e33
+  locator: Figure 3g
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: kidney
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e34
+  locator: Figure 3g
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: kidney
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e35
+  locator: Figure 3h
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: spleen
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e36
+  locator: Figure 3h
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: spleen
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e37
+  locator: Figure 3h
+  assay: UNRESOLVED:glycosaminoglycan measurement
+  design: cross_sectional
+  context_id: spleen
+  reported_n: 4 treated, 3 affected and 8 normal controls
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx
+- experiment_id: e38
+  locator: Figure 3i
+  assay: UNRESOLVED:serum albumin measurement
+  design: cross_sectional
+  context_id: serum
+  reported_n: 5 treated, 5 comparator and 10 untreated per panel
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2022_29550_MOESM4_ESM.xlsx

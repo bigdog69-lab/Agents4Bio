@@ -1,0 +1,323 @@
+schema_version: '0.4'
+paper_id: PMC7015695
+claims:
+- claim_id: PMC7015695.c01
+  subject:
+    kind: measured_outcome
+    label: hepatic ornithine transcarbamylase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated spf-ash mice
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Direct measurements of OTC enzyme
+    sentence_sha256: cb8b2ff15c51a093dd3d934ca356de3e89c8f7b65dc5dd8624cbad9c4aabd140
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: 3 weeks
+  reported_stats:
+    percent_of_wild_type: 70
+- claim_id: PMC7015695.c02
+  subject:
+    kind: measured_outcome
+    label: hepatic ornithine transcarbamylase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated spf-ash mice
+  direction: decrease
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Direct measurements of OTC enzyme
+    sentence_sha256: cb8b2ff15c51a093dd3d934ca356de3e89c8f7b65dc5dd8624cbad9c4aabd140
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: 8 weeks
+  reported_stats:
+    percent_of_wild_type: 79
+- claim_id: PMC7015695.c03
+  subject:
+    kind: measured_outcome
+    label: plasma ammonia concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated spf-ash mice
+  direction: increase
+  context_id: pl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: At the end of the
+    sentence_sha256: 56613402a35334099a051a89f3aff267a0b9c881e4dbdab58577950202c87a5c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: clinical follow-up
+  reported_stats:
+    mean_micromolar: 314
+    reference_mean_micromolar: 37
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Some severely ill mice were sampled before day seven.
+- claim_id: PMC7015695.c04
+  subject:
+    kind: measured_outcome
+    label: plasma ammonia concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: control-treated spf-ash mice
+  direction: 'null'
+  context_id: pl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: We did not observe a
+    sentence_sha256: d6dc0b07083a685eb0fd8ab22c89e9b03153f264b183a47ba6830163fb318fee
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated spf-ash mice
+    time:
+      label: clinical follow-up
+  notes: Some severely ill mice were sampled before day seven.
+- claim_id: PMC7015695.c05
+  subject:
+    kind: measured_outcome
+    label: plasma ammonia concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated spf-ash mice
+  direction: decrease
+  context_id: pl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: In contrast, we observed a
+    sentence_sha256: 85e5c9c927df1ecf3f88ee4179a2e9b9afaafa11ed04adad6ac87d769df318cf
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated spf-ash mice
+    time:
+      label: clinical follow-up
+  reported_stats:
+    percent_reduction: 60
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Some severely ill mice were sampled before day seven.
+- claim_id: PMC7015695.c06
+  subject:
+    kind: measured_outcome
+    label: plasma ammonia concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated spf-ash mice
+  direction: 'null'
+  context_id: pl
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: The plasma ammonia levels in
+    sentence_sha256: e1182e0bc45023d1b409572b181149d238d86538acf37f646e677328fd5c7850
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: clinical follow-up
+  notes: Some severely ill mice were sampled before day seven.
+- claim_id: PMC7015695.c07
+  subject:
+    kind: measured_outcome
+    label: lethargy prompting early humane endpoint
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated spf-ash mice
+  direction: present
+  context_id: life
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: All WT mice (n =
+    sentence_sha256: 50c758d46a317d0c6c8941098eb12ea349606a23bbaff4d1b8008b9f01f9d7cd
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    affected_percent: 27
+  notes: Proportion before the final day. The survival plot includes additional final-day events.
+- claim_id: PMC7015695.c08
+  subject:
+    kind: measured_outcome
+    label: lethargy prompting early humane endpoint
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: control-treated spf-ash mice
+  direction: present
+  context_id: life
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: All WT mice (n =
+    sentence_sha256: 50c758d46a317d0c6c8941098eb12ea349606a23bbaff4d1b8008b9f01f9d7cd
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    affected_percent: 35
+  notes: Proportion before the final day. The survival plot includes additional final-day events.
+- claim_id: PMC7015695.c09
+  subject:
+    kind: measured_outcome
+    label: seven-day survival
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated spf-ash mice
+  direction: present
+  context_id: life
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: All WT (n = 10)
+    sentence_sha256: de9bdd819257ec9ab19b65c8e2a6e27aa1a6e095f64ea4bdc1f60fe27c236c1e
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 15
+    denominator: 15
+- claim_id: PMC7015695.c10
+  subject:
+    kind: measured_outcome
+    label: seven-day survival
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: wild-type controls
+  direction: present
+  context_id: life
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: All WT (n = 10)
+    sentence_sha256: de9bdd819257ec9ab19b65c8e2a6e27aa1a6e095f64ea4bdc1f60fe27c236c1e
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 10
+    denominator: 10
+- claim_id: PMC7015695.c11
+  subject:
+    kind: measured_outcome
+    label: seven-day survival rate
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated spf-ash mice
+  direction: increase
+  context_id: life
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: All WT mice (n =
+    sentence_sha256: 50c758d46a317d0c6c8941098eb12ea349606a23bbaff4d1b8008b9f01f9d7cd
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated spf-ash mice
+    time:
+      label: clinical follow-up
+  notes: The caption reports an overall log-rank test without a separate pairwise p value.
