@@ -1,0 +1,741 @@
+schema_version: '0.4'
+paper_id: PMC6491090
+claims:
+- claim_id: PMC6491090.c01
+  subject:
+    kind: measured_outcome
+    label: spontaneous firing frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: decrease
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 31597b7ea1fc47f03d9a1f720a8e0d76bad018f6dd4b417a026cace5980761e5
+    short_anchor: firing frequency of AVPV
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: Ovary-intact animals.
+- claim_id: PMC6491090.c02
+  subject:
+    kind: measured_outcome
+    label: depolarization-induced burst prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: steroid state in receptor-deficient mice
+  direction: 'null'
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: b4e07833b803571d4f767468b6e3bc63afce69737d4efb68fa2854a03597b7f3
+    short_anchor: these two types of bursts
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.4
+  notes: Both burst types occurred in fewer than one quarter of cells per group.
+- claim_id: PMC6491090.c03
+  subject:
+    kind: measured_outcome
+    label: rebound burst prevalence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: steroid state in receptor-deficient mice
+  direction: 'null'
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: b4e07833b803571d4f767468b6e3bc63afce69737d4efb68fa2854a03597b7f3
+    short_anchor: these two types of bursts
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3
+  notes: Both burst types occurred in fewer than one quarter of cells per group.
+- claim_id: PMC6491090.c04
+  subject:
+    kind: measured_outcome
+    label: input resistance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: decrease
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 7fbadb67019e99f76a5899ac42e74df4b2cc503a8578821880f025acd378ba67
+    short_anchor: decreased input resistance
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    p_value: 0.006
+  notes: Ovary-intact animals.
+- claim_id: PMC6491090.c05
+  subject:
+    kind: measured_outcome
+    label: T-type calcium current density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: decrease
+  context_id: av
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 2f335feb03d8ec6027938aec50d6e835d1fde731b71d49dc88a8374dd5b5b44f
+    short_anchor: IT current density was decreased
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Ovary-intact cohort. The three marked points have adjusted p values of 0.003, 0.002 and 0.003.
+- claim_id: PMC6491090.c06
+  subject:
+    kind: measured_outcome
+    label: T-type calcium current half-activation voltage
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: 'null'
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 0834e8f2b79ae3c14fb96b59929047478b686ef39e2a3f6e169a67a2080c6913
+    short_anchor: voltage dependence of activation
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.1
+      relation: above
+- claim_id: PMC6491090.c07
+  subject:
+    kind: measured_outcome
+    label: T-type calcium current activation slope
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: 'null'
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 0834e8f2b79ae3c14fb96b59929047478b686ef39e2a3f6e169a67a2080c6913
+    short_anchor: voltage dependence of activation
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.1
+      relation: above
+- claim_id: PMC6491090.c08
+  subject:
+    kind: measured_outcome
+    label: T-type calcium current half-inactivation voltage
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: increase
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 0834e8f2b79ae3c14fb96b59929047478b686ef39e2a3f6e169a67a2080c6913
+    short_anchor: voltage dependence of activation
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.03
+  notes: The half-inactivation voltage shifted toward depolarization.
+- claim_id: PMC6491090.c09
+  subject:
+    kind: measured_outcome
+    label: T-type calcium current inactivation slope
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: constitutive estrogen receptor α deficiency in kisspeptin neurons
+  direction: 'null'
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 0834e8f2b79ae3c14fb96b59929047478b686ef39e2a3f6e169a67a2080c6913
+    short_anchor: voltage dependence of activation
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1
+- claim_id: PMC6491090.c10
+  subject:
+    kind: measured_outcome
+    label: weekly proestrus frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: 'null'
+  context_id: cycles
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 8d315385b3c72a5e5068d0fd694e2da43cb4ef58f6561e829add619845054069
+    short_anchor: entered proestrus at the same frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort during earlier observation period
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.1
+      relation: above
+  notes: No change within either affected group or controls.
+- claim_id: PMC6491090.c11
+  subject:
+    kind: measured_outcome
+    label: proestrous luteinizing hormone surge
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: cycles
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    sentence_sha256: b4afc53b87b2dd1f1be7d0cb05625738b2cff75f112734d55b0e144791b276b4
+    short_anchor: LH surges were blunted
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Late afternoon comparison. The preceding time point was also significant at p = 0.006.
+- claim_id: PMC6491090.c12
+  subject:
+    kind: measured_outcome
+    label: estradiol-related luteinizing hormone surge
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: cycles
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    sentence_sha256: b4afc53b87b2dd1f1be7d0cb05625738b2cff75f112734d55b0e144791b276b4
+    short_anchor: LH surges were blunted
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The panel marks a within-control rise. A between-group p value is not assigned.
+- claim_id: PMC6491090.c13
+  subject:
+    kind: measured_outcome
+    label: corpora lutea per mouse
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: cycles
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d423c955afe832b0dca5b84ca7da3bb7e063ccb7cd329b1dc891c3d83566738a
+    short_anchor: fewer corpra lutea
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean counts were 5.2 versus 10.8.
+- claim_id: PMC6491090.c14
+  subject:
+    kind: measured_outcome
+    label: depolarization-induced burst prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: av
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 6f10921c4f5b73f5475195ab4725a90105715fea710600a65f173639d71bcd28
+    short_anchor: reduced burst firing
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: First cell series. Post hoc p ≤ 0.03.
+- claim_id: PMC6491090.c15
+  subject:
+    kind: measured_outcome
+    label: rebound burst prevalence
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: av
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 6f10921c4f5b73f5475195ab4725a90105715fea710600a65f173639d71bcd28
+    short_anchor: reduced burst firing
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: First cell series. Post hoc p ≤ 0.04.
+- claim_id: PMC6491090.c16
+  subject:
+    kind: measured_outcome
+    label: action potential rate of rise
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    sentence_sha256: 9769e002a35a348b02954ac9df35d27b62ffe7b3357662ff3ff2b2dc22b47a11
+    short_anchor: decreased action potential rate
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.02
+  notes: First cell series.
+- claim_id: PMC6491090.c17
+  subject:
+    kind: measured_outcome
+    label: action potential width at half maximum
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: increase
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    sentence_sha256: 9769e002a35a348b02954ac9df35d27b62ffe7b3357662ff3ff2b2dc22b47a11
+    short_anchor: decreased action potential rate
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.06
+  notes: First cell series.
+- claim_id: PMC6491090.c18
+  subject:
+    kind: measured_outcome
+    label: afterhyperpolarization potential
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult AVPV kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: av
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    sentence_sha256: 9769e002a35a348b02954ac9df35d27b62ffe7b3357662ff3ff2b2dc22b47a11
+    short_anchor: decreased action potential rate
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+  notes: First cell series.
+- claim_id: PMC6491090.c19
+  subject:
+    kind: measured_outcome
+    label: weekly proestrus frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: decrease
+  context_id: cycles
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: f88b4ddc3355ca4781c5628bf7178c61b91853f8cfb7cc7aec5449291bd5aa9f
+    short_anchor: entered proestrus less frequently
+  comparison:
+    type: two_group
+    comparator:
+      label: same cohort during earlier observation period
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Decreased in both affected cohorts with p = 0.002 and p = 0.03.
+- claim_id: PMC6491090.c20
+  subject:
+    kind: measured_outcome
+    label: luteinizing hormone pulse frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: 'null'
+  context_id: cycles
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 367966299db8546084e0f61d007d33133d7792b936b10d1e17d19d391f0d1253
+    short_anchor: no difference in LH pulse frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: During estrus.
+- claim_id: PMC6491090.c21
+  subject:
+    kind: measured_outcome
+    label: mean luteinizing hormone
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: 'null'
+  context_id: cycles
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 367966299db8546084e0f61d007d33133d7792b936b10d1e17d19d391f0d1253
+    short_anchor: no difference in LH pulse frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: During estrus.
+- claim_id: PMC6491090.c22
+  subject:
+    kind: measured_outcome
+    label: spontaneous firing frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: 'null'
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 63230eb925fd6fc739b6ca5b0583fea74e2c4f071cb630db3c89ab55b82a9a97
+    short_anchor: firing frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.14
+- claim_id: PMC6491090.c23
+  subject:
+    kind: measured_outcome
+    label: fraction of neurons firing above 1 Hz
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: increase
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: 63230eb925fd6fc739b6ca5b0583fea74e2c4f071cb630db3c89ab55b82a9a97
+    short_anchor: firing frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.07
+- claim_id: PMC6491090.c24
+  subject:
+    kind: measured_outcome
+    label: glutamatergic postsynaptic current frequency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: increase
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: cfc8fb6aa9550d7c856af8ec7b449a1a1066bb15cbc09dfeca7f60ce5ad518b3
+    short_anchor: frequency and amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0007
+- claim_id: PMC6491090.c25
+  subject:
+    kind: measured_outcome
+    label: glutamatergic postsynaptic current amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: adult arcuate kisspeptin neuron estrogen receptor α deficiency
+  direction: increase
+  context_id: arc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: cfc8fb6aa9550d7c856af8ec7b449a1a1066bb15cbc09dfeca7f60ce5ad518b3
+    short_anchor: frequency and amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: receptor-intact controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.014

@@ -1,0 +1,466 @@
+schema_version: '0.4'
+paper_id: PMC5801507
+claims:
+- claim_id: PMC5801507.c01
+  subject:
+    kind: measured_outcome
+    label: tibialis anterior mass relative to body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: young
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 6b2e0c8a210a05713d29244ead9dbf344ac7d42cc39e7db9b11a5e18d13c7f81
+    short_anchor: decrease in mass
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Authors report a 28% reduction.
+- claim_id: PMC5801507.c02
+  subject:
+    kind: measured_outcome
+    label: absolute maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: young
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: b7e9baaedd3371271566e143c9b5aae7d312a2eff0e483d202cc1b3abc2ff721
+    short_anchor: Decrease in absolute maximal force
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Authors report a 40% reduction.
+- claim_id: PMC5801507.c03
+  subject:
+    kind: measured_outcome
+    label: specific maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: young
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: b7e9baaedd3371271566e143c9b5aae7d312a2eff0e483d202cc1b3abc2ff721
+    short_anchor: Decrease in absolute maximal force
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Authors report a 15% reduction.
+- claim_id: PMC5801507.c04
+  subject:
+    kind: measured_outcome
+    label: muscle fiber diameter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: young
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: ce4684ba2e7c5afc36898d6c567bf7925da63b2bdb8ad96e57003858e235045b
+    short_anchor: fibre diameter frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Leftward shift of the affected control distribution.
+- claim_id: PMC5801507.c05
+  subject:
+    kind: measured_outcome
+    label: central accumulation of oxidative compartments
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: present
+  context_id: young
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: ea92c4db2c83cff84550e7c6054c14cda0e7bdafebefce4a6ec69b0b4aee0e75
+    short_anchor: central accumulation of oxidative
+  significance: not_tested
+  notes: Visible in affected control fibers.
+- claim_id: PMC5801507.c06
+  subject:
+    kind: measured_outcome
+    label: tibialis anterior mass relative to body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Untreated myopathy versus wild type.
+- claim_id: PMC5801507.c07
+  subject:
+    kind: measured_outcome
+    label: tibialis anterior mass relative to body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: 'null'
+  context_id: older
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: 0358a6fdeaf5a61b61e214bfee0e5e05a6b055f708dbad89ab3aa3dd698056fe
+    short_anchor: muscle mass was unchanged
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched myopathy controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Authors report unchanged mass.
+- claim_id: PMC5801507.c08
+  subject:
+    kind: measured_outcome
+    label: tibialis anterior mass relative to body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: decrease
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Persistent deficit relative to wild type.
+- claim_id: PMC5801507.c09
+  subject:
+    kind: measured_outcome
+    label: absolute maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Untreated myopathy versus wild type.
+- claim_id: PMC5801507.c10
+  subject:
+    kind: measured_outcome
+    label: absolute maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: increase
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 6951b8e018afad09d57959d9b0c13efe6998abde9e19660cb8acf9e4e6bddf44
+    short_anchor: improvement of contractile properties
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched myopathy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Double dagger is defined as p < 0.001 in the Figure 5 caption.
+- claim_id: PMC5801507.c11
+  subject:
+    kind: measured_outcome
+    label: absolute maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: decrease
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 6951b8e018afad09d57959d9b0c13efe6998abde9e19660cb8acf9e4e6bddf44
+    short_anchor: improvement of contractile properties
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Persistent deficit relative to wild type.
+- claim_id: PMC5801507.c12
+  subject:
+    kind: measured_outcome
+    label: specific maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: heterozygous Dnm2 myopathy
+  direction: decrease
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Untreated myopathy versus wild type.
+- claim_id: PMC5801507.c13
+  subject:
+    kind: measured_outcome
+    label: specific maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: increase
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: 6951b8e018afad09d57959d9b0c13efe6998abde9e19660cb8acf9e4e6bddf44
+    short_anchor: improvement of contractile properties
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched myopathy controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Double dagger is defined as p < 0.001 in the Figure 5 caption.
+- claim_id: PMC5801507.c14
+  subject:
+    kind: measured_outcome
+    label: specific maximal muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: decrease
+  context_id: older
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: 6951b8e018afad09d57959d9b0c13efe6998abde9e19660cb8acf9e4e6bddf44
+    short_anchor: improvement of contractile properties
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Persistent deficit relative to wild type.
+- claim_id: PMC5801507.c15
+  subject:
+    kind: measured_outcome
+    label: frequency of fibers with abnormal central accumulations
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Dnm2-directed treatment in the myopathy cohort
+  direction: decrease
+  context_id: older
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 0358a6fdeaf5a61b61e214bfee0e5e05a6b055f708dbad89ab3aa3dd698056fe
+    short_anchor: muscle mass was unchanged
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched myopathy controls
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Lower plotted mean with persistent abnormalities. The panel has no significance annotation for this comparison.

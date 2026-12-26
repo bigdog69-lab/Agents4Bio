@@ -1,0 +1,159 @@
+schema_version: '0.4'
+paper_id: PMC5675605
+models:
+- model_id: piz
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: SERPINA1
+      taxon: NCBITaxon:9606
+      id: ENSG00000197249
+    detail: human PiZ allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: alpha 1-antitrypsin deficiency
+      id: MONDO:0013282
+    short_anchor: One of the most common
+    sentence_sha256: 4e821145a285fd4c044517e8d77b213763f7b1620549dfb346eb8ed7c5ca8520
+contexts:
+- context_id: aging
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 50 to 185 days
+  model_id: piz
+  strain_or_population: NSG-PiZ
+- context_id: hist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 6 to 14 weeks
+  model_id: piz
+  strain_or_population: NSG-PiZ
+- context_id: follow
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 4 to 8 months of follow-up
+  model_id: piz
+  strain_or_population: B6-PiZ
+- context_id: cells
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 and 8 months
+  model_id: piz
+  strain_or_population: B6-PiZ
+- context_id: fib
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8 months
+  model_id: piz
+  strain_or_population: B6-PiZ
+experiments:
+- experiment_id: e01
+  locator: Figure 3A
+  assay: OBI:0000661
+  design: prospective_cohort
+  context_id: aging
+  reported_n: 3 to 27 per age group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3B-C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: hist
+  reported_n: one animal illustrated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3D-E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: one animal illustrated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: hist
+  reported_n: one animal illustrated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 6A
+  assay: OBI:0000661
+  design: prospective_cohort
+  context_id: follow
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 6A
+  assay: OBI:0000661
+  design: prospective_cohort
+  context_id: follow
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 6B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cells
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 6B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cells
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 6C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: fib
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

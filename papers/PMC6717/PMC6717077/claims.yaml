@@ -1,0 +1,250 @@
+schema_version: '0.4'
+paper_id: PMC6717077
+claims:
+- claim_id: PMC6717077.c01
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: 769748e38f103bed1d7c4fb56b8d1691c75e6ce84e6df39dfe9bcae81bf8e359
+    short_anchor: increase in mean survival
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Mean time to study endpoint of 95.4 ± 2.5 versus 82.8 ± 3.7 days. Used the more specific threshold reported in Results.
+- claim_id: PMC6717077.c02
+  subject:
+    kind: measured_outcome
+    label: survival distribution
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 769748e38f103bed1d7c4fb56b8d1691c75e6ce84e6df39dfe9bcae81bf8e359
+    short_anchor: increase in mean survival
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.01
+  notes: Range 80–106 days versus 66–98 days.
+- claim_id: PMC6717077.c03
+  subject:
+    kind: measured_outcome
+    label: normalized rotarod performance
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: increase
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 1e721a3a64f6b36bff94c8ee4d9792317f5403ef9741736517b3cb6d2d73712b
+    short_anchor: improved motor function
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC6717077.c04
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 1e721a3a64f6b36bff94c8ee4d9792317f5403ef9741736517b3cb6d2d73712b
+    short_anchor: improved motor function
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Week 12. Used the week-specific p value in Results.
+- claim_id: PMC6717077.c05
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 1e721a3a64f6b36bff94c8ee4d9792317f5403ef9741736517b3cb6d2d73712b
+    short_anchor: improved motor function
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Week 13. Used the week-specific p value in Results.
+- claim_id: PMC6717077.c06
+  subject:
+    kind: measured_outcome
+    label: hindlimb clasping score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: decrease
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 1e721a3a64f6b36bff94c8ee4d9792317f5403ef9741736517b3cb6d2d73712b
+    short_anchor: improved motor function
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.05
+  notes: Week 14. Used the week-specific p value in Results.
+- claim_id: PMC6717077.c07
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: 'null'
+  context_id: behavior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 3519b401d4aac04f965e8832c8c3a57fd583b510eade720767c255158694934b
+    short_anchor: no difference in weight
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated R6/2 mice
+  significance: not_significant
+- claim_id: PMC6717077.c08
+  subject:
+    kind: measured_outcome
+    label: percentage of DARPP-32-positive cells with mutant huntingtin inclusions
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mutant huntingtin reduction
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 5a08f731bd2d7ee10ec4729d5aec3753ce4b2fd6f265c81d986c3ee9eb49d95a
+    short_anchor: fewer mutant HTT protein inclusions
+  comparison:
+    type: two_group
+    comparator:
+      label: matched R6/2 control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: The difference is approximately 30 percentage points in the labeled striatal cells.

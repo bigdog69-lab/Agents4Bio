@@ -1,0 +1,251 @@
+schema_version: '0.4'
+paper_id: PMC5838446
+claims:
+- claim_id: PMC5838446.c01
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: primary animals in Figure 2A
+  direction: increase
+  context_id: primary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Whereas control mice (injected with
+    sentence_sha256: 0097c537039452a2a60f558075c991725458e6c2cf7a88a47c89acac2f4afae1
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+    time:
+      label: day 45
+  reported_stats:
+    surviving_treated: 4
+    surviving_reference: 0
+- claim_id: PMC5838446.c02
+  subject:
+    kind: measured_outcome
+    label: body weight relative to baseline
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: primary animals in Figure 2A
+  direction: increase
+  context_id: primary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: All animals injected with rAAV8-ROSA26.HAL-TTR.Fah-ROSA26HAR
+    sentence_sha256: c7fb6eda226e81b425a0be7ae423b11b7b1fa0e16e1e408c328c18cc103f7c28
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: initial weight
+    time:
+      label: long-term follow-up
+  notes: Weight fluctuated before increasing.
+- claim_id: PMC5838446.c03
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: primary animals in Figure 3A
+  direction: increase
+  context_id: primary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: All five primary recipient mice
+    sentence_sha256: c6af5c6f1f0343e91fb6369d246a2388eb2a812dfaf24bbc89c9c7b5042d3997
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline controls
+    time:
+      label: day 45
+  reported_stats:
+    surviving_treated: 5
+    surviving_reference: 0
+- claim_id: PMC5838446.c04
+  subject:
+    kind: measured_outcome
+    label: body weight relative to baseline
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: primary animals in Figure 3A
+  direction: increase
+  context_id: primary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: All five primary recipient mice
+    sentence_sha256: c6af5c6f1f0343e91fb6369d246a2388eb2a812dfaf24bbc89c9c7b5042d3997
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: initial weight
+    time:
+      label: long-term follow-up
+  notes: Weight fluctuated before increasing.
+- claim_id: PMC5838446.c05
+  subject:
+    kind: measured_outcome
+    label: survival through the final assessment
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: primary Figure 2 cohort
+  direction: present
+  context_id: primary
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Importantly, these mice survived without
+    sentence_sha256: 15169926fc1eca08b369125976cac3a562d90c92688074a54fe4256c5d707eb8
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    final_day: 288
+  notes: The plot shows fewer late traces than the initial enrollment.
+- claim_id: PMC5838446.c06
+  subject:
+    kind: measured_outcome
+    label: long-term survival
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: secondary recipients in Figure 2D
+  direction: present
+  context_id: secondary
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: All recipient animals (6/6) that
+    sentence_sha256: e0a4828beff79fda455e69d067d7a165453ecb39006f87bb330972415e65cf57
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    survivors: 6
+    total: 6
+- claim_id: PMC5838446.c07
+  subject:
+    kind: measured_outcome
+    label: long-term survival
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: secondary recipients in Figure 3D
+  direction: present
+  context_id: secondary
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Only one of the five
+    sentence_sha256: 7dab573f21f5def1f2c63b23869f2e8bc91a3684750b6ab37728e473f5538eb8
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    survivors: 1
+    total: 5
+- claim_id: PMC5838446.c08
+  subject:
+    kind: measured_outcome
+    label: body weight relative to baseline
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: secondary Figure 2 cohort
+  direction: increase
+  context_id: secondary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: The timeline (x-axis) is displayed
+    sentence_sha256: 354018f20d307e42ee51d092dfe2020278ca339809e84c81fe5b07f342f34370
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: early post-baseline minimum
+  notes: Weight recovered after an early decline.
+- claim_id: PMC5838446.c09
+  subject:
+    kind: measured_outcome
+    label: body weight relative to baseline
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: surviving Figure 3 recipient
+  direction: increase
+  context_id: secondary
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: The timeline (x-axis) is displayed
+    sentence_sha256: b3bfd78ecb79c68603174b66be44fa21697dca80d25ee8f1e209798829e45efe
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: initial weight

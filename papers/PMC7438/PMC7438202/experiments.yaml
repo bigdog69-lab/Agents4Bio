@@ -1,0 +1,406 @@
+schema_version: '0.4'
+paper_id: PMC7438202
+models:
+- model_id: wr
+  taxon: NCBITaxon:10116
+  perturbations:
+  - action: knockdown
+    entity:
+      kind: gene
+      label: Wfs1
+      id: ENSRNOG00000005108
+  delivery:
+    mode: in_culture
+  models_disease: []
+- model_id: wm
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Wfs1
+      id: ENSMUSG00000039474
+  delivery:
+    mode: conditional
+    driver:
+      label: Pancreatic beta cell restricted
+      cell_type:
+      - kind: cell_type
+        label: Pancreatic beta cell
+        id: CL:0000169
+  models_disease:
+  - disease:
+      kind: disease
+      label: Wolfram syndrome
+      id: MONDO:0018105
+    short_anchor: The proliferation of primary islets
+    sentence_sha256: 40e9d639486ca96d2a01d504db2f613b8570b3aaa9451c477b25f76d5d1f3d0c
+contexts:
+- context_id: r
+  taxon: NCBITaxon:10116
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pancreatic beta cell
+    id: CL:0000169
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: INS-1 832/13
+    id: CVCL_7226
+  co_taxa:
+  - NCBITaxon:9606
+- context_id: wr
+  taxon: NCBITaxon:10116
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pancreatic beta cell
+    id: CL:0000169
+  model_system: animal_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: INS-1 832/13
+    id: CVCL_7226
+  co_taxa:
+  - NCBITaxon:9606
+  model_id: wr
+- context_id: m
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Pancreatic islet
+    id: UBERON:0000006
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  co_taxa:
+  - NCBITaxon:9606
+- context_id: wm
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Pancreatic islet
+    id: UBERON:0000006
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  co_taxa:
+  - NCBITaxon:9606
+  model_id: wm
+- context_id: h
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Pancreatic islet
+    id: UBERON:0000006
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+experiments:
+- experiment_id: base
+  locator: Supplementary Figure 1
+  assay: OBI:0000893
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: Wfs1
+      id: ENSRNOG00000005108
+    delivery:
+      mode: in_culture
+- experiment_id: rna
+  locator: Figure 1A
+  assay: OBI:0000893
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+    delivery:
+      mode: in_culture
+- experiment_id: out
+  locator: Figure 1B
+  assay: OBI:0000854
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+    delivery:
+      mode: in_culture
+- experiment_id: st
+  locator: Figure 1C
+  assay: UNRESOLVED:caspase activity assay
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: 8
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockout
+    entity:
+      kind: gene
+      label: Manf
+      id: ENSRNOG00000014201
+    delivery:
+      mode: in_culture
+- experiment_id: cl
+  locator: Figure 1D
+  assay: OBI:0000854
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: 4
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: act
+  locator: Figure 1E
+  assay: UNRESOLVED:caspase activity assay
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: exp
+  locator: Figure 1F
+  assay: OBI:0000893
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+    delivery:
+      mode: in_culture
+- experiment_id: insr
+  locator: Figure 2A
+  assay: UNRESOLVED:insulin release assay
+  context_id: r
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: inswr
+  locator: Figure 2A
+  assay: UNRESOLVED:insulin release assay
+  context_id: wr
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: insm
+  locator: Figure 2D
+  assay: UNRESOLVED:insulin release assay
+  context_id: m
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: inswm
+  locator: Figure 2D
+  assay: UNRESOLVED:insulin release assay
+  context_id: wm
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: hu
+  locator: Figure 3
+  assay: OBI:0000664
+  context_id: h
+  design: controlled_laboratory_experiment
+  reported_n: 6
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: casp
+  locator: Figure 4A
+  assay: OBI:0000854
+  context_id: wr
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: enz
+  locator: Figure 4B
+  assay: UNRESOLVED:caspase activity assay
+  context_id: wr
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: pro
+  locator: Figure 4C
+  assay: OBI:0000664
+  context_id: wm
+  design: controlled_laboratory_experiment
+  reported_n: 4
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture
+- experiment_id: er
+  locator: Figure 4D
+  assay: OBI:0000893
+  context_id: wr
+  design: controlled_laboratory_experiment
+  reported_n: 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+    delivery:
+      mode: in_culture

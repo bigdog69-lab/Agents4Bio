@@ -1,0 +1,720 @@
+schema_version: '0.4'
+paper_id: PMC5993675
+claims:
+- claim_id: PMC5993675.c01
+  subject:
+    kind: measured_outcome
+    label: MET-positive progenitor frequency
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Pompe disease
+    id: MONDO:0009290
+  direction: 'null'
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - prop
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: There were no significant differences in the number of C-MET+/Hoechst+ cells between iPSCs from healthy controls and from Pompe
+      patients.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Control lines
+- claim_id: PMC5993675.c02
+  subject:
+    kind: measured_outcome
+    label: Average cell cycle duration
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: present
+  context_id: my
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cycle
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+  significance: not_tested
+  reported_stats:
+    mean_hours: 29
+    approximate: true
+    read_from_figure: true
+- claim_id: PMC5993675.c03
+  subject:
+    kind: measured_outcome
+    label: Multinucleated myotube formation
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - fuse
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Here we extended this analysis to demonstrate that all myogenic progenitors derived from eight healthy control and seven Pompe
+      iPSCs retain their capacity to differentiate into multinucleated myotubes during expansion (Figure 2D).
+  significance: not_tested
+  notes: Observed in both control and Pompe lines.
+- claim_id: PMC5993675.c04
+  subject:
+    kind: protein
+    label: MYH
+    id: FPLX:MYH
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Longer differentiation resulted in fibers that expressed fast MHC, MHC, titin, and α-actinin; that showed patterns of striation
+      (Figures 2E and S2B); and that contracted spontaneously (Videos S1 and S2).
+  significance: not_tested
+- claim_id: PMC5993675.c05
+  subject:
+    kind: protein
+    label: ACTN
+    id: FPLX:ACTN
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Longer differentiation resulted in fibers that expressed fast MHC, MHC, titin, and α-actinin; that showed patterns of striation
+      (Figures 2E and S2B); and that contracted spontaneously (Videos S1 and S2).
+  significance: not_tested
+- claim_id: PMC5993675.c06
+  subject:
+    kind: protein
+    label: TTN
+    id: ENSG00000155657
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Longer differentiation resulted in fibers that expressed fast MHC, MHC, titin, and α-actinin; that showed patterns of striation
+      (Figures 2E and S2B); and that contracted spontaneously (Videos S1 and S2).
+  significance: not_tested
+- claim_id: PMC5993675.c07
+  subject:
+    kind: measured_outcome
+    label: Fast myosin heavy chain staining
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Longer differentiation resulted in fibers that expressed fast MHC, MHC, titin, and α-actinin; that showed patterns of striation
+      (Figures 2E and S2B); and that contracted spontaneously (Videos S1 and S2).
+  significance: not_tested
+- claim_id: PMC5993675.c08
+  subject:
+    kind: measured_outcome
+    label: Sarcomere striation pattern
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sar
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Longer differentiation resulted in fibers that expressed fast MHC, MHC, titin, and α-actinin; that showed patterns of striation
+      (Figures 2E and S2B); and that contracted spontaneously (Videos S1 and S2).
+  significance: not_tested
+- claim_id: PMC5993675.c09
+  subject:
+    kind: measured_outcome
+    label: Spontaneous muscle contractions
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Myotube
+    id: CL:0002372
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - contract
+  rests_on: text
+  locator:
+    section: Results
+    quote: Longer differentiation resulted in fibers that expressed fast MHC, MHC, titin, and α-actinin; that showed patterns of striation
+      (Figures 2E and S2B); and that contracted spontaneously (Videos S1 and S2).
+  significance: not_tested
+- claim_id: PMC5993675.c10
+  subject:
+    kind: rna
+    label: GAA
+    id: ENSG00000171298
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Pompe disease
+    id: MONDO:0009290
+  direction: decrease
+  context_id: dis
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - disF
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy myotubes
+  notes: Uncorrected disease versus control myotubes. The significance symbols refer to another contrast.
+- claim_id: PMC5993675.c11
+  subject:
+    kind: measured_outcome
+    label: Acid alpha-glucosidase activity
+    measures:
+      kind: protein
+      label: GAA
+      id: ENSG00000171298
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Pompe disease
+    id: MONDO:0009290
+  direction: decrease
+  context_id: dis
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - disG
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy myotubes
+  notes: Uncorrected disease versus control myotubes. The significance symbols refer to another contrast.
+- claim_id: PMC5993675.c12
+  subject:
+    kind: measured_outcome
+    label: Glycogen content
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Pompe disease
+    id: MONDO:0009290
+  direction: increase
+  context_id: dis
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - disH
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy myotubes
+  notes: Uncorrected disease versus control myotubes. The significance symbols refer to another contrast.
+- claim_id: PMC5993675.c13
+  subject:
+    kind: measured_outcome
+    label: Differential transcript abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: not_stated
+  context_id: my
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: A total of 1,852 out of 13,193 genes were differentially expressed between activated muscle stem cells and myogenic progenitors
+      (false discovery rate < 0.01; Table S5).
+  significance: significant
+  reported_stats:
+    numerator: 1852
+    denominator: 13193
+    p_adjust_below: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: Activated muscle stem cells
+- claim_id: PMC5993675.c14
+  subject:
+    kind: gene_set
+    label: Myogenic progenitor expression differences
+    defined_as: Transcripts differing between derived myogenic progenitors and activated muscle stem cells
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: AMPK signaling pathway
+  direction: present
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2C
+    quote: KEGG (Kyoto Encyclopedia of Genes and Genomes) pathway analysis of genes that were differentially expressed in myogenic progenitors
+      relative to activated muscle stem cells showed enrichment of the AMPK, MAPK, and ErbB signaling pathways in myogenic progenitors (Figure
+      S2C).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Activated muscle stem cells
+- claim_id: PMC5993675.c15
+  subject:
+    kind: gene_set
+    label: Myogenic progenitor expression differences
+    defined_as: Transcripts differing between derived myogenic progenitors and activated muscle stem cells
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: MAPK cascade
+    id: GO:0000165
+  direction: present
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2C
+    quote: KEGG (Kyoto Encyclopedia of Genes and Genomes) pathway analysis of genes that were differentially expressed in myogenic progenitors
+      relative to activated muscle stem cells showed enrichment of the AMPK, MAPK, and ErbB signaling pathways in myogenic progenitors (Figure
+      S2C).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Activated muscle stem cells
+- claim_id: PMC5993675.c16
+  subject:
+    kind: gene_set
+    label: Myogenic progenitor expression differences
+    defined_as: Transcripts differing between derived myogenic progenitors and activated muscle stem cells
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: ERBB signaling pathway
+    id: GO:0038127
+  direction: present
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2C
+    quote: KEGG (Kyoto Encyclopedia of Genes and Genomes) pathway analysis of genes that were differentially expressed in myogenic progenitors
+      relative to activated muscle stem cells showed enrichment of the AMPK, MAPK, and ErbB signaling pathways in myogenic progenitors (Figure
+      S2C).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Activated muscle stem cells
+- claim_id: PMC5993675.c17
+  subject:
+    kind: rna
+    label: POU5F1
+    id: ENSG00000204531
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c18
+  subject:
+    kind: rna
+    label: NANOG
+    id: ENSG00000111704
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c19
+  subject:
+    kind: rna
+    label: LIN28A
+    id: ENSG00000131914
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c20
+  subject:
+    kind: rna
+    label: SOX2
+    id: ENSG00000181449
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c21
+  subject:
+    kind: rna
+    label: GFAP
+    id: ENSG00000131095
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c22
+  subject:
+    kind: rna
+    label: MAP2
+    id: ENSG00000078018
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c23
+  subject:
+    kind: rna
+    label: SOX5
+    id: ENSG00000134532
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c24
+  subject:
+    kind: rna
+    label: COMP
+    id: ENSG00000105664
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c25
+  subject:
+    kind: rna
+    label: ACAN
+    id: ENSG00000157766
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: absent
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: Datasets generated in this study are indicated in green.(B) Purified myogenic progenitors do not express pluripotency markers
+      (POU5F1, LIN28A, and NANOG), neuronal markers (SOX2, GFAP, and MAP2), or chondrogenic markers (SOX5, COMP, and ACAN).
+  significance: not_tested
+- claim_id: PMC5993675.c26
+  subject:
+    kind: protein
+    label: PAX7
+    id: ENSG00000009709
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: present
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pax
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    quote: Under proliferating conditions, expanded myogenic progenitors (∼25 days) from two independent iPSCs expressed PAX7 in a subset
+      of cells (Figure 5A).
+  significance: not_tested
+- claim_id: PMC5993675.c27
+  subject:
+    kind: measured_outcome
+    label: PAX7-positive cell proportion
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Myogenic progenitor cells
+  direction: present
+  context_id: my
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pax
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: Although myogenic progenitor cultures contained a stable ∼3% of PAX7+ cells during the majority of the expansion period, the percentage
+      of Pax7+ cells started to decline at day 39 (control 1) or day 28 (control 2) (Figure 5B).
+  significance: not_tested
+  reported_stats:
+    percent: 3
+    approximate: true
+- claim_id: PMC5993675.c28
+  subject:
+    kind: measured_outcome
+    label: PAX7-positive cell proportion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late proliferative phase
+  direction: decrease
+  context_id: my
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pax
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    quote: Although myogenic progenitor cultures contained a stable ∼3% of PAX7+ cells during the majority of the expansion period, the percentage
+      of Pax7+ cells started to decline at day 39 (control 1) or day 28 (control 2) (Figure 5B).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Earlier time points
+  notes: Timing of decline differed by cell line.
+- claim_id: PMC5993675.c29
+  subject:
+    kind: measured_outcome
+    label: Persistence of PAX7-positive cells
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Differentiated myotube cultures
+  direction: present
+  context_id: mt
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - diff
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    quote: After differentiation to myotubes, PAX7+ cells remained present in the culture (Figure 5C and data not shown).
+  significance: not_tested

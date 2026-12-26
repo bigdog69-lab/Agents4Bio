@@ -1,0 +1,405 @@
+schema_version: '0.4'
+paper_id: PMC7544504
+models: []
+contexts:
+- context_id: cases
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: surv
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+- context_id: oe
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: OE19
+    id: CVCL_1622
+  disease_state:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+- context_id: cp
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Esophagus
+    id: UBERON:0001043
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: CP-A
+    id: CVCL_C451
+  disease_state:
+    kind: disease
+    label: Barrett esophagus
+    id: MONDO:0013662
+experiments:
+- experiment_id: orig
+  locator: Figure 1B-E
+  assay: OBI:0001271
+  context_id: cases
+  design: in_silico_reanalysis
+  reported_n: 13 Barrett samples and 12 carcinomas
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-4054
+  datasets:
+  - dataset_id: E-MTAB-4054
+    repository: ArrayExpress
+    use: reused
+    source_kind: repository
+    locatable: true
+    described_as: Maag discovery expression data
+- experiment_id: test
+  locator: Figure 1C
+  assay: OBI:0001271
+  context_id: cases
+  design: cross_sectional
+  reported_n: Three Barrett samples. Caption reports four tumors and results report three.
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-8584
+  datasets:
+  - dataset_id: E-MTAB-8584
+    repository: ArrayExpress
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Validation cohort transcript abundance
+- experiment_id: open
+  locator: Figure 2C-E
+  assay: EFO:0007045
+  context_id: cases
+  design: cross_sectional
+  reported_n: Four cases of each disease
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-8447
+  datasets:
+  - dataset_id: E-MTAB-8447
+    repository: ArrayExpress
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: Additional chromatin profiles from adenocarcinoma
+- experiment_id: wb
+  locator: Supplementary Figure 4A
+  assay: OBI:0000854
+  context_id: oe
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: r
+  locator: Supplementary Figure 3C-G
+  assay: OBI:0001271
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-8446
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: E-MTAB-8446
+    repository: ArrayExpress
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: OE19 transcript abundance with reduced KLF5
+- experiment_id: bind
+  locator: Figure 4B-D
+  assay: OBI:0001954
+  context_id: oe
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-8568
+  datasets:
+  - dataset_id: E-MTAB-8568
+    repository: ArrayExpress
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: KLF5 chromatin binding profiles
+- experiment_id: cpr
+  locator: Supplementary Figure 4E
+  assay: OBI:0000893
+  context_id: cp
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+    delivery:
+      mode: in_culture
+- experiment_id: eb
+  locator: Supplementary Figure 5A
+  assay: OBI:0000854
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+    delivery:
+      mode: in_culture
+- experiment_id: ea
+  locator: Figure 5A
+  assay: EFO:0007045
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Two replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-8576
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: E-MTAB-8576
+    repository: ArrayExpress
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: OE19 chromatin profiles following ERBB2 loss
+- experiment_id: er
+  locator: Figure 5D
+  assay: OBI:0001271
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: E-MTAB-8579
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: E-MTAB-8579
+    repository: ArrayExpress
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: OE19 expression profiles following ERBB2 loss
+- experiment_id: gKLF5
+  locator: Figure 5E
+  assay: UNRESOLVED:relative cell growth assay
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+    delivery:
+      mode: in_culture
+- experiment_id: gCCNE1
+  locator: Figure 5G
+  assay: UNRESOLVED:relative cell growth assay
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CCNE1
+      id: ENSG00000105173
+    delivery:
+      mode: in_culture
+- experiment_id: gCDC25B
+  locator: Figure 5G
+  assay: UNRESOLVED:relative cell growth assay
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CDC25B
+      id: ENSG00000101224
+    delivery:
+      mode: in_culture
+- experiment_id: gKIF14
+  locator: Figure 5G
+  assay: UNRESOLVED:relative cell growth assay
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KIF14
+      id: ENSG00000118193
+    delivery:
+      mode: in_culture
+- experiment_id: gCLSPN
+  locator: Figure 5G
+  assay: UNRESOLVED:relative cell growth assay
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CLSPN
+      id: ENSG00000092853
+    delivery:
+      mode: in_culture
+- experiment_id: gNR4A1
+  locator: Figure 5G
+  assay: UNRESOLVED:relative cell growth assay
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: Three replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NR4A1
+      id: ENSG00000123358
+    delivery:
+      mode: in_culture
+- experiment_id: block
+  locator: Supplementary Figure 5D
+  assay: OBI:0000916
+  context_id: oe
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CLSPN
+      id: ENSG00000092853
+    delivery:
+      mode: in_culture
+- experiment_id: os
+  locator: Figure 5H
+  assay: UNRESOLVED:Kaplan-Meier survival analysis
+  context_id: surv
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA esophageal adenocarcinoma survival curves
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: cs
+  locator: Figure 5I
+  assay: OBI:0001271
+  context_id: cases
+  design: cross_sectional
+  reported_n: Cases as plotted for the tissue comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

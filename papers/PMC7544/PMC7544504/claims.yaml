@@ -1,0 +1,1888 @@
+schema_version: '0.4'
+paper_id: PMC7544504
+claims:
+- claim_id: PMC7544504.c01
+  subject:
+    kind: measured_outcome
+    label: Discovery cohort upregulated transcripts
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Of these 905 genes, 465 are upregulated in OAC and 440 are downregulated in OAC compared to BO.
+  significance: significant
+  reported_stats:
+    numerator: 465
+    denominator: 905
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c02
+  subject:
+    kind: gene_set
+    label: Transcripts elevated in discovery
+    defined_as: Genes with elevated expression in adenocarcinoma relative to Barrett tissue at 1.5-fold and q below 0.05
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - test
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Genes that were upregulated in OAC from the discovery dataset were significantly upregulated in the validation dataset and likewise
+      for downregulated in OAC genes (Figure 1C).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Validation significance follows the authors. Inequalities printed on the plot do not establish a precise significance threshold.
+- claim_id: PMC7544504.c03
+  subject:
+    kind: measured_outcome
+    label: Discovery cohort downregulated transcripts
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: decrease
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Of these 905 genes, 465 are upregulated in OAC and 440 are downregulated in OAC compared to BO.
+  significance: significant
+  reported_stats:
+    numerator: 440
+    denominator: 905
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c04
+  subject:
+    kind: gene_set
+    label: Transcripts reduced in discovery
+    defined_as: Genes with reduced expression in adenocarcinoma relative to Barrett tissue at 1.5-fold and q below 0.05
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: decrease
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - test
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Genes that were upregulated in OAC from the discovery dataset were significantly upregulated in the validation dataset and likewise
+      for downregulated in OAC genes (Figure 1C).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Validation significance follows the authors. Inequalities printed on the plot do not establish a precise significance threshold.
+- claim_id: PMC7544504.c05
+  subject:
+    kind: rna
+    label: CDC25B
+    id: ENSG00000101224
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1D
+    quote: Example genes such as CDC25B, CENPI and E2F1 all showed significant upregulation in OAC compared to BO in both datasets (Figure
+      1-figure supplement 1D).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Concordant in discovery and validation groups.
+- claim_id: PMC7544504.c06
+  subject:
+    kind: rna
+    label: CENPI
+    id: ENSG00000102384
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1D
+    quote: Example genes such as CDC25B, CENPI and E2F1 all showed significant upregulation in OAC compared to BO in both datasets (Figure
+      1-figure supplement 1D).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Concordant in discovery and validation groups.
+- claim_id: PMC7544504.c07
+  subject:
+    kind: rna
+    label: E2F1
+    id: ENSG00000101412
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1D
+    quote: Example genes such as CDC25B, CENPI and E2F1 all showed significant upregulation in OAC compared to BO in both datasets (Figure
+      1-figure supplement 1D).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Concordant in discovery and validation groups.
+- claim_id: PMC7544504.c08
+  subject:
+    kind: rna
+    label: IDI1
+    id: ENSG00000067064
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: decrease
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1E
+    quote: Representative example genes from these pathways such as IDI1, ADH4 and CIDEC all show significant downregulation in both datasets
+      (Figure 1-figure supplement 1E).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Concordant in discovery and validation groups.
+- claim_id: PMC7544504.c09
+  subject:
+    kind: rna
+    label: ADH4
+    id: ENSG00000198099
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: decrease
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1E
+    quote: Representative example genes from these pathways such as IDI1, ADH4 and CIDEC all show significant downregulation in both datasets
+      (Figure 1-figure supplement 1E).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Concordant in discovery and validation groups.
+- claim_id: PMC7544504.c10
+  subject:
+    kind: rna
+    label: CIDEC
+    id: ENSG00000187288
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: decrease
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1E
+    quote: Representative example genes from these pathways such as IDI1, ADH4 and CIDEC all show significant downregulation in both datasets
+      (Figure 1-figure supplement 1E).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: Concordant in discovery and validation groups.
+- claim_id: PMC7544504.c11
+  subject:
+    kind: gene_set
+    label: OAC-high genes
+    defined_as: 465 genes elevated in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: G2M checkpoint
+  direction: present
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    quote: Firstly, Gene Set Enrichment Analysis (GSEA) uncovered two cell cycle associated terms, 'G2M checkpoint' and 'E2F1 targets', as
+      the most significant upregulated gene sets in OAC (Figure 1D).
+  significance: significant
+  reported_stats:
+    normalized_enrichment_score: 4.4923
+    q_below: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c12
+  subject:
+    kind: gene_set
+    label: OAC-high genes
+    defined_as: 465 genes elevated in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: E2F1 targets
+  direction: present
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    quote: Firstly, Gene Set Enrichment Analysis (GSEA) uncovered two cell cycle associated terms, 'G2M checkpoint' and 'E2F1 targets', as
+      the most significant upregulated gene sets in OAC (Figure 1D).
+  significance: significant
+  reported_stats:
+    normalized_enrichment_score: 4.0349
+    q_below: 0.001
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c13
+  subject:
+    kind: gene_set
+    label: OAC-low genes
+    defined_as: 440 genes lower in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Fatty acid metabolic process
+    id: GO:0006631
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1B
+    quote: Conversely, 'Fatty acid metabolism' and 'p53 pathway' are the most significant downregulated gene sets (Figure 1-figure supplement
+      1B).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c14
+  subject:
+    kind: gene_set
+    label: OAC-low genes
+    defined_as: 440 genes lower in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: p53 pathway
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1B
+    quote: Conversely, 'Fatty acid metabolism' and 'p53 pathway' are the most significant downregulated gene sets (Figure 1-figure supplement
+      1B).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c15
+  subject:
+    kind: gene_set
+    label: OAC-high genes
+    defined_as: 465 genes elevated in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Nuclear division
+    id: GO:0000280
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: Secondly, biological pathway gene ontology analysis of upregulated genes revealed many cell cycle associated terms, such as 'Nuclear
+      division', 'Regulation of mitotic cell cycle' and 'DNA replication' (Figure 1E).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c16
+  subject:
+    kind: gene_set
+    label: OAC-high genes
+    defined_as: 465 genes elevated in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Regulation of mitotic cell cycle
+    id: GO:0007346
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: Secondly, biological pathway gene ontology analysis of upregulated genes revealed many cell cycle associated terms, such as 'Nuclear
+      division', 'Regulation of mitotic cell cycle' and 'DNA replication' (Figure 1E).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c17
+  subject:
+    kind: gene_set
+    label: OAC-high genes
+    defined_as: 465 genes elevated in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: DNA replication
+    id: GO:0006260
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: Secondly, biological pathway gene ontology analysis of upregulated genes revealed many cell cycle associated terms, such as 'Nuclear
+      division', 'Regulation of mitotic cell cycle' and 'DNA replication' (Figure 1E).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c18
+  subject:
+    kind: gene_set
+    label: OAC-low genes
+    defined_as: 440 genes lower in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Alcohol metabolic process
+    id: GO:0006066
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1C
+    quote: Downregulated genes uncovered metabolic associated terms, such as 'alcohol metabolic process', 'monocarboxylic acid metabolic
+      process' and 'Lipid catabolic process' (Figure 1-figure supplement 1C).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c19
+  subject:
+    kind: gene_set
+    label: OAC-low genes
+    defined_as: 440 genes lower in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Monocarboxylic acid metabolic process
+    id: GO:0032787
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1C
+    quote: Downregulated genes uncovered metabolic associated terms, such as 'alcohol metabolic process', 'monocarboxylic acid metabolic
+      process' and 'Lipid catabolic process' (Figure 1-figure supplement 1C).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c20
+  subject:
+    kind: gene_set
+    label: OAC-low genes
+    defined_as: 440 genes lower in carcinoma compared with Barrett tissue
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Lipid catabolic process
+    id: GO:0016042
+  direction: present
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1C
+    quote: Downregulated genes uncovered metabolic associated terms, such as 'alcohol metabolic process', 'monocarboxylic acid metabolic
+      process' and 'Lipid catabolic process' (Figure 1-figure supplement 1C).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c21
+  subject:
+    kind: measured_outcome
+    label: Accessibility across regions with increased signal
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - open
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: A total of 1495 regions were significantly differentially accessible (±2 x; Q-value <0.1), the majority of which increased in
+      accessibility (1327/1495).
+  significance: significant
+  reported_stats:
+    numerator: 1327
+    denominator: 1495
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: At least twofold separation at a false discovery threshold of 0.1.
+- claim_id: PMC7544504.c22
+  subject:
+    kind: measured_outcome
+    label: KRT19 locus accessibility
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - open
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Within this locus, both gene promoters (14%; 1/7) and distal regulatory regions (86%; 6/7) gain accessibility in OAC.
+  significance: not_reported
+  reported_stats:
+    promoter_regions: 1
+    distal_regions: 6
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+- claim_id: PMC7544504.c23
+  subject:
+    kind: rna
+    label: KLF5
+    id: ENSG00000102554
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: decrease
+  context_id: cases
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - orig
+  - test
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0232
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+  notes: The authors note a lack of elevation. Figure 4A shows a lower central value for carcinoma.
+- claim_id: PMC7544504.c24
+  subject:
+    kind: protein
+    label: KLF5
+    id: ENSG00000102554
+  predicate: not_associated_with
+  object:
+    kind: cell_line
+    label: OE19
+    id: CVCL_1622
+  direction: 'null'
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wb
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    quote: CP-A cells are derived from non-dysplastic BO and do not exhibit strong tumourigenic properties (Lin et al., 2012) so we compared
+      KLF5 expression in BO-derived CP-A and OAC-derived OE19 cells and found that KLF5 is expressed at similar levels in (Figure 4-figure
+      supplement 1A).
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: CP-A cells
+- claim_id: PMC7544504.c25
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: decreases
+  object:
+    kind: gene_set
+    label: OE19 transcripts lower after KLF5 loss
+    defined_as: 2297 transcripts with lower expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3C
+    quote: Carrying out differential expression analysis identified 4934 genes (2637 upregulated and 2297 downregulated) with significant
+      changes in gene expression (±1.3 x; Q-value <0.05; Figure 3-figure supplement 1C; Supplementary file 4).
+  significance: significant
+  reported_stats:
+    numerator: 2297
+    denominator: 4934
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c26
+  subject:
+    kind: gene_set
+    label: OE19 transcripts lower after KLF5 loss
+    defined_as: 2297 transcripts with lower expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: DNA replication
+    id: GO:0006260
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3D
+    quote: Biological pathway GO term analysis revealed several enriched terms including 'DNA replication' and 'Regulation of mitotic cell
+      cycle' for downregulated genes, and terms involving 'Oxidative phosphorylation' and 'mitochondrial gene expression' for upregulated
+      genes (Figure 3-figure supplement 1D and E).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c27
+  subject:
+    kind: gene_set
+    label: OE19 transcripts lower after KLF5 loss
+    defined_as: 2297 transcripts with lower expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Regulation of mitotic cell cycle
+    id: GO:0007346
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3D
+    quote: Biological pathway GO term analysis revealed several enriched terms including 'DNA replication' and 'Regulation of mitotic cell
+      cycle' for downregulated genes, and terms involving 'Oxidative phosphorylation' and 'mitochondrial gene expression' for upregulated
+      genes (Figure 3-figure supplement 1D and E).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c28
+  subject:
+    kind: gene_set
+    label: OE19 transcripts lower after KLF5 loss
+    defined_as: 2297 transcripts with lower expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Mitotic spindle
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3F
+    quote: 'Moreover, GSEA also found similar gene sets: ''mitotic spindle''; ''G2M checkpoint'' and ''E2F targets'' for downregulated genes
+      and ''oxidative phosphorylation''; ''xenobiotic metabolism'' and ''fatty acid metabolism'' for upregulated genes (Figure 3-figure supplement
+      1F and G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c29
+  subject:
+    kind: gene_set
+    label: OE19 transcripts lower after KLF5 loss
+    defined_as: 2297 transcripts with lower expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: G2M checkpoint
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3F
+    quote: 'Moreover, GSEA also found similar gene sets: ''mitotic spindle''; ''G2M checkpoint'' and ''E2F targets'' for downregulated genes
+      and ''oxidative phosphorylation''; ''xenobiotic metabolism'' and ''fatty acid metabolism'' for upregulated genes (Figure 3-figure supplement
+      1F and G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c30
+  subject:
+    kind: gene_set
+    label: OE19 transcripts lower after KLF5 loss
+    defined_as: 2297 transcripts with lower expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: E2F targets
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3F
+    quote: 'Moreover, GSEA also found similar gene sets: ''mitotic spindle''; ''G2M checkpoint'' and ''E2F targets'' for downregulated genes
+      and ''oxidative phosphorylation''; ''xenobiotic metabolism'' and ''fatty acid metabolism'' for upregulated genes (Figure 3-figure supplement
+      1F and G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c31
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: increases
+  object:
+    kind: gene_set
+    label: OE19 transcripts higher after KLF5 loss
+    defined_as: 2637 transcripts with higher expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  direction: increase
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3C
+    quote: Carrying out differential expression analysis identified 4934 genes (2637 upregulated and 2297 downregulated) with significant
+      changes in gene expression (±1.3 x; Q-value <0.05; Figure 3-figure supplement 1C; Supplementary file 4).
+  significance: significant
+  reported_stats:
+    numerator: 2637
+    denominator: 4934
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c32
+  subject:
+    kind: gene_set
+    label: OE19 transcripts higher after KLF5 loss
+    defined_as: 2637 transcripts with higher expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Oxidative phosphorylation
+    id: GO:0006119
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3E
+    quote: Biological pathway GO term analysis revealed several enriched terms including 'DNA replication' and 'Regulation of mitotic cell
+      cycle' for downregulated genes, and terms involving 'Oxidative phosphorylation' and 'mitochondrial gene expression' for upregulated
+      genes (Figure 3-figure supplement 1D and E).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c33
+  subject:
+    kind: gene_set
+    label: OE19 transcripts higher after KLF5 loss
+    defined_as: 2637 transcripts with higher expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Mitochondrial gene expression
+    id: GO:0140053
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3E
+    quote: Biological pathway GO term analysis revealed several enriched terms including 'DNA replication' and 'Regulation of mitotic cell
+      cycle' for downregulated genes, and terms involving 'Oxidative phosphorylation' and 'mitochondrial gene expression' for upregulated
+      genes (Figure 3-figure supplement 1D and E).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c34
+  subject:
+    kind: gene_set
+    label: OE19 transcripts higher after KLF5 loss
+    defined_as: 2637 transcripts with higher expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Xenobiotic metabolic process
+    id: GO:0006805
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3G
+    quote: 'Moreover, GSEA also found similar gene sets: ''mitotic spindle''; ''G2M checkpoint'' and ''E2F targets'' for downregulated genes
+      and ''oxidative phosphorylation''; ''xenobiotic metabolism'' and ''fatty acid metabolism'' for upregulated genes (Figure 3-figure supplement
+      1F and G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c35
+  subject:
+    kind: gene_set
+    label: OE19 transcripts higher after KLF5 loss
+    defined_as: 2637 transcripts with higher expression at 1.3-fold and q below 0.05 following KLF5 depletion
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Fatty acid metabolic process
+    id: GO:0006631
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3G
+    quote: 'Moreover, GSEA also found similar gene sets: ''mitotic spindle''; ''G2M checkpoint'' and ''E2F targets'' for downregulated genes
+      and ''oxidative phosphorylation''; ''xenobiotic metabolism'' and ''fatty acid metabolism'' for upregulated genes (Figure 3-figure supplement
+      1F and G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c36
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: decreases
+  object:
+    kind: gene_set
+    label: KLF5-dependent OAC signature
+    defined_as: 97 transcripts elevated in human carcinoma and reduced in OE19 following KLF5 loss
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: 21% (97/465) of the genes upregulated in OAC significantly overlap with those downregulated with siKLF5 (Figure 3E) and many of
+      these are associated with cell cycle related functions, including genes encoding core cell cycle proteins like CCNE1, E2F1 and various
+      MCM proteins (Figure 3-figure supplement 1H).
+  significance: significant
+  reported_stats:
+    numerator: 97
+    denominator: 465
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c37
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: decreases
+  object:
+    kind: rna
+    label: CCNE1
+    id: ENSG00000105173
+  direction: decrease
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3H
+    quote: 21% (97/465) of the genes upregulated in OAC significantly overlap with those downregulated with siKLF5 (Figure 3E) and many of
+      these are associated with cell cycle related functions, including genes encoding core cell cycle proteins like CCNE1, E2F1 and various
+      MCM proteins (Figure 3-figure supplement 1H).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c38
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: decreases
+  object:
+    kind: rna
+    label: E2F1
+    id: ENSG00000101412
+  direction: decrease
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3H
+    quote: 21% (97/465) of the genes upregulated in OAC significantly overlap with those downregulated with siKLF5 (Figure 3E) and many of
+      these are associated with cell cycle related functions, including genes encoding core cell cycle proteins like CCNE1, E2F1 and various
+      MCM proteins (Figure 3-figure supplement 1H).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c39
+  subject:
+    kind: gene_set
+    label: KLF5-dependent OAC signature
+    defined_as: 97 transcripts elevated in human carcinoma and reduced in OE19 following KLF5 loss
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: G2M checkpoint
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    quote: 'GSEA also identified the same gene set terms: ''G2M checkpoint'' and ''E2F1 targets'' (Figure 3G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c40
+  subject:
+    kind: gene_set
+    label: KLF5-dependent OAC signature
+    defined_as: 97 transcripts elevated in human carcinoma and reduced in OE19 following KLF5 loss
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: E2F1 targets
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    quote: 'GSEA also identified the same gene set terms: ''G2M checkpoint'' and ''E2F1 targets'' (Figure 3G).'
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c41
+  subject:
+    kind: measured_outcome
+    label: KLF5 occupancy at CCNE1
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: OE19
+    id: CVCL_1622
+  direction: increase
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bind
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: An example locus is CCNE1, which demonstrates increased KLF5 binding in OE19 cells at the promoter and putative enhancers associated
+      with open chromatin regions (Figure 4D).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: CP-A cells
+- claim_id: PMC7544504.c42
+  subject:
+    kind: gene_set
+    label: OE19-specific KLF5-bound genes
+    defined_as: Genes assigned to KLF5 peaks unique to OE19
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Cell division
+    id: GO:0051301
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bind
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: OE19-specific KLF5-binding events are associated with genes involved in 'cell division' control, whereas CP-A-specific KLF5 binding
+      is associated with 'epithelial cell differentiation' (Figure 4-figure supplement 2B).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Other KLF5-bound genes
+- claim_id: PMC7544504.c43
+  subject:
+    kind: gene_set
+    label: CP-A-specific KLF5-bound genes
+    defined_as: Genes assigned to KLF5 peaks unique to CP-A
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Epithelial cell differentiation
+    id: GO:0030855
+  direction: present
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bind
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4B
+    quote: OE19-specific KLF5-binding events are associated with genes involved in 'cell division' control, whereas CP-A-specific KLF5 binding
+      is associated with 'epithelial cell differentiation' (Figure 4-figure supplement 2B).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Other KLF5-bound genes
+- claim_id: PMC7544504.c44
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Expression of the tested cell cycle genes
+  direction: 'null'
+  context_id: cp
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cpr
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4E
+    quote: As expected from the lower KLF5-binding levels in these cells, depletion of KLF5 had little effect on these genes (Figure 4-figure
+      supplement 2E), consistent with a newly acquired function in OAC cells.
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Minor differences were described for the panel in CP-A cells.
+- claim_id: PMC7544504.c45
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: decreases
+  object:
+    kind: protein
+    label: ERK
+    id: FPLX:ERK
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eb
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S5A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+    time:
+      value: 3
+      unit: days
+- claim_id: PMC7544504.c46
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: decreases
+  object:
+    kind: protein
+    label: AKT
+    id: FPLX:AKT
+    form:
+      modifications:
+      - type: phosphorylation
+  direction: decrease
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eb
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure S5A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+    time:
+      value: 3
+      unit: days
+- claim_id: PMC7544504.c47
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Accessibility in regions that closed
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ea
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    quote: We performed differential accessibility analysis, which identified 717 regions with decreased chromatin accessibility and 733
+      regions with increased accessibility (Figure 5A; Supplementary file 9).
+  significance: not_reported
+  reported_stats:
+    region_count: 717
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Numbers follow the narrative. The two row labels in panel A run counter to the relative density of the heatmaps.
+- claim_id: PMC7544504.c48
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Accessibility in regions that opened
+  direction: increase
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - ea
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    quote: We performed differential accessibility analysis, which identified 717 regions with decreased chromatin accessibility and 733
+      regions with increased accessibility (Figure 5A; Supplementary file 9).
+  significance: not_reported
+  reported_stats:
+    region_count: 733
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Numbers follow the narrative. The two row labels in panel A run counter to the relative density of the heatmaps.
+- claim_id: PMC7544504.c49
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Transcript abundance in genes with lower levels after ERBB2 loss
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5F
+    quote: The RNA-seq data were highly reproducible (Figure 5-figure supplement 1E) and resulted in 778 genes down- and 664 genes up-regulated
+      (two-fold change; FDR < 0.05, FPKM > 1) (Figure 5-figure supplement 1F).
+  significance: significant
+  reported_stats:
+    gene_count: 778
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c50
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Transcript abundance in genes with higher levels after ERBB2 loss
+  direction: increase
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5F
+    quote: The RNA-seq data were highly reproducible (Figure 5-figure supplement 1E) and resulted in 778 genes down- and 664 genes up-regulated
+      (two-fold change; FDR < 0.05, FPKM > 1) (Figure 5-figure supplement 1F).
+  significance: significant
+  reported_stats:
+    gene_count: 664
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c51
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: ERBB2
+      id: ENSG00000141736
+  predicate: decreases
+  object:
+    kind: gene_set
+    label: KLF5-dependent OAC signature
+    defined_as: 97 transcripts elevated in human carcinoma and reduced in OE19 following KLF5 loss
+  direction: decrease
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    quote: Moreover, a closer comparison reveals that the expression of the majority of the directly activated KLF5 target genes was reduced
+      upon ERBB2 knockdown (Figure 5D).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+  notes: Most members show this response.
+- claim_id: PMC7544504.c52
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KLF5
+      id: ENSG00000102554
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Relative cell growth
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gKLF5
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    quote: We first depleted KLF5 in OE19 cells using siRNA which resulted in the reduction of KLF5 protein (Figure 5-figure supplement 3A),
+      and the growth of cells was significantly impeded after siKLF5 treatment (Figure 5E).
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0312
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c53
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CCNE1
+      id: ENSG00000105173
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Relative cell growth
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gCCNE1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    quote: The growth of OE19 cells was significantly reduced with the treatment of siRNA against CCNE1, KIF14 and CLSPN (Figure 5G).
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c54
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CDC25B
+      id: ENSG00000101224
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Relative cell growth
+  direction: 'null'
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gCDC25B
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.178
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c55
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: KIF14
+      id: ENSG00000118193
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Relative cell growth
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gKIF14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    quote: The growth of OE19 cells was significantly reduced with the treatment of siRNA against CCNE1, KIF14 and CLSPN (Figure 5G).
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c56
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CLSPN
+      id: ENSG00000092853
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Relative cell growth
+  direction: decrease
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gCLSPN
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    quote: The growth of OE19 cells was significantly reduced with the treatment of siRNA against CCNE1, KIF14 and CLSPN (Figure 5G).
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c57
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: NR4A1
+      id: ENSG00000123358
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Relative cell growth
+  direction: increase
+  context_id: oe
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - gNR4A1
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0126
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c58
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: CLSPN
+      id: ENSG00000092853
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Accumulation of cells in S phase
+  direction: increase
+  context_id: oe
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - block
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5D
+    quote: Knockdown of these genes also significantly altered cell cycle patterns, particularly knockdown of CLSPN which induced a prominent
+      S-phase block (Figure 5-figure supplement 3D).
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Non-targeting control
+- claim_id: PMC7544504.c59
+  subject:
+    kind: gene_set
+    label: KLF5-dependent OAC signature
+    defined_as: 97 transcripts elevated in human carcinoma and reduced in OE19 following KLF5 loss
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - os
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    quote: Those with a higher expression of KLF5 showed no difference in patient survival, whereas patients with high target gene expression
+      exhibited a significantly lower survival rate compared to those with low expression.
+  significance: significant
+  reported_stats:
+    p_value: 0.0257
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: Expression above versus below the median over 24 months. Direction follows the plotted curves.
+- claim_id: PMC7544504.c60
+  subject:
+    kind: rna
+    label: KLF5
+    id: ENSG00000102554
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: 'null'
+  context_id: surv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - os
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    quote: Those with a higher expression of KLF5 showed no difference in patient survival, whereas patients with high target gene expression
+      exhibited a significantly lower survival rate compared to those with low expression.
+  significance: not_significant
+  reported_stats:
+    p_value: 0.7122
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: Expression above versus below the median over 24 months. Direction follows the plotted curves.
+- claim_id: PMC7544504.c61
+  subject:
+    kind: rna
+    label: CLSPN
+    id: ENSG00000092853
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: decrease
+  context_id: surv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - os
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+  significance: significant
+  reported_stats:
+    p_value: 0.0234
+    read_from_figure: true
+  comparison:
+    type: survival
+  notes: Expression above versus below the median over 24 months. Direction follows the plotted curves.
+- claim_id: PMC7544504.c62
+  subject:
+    kind: rna
+    label: CLSPN
+    id: ENSG00000092853
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Esophageal adenocarcinoma
+    id: MONDO:0005028
+  direction: increase
+  context_id: cases
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cs
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5I
+    quote: It is noteworthy that CLSPN expression alone is predictive of increased patient survival (Figure 5H) and its enhanced expression
+      in OAC compared to BO makes this a useful potential biomarker (Figure 5I).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Barrett esophagus
+discrepancies:
+- discrepancy_id: PMC7544504.d01
+  kind: within_paper
+  statements:
+  - quote: We performed differential accessibility analysis, which identified 717 regions with decreased chromatin accessibility and 733
+      regions with increased accessibility (Figure 5A; Supplementary file 9).
+    locator:
+      section: Results
+      figure_or_table: Figure 5A
+  - quote: The heatmap row for 717 intervals has lower signal under ERBB2 loss despite its open label. The 733 intervals have higher signal
+      despite their closed label.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 5A
+  claim_ids:
+  - PMC7544504.c47
+- discrepancy_id: PMC7544504.d02
+  kind: within_paper
+  statements:
+  - quote: It is noteworthy that CLSPN expression alone is predictive of increased patient survival (Figure 5H) and its enhanced expression
+      in OAC compared to BO makes this a useful potential biomarker (Figure 5I).
+    locator:
+      section: Results
+      figure_or_table: Figure 5H
+  - quote: The survival curve for high CLSPN lies below the curve for low CLSPN through most of the follow-up period.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 5H
+  claim_ids:
+  - PMC7544504.c61

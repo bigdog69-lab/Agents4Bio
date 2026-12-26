@@ -1,0 +1,178 @@
+schema_version: '0.4'
+paper_id: PMC5993986
+claims:
+- claim_id: PMC5993986.c01
+  subject:
+    kind: measured_outcome
+    label: bleeding duration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with reduced factor IX
+  direction: increase
+  context_id: all
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: In particular, co-injection of AAV9-HS-CRM8-TTRmin-Cas9
+    sentence_sha256: 7d1d5a0dce7ab50fc5d5f18f8eef083387d75721868fbef258b389536aa06432
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Both affected cohorts showed prolonged bleeding.
+- claim_id: PMC5993986.c02
+  subject:
+    kind: measured_outcome
+    label: bleeding duration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: matched control cohort
+  direction: 'null'
+  context_id: all
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: '*p < 0.05 (Student''s t-test);'
+    sentence_sha256: 59f31c5b2a6928c7183fd27d67a742bd2e87d3ea37d40e5242058dd88d365902
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    p_value:
+      relation: above
+      value: 0.1
+- claim_id: PMC5993986.c03
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with reduced factor IX
+  direction: decrease
+  context_id: neo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Both full-length and truncated gRNAs
+    sentence_sha256: 94736b53a751f3b81c9569a99f4a264a41032bbf197038ebcdf92642ddac525b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+    time:
+      label: up to week 11
+  reported_stats:
+    approximate: true
+    percent_reduction: 50
+  notes: The text reports an approximate relative decrease, without pooling raw measurements.
+- claim_id: PMC5993986.c04
+  subject:
+    kind: measured_outcome
+    label: plasma factor IX activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mice with reduced factor IX
+  direction: decrease
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Similarly, the 4-week-old C57BL/6 mice
+    sentence_sha256: 4448de2d89893950a2728416527006846a7c0c9bcfe95dfa84f21da83c9f797b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+    time:
+      label: through day 55
+- claim_id: PMC5993986.c05
+  subject:
+    kind: measured_outcome
+    label: serum AST elevation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study mice
+  direction: 'null'
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    short_anchor: There was no significant elevation
+    sentence_sha256: 6a2f181f1178faedf8d5754ee5faa581d9dc5065a4665a9b0c1390eb536d6a3e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
+- claim_id: PMC5993986.c06
+  subject:
+    kind: measured_outcome
+    label: serum ALT elevation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study mice
+  direction: 'null'
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S1
+    short_anchor: There was no significant elevation
+    sentence_sha256: 6a2f181f1178faedf8d5754ee5faa581d9dc5065a4665a9b0c1390eb536d6a3e
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control cohort
