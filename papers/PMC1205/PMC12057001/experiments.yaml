@@ -1,0 +1,112 @@
+schema_version: '0.4'
+paper_id: PMC12057001
+models: []
+contexts:
+- context_id: c1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: mixed
+  age_or_stage: Pediatric and adult reports. Age was not available for all reports.
+  strain_or_population: Spontaneous reports in openFDA through April 4, 2024. The target set names onasemnogene abeparvovec
+    as the primary suspect drug.
+experiments:
+- experiment_id: e1
+  locator: Results, Table 3 and Discussion, serious outcomes
+  assay: UNRESOLVED:openFDA adverse event report characteristics
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: 1,959 primary suspect reports out of 17,706,745 reports
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
+- experiment_id: e2
+  locator: Results, Table 4
+  assay: UNRESOLVED:MedDRA preferred terms grouped by system organ class
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: 5,253 adverse events across 1,959 spontaneous reports
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
+- experiment_id: e3
+  locator: Results, Table 5 and Discussion, reporting signals
+  assay: UNRESOLVED:reporting odds ratio and Bayesian confidence propagation neural network
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: 100 most frequent preferred terms screened from 1,959 primary suspect reports against the openFDA background
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
+- experiment_id: e4
+  locator: Results, Table 6, reporting odds ratio comparison with a chi-square test
+  assay: OBI:0200200
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: 893 female, 783 male and 283 unknown-sex reports in the source set
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
+- experiment_id: e5
+  locator: Results, Table 7, reporting odds ratio comparison with a chi-square test
+  assay: OBI:0200200
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: Age-stratum denominators not stated for the 1,959 primary suspect reports
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
+- experiment_id: e6
+  locator: Discussion, Table 8
+  assay: UNRESOLVED:reported abatement of hepatic adverse events
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: Nine hepatic event terms in the 1,959 primary suspect reports, with incomplete follow-up
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
+- experiment_id: e7
+  locator: Discussion, Table 9
+  assay: UNRESOLVED:relative reporting ratio across drugs for hepatic event terms
+  design: in_silico_reanalysis
+  context_id: c1
+  reported_n: Nine hepatic event terms, comparator drug report counts not stated
+  reported_unit: event
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    described_as: FDA Adverse Events Reporting System (FAERS) through openFDA
+    source_kind: web_tool
+    locatable: false
