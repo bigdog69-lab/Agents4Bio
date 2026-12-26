@@ -1,0 +1,477 @@
+schema_version: '0.4'
+paper_id: PMC9398447
+claims:
+- claim_id: PMC9398447.c01
+  subject:
+    kind: measured_outcome
+    label: Fraction of time occupying the platform
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Late trials
+  direction: increase
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - learn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: We used BehaviorDEPOT to produce summary data, showing that mice readily learned the cue-avoidance association during training
+      (Figure 4F) and remembered it the next day (Figure 4G).
+  significance: not_reported
+  reported_stats:
+    late_fraction: 0.8
+    early_fraction: 0.4
+    read_from_figure: true
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Initial trials
+- claim_id: PMC9398447.c02
+  subject:
+    kind: measured_outcome
+    label: Platform occupancy
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Memory retrieval session
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - learn
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+  significance: not_tested
+  reported_stats:
+    time_fraction: 0.77
+    read_from_figure: true
+    approximate: true
+- claim_id: PMC9398447.c03
+  subject:
+    kind: measured_outcome
+    label: Freezing
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Memory retrieval session
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - learn
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+  significance: not_tested
+  reported_stats:
+    time_fraction: 0.14
+    read_from_figure: true
+    approximate: true
+- claim_id: PMC9398447.c04
+  subject:
+    kind: measured_outcome
+    label: Spatial intermingling of neurons responsive to different behaviors
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: Medial prefrontal cortex
+    id: UBERON:4450000
+  direction: present
+  context_id: m
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    quote: These neurons were organized in a salt and pepper manner in mPFC (Figure 4K).
+  significance: not_tested
+- claim_id: PMC9398447.c05
+  subject:
+    kind: measured_outcome
+    label: Freezing response category
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+  significance: not_tested
+  reported_stats:
+    percent: 15
+    read_from_figure: true
+    approximate: true
+  notes: Approximation from the angular share of the 513-cell chart.
+- claim_id: PMC9398447.c06
+  subject:
+    kind: measured_outcome
+    label: Platform occupancy response category
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+  significance: not_tested
+  reported_stats:
+    percent: 9
+    read_from_figure: true
+    approximate: true
+  notes: Approximation from the angular share of the 513-cell chart.
+- claim_id: PMC9398447.c07
+  subject:
+    kind: measured_outcome
+    label: Tone response category
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+  significance: not_tested
+  reported_stats:
+    percent: 6
+    read_from_figure: true
+    approximate: true
+  notes: Approximation from the angular share of the 513-cell chart.
+- claim_id: PMC9398447.c08
+  subject:
+    kind: measured_outcome
+    label: Mixed response category
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+  significance: not_tested
+  reported_stats:
+    percent: 9
+    read_from_figure: true
+    approximate: true
+  notes: Approximation from the angular share of the 513-cell chart.
+- claim_id: PMC9398447.c09
+  subject:
+    kind: measured_outcome
+    label: Platform occupancy excitation and suppression patterns
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    quote: '(J) Receiver operating characteristic (ROC) curves that were calculated for platform-modulated cells (excited cell: auc = 0.71;
+      suppressed cell: auc = 0.35, unmodulated cell: auc = 0.45) and freezing-modulated cells (excited cell: auc = 0.81; suppressed cell:
+      auc = 0.32; unmodulated cell: auc = 0.42).'
+  significance: not_tested
+  reported_stats:
+    example_excited_auc: 0.71
+    example_suppressed_auc: 0.35
+    example_unmodulated_auc: 0.45
+  notes: Examples of individual neuronal response classes. These are not population summaries.
+- claim_id: PMC9398447.c10
+  subject:
+    kind: measured_outcome
+    label: Freezing excitation and suppression patterns
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  direction: present
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    quote: '(J) Receiver operating characteristic (ROC) curves that were calculated for platform-modulated cells (excited cell: auc = 0.71;
+      suppressed cell: auc = 0.35, unmodulated cell: auc = 0.45) and freezing-modulated cells (excited cell: auc = 0.81; suppressed cell:
+      auc = 0.32; unmodulated cell: auc = 0.42).'
+  significance: not_tested
+  reported_stats:
+    example_excited_auc: 0.81
+    example_suppressed_auc: 0.32
+    example_unmodulated_auc: 0.42
+  notes: Examples of individual neuronal response classes. These are not population summaries.
+- claim_id: PMC9398447.c11
+  subject:
+    kind: measured_outcome
+    label: Time in the open arms
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Unmodified exploratory behavior
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - maze
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  significance: not_tested
+  reported_stats:
+    seconds: 196
+    read_from_figure: true
+    approximate: true
+  notes: Read from the human-scored bars.
+- claim_id: PMC9398447.c12
+  subject:
+    kind: measured_outcome
+    label: Time in the closed arms
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Unmodified exploratory behavior
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - maze
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  significance: not_tested
+  reported_stats:
+    seconds: 206
+    read_from_figure: true
+    approximate: true
+  notes: Read from the human-scored bars.
+- claim_id: PMC9398447.c13
+  subject:
+    kind: measured_outcome
+    label: Time in the center zone
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Unmodified exploratory behavior
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - maze
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  significance: not_tested
+  reported_stats:
+    seconds: 77
+    read_from_figure: true
+    approximate: true
+  notes: Read from the human-scored bars.
+- claim_id: PMC9398447.c14
+  subject:
+    kind: measured_outcome
+    label: Time in the center of the open field
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Unmodified exploratory behavior
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - open
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+  significance: not_tested
+  reported_stats:
+    seconds: 36
+    read_from_figure: true
+    approximate: true
+  notes: Read from the human-scored bars.
+- claim_id: PMC9398447.c15
+  subject:
+    kind: measured_outcome
+    label: Novel object exploration time
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Unmodified exploratory behavior
+  direction: present
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - novel
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+  significance: not_tested
+  reported_stats:
+    seconds: 30
+    read_from_figure: true
+    approximate: true
+  notes: Read from the human-scored bars.
+- claim_id: PMC9398447.c16
+  subject:
+    kind: measured_outcome
+    label: Proportion of high-value reward choices
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Two barriers in the T-maze
+  direction: 'null'
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - choice
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    quote: BehaviorDEPOT indicated choice with 100% accuracy (FRater(1,6)=6.84, P>0.99, FBarriers(1,7)=4.02, P=0.09; FSubject(6,7)=0.42,
+      P=0.84, two-way ANOVA with Sidak post-hoc comparisons, 84 trials, N=4 mice).
+  significance: not_significant
+  reported_stats:
+    p_value: 0.09
+    f_statistic: 4.02
+  comparison:
+    type: two_group
+    comparator:
+      label: One barrier
+  notes: Main effect of barrier condition. Pairwise marks in the figure compare scoring methods.
+- claim_id: PMC9398447.c17
+  subject:
+    kind: measured_outcome
+    label: Head turns at the decision point
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Trials with deliberation
+  direction: increase
+  context_id: b
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - turn
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    quote: Manually annotated VTE trials tended to have 1 or more head turns, while non-VTE trials tended to have 0 head turns, so we defined
+      VTE trials as having 1 or more head turns in the choice zone (Figure 6E).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Trials without deliberation
+- claim_id: PMC9398447.c18
+  subject:
+    kind: measured_outcome
+    label: Frequency of vicarious trial and error
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Two barriers in the T-maze
+  direction: increase
+  context_id: b
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - vte
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    quote: (F) Fraction of trials with VTE during one-barrier and two-barrier sessions, comparing manual annotations to BehaviorDEPOT classification
+      (FRaterxBarriers(1,6)=0.04, P=0.85, FRater(1,7)=0.03, P=0.85; FBarriers(1,6)=22.9, P=0.003, two-way ANOVA with Sidak post-hoc comparisons,
+      102 trials, N=4 mice).
+  significance: significant
+  reported_stats:
+    p_value: 0.003
+    f_statistic: 22.9
+  comparison:
+    type: two_group
+    comparator:
+      label: One barrier

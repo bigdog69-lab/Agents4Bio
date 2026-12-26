@@ -1,0 +1,508 @@
+schema_version: '0.4'
+paper_id: PMC8381491
+models: []
+contexts:
+- context_id: breast
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Breast cancer
+    id: MONDO:0007254
+- context_id: luminal
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Luminal A breast carcinoma
+    id: MONDO:0021116
+- context_id: testis
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Testis
+    id: UBERON:0000473
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: m
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: MCF-7
+    id: CVCL_0031
+- context_id: t
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  cell_line:
+    kind: cell_line
+    label: T-47D
+    id: CVCL_0553
+- context_id: pair
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Breast
+    id: UBERON:0000310
+  cell_type: []
+  model_system: human_cell_line
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: MCF-7 and T-47D
+- context_id: free
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: cell_free
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: multi
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+- context_id: LUAD
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+- context_id: SKCM
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Cutaneous melanoma
+    id: MONDO:0005012
+- context_id: KIRC
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Clear cell renal carcinoma
+    id: MONDO:0005005
+- context_id: PRAD
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+- context_id: PAAD
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Pancreatic adenocarcinoma
+    id: MONDO:0006047
+experiments:
+- experiment_id: br
+  locator: Supplementary Figure 3B
+  assay: OBI:0001271
+  context_id: breast
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA BRCA
+    locatable: true
+    dataset_id: TCGA-BRCA
+- experiment_id: lum
+  locator: Figure 5A
+  assay: OBI:0001271
+  context_id: luminal
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA BRCA
+    locatable: true
+    dataset_id: TCGA-BRCA
+- experiment_id: gt
+  locator: Supplementary Figure 3C
+  assay: OBI:0001271
+  context_id: testis
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: GTEx
+    described_as: GTEx multiple tissues
+    locatable: false
+- experiment_id: mloc
+  locator: Figure 4A
+  assay: OBI:0000893
+  context_id: m
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mrip
+  locator: Figure 4E
+  assay: EFO:0005033
+  context_id: m
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mchip
+  locator: Figure 5F
+  assay: EFO:0002692
+  context_id: m
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    repository: GEO
+    dataset_id: GSE32222
+    source_kind: repository
+    locatable: true
+    described_as: FOXA1 occupancy in MCF-7
+- experiment_id: tloc
+  locator: Figure 4A
+  assay: OBI:0000893
+  context_id: t
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: trip
+  locator: Figure 4E
+  assay: EFO:0005033
+  context_id: t
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tchip
+  locator: Figure 5F
+  assay: EFO:0002692
+  context_id: t
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    repository: GEO
+    dataset_id: GSE25710
+    source_kind: repository
+    locatable: true
+    described_as: FOXA1 occupancy in T-47D
+- experiment_id: ribo
+  locator: Results, translation evidence for MGAT4EP
+  assay: EFO:0008891
+  context_id: m
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mass
+  locator: Results, translation evidence for MGAT4EP
+  assay: EFO:0002774
+  context_id: pair
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: translation
+  locator: Supplementary Figure 3E
+  assay: UNRESOLVED:cell-free translation assay
+  context_id: free
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: multi
+  locator: Figure 6A-C
+  assay: OBI:0001271
+  context_id: multi
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA multiple tissues
+    locatable: false
+- experiment_id: rnLUAD
+  locator: Figure 6A
+  assay: OBI:0001271
+  context_id: LUAD
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA LUAD
+    locatable: true
+    dataset_id: TCGA-LUAD
+- experiment_id: LUADos
+  locator: Figure 6D
+  assay: OBI:0200194
+  context_id: LUAD
+  design: in_silico_reanalysis
+  reported_n: 242 high and 243 low
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA LUAD
+    locatable: true
+    dataset_id: TCGA-LUAD
+- experiment_id: rnSKCM
+  locator: Figure 6A
+  assay: OBI:0001271
+  context_id: SKCM
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA SKCM
+    locatable: true
+    dataset_id: TCGA-SKCM
+- experiment_id: SKCMos
+  locator: Figure 6D
+  assay: OBI:0200194
+  context_id: SKCM
+  design: in_silico_reanalysis
+  reported_n: 213 high and 213 low
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA SKCM
+    locatable: true
+    dataset_id: TCGA-SKCM
+- experiment_id: rnKIRC
+  locator: Figure 6A
+  assay: OBI:0001271
+  context_id: KIRC
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA KIRC
+    locatable: true
+    dataset_id: TCGA-KIRC
+- experiment_id: KIRCos
+  locator: Figure 6E
+  assay: OBI:0200194
+  context_id: KIRC
+  design: in_silico_reanalysis
+  reported_n: 259 high and 260 low
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA KIRC
+    locatable: true
+    dataset_id: TCGA-KIRC
+- experiment_id: rnPRAD
+  locator: Figure 6A
+  assay: OBI:0001271
+  context_id: PRAD
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA PRAD
+    locatable: true
+    dataset_id: TCGA-PRAD
+- experiment_id: PRADrfs
+  locator: Figure 6E
+  assay: OBI:0200194
+  context_id: PRAD
+  design: in_silico_reanalysis
+  reported_n: 193 high and 194 low
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA PRAD
+    locatable: true
+    dataset_id: TCGA-PRAD
+- experiment_id: rnPAAD
+  locator: Figure 6A
+  assay: OBI:0001271
+  context_id: PAAD
+  design: in_silico_reanalysis
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA PAAD
+    locatable: true
+    dataset_id: TCGA-PAAD
+- experiment_id: PAADos
+  locator: Figure 6F
+  assay: OBI:0200194
+  context_id: PAAD
+  design: in_silico_reanalysis
+  reported_n: 81 high and 81 low
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA PAAD
+    locatable: true
+    dataset_id: TCGA-PAAD
+- experiment_id: PAADrfs
+  locator: Figure 6F
+  assay: OBI:0200194
+  context_id: PAAD
+  design: in_silico_reanalysis
+  reported_n: 69 high and 69 low
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - use: reused
+    source_kind: consortium
+    repository: TCGA
+    described_as: TCGA PAAD
+    locatable: true
+    dataset_id: TCGA-PAAD

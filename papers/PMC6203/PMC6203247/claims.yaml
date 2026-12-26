@@ -1,0 +1,391 @@
+schema_version: '0.4'
+paper_id: PMC6203247
+claims:
+- claim_id: PMC6203247.c01
+  subject:
+    kind: protein
+    label: NANOG
+    id: ENSG00000111704
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  direction: present
+  context_id: esc
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - pluri
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Over 95% of the knockin cells expressed pluripotency markers.
+  significance: not_tested
+  reported_stats:
+    percent: 96.1
+    read_from_figure: true
+- claim_id: PMC6203247.c02
+  subject:
+    kind: protein
+    label: SOX17
+    id: ENSG00000164736
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Endodermal cell
+    id: CL:0000223
+  direction: present
+  context_id: lin
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - markers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: Expression of Sox17 was analyzed via immunofluorescence.
+  significance: not_tested
+- claim_id: PMC6203247.c03
+  subject:
+    kind: protein
+    label: PAX6
+    id: ENSG00000007372
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Ectodermal cell
+    id: CL:0000221
+  direction: present
+  context_id: lin
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - markers
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    quote: Expression of PAX6 was analyzed via immunofluorescence.
+  significance: not_tested
+- claim_id: PMC6203247.c04
+  subject:
+    kind: protein
+    label: TNNT2
+    id: ENSG00000118194
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  direction: present
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sarc
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+  significance: not_tested
+- claim_id: PMC6203247.c05
+  subject:
+    kind: measured_outcome
+    label: Striated sarcomeres
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  direction: present
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - sarc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Immunostaining for cTNT shows sarcomeric striations (Figure 3B) present in CMs.
+  significance: not_tested
+- claim_id: PMC6203247.c06
+  subject:
+    kind: measured_outcome
+    label: Spatially distinct contracting and dilating regions within one cluster
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  direction: present
+  context_id: cm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mech
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: The results showed that, in each contraction cycle, there were several regions in contraction, as well as several areas in dilation,
+      in the CM clusters.
+  significance: not_tested
+- claim_id: PMC6203247.c07
+  subject:
+    kind: measured_outcome
+    label: Calcium transients preceding shortening
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  direction: present
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mech
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: Calcium signals appeared 0.33 and 0.44 s ahead of mechanical signals
+  significance: not_tested
+  reported_stats:
+    baseline_lead_seconds: 0.33
+    adrenergic_lead_seconds: 0.44
+- claim_id: PMC6203247.c08
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Relative calcium transient amplitude
+  direction: increase
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: We observed that the amplitude for normalized fluorescence intensity (Figure 4D) significantly increased from 1.104 before drug
+      administration to 1.752
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    relative: 1.752
+    control_relative: 1.104
+    threshold_p: 0.1
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  notes: Lower exposure vs baseline. The text reports significance. One star in this figure denotes P above 0.05 and below 0.10.
+- claim_id: PMC6203247.c09
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Relative calcium transient amplitude
+  direction: 'null'
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cal
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: However, it did not significantly change
+  significance: not_significant
+  reported_stats:
+    relative: 1.809
+    control_relative: 1.752
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower adrenergic exposure
+  notes: Higher vs lower exposure. Authors reported no significant change.
+- claim_id: PMC6203247.c10
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Contractile strain
+  direction: increase
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - strain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: The amplitude of contractile motions (strain) (Figure 4F) also significantly increased from 1.07% before drug administration to
+      2.65%
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    percent: 2.65
+    control_percent: 1.07
+    threshold_p: 0.05
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  notes: Lower exposure vs baseline. Two stars denote P between 0.01 and 0.05 in this figure.
+- claim_id: PMC6203247.c11
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Contractile strain
+  direction: 'null'
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - strain
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: It did not significantly change
+  significance: not_significant
+  reported_stats:
+    percent: 2.23
+    control_percent: 2.65
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower adrenergic exposure
+  notes: Higher vs lower exposure. Authors reported no significant change.
+- claim_id: PMC6203247.c12
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Beating rate
+  direction: increase
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rate
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    quote: isoprenaline treatment caused accelerated contraction with a statistically significant increase in beating frequency from 0.263
+      Hz before drug administration to 0.443 Hz
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    hz: 0.443
+    control_hz: 0.263
+    threshold_p: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+  notes: Lower exposure vs baseline. Three stars denote P below 0.01 in this figure.
+- claim_id: PMC6203247.c13
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Beating rate
+  direction: increase
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rate
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    quote: The contraction further accelerated significantly from 0.443 Hz
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    hz: 0.504
+    control_hz: 0.443
+    threshold_p: 0.01
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower adrenergic exposure
+  notes: Higher vs lower exposure. Three stars denote P below 0.01 in this figure.
+discrepancies:
+- discrepancy_id: PMC6203247.d01
+  kind: within_paper
+  statements:
+  - quote: We observed that the amplitude for normalized fluorescence intensity (Figure 4D) significantly increased from 1.104 before drug
+      administration to 1.752
+    locator:
+      section: Results
+      figure_or_table: Figure 4D
+  - quote: The baseline to lower exposure comparison carries a single star. Its legend places P above 0.05 and below 0.10 despite the text
+      calling it significant.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 4D
+  claim_ids:
+  - PMC6203247.c08

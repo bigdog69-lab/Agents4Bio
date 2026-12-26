@@ -1,0 +1,89 @@
+schema_version: '0.4'
+paper_id: PMC8571108
+models: []
+contexts:
+- context_id: gly
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: Postnatal days 21 to 42
+  strain_or_population: Homozygous PERK deficiency and littermates with functional PERK
+- context_id: pan
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: Postnatal day 34
+  strain_or_population: Homozygous PERK deficiency
+- context_id: p
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Pancreas
+    id: UBERON:0001264
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Heterozygous PERK deficiency and wild type
+- context_id: b
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: Heterozygous PERK deficiency and wild type
+experiments:
+- experiment_id: gl
+  locator: Figure 3B
+  assay: UNRESOLVED:blood glucose measurement
+  context_id: gly
+  design: cross_sectional
+  reported_n: Eight homozygotes and six controls with at least one functional allele
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: islet
+  locator: Figure 3C
+  assay: OBI:0600020
+  context_id: pan
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: p
+  locator: Figure 3D
+  assay: OBI:0000893
+  context_id: p
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: b
+  locator: Figure 3D
+  assay: OBI:0000893
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

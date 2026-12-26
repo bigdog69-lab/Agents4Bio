@@ -1,0 +1,137 @@
+schema_version: '0.4'
+paper_id: PMC6457706
+models: []
+contexts:
+- context_id: mg
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  cell_type:
+  - kind: cell_type
+    label: Microglial cell
+    id: CL:0000129
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 weeks at baseline
+  disease_state:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+- context_id: neur
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Striatum
+    id: UBERON:0002435
+  cell_type:
+  - kind: cell_type
+    label: Neuron
+    id: CL:0000540
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 weeks at baseline
+  disease_state:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+- context_id: motor
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 weeks at baseline
+  disease_state:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Brain
+    id: UBERON:0000955
+  cell_type:
+  - kind: cell_type
+    label: Microglial cell
+    id: CL:0000129
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 weeks at baseline
+  disease_state:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+experiments:
+- experiment_id: alb
+  locator: Figure 1A-B
+  assay: EFO:0022944
+  context_id: mg
+  design: cross_sectional
+  reported_n: n = 3
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: pop
+  locator: Figure 4A-B
+  assay: OBI:0600020
+  context_id: neur
+  design: cross_sectional
+  reported_n: Three mice per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rage
+  locator: Figure 4C
+  assay: EFO:0022944
+  context_id: neur
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: death
+  locator: Figure 4D
+  assay: NCIT:C19815
+  context_id: neur
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mgcount
+  locator: Supplementary Figure 3
+  assay: OBI:0002174
+  context_id: brain
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rotate
+  locator: Supplementary Figure 4A
+  assay: UNRESOLVED:rotarod test
+  context_id: motor
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: pole
+  locator: Supplementary Figure 2B
+  assay: UNRESOLVED:pole test
+  context_id: motor
+  design: cross_sectional
+  reported_n: Ten mice per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

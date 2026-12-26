@@ -1,0 +1,128 @@
+schema_version: '0.4'
+paper_id: PMC9025795
+models: []
+contexts:
+- context_id: a
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: H9 derivatives, Figure 1 stem cell colonies
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: H9 derivatives, Figure 3 stem cell colonies
+- context_id: blood
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Hematopoietic progenitor cell
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: H9 derivatives, Blood progeny of Figure 3 colonies
+- context_id: neural
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Nociceptor
+    id: CL:0000198
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: not reported
+  strain_or_population: H9 derivatives, Sensory neurons of Figure 3 colonies
+experiments:
+- experiment_id: aa
+  locator: Figure 1C
+  assay: EFO:0022944
+  context_id: a
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bb
+  locator: Figure 3B
+  assay: EFO:0022944
+  context_id: b
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: flow
+  locator: Figure 1E
+  assay: OBI:0000916
+  context_id: a
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: intensity
+  locator: Figure 1F
+  assay: EFO:0022944
+  context_id: a
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: hem
+  locator: Figure 3D
+  assay: OBI:0003854
+  context_id: blood
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: markers
+  locator: Figure 3E
+  assay: OBI:0000916
+  context_id: blood
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cfu
+  locator: Figure 3F
+  assay: UNRESOLVED:colony formation assay
+  context_id: blood
+  design: cross_sectional
+  reported_n: n = 1
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sn
+  locator: Figure 3G
+  assay: EFO:0022944
+  context_id: neural
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

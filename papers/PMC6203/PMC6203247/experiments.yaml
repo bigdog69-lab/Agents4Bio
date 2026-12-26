@@ -1,0 +1,132 @@
+schema_version: '0.4'
+paper_id: PMC6203247
+models: []
+contexts:
+- context_id: esc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Embryonic stem cell
+    id: CL:0002322
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Pluripotent H9 cells
+- context_id: lin
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Endodermal cell
+    id: CL:0000223
+  - kind: cell_type
+    label: Ectodermal cell
+    id: CL:0000221
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Differentiated progeny
+- context_id: cm
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Cardiomyocyte
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Cardiac lineage
+experiments:
+- experiment_id: pluri
+  locator: Figure 2A-D
+  assay: OBI:0000916
+  context_id: esc
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: markers
+  locator: Figure 2F-G
+  assay: EFO:0022944
+  context_id: lin
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: sarc
+  locator: Figure 3A-B
+  assay: EFO:0022944
+  context_id: cm
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mech
+  locator: Figure 4B-C
+  assay: UNRESOLVED:optical measurement of cardiac contraction
+  context_id: cm
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cal
+  locator: Figure 4D
+  assay: OBI:0003855
+  context_id: cm
+  design: controlled_laboratory_experiment
+  reported_n: Five per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+    delivery:
+      mode: in_culture
+- experiment_id: strain
+  locator: Figure 4F
+  assay: UNRESOLVED:contractile strain analysis
+  context_id: cm
+  design: controlled_laboratory_experiment
+  reported_n: Five per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+    delivery:
+      mode: in_culture
+- experiment_id: rate
+  locator: Figure 4E
+  assay: UNRESOLVED:cardiac beat frequency analysis
+  context_id: cm
+  design: controlled_laboratory_experiment
+  reported_n: Five per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Isoprenaline
+      id: CHEBI:64317
+    delivery:
+      mode: in_culture

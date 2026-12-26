@@ -1,0 +1,321 @@
+schema_version: '0.4'
+paper_id: PMC7477343
+claims:
+- claim_id: PMC7477343.c01
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Ovarian cancer
+    id: MONDO:0008170
+  direction: increase
+  context_id: human
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hist
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: Regardless of the subtypes and differentiation status of the cancers, EGFL6 was overexpressed in all four patients with malignant
+      ovarian cancers (Figure 1A), while the normal ovarian tissue showed minimal EGFL6 expression.
+  significance: not_reported
+  reported_stats:
+    high_expression_count: 4
+    tumor_count: 4
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal ovarian tissue
+  notes: Qualitative staining across histologies, relative to minimal staining in one reference sample.
+- claim_id: PMC7477343.c02
+  subject:
+    kind: measured_outcome
+    label: Variation in EGFL6 protein abundance
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: Panel of ovarian cancer lines
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B-C
+    quote: The results showed that EGFL6 was expressed in all the ovarian cancer cell lines but with variations.
+  significance: not_tested
+  reported_stats:
+    positive_count: 8
+    line_count: 8
+- claim_id: PMC7477343.c03
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: COV362
+    id: CVCL_2420
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.8
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c04
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: SK-OV-3
+    id: CVCL_0532
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 3.1
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c05
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: OV-90
+    id: CVCL_3768
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.9
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c06
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: A2780
+    id: CVCL_0134
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.4
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one. Label follows panel C and Methods. The Results list differs.
+- claim_id: PMC7477343.c07
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: ES-2
+    id: CVCL_3509
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.5
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c08
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: COV504
+    id: CVCL_2424
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.0
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c09
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: Caov-3
+    id: CVCL_0201
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.0
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c10
+  subject:
+    kind: protein
+    label: EGFL6
+    id: ENSG00000198759
+  predicate: expressed_in
+  object:
+    kind: cell_line
+    label: TOV-21G
+    id: CVCL_3613
+  direction: present
+  context_id: lines
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - abun
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 2.0
+    read_from_figure: true
+    approximate: true
+  notes: Visual approximation with the endothelial reference near one.
+- claim_id: PMC7477343.c11
+  subject:
+    kind: measured_outcome
+    label: Low EGFL6 immunoblot signal
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Endothelial cell of umbilical vein
+    id: CL:0002618
+  direction: present
+  context_id: control
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ref
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B-C
+    quote: The expression of EGFL6 was detected in a panel of human ovarian cancer cells (CAOV3, COV-362, COV-504, EFO-27, ES-2, OV-90, SKOV3,
+      and TOV-21G), and EGFL6 expression in HUVECs served as a negative control (Figure 1B).
+  significance: not_tested
+  reported_stats:
+    relative_band_intensity: 1.0
+    read_from_figure: true
+    approximate: true
+  notes: The authors use the endothelial lane as a negative reference. A weak band is visible on the blot.
+discrepancies:
+- discrepancy_id: PMC7477343.d01
+  kind: within_paper
+  statements:
+  - quote: The expression of EGFL6 was detected in a panel of human ovarian cancer cells (CAOV3, COV-362, COV-504, EFO-27, ES-2, OV-90, SKOV3,
+      and TOV-21G), and EGFL6 expression in HUVECs served as a negative control (Figure 1B).
+    locator:
+      section: Results
+      figure_or_table: Figure 1B
+  - quote: The fourth lane in the blot and its matching bar in panel C are labeled A2780. The Results list EFO-27 instead. The Methods list
+      A2780.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1B
+  claim_ids:
+  - PMC7477343.c02
+  - PMC7477343.c06

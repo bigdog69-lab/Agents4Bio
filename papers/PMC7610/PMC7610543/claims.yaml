@@ -1,0 +1,352 @@
+schema_version: '0.4'
+paper_id: PMC7610543
+claims:
+- claim_id: PMC7610543.c01
+  subject:
+    kind: measured_outcome
+    label: Amplification of FOS in a small minority of tumors
+    measures:
+      kind: gene
+      label: FOS
+      id: ENSG00000170345
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+  direction: present
+  context_id: pa
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - copy
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    short_anchor: FOS is rarely found amplified
+    sentence_sha256: 11c83c20b9eb002a6d300362f2a97da0c110108792c2b7ffbcd1a768b86fb8dc
+  significance: not_tested
+- claim_id: PMC7610543.c02
+  subject:
+    kind: measured_outcome
+    label: Deletion of FOS in a small minority of tumors
+    measures:
+      kind: gene
+      label: FOS
+      id: ENSG00000170345
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+  direction: present
+  context_id: pa
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - copy
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    short_anchor: FOS is rarely found amplified
+    sentence_sha256: 11c83c20b9eb002a6d300362f2a97da0c110108792c2b7ffbcd1a768b86fb8dc
+  significance: not_tested
+- claim_id: PMC7610543.c03
+  subject:
+    kind: rna
+    label: FOS
+    id: ENSG00000170345
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Transcriptional control of expression
+  direction: not_stated
+  context_id: pa
+  claim_type: interpretation
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - copy
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: FOS is rarely found amplified
+    sentence_sha256: 11c83c20b9eb002a6d300362f2a97da0c110108792c2b7ffbcd1a768b86fb8dc
+  supported_by_claims:
+  - PMC7610543.c01
+  - PMC7610543.c02
+  notes: Proposed on the basis of infrequent copy-number alterations.
+- claim_id: PMC7610543.c04
+  subject:
+    kind: measured_outcome
+    label: High tumor FOS transcript level
+    measures:
+      kind: rna
+      label: FOS
+      id: ENSG00000170345
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  direction: increase
+  context_id: pa
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - os
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: A) Overall survival for prostate
+    sentence_sha256: fa3675d64b7d3046e3c62e4530a9b8f585877d94f0f09479930c383724ca90b9
+  significance: significant
+  reported_stats:
+    p_value: 0.0072
+  comparison:
+    type: survival
+  notes: The high expression curve shows greater early survival. The curves meet late during follow-up.
+- claim_id: PMC7610543.c05
+  subject:
+    kind: rna
+    label: FOS
+    id: ENSG00000170345
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+  direction: decrease
+  context_id: pa
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - primary
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: B) FOS gene expression in
+    sentence_sha256: 642b5220dd0a7f8b1f515a5554572ee60603fc53c2349ff5f1be0d12ba15cd7c
+  significance: significant
+  reported_stats:
+    p_value: 0.003
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant prostate
+- claim_id: PMC7610543.c06
+  subject:
+    kind: rna
+    label: FOS
+    id: ENSG00000170345
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Metastatic disease
+  direction: decrease
+  context_id: pa
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - met
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Analysis of FOS expression in
+    sentence_sha256: c58fa4327937f706c9eca19dca8f638b6aca42e91c86aeeaffca92cdc3871c37
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary tumors
+- claim_id: PMC7610543.c07
+  subject:
+    kind: rna
+    label: FOS
+    id: ENSG00000170345
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Lymph node metastases
+  direction: decrease
+  context_id: pa
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - node
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Analysis of FOS expression in
+    sentence_sha256: c58fa4327937f706c9eca19dca8f638b6aca42e91c86aeeaffca92cdc3871c37
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Primary tumors
+  notes: The figure legend reports ten nodal samples but Methods lists nine.
+- claim_id: PMC7610543.c08
+  subject:
+    kind: rna
+    label: FOS
+    id: ENSG00000170345
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: PC-3
+    id: CVCL_0035
+  direction: decrease
+  context_id: lines
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: The benign cell line BPH1
+    sentence_sha256: 993b5030d14f08604765416eba8fafea2d0e4f1316ba0df771bf9b0cec30fdf5
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Benign BPH-1 cells
+- claim_id: PMC7610543.c09
+  subject:
+    kind: rna
+    label: FOS
+    id: ENSG00000170345
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: DU145
+    id: CVCL_0105
+  direction: decrease
+  context_id: lines
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: The benign cell line BPH1
+    sentence_sha256: 993b5030d14f08604765416eba8fafea2d0e4f1316ba0df771bf9b0cec30fdf5
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Benign BPH-1 cells
+- claim_id: PMC7610543.c10
+  subject:
+    kind: rna
+    label: JUN
+    id: ENSG00000177606
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+  direction: increase
+  context_id: pa
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - jun
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: JUN expression analysis in a
+    sentence_sha256: 606eef232db04b6b2217c8da2ad67b1cced2498628f3bd75a13929ae14a90844
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonmalignant prostate
+- claim_id: PMC7610543.c11
+  subject:
+    kind: gene
+    label: FOS
+    id: ENSG00000170345
+  predicate: associated_with
+  object:
+    kind: measured_outcome
+    label: Suppression of prostate cancer progression
+  direction: not_stated
+  context_id: pa
+  claim_type: interpretation
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - primary
+  - met
+  - node
+  - cell
+  - os
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: Overall, the human transcriptome analysis,
+    sentence_sha256: 8ac5ccc4facc220ff5b130f940d1fa3807fbd1cf05bdb4d9b8505ecbef971a4f
+  supported_by_claims:
+  - PMC7610543.c04
+  - PMC7610543.c05
+  - PMC7610543.c06
+  - PMC7610543.c07
+  - PMC7610543.c08
+  - PMC7610543.c09
+  notes: The authors interpret the human expression gradients as compatible with a protective role. Observational evidence alone cannot establish
+    causality.
+discrepancies:
+- discrepancy_id: PMC7610543.d01
+  kind: within_paper
+  statements:
+  - short_anchor: The following publicly available datasets
+    sentence_sha256: 7d3c105f89ffcf31c927a7135c2f08ad9975ee145c0c6e1cdc46889236bbc3bc
+    locator:
+      section: Methods
+  - short_anchor: Analysis of FOS expression in
+    sentence_sha256: c58fa4327937f706c9eca19dca8f638b6aca42e91c86aeeaffca92cdc3871c37
+    locator:
+      section: Results
+      figure_or_table: Figure 1D
+  claim_ids:
+  - PMC7610543.c07

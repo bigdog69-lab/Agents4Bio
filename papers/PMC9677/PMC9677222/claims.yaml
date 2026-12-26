@@ -1,0 +1,1093 @@
+schema_version: '0.4'
+paper_id: PMC9677222
+claims:
+- claim_id: PMC9677222.c01
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: 'null'
+  context_id: mj
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mj
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: 'Similar results were obtained in Gcg-Cre rats that were re-derived and bred in the Janvier facility: genotype had no effect on
+      body weight in males, whereas Homo Gcg-Cre females in the Janvier colony showed a non-significant trend towards weighing more than
+      WT and Het females from 6 to 9 wks of age [F(2,60) = 2.070, P = 0.13; Figure S1]'
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Across all genotypes
+- claim_id: PMC9677222.c02
+  subject:
+    kind: measured_outcome
+    label: Lean mass as a percentage of body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: 'null'
+  context_id: mb
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: While ANOVA revealed a significant main effect of genotype on lean mass [F(2,28) = 3.58, P = 0.042], post-hoc comparisons revealed
+      no differences in lean mass among WT, Het, and Homo rats within either sex (Figure 2D; all P values > 0.05).
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Within-sex genotype contrasts
+- claim_id: PMC9677222.c03
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: 'null'
+  context_id: fj
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fj
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    quote: 'Similar results were obtained in Gcg-Cre rats that were re-derived and bred in the Janvier facility: genotype had no effect on
+      body weight in males, whereas Homo Gcg-Cre females in the Janvier colony showed a non-significant trend towards weighing more than
+      WT and Het females from 6 to 9 wks of age [F(2,60) = 2.070, P = 0.13; Figure S1]'
+  significance: not_significant
+  reported_stats:
+    p_value: 0.13
+  comparison:
+    type: two_group
+    comparator:
+      label: Across all genotypes
+  notes: Nonsignificant upward trend among homozygotes.
+- claim_id: PMC9677222.c04
+  subject:
+    kind: measured_outcome
+    label: Lean mass as a percentage of body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: 'null'
+  context_id: fb
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: While ANOVA revealed a significant main effect of genotype on lean mass [F(2,28) = 3.58, P = 0.042], post-hoc comparisons revealed
+      no differences in lean mass among WT, Het, and Homo rats within either sex (Figure 2D; all P values > 0.05).
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Within-sex genotype contrasts
+- claim_id: PMC9677222.c05
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: 'null'
+  context_id: m
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - m
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    quote: There was no significant effect of genotype on BW assessed from 4 to 16 weeks of age in male WT, Het, and Homo Gcg-Cre rats in
+      the FSU colony [Figure 2A; F(2,105) = 2.417, P = 0.09].
+  significance: not_significant
+  reported_stats:
+    p_value: 0.09
+  comparison:
+    type: two_group
+    comparator:
+      label: Across all genotypes
+- claim_id: PMC9677222.c06
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: increase
+  context_id: f
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - f
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Post-hoc comparisons confirmed that female Homo Gcg-Cre rats weighed slightly but significantly more than female Het and/or WT
+      rats after 5 weeks of age, whereas the BWs of Het and WT female rats did not differ at any time (Figure 2B).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+  notes: At selected ages after five weeks.
+- claim_id: PMC9677222.c07
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: increase
+  context_id: f
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - f
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Post-hoc comparisons confirmed that female Homo Gcg-Cre rats weighed slightly but significantly more than female Het and/or WT
+      rats after 5 weeks of age, whereas the BWs of Het and WT female rats did not differ at any time (Figure 2B).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous rats
+  notes: At selected ages after five weeks.
+- claim_id: PMC9677222.c08
+  subject:
+    kind: measured_outcome
+    label: Body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: 'null'
+  context_id: f
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - f
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Post-hoc comparisons confirmed that female Homo Gcg-Cre rats weighed slightly but significantly more than female Het and/or WT
+      rats after 5 weeks of age, whereas the BWs of Het and WT female rats did not differ at any time (Figure 2B).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c09
+  subject:
+    kind: measured_outcome
+    label: Body fat percentage
+    id: EFO:0007800
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: 'null'
+  context_id: fb
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Post-hoc comparisons revealed no differences in fat mass among female WT, Het, and Homo rats (Figure 2C; all P values > 0.39).
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.39
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Across all three genotypes
+- claim_id: PMC9677222.c10
+  subject:
+    kind: measured_outcome
+    label: Body fat percentage
+    id: EFO:0007800
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: increase
+  context_id: mb
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Among males, however, Het Gcg-Cre rats had higher proportional fat mass compared to Homo rats (P = 0.03; Figure 2C), but not compared
+      to WT rats.
+  significance: significant
+  reported_stats:
+    p_value: 0.03
+  comparison:
+    type: two_group
+    comparator:
+      label: Homozygous males
+- claim_id: PMC9677222.c11
+  subject:
+    kind: measured_outcome
+    label: Body fat percentage
+    id: EFO:0007800
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: 'null'
+  context_id: mb
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: Among males, however, Het Gcg-Cre rats had higher proportional fat mass compared to Homo rats (P = 0.03; Figure 2C), but not compared
+      to WT rats.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c12
+  subject:
+    kind: measured_outcome
+    label: Body fat percentage
+    id: EFO:0007800
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sex
+  direction: 'null'
+  context_id: comp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - comp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: EchoMRI™ conducted in 19-20 wk old Gcg-Cre rats revealed no main effect of sex [F(1,28) = 0.02, P = 0.88] and no significant interaction
+      between sex and genotype on fat mass as proportion of BW [F(2,28) = 0.39, P = 0.68].
+  significance: not_significant
+  reported_stats:
+    p_value: 0.88
+  comparison:
+    type: two_group
+    comparator:
+      label: Females versus males
+- claim_id: PMC9677222.c13
+  subject:
+    kind: measured_outcome
+    label: Body fat percentage
+    id: EFO:0007800
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: not_stated
+  context_id: comp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - comp
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    quote: However, there was a significant main effect of genotype on fat mass [F(2,28) = 4.35, P = 0.023].
+  significance: significant
+  reported_stats:
+    p_value: 0.023
+  comparison:
+    type: two_group
+    comparator:
+      label: Overall genotype comparison across sexes
+  notes: Main effect. Within-sex comparisons were analyzed separately.
+- claim_id: PMC9677222.c14
+  subject:
+    kind: measured_outcome
+    label: Lean mass as a percentage of body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sex
+  direction: 'null'
+  context_id: comp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - comp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: Regarding lean mass as proportion of BW (Figure 2D), there was no main effect of sex [F(1,28) = 2.09, P = 0.16], and no significant
+      interaction between sex and genotype [F(2,28) = 0.47, P = 0.63].
+  significance: not_significant
+  reported_stats:
+    p_value: 0.16
+  comparison:
+    type: two_group
+    comparator:
+      label: Females versus males
+- claim_id: PMC9677222.c15
+  subject:
+    kind: measured_outcome
+    label: Lean mass as a percentage of body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Gcg genotype
+  direction: not_stated
+  context_id: comp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - comp
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    quote: While ANOVA revealed a significant main effect of genotype on lean mass [F(2,28) = 3.58, P = 0.042], post-hoc comparisons revealed
+      no differences in lean mass among WT, Het, and Homo rats within either sex (Figure 2D; all P values > 0.05).
+  significance: significant
+  reported_stats:
+    p_value: 0.042
+  comparison:
+    type: two_group
+    comparator:
+      label: Overall genotype comparison across sexes
+  notes: Main effect. Within-sex comparisons were analyzed separately.
+- claim_id: PMC9677222.c16
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Sex
+  direction: 'null'
+  context_id: gl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: There was no main effect of sex on plasma glucose levels in adult Gcg-Cre rats [F(1,65) = 0.16, P = 0.69], and no interaction
+      between sex and genotype [F(2,65) = 0.79, P = 0.46].
+  significance: not_significant
+  reported_stats:
+    p_value: 0.69
+  comparison:
+    type: two_group
+    comparator:
+      label: Males versus females
+- claim_id: PMC9677222.c17
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: gl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Post-hoc tests confirmed that under baseline fed conditions, plasma glucose levels were lower in Homo Gcg-Cre rats compared to
+      WT and Het rats (Figure 2E; P < 0.05 for each comparison).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+  notes: Fed baseline.
+- claim_id: PMC9677222.c18
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: gl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Post-hoc tests confirmed that under baseline fed conditions, plasma glucose levels were lower in Homo Gcg-Cre rats compared to
+      WT and Het rats (Figure 2E; P < 0.05 for each comparison).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous rats
+  notes: Fed baseline.
+- claim_id: PMC9677222.c19
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Wild-type rats during fasting
+  direction: decrease
+  context_id: gl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Plasma glucose levels fell in Dep WT and Het rats compared to baseline (∗P < 0.001 within each genotype).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Fed baseline within genotype
+- claim_id: PMC9677222.c20
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Heterozygous rats during fasting
+  direction: decrease
+  context_id: gl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Plasma glucose levels fell in Dep WT and Het rats compared to baseline (∗P < 0.001 within each genotype).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Fed baseline within genotype
+- claim_id: PMC9677222.c21
+  subject:
+    kind: measured_outcome
+    label: Blood glucose amount
+    id: OBA:VT0000188
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Homozygous rats during fasting
+  direction: 'null'
+  context_id: gl
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - gl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Interestingly, while overnight food deprivation predictably reduced plasma glucose in WT and Het Gcg-Cre rats, the hypoglycemic
+      effect of fasting was absent in Homo rats (Figure 2E).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Fed baseline within genotype
+- claim_id: PMC9677222.c22
+  subject:
+    kind: rna
+    label: Gcg
+    id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: decrease
+  context_id: nts
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    quote: Post-hoc comparisons indicated that the average number of Gcg mRNA transcripts per cell was significantly lower in Homo and Het
+      rats compared to WT rats (P < 0.004 for each comparison).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.004
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+  notes: Average transcript number per cell.
+- claim_id: PMC9677222.c23
+  subject:
+    kind: rna
+    label: Gcg
+    id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: nts
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    quote: Post-hoc comparisons indicated that the average number of Gcg mRNA transcripts per cell was significantly lower in Homo and Het
+      rats compared to WT rats (P < 0.004 for each comparison).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.004
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+  notes: Average transcript number per cell.
+- claim_id: PMC9677222.c24
+  subject:
+    kind: rna
+    label: Gcg
+    id: ENSRNOG00000005498
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: 'null'
+  context_id: nts
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cell
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    quote: Het rats had a higher average level of Gcg mRNA transcript labeling per cell compared to Homo rats (Figure 5G), but this difference
+      was not significant (P = 0.41).
+  significance: not_significant
+  reported_stats:
+    p_value: 0.41
+  comparison:
+    type: two_group
+    comparator:
+      label: Homozygous rats
+- claim_id: PMC9677222.c25
+  subject:
+    kind: rna
+    label: Gcg
+    id: ENSRNOG00000005498
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: 'null'
+  context_id: nts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bulk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    quote: Gcg mRNA levels were not different between WT and Het rats, whereas Gcg expression in Homo rats was barely detectable (Figure
+      5H).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c26
+  subject:
+    kind: rna
+    label: Gcg
+    id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: nts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bulk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    quote: Gcg mRNA levels were not different between WT and Het rats, whereas Gcg expression in Homo rats was barely detectable (Figure
+      5H).
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+  notes: Nearly undetectable regional expression.
+- claim_id: PMC9677222.c27
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: 'null'
+  context_id: fore
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    quote: Post-hoc comparisons indicated that brainstem and forebrain GLP1 protein levels did not differ between WT and Het Gcg-Cre rats
+      (P > 0.3 for each brain region; Figure 5J).
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.3
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c28
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: fore
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    quote: Conversely, GLP1 protein levels in the brainstem and forebrain of Homo Gcg-Cre rats were significantly lower compared to levels
+      in both WT and Het rats (P < 0.0002 for each genotype comparison for each brain region; Figure 5J).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0002
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c29
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: fore
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - fore
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    quote: Conversely, GLP1 protein levels in the brainstem and forebrain of Homo Gcg-Cre rats were significantly lower compared to levels
+      in both WT and Het rats (P < 0.0002 for each genotype comparison for each brain region; Figure 5J).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0002
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous rats
+- claim_id: PMC9677222.c30
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: 'null'
+  context_id: stem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    quote: Post-hoc comparisons indicated that brainstem and forebrain GLP1 protein levels did not differ between WT and Het Gcg-Cre rats
+      (P > 0.3 for each brain region; Figure 5J).
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.3
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c31
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: stem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    quote: Conversely, GLP1 protein levels in the brainstem and forebrain of Homo Gcg-Cre rats were significantly lower compared to levels
+      in both WT and Het rats (P < 0.0002 for each genotype comparison for each brain region; Figure 5J).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0002
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c32
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: stem
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stem
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5J
+    quote: Conversely, GLP1 protein levels in the brainstem and forebrain of Homo Gcg-Cre rats were significantly lower compared to levels
+      in both WT and Het rats (P < 0.0002 for each genotype comparison for each brain region; Figure 5J).
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0002
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous rats
+- claim_id: PMC9677222.c33
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Heterozygous Gcg line
+  direction: decrease
+  context_id: pl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5K
+    quote: Average plasma GLP1 levels also were lower in Het compared to WT rats (P = 0.03), while the difference between Homo and Het rats
+      in plasma GLP1 levels approached but did not reach significance (P = 0.06; Figure 5K).
+  significance: significant
+  reported_stats:
+    p_value: 0.03
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+- claim_id: PMC9677222.c34
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: decrease
+  context_id: pl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5K
+    quote: Plasma GLP1 was essentially undetectable in Homo Gcg-Cre rats (Figure 5K), in which levels were significantly reduced compared
+      to levels in WT rats (P = 0.001).
+  significance: significant
+  reported_stats:
+    p_value: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type rats
+  notes: Below or near detection.
+- claim_id: PMC9677222.c35
+  subject:
+    kind: measured_outcome
+    label: GLP-1 peptide abundance
+    measures:
+      kind: protein
+      label: Gcg
+      id: ENSRNOG00000005498
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Homozygous Gcg line
+  direction: 'null'
+  context_id: pl
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5K
+    quote: Average plasma GLP1 levels also were lower in Het compared to WT rats (P = 0.03), while the difference between Homo and Het rats
+      in plasma GLP1 levels approached but did not reach significance (P = 0.06; Figure 5K).
+  significance: not_significant
+  reported_stats:
+    p_value: 0.06
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous rats
+discrepancies:
+- discrepancy_id: PMC9677222.d01
+  kind: within_paper
+  statements:
+  - quote: D, Genotype does not impact lean mass in Gcg-Cre rats of either sex.
+    locator:
+      section: Results
+      figure_or_table: Figure 2D
+  - quote: While ANOVA revealed a significant main effect of genotype on lean mass [F(2,28) = 3.58, P = 0.042], post-hoc comparisons revealed
+      no differences in lean mass among WT, Het, and Homo rats within either sex (Figure 2D; all P values > 0.05).
+    locator:
+      section: Results
+      figure_or_table: Figure 2D
+  claim_ids:
+  - PMC9677222.c02
+  - PMC9677222.c04
+  - PMC9677222.c14
+  - PMC9677222.c15

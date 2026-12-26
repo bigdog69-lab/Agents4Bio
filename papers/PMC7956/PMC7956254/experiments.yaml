@@ -1,0 +1,111 @@
+schema_version: '0.4'
+paper_id: PMC7956254
+models: []
+contexts:
+- context_id: cohort
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung cancer
+    id: MONDO:0008903
+- context_id: ad
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+- context_id: sq
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Lung
+    id: UBERON:0002048
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Squamous cell lung carcinoma
+    id: MONDO:0005097
+experiments:
+- experiment_id: freq
+  locator: Figure 1
+  assay: UNRESOLVED:genomic alteration analysis
+  context_id: cohort
+  design: in_silico_reanalysis
+  reported_n: 1144 tumor samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Pan-Lung Cancer cohort via cBioPortal
+    repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: joint
+  locator: Table 1
+  assay: UNRESOLVED:genomic alteration analysis
+  context_id: cohort
+  design: in_silico_reanalysis
+  reported_n: 1144 tumor samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Pan-Lung Cancer cohort via cBioPortal
+    repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: ad
+  locator: Figure 1
+  assay: UNRESOLVED:genomic alteration analysis
+  context_id: ad
+  design: in_silico_reanalysis
+  reported_n: 660 tumor samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Pan-Lung Cancer cohort via cBioPortal
+    repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false
+- experiment_id: sq
+  locator: Figure 1
+  assay: UNRESOLVED:genomic alteration analysis
+  context_id: sq
+  design: in_silico_reanalysis
+  reported_n: 484 tumor samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: TCGA Pan-Lung Cancer cohort via cBioPortal
+    repository: TCGA
+    use: reused
+    source_kind: consortium
+    locatable: false

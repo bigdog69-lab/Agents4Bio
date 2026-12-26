@@ -1,0 +1,50 @@
+schema_version: '0.4'
+paper_id: PMC7846836
+models: []
+contexts:
+- context_id: baseline
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: Baseline
+  strain_or_population: Townes SCD mice with sickle hemoglobin
+  disease_state:
+    kind: disease
+    label: Sickle cell disease
+    id: MONDO:0011382
+experiments:
+- experiment_id: count
+  locator: Table 1
+  assay: UNRESOLVED:complete blood count
+  context_id: baseline
+  design: cross_sectional
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: retic
+  locator: Table 1
+  assay: OBI:0000916
+  context_id: baseline
+  design: cross_sectional
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adult
+  locator: Table 1
+  assay: OBI:0002116
+  context_id: baseline
+  design: cross_sectional
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

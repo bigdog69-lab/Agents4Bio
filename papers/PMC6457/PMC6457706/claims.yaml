@@ -1,0 +1,246 @@
+schema_version: '0.4'
+paper_id: PMC6457706
+claims:
+- claim_id: PMC6457706.c01
+  subject:
+    kind: measured_outcome
+    label: Albumin with advanced glycation epitopes
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Microglial cell
+    id: CL:0000129
+  direction: present
+  context_id: mg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - alb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: AGE-albumin was localized in activated
+    sentence_sha256: 938d13d749b34f3273152eb99faf564da8e49b5a8f8c02d11947f2204b1094f1
+  significance: not_tested
+- claim_id: PMC6457706.c02
+  subject:
+    kind: measured_outcome
+    label: Spatial overlap of albumin, advanced glycation products and Iba1
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: mg
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - alb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Co-localization coefficient was around 5%
+    sentence_sha256: 02b953f88e577f944c589cca5b2918b68bdf7bd56323427489c58121e1fb2273
+  significance: significant
+  reported_stats:
+    overlap_percent: 72
+    control_overlap_percent: 5
+    fold_change: 14.4
+    approximate: true
+    stars: 3
+    read_from_figure: true
+    threshold_p: 0.001
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+  notes: The representative control micrograph was described as negative. Quantitative overlap was low but above zero.
+- claim_id: PMC6457706.c03
+  subject:
+    kind: measured_outcome
+    label: Neuronal count
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: decrease
+  context_id: neur
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pop
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: The number of neuronal cells
+    sentence_sha256: 63eb364debaffa541a4487275abc2ad87562910157f7fa3fbeb6c41f3b553333
+  significance: significant
+  reported_stats:
+    mean: 654
+    control_mean: 791
+    spread: 39.4
+    control_spread: 47
+    approximate: true
+    stars: 1
+    threshold_p: 0.05
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+- claim_id: PMC6457706.c04
+  subject:
+    kind: protein
+    label: Ager
+    id: ENSMUSG00000015452
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: neur
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rage
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: The expression of RAGE increased
+    sentence_sha256: f95595d634ce23aa55ac318d0e754b78413b2a42512e4c03c6ceb94dd8fa1ba1
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+  notes: Striatal immunoreactivity in the NeuN panel.
+- claim_id: PMC6457706.c05
+  subject:
+    kind: measured_outcome
+    label: TUNEL signal in neuronal fields
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: neur
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - death
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: The TUNEL signal increased in
+    sentence_sha256: bb8ddb6f708493388496364c2d945f59a8beaa5be44d5b3b7aa7f6f3d9739d7d
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+- claim_id: PMC6457706.c06
+  subject:
+    kind: measured_outcome
+    label: Number of activated microglia
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: brain
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mgcount
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: The number of activated microglial
+    sentence_sha256: 4a4285ea25f881b4b85a0cb82fc150d7dcc78bdeb78bc4014dae337bab5cd1cd
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+- claim_id: PMC6457706.c07
+  subject:
+    kind: measured_outcome
+    label: Rotarod retention duration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: decrease
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rotate
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S4A
+    short_anchor: The average maintaining times were
+    sentence_sha256: 14e97a9334d37b7144e78e4dca4c41d8faa3da0b7cd80bffc7f9537d95981e30
+  significance: not_reported
+  reported_stats:
+    mean_seconds: 29.3
+    control_mean_seconds: 65.54
+    spread_seconds: 13.48
+    control_spread_seconds: 10.73
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+- claim_id: PMC6457706.c08
+  subject:
+    kind: measured_outcome
+    label: Pole test completion time
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Parkinson disease
+    id: MONDO:0005180
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pole
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2B
+    short_anchor: The result was shown as
+    sentence_sha256: 973ef53d6e2dfca7ca68a0e240c5442a52e0b86c824b1b60d3d89fa36d45b17c
+  significance: not_reported
+  reported_stats:
+    mean_seconds: 6.06
+    control_mean_seconds: 5
+    spread_seconds: 1.4
+    control_spread_seconds: 1.2
+  comparison:
+    type: two_group
+    comparator:
+      label: Control mice
+  notes: The text cites supplementary panel S2B. This panel was unavailable for visual verification.
