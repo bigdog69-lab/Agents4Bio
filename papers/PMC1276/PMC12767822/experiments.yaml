@@ -1,0 +1,196 @@
+schema_version: '0.4'
+paper_id: PMC12767822
+models:
+- model_id: scd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: humanized beta-globin locus
+    detail: Townes sickle homozygotes
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: sickle cell disease
+      id: MONDO:0011382
+    short_anchor: We chose Townes SCD mice,
+    sentence_sha256: e02a7e912f6d839225777c20784cdaa307450b251a95fbc64ec7add66e76793b
+contexts:
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: adult at entry, 12-week follow-up
+  model_id: scd
+  strain_or_population: Townes
+- context_id: adults
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spleen
+    id: UBERON:0002106
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: adult at entry, 12-week follow-up
+  model_id: scd
+  strain_or_population: Townes
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: neonatal at entry, 12-week follow-up
+  model_id: scd
+  strain_or_population: Townes
+- context_id: earlys
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: spleen
+    id: UBERON:0002106
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: neonatal at entry, 12-week follow-up
+  model_id: scd
+  strain_or_population: Townes
+experiments:
+- experiment_id: e01
+  locator: Figure 5A
+  assay: OBI:0000916
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5C
+  assay: OBI:0002116
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5E
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5E
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: adult
+  reported_n: 4 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5G
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified separately for cell counts
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5G
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified separately for cell counts
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure 15
+  assay: UNRESOLVED:organ weighing
+  design: cross_sectional
+  context_id: adults
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 5B
+  assay: OBI:0000916
+  design: cross_sectional
+  context_id: early
+  reported_n: 3 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5D
+  assay: OBI:0002116
+  design: cross_sectional
+  context_id: early
+  reported_n: 3 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 5F
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: early
+  reported_n: 3 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 5F
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: early
+  reported_n: 3 pooled experiments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 5H
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: early
+  reported_n: not specified separately for cell counts
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5H
+  assay: UNRESOLVED:complete blood count
+  design: cross_sectional
+  context_id: early
+  reported_n: not specified separately for cell counts
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure 15
+  assay: UNRESOLVED:organ weighing
+  design: cross_sectional
+  context_id: earlys
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,199 @@
+schema_version: '0.4'
+paper_id: PMC13589482
+models: []
+contexts:
+- context_id: uc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Urothelial carcinoma
+    id: MONDO:0040679
+- context_id: bc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Basal cell carcinoma
+    id: MONDO:0020804
+- context_id: mmr
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: Mismatch repair deficient disease
+  disease_state:
+    kind: disease
+    label: Colorectal cancer
+    id: MONDO:0005575
+- context_id: pr
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+- context_id: crc
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Colorectal cancer
+    id: MONDO:0005575
+- context_id: mel
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: in_silico
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Melanoma
+    id: MONDO:0005105
+- context_id: tissue
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Prostate gland
+    id: UBERON:0002367
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: not reported
+  disease_state:
+    kind: disease
+    label: Prostate cancer
+    id: MONDO:0008315
+experiments:
+- experiment_id: tum
+  locator: Figure 1G-J
+  assay: EFO:0008913
+  context_id: uc
+  design: prospective_cohort
+  reported_n: 8
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: t
+  locator: Figure 1A-F
+  assay: EFO:0008913
+  context_id: uc
+  design: prospective_cohort
+  reported_n: 8
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: bc
+  locator: Figure 1K
+  assay: EFO:0008913
+  context_id: bc
+  design: in_silico_reanalysis
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Basal cell carcinoma external single-cell cohort as attributed in the study
+    use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE123814
+- experiment_id: mmr
+  locator: Figure 1L
+  assay: EFO:0008913
+  context_id: mmr
+  design: in_silico_reanalysis
+  reported_n: 19
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Colorectal cancer external single-cell cohort as attributed in the study
+    use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE205506
+- experiment_id: pr
+  locator: Figure 1M
+  assay: EFO:0008913
+  context_id: pr
+  design: in_silico_reanalysis
+  reported_n: Ten in cohort. Four early responders and three late progressors shown
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Prostate cancer external single-cell cohort as attributed in the study
+    use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE115978
+- experiment_id: crc
+  locator: Figure 1N
+  assay: EFO:0008913
+  context_id: crc
+  design: in_silico_reanalysis
+  reported_n: 22 in cohort. Twelve complete responders and three nonresponders shown
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Colorectal cancer external single-cell cohort as attributed in the study
+    use: reused
+    source_kind: repository
+    locatable: true
+    repository: GEO
+    dataset_id: GSE236581
+- experiment_id: mel
+  locator: Figure 1O
+  assay: EFO:0008913
+  context_id: mel
+  design: in_silico_reanalysis
+  reported_n: Fifteen before and sixteen after therapy
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - described_as: Melanoma external single-cell cohort as attributed in the study DOI 10.17632/5nnw8xrh5m.1
+    use: reused
+    source_kind: repository
+    locatable: false
+    repository: Mendeley
+- experiment_id: tissue
+  locator: Figure 3C
+  assay: EFO:0022944
+  context_id: tissue
+  design: cross_sectional
+  reported_n: Eight high and six intermediate samples
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

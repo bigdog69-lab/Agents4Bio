@@ -1,0 +1,293 @@
+schema_version: '0.4'
+paper_id: PMC12907561
+claims:
+- claim_id: PMC12907561.c01
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Scn1a
+      id: ENSMUSG00000064329
+    detail: heterozygous loss of function
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: cortical and hippocampal NaV1.1 protein level
+  direction: decrease
+  context_id: protein
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated wild-type mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Vehicle arms. The plot shows no bracket testing this pair.
+- claim_id: PMC12907561.c02
+  subject:
+    kind: measured_outcome
+    label: cortical and hippocampal NaV1.1 protein level
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: increase
+  context_id: protein
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    sentence_sha256: 064589baa4a2fefc336b1935faba2d64d94021852d49fa1105c4217b20a5e202
+    short_anchor: modestly increased
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle in the same genotype
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC12907561.c03
+  subject:
+    action: mutation
+    entity:
+      kind: gene
+      label: Scn1a
+      id: ENSMUSG00000064329
+    detail: heterozygous loss of function
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: cortical and hippocampal Scn1a mRNA level
+  direction: decrease
+  context_id: mrna
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated wild-type males
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Vehicle arms. No genotype test indicated.
+- claim_id: PMC12907561.c04
+  subject:
+    kind: measured_outcome
+    label: cortical and hippocampal Scn1a mRNA level
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: 'null'
+  context_id: mrna
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 72b35b47b2d0a5e515c43d0056110cf7c4c71c781a53d1102f8fefef17fc958b
+    short_anchor: not significantly affected
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle in the same genotype
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC12907561.c05
+  subject:
+    kind: measured_outcome
+    label: cortical and hippocampal Scn1a mRNA level
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: 'null'
+  context_id: mrnawt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    sentence_sha256: 72b35b47b2d0a5e515c43d0056110cf7c4c71c781a53d1102f8fefef17fc958b
+    short_anchor: not significantly affected
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle in the same genotype
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC12907561.c06
+  subject:
+    kind: measured_outcome
+    label: mortality by postnatal day 50
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: decrease
+  context_id: surv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    sentence_sha256: da4ebe7ddd5fb34598ebb14a22cf538eff2ade8490c71def308c8bd75dc711cc
+    short_anchor: significantly reduced mortality
+  comparison:
+    type: survival
+    comparator:
+      label: vehicle in the same genotype
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.031
+  notes: 2 of 15 versus 9 of 18 deaths. Log-rank test.
+- claim_id: PMC12907561.c07
+  subject:
+    kind: measured_outcome
+    label: mortality by postnatal day 50
+  predicate: differs_between
+  object:
+    kind: other
+    label: female mice
+    description: Sex in the vehicle cohort
+  direction: increase
+  context_id: sex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: d9a42b0719779b5cdaa47c7926ec6ff0b626f62167be154c53f7c4bd49318a41
+    short_anchor: difference in mortality
+  comparison:
+    type: two_group
+    comparator:
+      label: male mice
+  significance: not_reported
+  notes: 9/18 females and 1/9 males died. Descriptive contrast only.
+- claim_id: PMC12907561.c08
+  subject:
+    kind: measured_outcome
+    label: temperature threshold for seizure onset
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: increase
+  context_id: male
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    sentence_sha256: 2bdc128aa1d9b3ec2a1e1023aed104d14f473c9c757a3929c7391685e693cfe5
+    short_anchor: significantly higher temperature threshold
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle in the same genotype
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.024
+  notes: One of nine vehicle animals died before the endpoint. The plotted threshold excludes this mouse.
+- claim_id: PMC12907561.c09
+  subject:
+    kind: measured_outcome
+    label: mortality
+    id: EFO:0004352
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: 'null'
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 6a3b5241470b60c2d49f1fc4984db350a9a3fadfe0e8037f91567eabef7d4ab0
+    short_anchor: did not observe any deaths
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle in the same genotype
+  significance: not_reported
+  notes: No events reported for either wild-type group.
+- claim_id: PMC12907561.c10
+  subject:
+    kind: measured_outcome
+    label: seizure occurrence
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: investigational NaV1.1 restoration treatment
+  direction: 'null'
+  context_id: wtseiz
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: da4f305880ca7c1f0f7940ca763be13e4305e9d126bab4aaff61ba4659e3db7f
+    short_anchor: recorded no seizures
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle in the same genotype
+  significance: not_reported
+  notes: No events reported for either wild-type group.

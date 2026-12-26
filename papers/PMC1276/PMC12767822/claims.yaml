@@ -1,0 +1,435 @@
+schema_version: '0.4'
+paper_id: PMC12767822
+claims:
+- claim_id: PMC12767822.c01
+  subject:
+    kind: measured_outcome
+    label: red cells containing fetal hemoglobin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: increase
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: With either adult or neonatal
+    sentence_sha256: 841b94ea5812e0d09509072cc1d48ee1467a9ff2d0ab2cc333858c4930ef9a4d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Experiment count does not indicate animal count.
+- claim_id: PMC12767822.c02
+  subject:
+    kind: measured_outcome
+    label: fetal hemoglobin fraction in whole blood
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: increase
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: With either adult or neonatal
+    sentence_sha256: 841b94ea5812e0d09509072cc1d48ee1467a9ff2d0ab2cc333858c4930ef9a4d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Experiment count does not indicate animal count.
+- claim_id: PMC12767822.c03
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: 'null'
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: Despite HbF induction upon vector
+    sentence_sha256: 75410645f83acb92ead41bf50c539c6194d2172d267b9b3ffa126f37084137ac
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+  notes: Experiment count does not indicate animal count.
+- claim_id: PMC12767822.c04
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated sickle homozygotes
+  direction: decrease
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: (E-F) CBC analysis at the
+    sentence_sha256: 96e54e9f86bd83f19c0a1da0c1bdde05cced8cf413227f53d352aa9c233e17fe
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated nonsickle control mice
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12767822.c05
+  subject:
+    kind: measured_outcome
+    label: erythrocyte count
+    id: EFO:0004305
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: 'null'
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: Despite HbF induction upon vector
+    sentence_sha256: 75410645f83acb92ead41bf50c539c6194d2172d267b9b3ffa126f37084137ac
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+- claim_id: PMC12767822.c06
+  subject:
+    kind: measured_outcome
+    label: erythrocyte count
+    id: EFO:0004305
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated sickle homozygotes
+  direction: decrease
+  context_id: adult
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    short_anchor: (G-H) CBC analysis at the
+    sentence_sha256: c54e2bb94e952a60bba6d210b12ebcba107e436a769ece9a3a67723447c209f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated nonsickle control mice
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12767822.c07
+  subject:
+    kind: measured_outcome
+    label: spleen mass
+    id: OBA:VT0004951
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: 'null'
+  context_id: adults
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 15
+    short_anchor: Despite HbF induction upon vector
+    sentence_sha256: 75410645f83acb92ead41bf50c539c6194d2172d267b9b3ffa126f37084137ac
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+- claim_id: PMC12767822.c08
+  subject:
+    kind: measured_outcome
+    label: red cells containing fetal hemoglobin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: increase
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: With either adult or neonatal
+    sentence_sha256: 841b94ea5812e0d09509072cc1d48ee1467a9ff2d0ab2cc333858c4930ef9a4d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Experiment count does not indicate animal count.
+- claim_id: PMC12767822.c09
+  subject:
+    kind: measured_outcome
+    label: fetal hemoglobin fraction in whole blood
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: increase
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: With either adult or neonatal
+    sentence_sha256: 841b94ea5812e0d09509072cc1d48ee1467a9ff2d0ab2cc333858c4930ef9a4d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  notes: Experiment count does not indicate animal count.
+- claim_id: PMC12767822.c10
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: 'null'
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: Despite HbF induction upon vector
+    sentence_sha256: 75410645f83acb92ead41bf50c539c6194d2172d267b9b3ffa126f37084137ac
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+  notes: Experiment count does not indicate animal count.
+- claim_id: PMC12767822.c11
+  subject:
+    kind: measured_outcome
+    label: hemoglobin measurement
+    id: EFO:0004509
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated sickle homozygotes
+  direction: decrease
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: (E-F) CBC analysis at the
+    sentence_sha256: 96e54e9f86bd83f19c0a1da0c1bdde05cced8cf413227f53d352aa9c233e17fe
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated nonsickle control mice
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC12767822.c12
+  subject:
+    kind: measured_outcome
+    label: erythrocyte count
+    id: EFO:0004305
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: 'null'
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: Despite HbF induction upon vector
+    sentence_sha256: 75410645f83acb92ead41bf50c539c6194d2172d267b9b3ffa126f37084137ac
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks
+- claim_id: PMC12767822.c13
+  subject:
+    kind: measured_outcome
+    label: erythrocyte count
+    id: EFO:0004305
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated sickle homozygotes
+  direction: decrease
+  context_id: early
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5H
+    short_anchor: (G-H) CBC analysis at the
+    sentence_sha256: c54e2bb94e952a60bba6d210b12ebcba107e436a769ece9a3a67723447c209f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated nonsickle control mice
+    time:
+      label: 12 weeks
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC12767822.c14
+  subject:
+    kind: measured_outcome
+    label: spleen mass
+    id: OBA:VT0004951
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated sickle homozygotes
+  direction: 'null'
+  context_id: earlys
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 15
+    short_anchor: Despite HbF induction upon vector
+    sentence_sha256: 75410645f83acb92ead41bf50c539c6194d2172d267b9b3ffa126f37084137ac
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated sickle homozygotes
+    time:
+      label: 12 weeks

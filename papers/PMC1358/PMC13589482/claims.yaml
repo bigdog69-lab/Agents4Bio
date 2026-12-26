@@ -1,0 +1,546 @@
+schema_version: '0.4'
+paper_id: PMC13589482
+claims:
+- claim_id: PMC13589482.c01
+  subject:
+    kind: measured_outcome
+    label: Predominance of T and natural killer cells among leukocytes
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: Urothelial carcinoma
+    id: MONDO:0040679
+  direction: present
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: T and natural killer (NK)
+    sentence_sha256: 693ec11cbb478e820ada23cbacf9c9f5a3ac17ce320e437a28a4e52e3c402e8d
+  significance: not_tested
+- claim_id: PMC13589482.c02
+  subject:
+    kind: measured_outcome
+    label: Pretreatment CD8 T cell cytotoxicity signature
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E-F
+    short_anchor: Notably, CD8+ T cells from
+    sentence_sha256: 77c383ea30a2ece8b49ef8ffbb7bc43c79ea479f652d9ac09635d257c13c673c
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: Three responders and five nonresponders.
+- claim_id: PMC13589482.c03
+  subject:
+    kind: rna
+    label: GZMA
+    id: ENSG00000145649
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: CD8 T cell transcripts. Descriptive direction from the violin distributions, without a gene-specific statistical test.
+- claim_id: PMC13589482.c04
+  subject:
+    kind: rna
+    label: GZMK
+    id: ENSG00000113088
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: CD8 T cell transcripts. Descriptive direction from the violin distributions, without a gene-specific statistical test.
+- claim_id: PMC13589482.c05
+  subject:
+    kind: rna
+    label: NKG7
+    id: ENSG00000105374
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - t
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: CD8 T cell transcripts. Descriptive direction from the violin distributions, without a gene-specific statistical test.
+- claim_id: PMC13589482.c06
+  subject:
+    kind: measured_outcome
+    label: Malignant epithelial cluster 4 representation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tum
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G-H
+    short_anchor: Re-clustering identified nine tumor sub-clusters,
+    sentence_sha256: d06887cf2e2fc00bc0d70a12d21ba5a31f1b715c853ad3327128c5975501cfa2
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+- claim_id: PMC13589482.c07
+  subject:
+    kind: measured_outcome
+    label: Malignant epithelial cluster 7 representation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tum
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G-H
+    short_anchor: Re-clustering identified nine tumor sub-clusters,
+    sentence_sha256: d06887cf2e2fc00bc0d70a12d21ba5a31f1b715c853ad3327128c5975501cfa2
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+- claim_id: PMC13589482.c08
+  subject:
+    kind: measured_outcome
+    label: Malignant epithelial cluster 9 representation
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tum
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G-H
+    short_anchor: Re-clustering identified nine tumor sub-clusters,
+    sentence_sha256: d06887cf2e2fc00bc0d70a12d21ba5a31f1b715c853ad3327128c5975501cfa2
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+- claim_id: PMC13589482.c09
+  subject:
+    kind: rna
+    label: ACTG1
+    id: ENSG00000184009
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tum
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: Differential expression analysis between R
+    sentence_sha256: 173f208fc530aba21a68900af7c489352d3592447464cc960fc5ea85c91c4d94
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+- claim_id: PMC13589482.c10
+  subject:
+    kind: rna
+    label: ACTN4
+    id: ENSG00000130402
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tum
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: Differential expression analysis between R
+    sentence_sha256: 173f208fc530aba21a68900af7c489352d3592447464cc960fc5ea85c91c4d94
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+- claim_id: PMC13589482.c11
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: uc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tum
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    short_anchor: Among these, CFL1 emerged as
+    sentence_sha256: a98bbe1e3cf19a71bcd54aee46bfaf692d2c8e7d4609ce326a035628f313b47f
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c12
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Clinical response
+  direction: increase
+  context_id: bc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1K
+    short_anchor: Tumor-intrinsic CFL1 expression was significantly
+    sentence_sha256: d39cc10a039c9bcec109aaf31678edcef1f1f1ae730da6e6978bc2a68fdc5220
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c13
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Pathological complete response
+  direction: increase
+  context_id: mmr
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mmr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1L
+    short_anchor: Tumor-intrinsic CFL1 expression was significantly
+    sentence_sha256: d39cc10a039c9bcec109aaf31678edcef1f1f1ae730da6e6978bc2a68fdc5220
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: No pathological complete response
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c14
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Early response
+  direction: increase
+  context_id: pr
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - pr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1M
+    short_anchor: Tumor-intrinsic CFL1 expression was significantly
+    sentence_sha256: d39cc10a039c9bcec109aaf31678edcef1f1f1ae730da6e6978bc2a68fdc5220
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Late progression
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c15
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Complete response
+  direction: increase
+  context_id: crc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - crc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1N
+    short_anchor: Tumor-intrinsic CFL1 expression was significantly
+    sentence_sha256: d39cc10a039c9bcec109aaf31678edcef1f1f1ae730da6e6978bc2a68fdc5220
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Nonresponders
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c16
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-treatment complete responders
+  direction: decrease
+  context_id: crc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - crc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1N
+    short_anchor: Intriguingly, longitudinal analysis of the
+    sentence_sha256: be5c1aa4f2e19e5a704ac5b7a6ba250a4f1431577f2e93bf258bbc834f101559
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment complete responders
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c17
+  subject:
+    kind: rna
+    label: CFL1
+    id: ENSG00000172757
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Post-treatment samples
+  direction: decrease
+  context_id: mel
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mel
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1O
+    short_anchor: Intriguingly, longitudinal analysis of the
+    sentence_sha256: be5c1aa4f2e19e5a704ac5b7a6ba250a4f1431577f2e93bf258bbc834f101559
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Pretreatment samples
+  notes: Malignant cell expression. The plotted P value does not establish independent subject-level replication.
+- claim_id: PMC13589482.c18
+  subject:
+    kind: measured_outcome
+    label: Tumor center CD8 T cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High tumor CFL1
+  direction: increase
+  context_id: tissue
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tissue
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: This correlation was validated in
+    sentence_sha256: a8d4dafee210d6afea4f297e5a85bbe5a1eef3680529107e21dd28d2930f9cef
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Intermediate tumor CFL1
+- claim_id: PMC13589482.c19
+  subject:
+    kind: measured_outcome
+    label: Invasive margin CD8 T cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High tumor CFL1
+  direction: increase
+  context_id: tissue
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tissue
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: This correlation was validated in
+    sentence_sha256: a8d4dafee210d6afea4f297e5a85bbe5a1eef3680529107e21dd28d2930f9cef
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Intermediate tumor CFL1
