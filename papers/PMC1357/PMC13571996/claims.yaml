@@ -1,0 +1,1068 @@
+schema_version: '0.4'
+paper_id: PMC13571996
+claims:
+- claim_id: PMC13571996.c01
+  subject:
+    kind: measured_outcome
+    label: motor clinical score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: decrease
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: These mice developed progressive motor
+    sentence_sha256: 58cbae6c498a2cc9f0382e93b1491dc03ef9a38b508c13efdedae37a842b1918
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: from 8 months
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Overall repeated-measures test.
+- claim_id: PMC13571996.c02
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: decrease
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Mixed-effects model, p < 0.0001;
+    sentence_sha256: bab5f6aab1da4387a8a319589e069f9f22bc7ef5314b4fae3ee2a9d196a453cd
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: months 5 through 12
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Longitudinal model. Pairwise stars appear at months 11 and 12.
+- claim_id: PMC13571996.c03
+  subject:
+    kind: measured_outcome
+    label: thermal response latency
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: 'null'
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Although sensory impairment could not
+    sentence_sha256: 12a8fa031540abd46ffca488712a3f3047f9da970135288269e2d3eaa002e54b
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: months 5 through 12
+  notes: A sensory deficit below assay sensitivity remains possible.
+- claim_id: PMC13571996.c04
+  subject:
+    kind: measured_outcome
+    label: ventral root axon count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: decrease
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: A significant reduction in axon
+    sentence_sha256: 9d0169d868ea5fd566ab30ee9ba3982bb01ab59e20af206435407133d11f85f8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Post hoc comparison.
+- claim_id: PMC13571996.c05
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive motor neuron count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: decrease
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    short_anchor: A significant reduction in the
+    sentence_sha256: 1a75e8930b847461cd12969c7a948b02c1ca664a87c3cf34bf99ad39daae6825
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Post hoc comparison.
+- claim_id: PMC13571996.c06
+  subject:
+    kind: measured_outcome
+    label: GFAP-positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: increase
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    short_anchor: A significant increase in the
+    sentence_sha256: ead872952e52662a2723f50a3def00deab6288e65774a3df08f74a661fdf2124
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Post hoc comparison.
+- claim_id: PMC13571996.c07
+  subject:
+    kind: measured_outcome
+    label: Iba1-positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: TFG mutant mice
+  direction: increase
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    short_anchor: A significant increase in the
+    sentence_sha256: e16ee6ac12717bd4e5161921441caa883d380a8e960ccb7b46fe1d32ba4dbdac
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Post hoc comparison.
+- claim_id: PMC13571996.c08
+  subject:
+    kind: measured_outcome
+    label: age at peak body weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Kaplan-Meier analysis showed that a
+    sentence_sha256: 836036118541bcd4f52618b769a5c2c5b26d26dd9dd908ad79f4884d5173703c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+  reported_stats:
+    mean_days: 119.5
+    se_days: 8.9
+    reference_days: 113.9
+    reference_se_days: 9.9
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Peak body weight was the disease-onset measure.
+- claim_id: PMC13571996.c09
+  subject:
+    kind: measured_outcome
+    label: age at survival endpoint
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Kaplan-Meier analysis demonstrated that AAV-mediated
+    sentence_sha256: 732f86b4124edcf880bdc2850d12cb2f7aea6b9f225ba8a33a0a9ed0cf3bc692
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+  reported_stats:
+    mean_days: 421.1
+    se_days: 6.8
+    reference_days: 393.2
+    reference_se_days: 7.7
+    p_value:
+      relation: below
+      value: 0.05
+  notes: One gastrointestinal death in each arm was excluded.
+- claim_id: PMC13571996.c10
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: surv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Latency to fall, calculated as
+    sentence_sha256: aceac8f20dbe2ddb253237b4464e9196687532edf539626aef74e2a26080af49
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13571996.c11
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive motor neuron count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: decrease
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: The number of ChAT-positive motor
+    sentence_sha256: f26c111d5c71c5cf0a8b597ed25c579b56e1060bdee46c7bf72238d380d95d0d
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months per quantitative legend
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Text places the pathology at 11 months.
+- claim_id: PMC13571996.c12
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive motor neuron count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: A significant increase in the
+    sentence_sha256: b54e61a71e75e593a6036e49508b8d8aa2666df9bc758e998bbcac8036be78ce
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 9 months per quantitative legend
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Text places the pathology at 11 months.
+- claim_id: PMC13571996.c13
+  subject:
+    kind: measured_outcome
+    label: ventral root axon count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: decrease
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    short_anchor: Consistent with motor neuron degeneration,
+    sentence_sha256: 390d03cf9bd04213b3d81dfb1b6d5ef307788381b883b1581cd60d50f20d2a0b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c14
+  subject:
+    kind: measured_outcome
+    label: ventral root axon count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    short_anchor: Consistent with motor neuron degeneration,
+    sentence_sha256: 390d03cf9bd04213b3d81dfb1b6d5ef307788381b883b1581cd60d50f20d2a0b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c15
+  subject:
+    kind: measured_outcome
+    label: GFAP-positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: increase
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    short_anchor: In addition, HMSN-P mice displayed
+    sentence_sha256: 817d9f3695005fd7b50a095dba5f2ffd90f0ff73281d30e368fe8506de288a3a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months per quantitative legend
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Text places the pathology at 11 months.
+- claim_id: PMC13571996.c16
+  subject:
+    kind: measured_outcome
+    label: GFAP-positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: decrease
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    short_anchor: In addition, HMSN-P mice displayed
+    sentence_sha256: 817d9f3695005fd7b50a095dba5f2ffd90f0ff73281d30e368fe8506de288a3a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 9 months per quantitative legend
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Text places the pathology at 11 months.
+- claim_id: PMC13571996.c17
+  subject:
+    kind: measured_outcome
+    label: Iba1-positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: increase
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+    short_anchor: In addition, HMSN-P mice displayed
+    sentence_sha256: 817d9f3695005fd7b50a095dba5f2ffd90f0ff73281d30e368fe8506de288a3a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 9 months per quantitative legend
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Text places the pathology at 11 months.
+- claim_id: PMC13571996.c18
+  subject:
+    kind: measured_outcome
+    label: Iba1-positive area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: decrease
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+    short_anchor: In addition, HMSN-P mice displayed
+    sentence_sha256: 817d9f3695005fd7b50a095dba5f2ffd90f0ff73281d30e368fe8506de288a3a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 9 months per quantitative legend
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  notes: Text places the pathology at 11 months.
+- claim_id: PMC13571996.c19
+  subject:
+    kind: measured_outcome
+    label: axon count at 4 to 6 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: decrease
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c20
+  subject:
+    kind: measured_outcome
+    label: axon count at 4 to 6 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c21
+  subject:
+    kind: measured_outcome
+    label: axon count at 6 to 8 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: decrease
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c22
+  subject:
+    kind: measured_outcome
+    label: axon count at 6 to 8 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c23
+  subject:
+    kind: measured_outcome
+    label: axon count at 8 to 10 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: decrease
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c24
+  subject:
+    kind: measured_outcome
+    label: axon count at 8 to 10 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: increase
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c25
+  subject:
+    kind: measured_outcome
+    label: axon count at 10 to 12 micrometer caliber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: decrease
+  context_id: root
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    short_anchor: (H) Size distribution of axon
+    sentence_sha256: baba8a84d667dfd8493bfc938917aa8a2c5752e76eb381ad1b4f1efed77eb4fa
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: nontransgenic littermates
+    time:
+      label: 11 months
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13571996.c26
+  subject:
+    kind: measured_outcome
+    label: motor neuron TFG accumulation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: 'null'
+  context_id: spine
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S8
+    short_anchor: Accumulation of TFG protein in
+    sentence_sha256: 2cee6fff1f7b6106b2d8694ea481c16eafd7997edbeeb5c9ae9990f47e9c6720
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+- claim_id: PMC13571996.c27
+  subject:
+    kind: measured_outcome
+    label: neuronal TFG puncta per area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: Immunohistochemical analyses revealed prominent accumulation
+    sentence_sha256: 225bbea9199ce49298e46e3db4f844eb68edef5b1c2649dfda3307912aed6605
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy organoids
+    time:
+      label: day 150
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13571996.c28
+  subject:
+    kind: measured_outcome
+    label: neuronal TFG puncta per area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: AAV-mediated base-editing treatment significantly reduced
+    sentence_sha256: 139db8f96a98b9dd4abe8f5ea1e2fa76170f5100379104e33b30ab0178ba7431
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: day 150
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13571996.c29
+  subject:
+    kind: measured_outcome
+    label: neurons positive for cleaved caspase 3
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle HMSN-P
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J
+    short_anchor: Furthermore, HMSN-P patient organoids exhibited
+    sentence_sha256: 47091b8aa50a50c9d640252fafcc663b969c75d718a9feea81cb6f1982b72b7e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy organoids
+    time:
+      label: day 150
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13571996.c30
+  subject:
+    kind: measured_outcome
+    label: neurons positive for cleaved caspase 3
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HMSN-P
+  direction: decrease
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6J
+    short_anchor: AAV-mediated base-editing treatment significantly decreased
+    sentence_sha256: b1382dde5377d43d0efa28d7cdbcd69677b51fae0b7b064d00b503fee20fee06
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle HMSN-P
+    time:
+      label: day 150
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC13571996.c31
+  subject:
+    kind: measured_outcome
+    label: muscular TFG aggregation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: HMSN-P organoids
+  direction: increase
+  context_id: org
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: Increased TFG aggregation was also
+    sentence_sha256: 543b3e8fcfe351b2effa7f96e6961ba90deec4102084cfcfa30fce51e956b059
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy organoids
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13571996.c11
+  - PMC13571996.c12
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4F
+    short_anchor: To assess motor neuron pathology
+    sentence_sha256: 56f2cd038ae3d2641b13847b26379ebd49bd2cd5e729b59db9651829697a6017
+  - locator:
+      section: Figure 4 legend
+      figure_or_table: Figure 4F
+    short_anchor: (F) Quantification of the number
+    sentence_sha256: 70fffaae899acb89e6c1d37938be32d53048d04ad424936ec8fa9846d6a0cfe7
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC13571996.c15
+  - PMC13571996.c16
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4J
+    short_anchor: To assess motor neuron pathology
+    sentence_sha256: 56f2cd038ae3d2641b13847b26379ebd49bd2cd5e729b59db9651829697a6017
+  - locator:
+      section: Figure 4 legend
+      figure_or_table: Figure 4J
+    short_anchor: (J) Quantification of the area
+    sentence_sha256: 0bbe3090b92612c2983ff7857bffe8ce30571f88f6e70f245944afe7e518589a
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC13571996.c16
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4J
+    short_anchor: In addition, HMSN-P mice displayed
+    sentence_sha256: 817d9f3695005fd7b50a095dba5f2ffd90f0ff73281d30e368fe8506de288a3a
+  - locator:
+      section: Figure 4 legend
+      figure_or_table: Figure 4J
+    short_anchor: A significant increase in the
+    sentence_sha256: ef4a16c9cb601636ec2dee848a1df796b85754f12a83ee5144fe381e7ab8fd67
+- discrepancy_id: d04
+  kind: within_paper
+  claim_ids:
+  - PMC13571996.c17
+  - PMC13571996.c18
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4L
+    short_anchor: To assess motor neuron pathology
+    sentence_sha256: 56f2cd038ae3d2641b13847b26379ebd49bd2cd5e729b59db9651829697a6017
+  - locator:
+      section: Figure 4 legend
+      figure_or_table: Figure 4L
+    short_anchor: (L) Quantification of the area
+    sentence_sha256: cf75d0cc99c3bbec94328fd5bd35b28177d4112a4f52ba9a4b99df68c5d83f6f
+- discrepancy_id: d05
+  kind: within_paper
+  claim_ids:
+  - PMC13571996.c18
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4L
+    short_anchor: In addition, HMSN-P mice displayed
+    sentence_sha256: 817d9f3695005fd7b50a095dba5f2ffd90f0ff73281d30e368fe8506de288a3a
+  - locator:
+      section: Figure 4 legend
+      figure_or_table: Figure 4L
+    short_anchor: A significant increase in the
+    sentence_sha256: 46b949bd2ddea81de0755039ecabfeaaa8f1dda5e964ec8f565ba373752fefda

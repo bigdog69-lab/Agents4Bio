@@ -1,0 +1,494 @@
+schema_version: '0.4'
+paper_id: PMC13347825
+claims:
+- claim_id: PMC13347825.c01
+  subject:
+    kind: measured_outcome
+    label: UXS1 mRNA abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: hepatocellular carcinoma
+    id: MONDO:0007256
+  direction: increase
+  context_id: second
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 883022bd3bec78c18abff6c9d697291daa045fa9c5c36975a613753c0a58170a
+    short_anchor: mRNA)/protein levels
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacent nonmalignant tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13347825.c02
+  subject:
+    kind: measured_outcome
+    label: UXS1 mRNA abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: hepatocellular carcinoma
+    id: MONDO:0007256
+  direction: increase
+  context_id: tcga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: 883022bd3bec78c18abff6c9d697291daa045fa9c5c36975a613753c0a58170a
+    short_anchor: mRNA)/protein levels
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.2e-07
+- claim_id: PMC13347825.c03
+  subject:
+    kind: measured_outcome
+    label: UXS1 protein abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: hepatocellular carcinoma
+    id: MONDO:0007256
+  direction: increase
+  context_id: cptac
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: 883022bd3bec78c18abff6c9d697291daa045fa9c5c36975a613753c0a58170a
+    short_anchor: mRNA)/protein levels
+  comparison:
+    type: two_group
+    comparator:
+      label: normal liver
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13347825.c04
+  subject:
+    kind: measured_outcome
+    label: UXS1 protein abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: hepatocellular carcinoma
+    id: MONDO:0007256
+  direction: increase
+  context_id: third
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    sentence_sha256: 883022bd3bec78c18abff6c9d697291daa045fa9c5c36975a613753c0a58170a
+    short_anchor: mRNA)/protein levels
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacent nonmalignant tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0067
+  notes: Panel-specific probability used. This exceeds the narrative blanket bound of 0.001.
+- claim_id: PMC13347825.c05
+  subject:
+    kind: measured_outcome
+    label: overall survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high UXS1 expression
+  direction: decrease
+  context_id: surv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: ccbd551293687eca8b1f1754c12e67896e4f1742ae43bdd5898885ef6b8a8e77
+    short_anchor: shortened median overall survival
+  comparison:
+    type: survival
+    comparator:
+      label: low UXS1 expression
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.027
+  notes: Median split. The curve does not establish independent prognostic value.
+- claim_id: PMC13347825.c06
+  subject:
+    kind: measured_outcome
+    label: progression-free survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high UXS1 expression
+  direction: decrease
+  context_id: surv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    sentence_sha256: ccbd551293687eca8b1f1754c12e67896e4f1742ae43bdd5898885ef6b8a8e77
+    short_anchor: shortened median overall survival
+  comparison:
+    type: survival
+    comparator:
+      label: low UXS1 expression
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0117
+  notes: Median split. The curve does not establish independent prognostic value.
+- claim_id: PMC13347825.c07
+  subject:
+    kind: measured_outcome
+    label: frequency of tumors at least 5 cm
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high UXS1 expression
+  direction: increase
+  context_id: third
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cb714ce494dfcfa44ebefaf848608d6b3863773dc7559a3645ef3b2bdf4a4504
+    short_anchor: tumor number
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: low UXS1 expression
+  significance: significant
+  reported_stats:
+    p_value: 0.005
+- claim_id: PMC13347825.c08
+  subject:
+    kind: measured_outcome
+    label: frequency of vascular invasion
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: high UXS1 expression
+  direction: increase
+  context_id: third
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cb714ce494dfcfa44ebefaf848608d6b3863773dc7559a3645ef3b2bdf4a4504
+    short_anchor: tumor number
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: low UXS1 expression
+  significance: significant
+  reported_stats:
+    p_value: 0.009
+- claim_id: PMC13347825.c09
+  subject:
+    kind: measured_outcome
+    label: tumor multiplicity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: high UXS1 expression
+  direction: 'null'
+  context_id: third
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cb714ce494dfcfa44ebefaf848608d6b3863773dc7559a3645ef3b2bdf4a4504
+    short_anchor: tumor number
+    figure_or_table: Table 1
+  comparison:
+    type: two_group
+    comparator:
+      label: low UXS1 expression
+  significance: not_significant
+  reported_stats:
+    p_value: 0.747
+- claim_id: PMC13347825.c10
+  subject:
+    kind: measured_outcome
+    label: UXS1 copy number alterations
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: hepatocellular carcinoma
+    id: MONDO:0007256
+  direction: present
+  context_id: third
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 65f85213f63ab9aa7f9ea8f5a28ba212f155c37871f0eb417e6fd2cc42e14ce6
+    short_anchor: 54% of samples
+  significance: not_tested
+  notes: Gains in 54% and losses in 19% of samples.
+- claim_id: PMC13347825.c11
+  subject:
+    kind: measured_outcome
+    label: UXS1 mRNA abundance
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: UXS1 copy number
+  direction: increase
+  context_id: tcga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: adfbe50f66df810da5203a1569e3cad55961f0855463f5ed1016ecc5d04f0fb8
+    short_anchor: positive correlation
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 2.6e-07
+  notes: Spearman coefficient 0.29.
+- claim_id: PMC13347825.c12
+  subject:
+    kind: measured_outcome
+    label: UXS1 mRNA abundance
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: UXS1 DNA methylation
+  direction: decrease
+  context_id: tcga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 742f713724f5430547697d667c6b97cd072c7322338bbe30c3e86c902dd0ff43
+    short_anchor: significant inverse correlation
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 2.5e-08
+  notes: Spearman coefficient -0.29.
+- claim_id: PMC13347825.c13
+  subject:
+    kind: measured_outcome
+    label: overall survival time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: low UXS1 methylation
+  direction: decrease
+  context_id: tcga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 50b9193de5dbff23654c64897a4711ea685b37e27f36ef824933c42acc5b5ecd
+    short_anchor: associated with reduced OS
+  comparison:
+    type: survival
+    comparator:
+      label: high UXS1 methylation
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0028
+- claim_id: PMC13347825.c14
+  subject:
+    kind: measured_outcome
+    label: UXS1 promoter methylation
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: UXS1 mRNA abundance
+  direction: decrease
+  context_id: fourth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 50b9193de5dbff23654c64897a4711ea685b37e27f36ef824933c42acc5b5ecd
+    short_anchor: associated with reduced OS
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.04
+  notes: Panel reports R squared of 0.08.
+- claim_id: PMC13347825.c15
+  subject:
+    kind: measured_outcome
+    label: UXS1 promoter methylation
+  predicate: differs_between
+  object:
+    kind: disease
+    label: hepatocellular carcinoma
+    id: MONDO:0007256
+  direction: decrease
+  context_id: fourth
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: 18162d1d3750962ec8c2eb7b1e49f120676094ff7954a469e604ceb4c1dae4d2
+    short_anchor: in HCC versus normal
+  comparison:
+    type: two_group
+    comparator:
+      label: adjacent nonmalignant tissue
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC13347825.c16
+  subject:
+    kind: measured_outcome
+    label: proportion of stage III or IV disease
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: UXS1 gain with low methylation
+  direction: increase
+  context_id: tcga
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Discussion
+    figure_or_table: Figure 2G
+    sentence_sha256: e02ca87010ec914475b64c6c6941e88813aeebf06d61645b630e3b71b23317eb
+    short_anchor: advanced tumor stages
+  comparison:
+    type: two_group
+    comparator:
+      label: UXS1 loss with high methylation
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0228
+- claim_id: PMC13347825.c17
+  subject:
+    kind: measured_outcome
+    label: concurrent UXS1 gain and low methylation
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: overall survival time
+  direction: 'null'
+  context_id: tcga
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Discussion
+    sentence_sha256: 69809fe77e0889372e4dd324761e860c05a4f20ce5e5f33faaf2a4494dc73f22
+    short_anchor: independently predict worse OS
+  comparison:
+    type: continuous
+  significance: not_significant
+  notes: Authors report no independent survival prediction without a numerical test here.

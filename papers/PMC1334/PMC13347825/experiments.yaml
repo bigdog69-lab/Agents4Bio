@@ -1,0 +1,207 @@
+schema_version: '0.4'
+paper_id: PMC13347825
+models: []
+contexts:
+- context_id: second
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: cohort 2, paired specimens
+- context_id: third
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: cohort 3, paired specimens
+- context_id: fourth
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: cohort 4, paired specimens
+- context_id: tcga
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: TCGA-LIHC
+- context_id: cptac
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: CPTAC-LIHC
+- context_id: surv
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: cohort 3, follow-up
+experiments:
+- experiment_id: e01
+  locator: Figure 1D
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: second
+  reported_n: 130
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1E
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e03
+  locator: Figure 1F
+  assay: OBI:0000470
+  design: in_silico_reanalysis
+  context_id: cptac
+  reported_n: 165 as labeled in panel
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: CPTAC-LIHC
+- experiment_id: e04
+  locator: Figure 1G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: third
+  reported_n: 130
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1H
+  assay: OBI:0000699
+  design: retrospective_cohort
+  context_id: surv
+  reported_n: 130
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1I
+  assay: OBI:0000699
+  design: retrospective_cohort
+  context_id: surv
+  reported_n: 130
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Table 1
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: third
+  reported_n: 88
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2A
+  assay: UNRESOLVED:copy number profiling
+  design: cross_sectional
+  context_id: third
+  reported_n: 130
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2B
+  assay: UNRESOLVED:Spearman correlation
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e10
+  locator: Figure 2C
+  assay: UNRESOLVED:Spearman correlation
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e11
+  locator: Figure 2D
+  assay: OBI:0000699
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: 186
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e12
+  locator: Figure 2E
+  assay: UNRESOLVED:methylation analysis
+  design: cross_sectional
+  context_id: fourth
+  reported_n: 50
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2F
+  assay: UNRESOLVED:methylation analysis
+  design: cross_sectional
+  context_id: fourth
+  reported_n: 50
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 2G
+  assay: UNRESOLVED:tumor staging
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: 195
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e15
+  locator: Discussion, TCGA-LIHC
+  assay: OBI:0000699
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC

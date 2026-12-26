@@ -1,0 +1,101 @@
+schema_version: '0.4'
+paper_id: PMC13381860
+models: []
+contexts:
+- context_id: tcga
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: aggregate TCGA-LIHC
+- context_id: local
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: liver cancer tissue cohort
+- context_id: response
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: pretreatment tissue and subsequent radiotherapy outcomes
+experiments:
+- experiment_id: e01
+  locator: Figure S2I
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e02
+  locator: Figure S3D
+  assay: OBI:0001177
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e03
+  locator: Figure S3I-J
+  assay: UNRESOLVED:genomic instability profiling
+  design: in_silico_reanalysis
+  context_id: tcga
+  reported_n: not reported for this comparison
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: TCGA-LIHC
+- experiment_id: e04
+  locator: Figure S2G-H
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: local
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4I-K
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: local
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 6B
+  assay: OBI:0001986
+  design: retrospective_cohort
+  context_id: response
+  reported_n: 13 per group
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure S10B
+  assay: OBI:0001986
+  design: retrospective_cohort
+  context_id: response
+  reported_n: 26
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

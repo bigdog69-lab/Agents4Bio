@@ -1,0 +1,792 @@
+schema_version: '0.4'
+paper_id: PMC13647017
+claims:
+- claim_id: PMC13647017.c01
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: increase
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ihc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: PRTN3 showed significantly higher expression
+    sentence_sha256: 09b31acf487d0dcf65879d0a2b35f25f354ce23e425a2e5ab4153f082fa6fe78
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0003
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Paired adjacent tissue
+- claim_id: PMC13647017.c02
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tumor KRAS mutation
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ihc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Surprisingly, IHC staining results showed
+    sentence_sha256: 76b8fba781ad379dcbd6b4753fd9da4d1c90dd0c095a02509a14175ccc729745
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild type
+  notes: Twelve mutant and eight wild-type samples.
+- claim_id: PMC13647017.c03
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Lung adenocarcinoma
+    id: MONDO:0005061
+  direction: increase
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - wb
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: 2e4e3398865b6d01768a3b54895b6f3389a30450cc38eee15ed986050f63e4af
+  significance: not_reported
+  reported_stats:
+    event_count: 6
+  comparison:
+    type: two_group
+    comparator:
+      label: Paired adjacent tissue
+  notes: Six of the eight paired comparisons in the mutant group showed higher protein levels in tumor.
+- claim_id: PMC13647017.c04
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Tumor KRAS mutation
+  direction: increase
+  context_id: re
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - geo
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: The results showed that KRAS
+    sentence_sha256: faa1c5e07ad6faa06616cf855ff0e13ce07b7f73ec69da2a057df4b07082b12e
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: KRAS wild type
+  notes: Twenty-two mutant tumors compared with thirty-six wild type. Numeric criterion from the legend.
+- claim_id: PMC13647017.c05
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: H460
+    id: CVCL_0459
+  direction: increase
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hblot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: e5bdb032f148d2fd9511eb8eb0d8f476bc5b864ef170e00f5464e66354982c93
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: BEAS-2B
+- claim_id: PMC13647017.c06
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: H460
+    id: CVCL_0459
+  direction: increase
+  context_id: h
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - hrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: e5bdb032f148d2fd9511eb8eb0d8f476bc5b864ef170e00f5464e66354982c93
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: BEAS-2B
+- claim_id: PMC13647017.c07
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: A549
+    id: CVCL_0023
+  direction: increase
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ablot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: e5bdb032f148d2fd9511eb8eb0d8f476bc5b864ef170e00f5464e66354982c93
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: BEAS-2B
+- claim_id: PMC13647017.c08
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: A549
+    id: CVCL_0023
+  direction: increase
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - ablot
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: e5bdb032f148d2fd9511eb8eb0d8f476bc5b864ef170e00f5464e66354982c93
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: H1299
+- claim_id: PMC13647017.c09
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: A549
+    id: CVCL_0023
+  direction: increase
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: e5bdb032f148d2fd9511eb8eb0d8f476bc5b864ef170e00f5464e66354982c93
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: BEAS-2B
+- claim_id: PMC13647017.c10
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: A549
+    id: CVCL_0023
+  direction: increase
+  context_id: a
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Elevated expression of PRTN3 in
+    sentence_sha256: e5bdb032f148d2fd9511eb8eb0d8f476bc5b864ef170e00f5464e66354982c93
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: H1299
+- claim_id: PMC13647017.c11
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: differs_between
+  object:
+    kind: cell_line
+    label: H1299
+    id: CVCL_0060
+  direction: increase
+  context_id: b
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - brna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Compared with normal lung cells,
+    sentence_sha256: 4d29ffda23b587c02b7f906c0208cd407a767488e6d3340db3f3c9cbeca0f58d
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: BEAS-2B
+- claim_id: PMC13647017.c12
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: positively_associated_with
+  object:
+    kind: protein
+    label: MYC
+    id: ENSG00000136997
+  direction: increase
+  context_id: t
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - myc
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    short_anchor: Additionally, we found a good
+    sentence_sha256: 18a6ec4d647b44c32a4dcb0c939b0e2ed9d43e6ab3c7c39aceb1b4e524c83a2e
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Tissue staining scores for KRAS mutant tumors, r = 0.883.
+- claim_id: PMC13647017.c13
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2F-G
+    short_anchor: Combined imaging and quantitative analysis
+    sentence_sha256: d6b64635bc4e42040dfde6c1ff2a800a7eb408fff76951b2260f44b933a98ec0
+  significance: not_tested
+- claim_id: PMC13647017.c14
+  subject:
+    kind: protein
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Macrophage
+    id: CL:0000235
+  direction: present
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2F-G
+    short_anchor: Combined imaging and quantitative analysis
+    sentence_sha256: d6b64635bc4e42040dfde6c1ff2a800a7eb408fff76951b2260f44b933a98ec0
+  significance: not_tested
+- claim_id: PMC13647017.c15
+  subject:
+    kind: measured_outcome
+    label: PRTN3-positive cell count
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: Malignant cell
+    id: CL:0001064
+  direction: increase
+  context_id: t
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - loc
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S2F-G
+    short_anchor: Combined imaging and quantitative analysis
+    sentence_sha256: d6b64635bc4e42040dfde6c1ff2a800a7eb408fff76951b2260f44b933a98ec0
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Macrophages
+- claim_id: PMC13647017.c16
+  subject:
+    kind: measured_outcome
+    label: Overall survival
+    id: EFO:0000638
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: High PRTN3 expression
+  direction: decrease
+  context_id: re
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - surv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: Besides, analysis of The Cancer
+    sentence_sha256: 1b19abc028b4eb454f743f3077b1e1d3e332004b245b4e984928550ca6cad542
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.004
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: Low PRTN3 expression
+  notes: High group n=153. Low group n=347.
+- claim_id: PMC13647017.c17
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Monocyte estimated fraction
+  direction: increase
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c18
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Activated dendritic cell estimated fraction
+  direction: increase
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c19
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Resting mast cell estimated fraction
+  direction: increase
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c20
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: M2 macrophage estimated fraction
+  direction: increase
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c21
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Activated NK cell estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: In the TCGA database, PRTN3
+    sentence_sha256: ff8c65082b0bd59b18e4eb8432879d5efac9438c9abacc16ca454c00ee11a7e1
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c22
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Activated memory CD4 T cell estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c23
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Gamma delta T cell estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c24
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Naive B cell estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c25
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Plasma cell estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c26
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: CD8 T cell estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: In the TCGA database, PRTN3
+    sentence_sha256: ff8c65082b0bd59b18e4eb8432879d5efac9438c9abacc16ca454c00ee11a7e1
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c27
+  subject:
+    kind: rna
+    label: PRTN3
+    id: ENSG00000196415
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: M1 macrophage estimated fraction
+  direction: decrease
+  context_id: re
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: significant
+  comparison:
+    type: continuous
+  notes: Bulk transcriptome estimate. Displayed significance scale below 0.05.
+- claim_id: PMC13647017.c28
+  subject:
+    kind: gene_set
+    label: PRTN3-low transcriptional profile
+    defined_as: Tumor transcripts ranked by expression contrast between PRTN3 strata
+  predicate: enriched_in
+  object:
+    kind: pathway_or_process
+    label: Apoptotic process
+    id: GO:0006915
+  direction: present
+  context_id: re
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sig
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Moreover, we observed that T
+    sentence_sha256: 6eee25aa3c80f4cdcbdbc9be1a23c8ebc352ee85cdce6f57b1d3affbe3a01057
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.041
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: PRTN3-high tumors
+discrepancies:
+- discrepancy_id: PMC13647017.d01
+  kind: within_paper
+  statements:
+  - short_anchor: (D) PRTN3 mRNA expression in
+    sentence_sha256: a370457990506611968be2d1f1e19f079617339864d79f082ddec516af28718a
+    locator:
+      section: Results
+      figure_or_table: Figure 1D
+  - quote: Two stars are visible in the plot whereas the numeric criterion in the caption corresponds to the three-star category.
+    read_from_figure: true
+    locator:
+      section: Results
+      figure_or_table: Figure 1D
+  claim_ids:
+  - PMC13647017.c04

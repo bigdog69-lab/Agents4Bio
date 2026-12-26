@@ -1,0 +1,1354 @@
+schema_version: '0.4'
+paper_id: PMC13561862
+models:
+- model_id: single
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Tet1
+      id: ENSMUSG00000047146
+  delivery:
+    mode: systemic
+  models_disease: []
+- model_id: triple
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Tet1
+      id: ENSMUSG00000047146
+  - action: knockout
+    entity:
+      kind: gene
+      label: Tet2
+      id: ENSMUSG00000040943
+  - action: knockout
+    entity:
+      kind: gene
+      label: Tet3
+      id: ENSMUSG00000034832
+  delivery:
+    mode: systemic
+  models_disease: []
+contexts:
+- context_id: singleAON
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: anterior olfactory nucleus
+    id: UBERON:0002266
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleAON
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: anterior olfactory nucleus
+    id: UBERON:0002266
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleBFb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: basal forebrain
+    id: UBERON:0002743
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleBFb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: basal forebrain
+    id: UBERON:0002743
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleCb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebellum
+    id: UBERON:0002037
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleCb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebellum
+    id: UBERON:0002037
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singlecc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: corpus callosum
+    id: UBERON:0002336
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: triplecc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: corpus callosum
+    id: UBERON:0002336
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleCPu
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: dorsal striatum
+    id: UBERON:0005382
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleCPu
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: dorsal striatum
+    id: UBERON:0005382
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleCt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleCt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cerebral cortex
+    id: UBERON:0000956
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singlef
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: fornix
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: triplef
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: fornix
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleHp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleHp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampal formation
+    id: UBERON:0002421
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleHth
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hypothalamus
+    id: UBERON:0001898
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleHth
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hypothalamus
+    id: UBERON:0001898
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleMb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: midbrain
+    id: UBERON:0001891
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleMb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: midbrain
+    id: UBERON:0001891
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleOB
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleOB
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singlePnMd
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: pons and medulla
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: triplePnMd
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: pons and medulla
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleTh
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: dorsal thalamus
+    id: UBERON:0004703
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleTh
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: dorsal thalamus
+    id: UBERON:0004703
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singleVSa
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: ventral striatum
+    id: UBERON:0005403
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: tripleVSa
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: ventral striatum
+    id: UBERON:0005403
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+- context_id: singlewhole
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: single
+- context_id: triplewhole
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 5 weeks at baseline
+  model_id: triple
+experiments:
+- experiment_id: e01
+  locator: Figure 3e
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e02
+  locator: Extended Data Figure 5a
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: triplewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 3e
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e04
+  locator: Extended Data Figure 5a
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: triplewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 3i
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e06
+  locator: Extended Data Figure 5b
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: triplewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleAON
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e08
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleAON
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e09
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleAON
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleBFb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e11
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleBFb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e12
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleBFb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e13
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e14
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleCb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e15
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e16
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlecc
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e17
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: triplecc
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e18
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlecc
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e19
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e20
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleCPu
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e21
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e22
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e23
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e24
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e25
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlef
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e26
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: triplef
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e27
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlef
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e28
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleHp
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e29
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleHp
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e30
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleHp
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e31
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleHth
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e32
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleHth
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e33
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleHth
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e34
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleMb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e35
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleMb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e36
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleMb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e37
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleOB
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e38
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleOB
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e39
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleOB
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e40
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlePnMd
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e41
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: triplePnMd
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e42
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlePnMd
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e43
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleTh
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e44
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleTh
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e45
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleTh
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e46
+  locator: Figure 3h
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleVSa
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e47
+  locator: Extended Data Figure 5d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: tripleVSa
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e48
+  locator: Figure 4d
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleVSa
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e49
+  locator: Supplementary Table 8
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: Supplementary Table 8
+- experiment_id: e50
+  locator: Figure 3j
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e51
+  locator: Figure 3k
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e52
+  locator: Figure 4a
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e53
+  locator: Figure 4a
+  assay: CHMO:0000053
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e54
+  locator: Figure 4e
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e55
+  locator: Figure 4e
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e56
+  locator: Figure 4e
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e57
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e58
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleCt
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e59
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleTh
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e60
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleHth
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e61
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlePnMd
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e62
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleOB
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e63
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleCb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e64
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleMb
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e65
+  locator: Figure 4f
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleHp
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e66
+  locator: Figure 4g
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e67
+  locator: Extended Data Figure 6e
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three plotted biological replicates per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e68
+  locator: Extended Data Figure 6e
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three plotted biological replicates per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e69
+  locator: Extended Data Figure 6e
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three plotted biological replicates per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e70
+  locator: Extended Data Figure 6f
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three plotted biological replicates per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e71
+  locator: Extended Data Figure 6f
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three plotted biological replicates per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e72
+  locator: Extended Data Figure 6f
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three plotted biological replicates per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM7_ESM.xlsx
+- experiment_id: e73
+  locator: Figure 5c
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e74
+  locator: Figure 5d
+  assay: OBI:0003097
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e75
+  locator: Figure 5e
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e76
+  locator: Figure 5e
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e77
+  locator: Figure 5e
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: singlewhole
+  reported_n: three animals per genotype with three technical replicates each
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+- experiment_id: e78
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e79
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e80
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e81
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e82
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e83
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e84
+  locator: Figure 7f
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e85
+  locator: Figure 7f
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e86
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e87
+  locator: Figure 7i
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e88
+  locator: Figure 7h
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e89
+  locator: Figure 7h
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
+- experiment_id: e90
+  locator: Figure 7d-e
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: singleCPu
+  reported_n: three biological replicates per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41556_2026_2038_MOESM6_ESM.xlsx
+  datasets:
+  - dataset_id: GSE274195
+    repository: GEO
+    use: deposited
+    source_kind: repository
+    locatable: true
+    described_as: bulk striatal transcriptomics
