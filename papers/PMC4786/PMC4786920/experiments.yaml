@@ -1,0 +1,98 @@
+schema_version: '0.4'
+paper_id: PMC4786920
+models: []
+contexts:
+- context_id: cells
+  taxon: NCBITaxon:9606
+  model_system: human_primary_ex_vivo
+  cell_type: []
+  anatomy: []
+  sex: not_reported
+  age_or_stage: umbilical cord epithelium
+  strain_or_population: human cord lining epithelial cells
+experiments:
+- experiment_id: r
+  locator: Figure 5a-b
+  assay: OBI:0001177
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+    delivery:
+      mode: in_culture
+- experiment_id: dusp
+  locator: Supplementary Table S4, page 33
+  assay: OBI:0001177
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+    delivery:
+      mode: in_culture
+- experiment_id: rt
+  locator: Figure 5c
+  assay: OBI:0000911
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: two experiments per group, three replicates per sample
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+    delivery:
+      mode: in_culture
+- experiment_id: growth
+  locator: Figure S10
+  assay: UNRESOLVED:MTS proliferation assay
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: six per group, independence unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+    delivery:
+      mode: in_culture
+- experiment_id: paths
+  locator: Figure S9
+  assay: UNRESOLVED:gene set enrichment
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: 90 differentially expressed transcripts
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+    delivery:
+      mode: in_culture

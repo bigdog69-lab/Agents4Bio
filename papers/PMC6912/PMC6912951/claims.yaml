@@ -1,0 +1,233 @@
+schema_version: '0.4'
+paper_id: PMC6912951
+claims:
+- claim_id: PMC6912951.c01
+  subject:
+    kind: measured_outcome
+    label: survival after hemorrhage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: increase
+  context_id: hemo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7b
+    short_anchor: As expected, 0% (zero out
+    sentence_sha256: 0dde80407cca8504152bfad713782546334de0293de051894c96a16b5d9ebb07
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+    time:
+      label: day 7
+  reported_stats:
+    percent: 100
+    reference_percent: 0
+    survivors: 6
+    reference_survivors: 0
+    read_from_figure: true
+  notes: Day 1 survival counts were identical.
+- claim_id: PMC6912951.c02
+  subject:
+    kind: measured_outcome
+    label: survival after hemorrhage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: increase
+  context_id: hemo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7b
+    short_anchor: As expected, 0% (zero out
+    sentence_sha256: 0dde80407cca8504152bfad713782546334de0293de051894c96a16b5d9ebb07
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+    time:
+      label: day 7
+  reported_stats:
+    percent: 100
+    reference_percent: 0
+    survivors: 5
+    reference_survivors: 0
+    read_from_figure: true
+  notes: Day 1 survival counts were identical.
+- claim_id: PMC6912951.c03
+  subject:
+    kind: measured_outcome
+    label: hepatic histological appearance
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: 'null'
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7c
+    short_anchor: Hematoxylin and eosin (H&E) staining
+    sentence_sha256: 2af6f283aec2111a11a381f7400bff25833e242377ccbbcbabac91ac96ef5815
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+- claim_id: PMC6912951.c04
+  subject:
+    kind: measured_outcome
+    label: gross liver anatomy
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: 'null'
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 7c
+    short_anchor: Hematoxylin and eosin (H&E) staining
+    sentence_sha256: 2af6f283aec2111a11a381f7400bff25833e242377ccbbcbabac91ac96ef5815
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+- claim_id: PMC6912951.c05
+  subject:
+    kind: measured_outcome
+    label: serum alanine aminotransferase activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: 'null'
+  context_id: biochem
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: Serum markers of liver damage
+    sentence_sha256: 43bdbefd7a83ae6188a3d2e0e9a9d44c30c2b81cb63738096f45e0efcc160262
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+  notes: Welch-corrected comparison at one year.
+- claim_id: PMC6912951.c06
+  subject:
+    kind: measured_outcome
+    label: serum aspartate aminotransferase activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: 'null'
+  context_id: biochem
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: Serum markers of liver damage
+    sentence_sha256: 43bdbefd7a83ae6188a3d2e0e9a9d44c30c2b81cb63738096f45e0efcc160262
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+  notes: Welch-corrected comparison at one year.
+- claim_id: PMC6912951.c07
+  subject:
+    kind: measured_outcome
+    label: serum total bilirubin
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: 'null'
+  context_id: biochem
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: Serum markers of liver damage
+    sentence_sha256: 43bdbefd7a83ae6188a3d2e0e9a9d44c30c2b81cb63738096f45e0efcc160262
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+  notes: Welch-corrected comparison at one year.
+- claim_id: PMC6912951.c08
+  subject:
+    kind: measured_outcome
+    label: serum albumin concentration
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated hemophilia A mice
+  direction: 'null'
+  context_id: biochem
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7d
+    short_anchor: Serum markers of liver damage
+    sentence_sha256: 43bdbefd7a83ae6188a3d2e0e9a9d44c30c2b81cb63738096f45e0efcc160262
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated hemophilia A mice
+  notes: Welch-corrected comparison at one year.

@@ -1,0 +1,527 @@
+schema_version: '0.4'
+paper_id: PMC6962637
+claims:
+- claim_id: PMC6962637.c01
+  subject:
+    kind: measured_outcome
+    label: coat pigmentation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: 'null'
+  context_id: p
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: At the time of euthanasia,
+    sentence_sha256: b1aec5d5158411a99b55adccaf17b9d86aea3fd9ad282b207788b95a4469e0ee
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type or heterozygotes
+  notes: Visual comparison only.
+- claim_id: PMC6962637.c02
+  subject:
+    kind: measured_outcome
+    label: serum phenylalanine concentration
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: Mean serum phenylalanine concentration at
+    sentence_sha256: 7705c78ef8846a9eda05637e1e4ba02961be718632fc040148a026a6105a2e53
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_uM: 685.2
+    sem_uM: 81.79
+    minimum_uM: 252
+    maximum_uM: 1168
+- claim_id: PMC6962637.c03
+  subject:
+    kind: measured_outcome
+    label: liver phenylalanine hydroxylase activity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: present
+  context_id: liver
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Mean liver phenylalanine hydroxylase activity
+    sentence_sha256: ff64f4f895d66acca39204a05fcb7285a6e01bbb7b9b5833a59adf88da2939b9
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_percent_wt: 9.6
+    sem_percent_wt: 1.9
+    minimum_percent_wt: 3.3
+    maximum_percent_wt: 24.8
+  notes: Results values. The caption rounds differently.
+- claim_id: PMC6962637.c04
+  subject:
+    kind: measured_outcome
+    label: serum phenylalanine concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: decrease
+  context_id: late
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: The efficacy of dAAV+Van upon
+    sentence_sha256: d49e25ca6fa5aa6d2b1f623183c802ed63469de10c79dfa370743f78ee5c7f02
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unrelated untreated PKU reference cohort
+    time:
+      label: through 65 weeks
+  notes: One male and one female remained at the last observation.
+- claim_id: PMC6962637.c05
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Post hoc intergroup comparisons revealed
+    sentence_sha256: d1fc4a0f012b19fbcc607577e1ebc508350384391699c420388b2fbe005d6032
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated PKU mice
+    time:
+      label: week 5
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Post hoc contrast within age. Bars label four females per group, unlike the caption.
+- claim_id: PMC6962637.c06
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Post hoc intergroup comparisons revealed
+    sentence_sha256: d1fc4a0f012b19fbcc607577e1ebc508350384391699c420388b2fbe005d6032
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated PKU mice
+    time:
+      label: week 8
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Post hoc contrast within age. Bars label four females per group, unlike the caption.
+- claim_id: PMC6962637.c07
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: PKU mice in Figure 4A
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: A three-way ANOVA comparing age,
+    sentence_sha256: 99582137551b0bcb5857a7329ad04a2955d0a33677d1e66704a1f2a6d96bb032
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated PKU mice
+  reported_stats:
+    f_statistic: 10.44
+    numerator_df: 1
+    denominator_df: 10
+    p_value: 0.009
+  notes: Overall comparison accounting for age and sex.
+- claim_id: PMC6962637.c08
+  subject:
+    kind: measured_outcome
+    label: serum phenylalanine concentration
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: liver phenylalanine hydroxylase activity
+  direction: decrease
+  context_id: p
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: The relationships between serum Phe
+    sentence_sha256: 6f91ff7d8e45ff27b0a62ef4fcf7c8283681c50a8196f48bbff4f5bf039ee7e4
+  significance: not_reported
+  claim_type: quantitative_result
+  reported_stats:
+    r_squared: 0.5348
+    read_from_figure: true
+  notes: One-phase exponential relationship. Panel shows more points than the caption’s cohort size, so the fitted population
+    is uncertain.
+  comparison:
+    type: continuous
+- claim_id: PMC6962637.c09
+  subject:
+    kind: measured_outcome
+    label: clinical tolerability
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU study groups
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: No adverse effects of treatment
+    sentence_sha256: c11d600935ff04c9c27b20364d494d594cdd9238bcb5616e66ebec1bc145b4d1
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c10
+  subject:
+    kind: measured_outcome
+    label: grossly normal internal organs
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU study groups
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: Mice were euthanized at ages
+    sentence_sha256: 8a30daf9c138f1f27c4637891732028bf33b4467ebe86b3ab2a5703d42c7d16d
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c11
+  subject:
+    kind: measured_outcome
+    label: grossly tumor-free liver
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU study groups
+  direction: present
+  context_id: liver
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: There was no gross evidence
+    sentence_sha256: e53e2c3922c371d06b5ea330e5e68eb660e48171e77c60f148ec4ff095d63e9f
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Gross examination cannot rule out microscopic disease.
+- claim_id: PMC6962637.c12
+  subject:
+    kind: measured_outcome
+    label: nest building
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: long-term PKU pair
+  direction: present
+  context_id: late
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3
+    short_anchor: This breeding pair utilized provided
+    sentence_sha256: 1542799f364c3b055104ad588c6d29c30c6408837f8e69ef979d9a3ea016432c
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c13
+  subject:
+    kind: measured_outcome
+    label: successful nursing through weaning
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: long-term PKU pair
+  direction: present
+  context_id: late
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: This breeding pair utilized provided
+    sentence_sha256: 1542799f364c3b055104ad588c6d29c30c6408837f8e69ef979d9a3ea016432c
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    litters: 4
+    liveborn: 26
+    losses: 0
+- claim_id: PMC6962637.c14
+  subject:
+    kind: measured_outcome
+    label: hypopigmentation
+    id: MP:0005408
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU offspring
+  direction: present
+  context_id: young
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: All of the progeny were
+    sentence_sha256: 8a9217a2fc21648ee22327fc7a5c8e929586ccc01da797a980d8332ef99d4f0b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c15
+  subject:
+    kind: measured_outcome
+    label: hyperphenylalaninemia
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: PKU offspring
+  direction: present
+  context_id: young
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: All of the progeny were
+    sentence_sha256: 8a9217a2fc21648ee22327fc7a5c8e929586ccc01da797a980d8332ef99d4f0b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c16
+  subject:
+    kind: measured_outcome
+    label: neonatal loss after term pregnancy
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: other PKU pairs
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: Each pair, one dAAV and
+    sentence_sha256: 63dd7b48f24403d3b990bcf587b59fe34b69845ed07ea9a02f5ef675de1bed13
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c17
+  subject:
+    kind: measured_outcome
+    label: persistent hypopigmentation
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: other PKU pairs
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: All animals, two males and
+    sentence_sha256: bd9e8a7559a0e30a5c8a7e2865fe1ae61b725eda7efa7bb55cfe62b4b4f2fde3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c18
+  subject:
+    kind: measured_outcome
+    label: persistent hyperphenylalaninemia
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: other PKU pairs
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: All animals, two males and
+    sentence_sha256: bd9e8a7559a0e30a5c8a7e2865fe1ae61b725eda7efa7bb55cfe62b4b4f2fde3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6962637.c19
+  subject:
+    kind: measured_outcome
+    label: failure to build nests
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: other PKU pairs
+  direction: present
+  context_id: p
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results
+    short_anchor: Neither of these breeding pairs
+    sentence_sha256: 190168d770682a58d599669a20cc540713420a75d87afe2661c4794af9353c93
+  significance: not_tested
+  claim_type: qualitative_result
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC6962637.c05
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4B
+    short_anchor: Three untreated age-matched males and
+    sentence_sha256: 4378f4406e5f8bf61e0af8e86d1459dd44c82c050888989dfcaef0b018bba125
+  - locator:
+      section: Results
+      figure_or_table: Figure 4B
+    read_from_figure: true
+    quote: The plotted sample sizes are three per male group and four per female group.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC6962637.c06
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4B
+    short_anchor: Three untreated age-matched males and
+    sentence_sha256: 4378f4406e5f8bf61e0af8e86d1459dd44c82c050888989dfcaef0b018bba125
+  - locator:
+      section: Results
+      figure_or_table: Figure 4B
+    read_from_figure: true
+    quote: The plotted sample sizes are three per male group and four per female group.

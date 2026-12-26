@@ -1,0 +1,197 @@
+schema_version: '0.4'
+paper_id: PMC4786920
+claims:
+- claim_id: PMC4786920.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: overexpressed transcript set
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5a-b
+    short_anchor: RNA-seq of wt-CLECs and puro-CLECs
+    sentence_sha256: 860876f1bf650377353acb23513da3cf036fb28fb84c7011259bc6f5a46e671c
+  significance: asserted_without_test
+  reported_stats:
+    affected_transcripts: 57
+    total_transcripts: 17751
+  comparison:
+    type: two_group
+    comparator:
+      label: wt-CLEC
+  notes: Transcripts met the twofold criterion. The counts describe the whole set in the panel.
+- claim_id: PMC4786920.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: underexpressed transcript set
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - r
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5a-b
+    short_anchor: RNA-seq of wt-CLECs and puro-CLECs
+    sentence_sha256: 860876f1bf650377353acb23513da3cf036fb28fb84c7011259bc6f5a46e671c
+  significance: asserted_without_test
+  reported_stats:
+    affected_transcripts: 33
+    total_transcripts: 17751
+  comparison:
+    type: two_group
+    comparator:
+      label: wt-CLEC
+  notes: Transcripts met the twofold criterion. The counts describe the whole set in the panel.
+- claim_id: PMC4786920.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+  predicate: increases
+  object:
+    kind: rna
+    label: DUSP6
+    id: ENSG00000139318
+  direction: increase
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - dusp
+  rests_on: both
+  locator:
+    section: Results
+    short_anchor: RNA-seq data of 74 other
+    sentence_sha256: ddbd888237191a3c0b71eaac3f2d9bbe6cc1c19e599185670726be60c55b0b50
+    figure_or_table: Supplementary Table S4
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: wt-CLEC
+  notes: The text gives a 5.5-fold increase, whereas Supplementary Table S4 reports 4.9-fold. The direction agrees. No single magnitude assigned.
+- claim_id: PMC4786920.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+  predicate: increases
+  object:
+    kind: rna
+    label: DUSP6
+    id: ENSG00000139318
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rt
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    short_anchor: Quantitative RT-PCR confirmed 4.2-fold increase
+    sentence_sha256: 97376092d23eb51293fef62a46f4137a2781964a23010fad95eb83da7a93e1f2
+  significance: asserted_without_test
+  reported_stats:
+    fold_increase: 4.2
+  comparison:
+    type: two_group
+    comparator:
+      label: wt-CLEC
+  notes: Quantitative RT-PCR estimate, separate from the discordant RNA-seq values.
+- claim_id: PMC4786920.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: proliferation by MTS at seven days
+  direction: 'null'
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S10
+    short_anchor: DUSP6 negatively regulates ERK1/230 and
+    sentence_sha256: 1cbc4e4c9228c6d67ceb091ba313857e87a350a89ad3ffaca2ce080a5d9ab602
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.303
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wt-CLEC
+  notes: The study population had lower mean absorbance. The difference was nonsignificant.
+- claim_id: PMC4786920.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: puro-CLEC study population
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: representation of cytokine receptor interaction genes among altered transcripts
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - paths
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S9
+    short_anchor: Pathway analysis showed that 10
+    sentence_sha256: b02fb0b257896edc14c47ce13967a9e96c397f6de456839e497b34c7485a6904
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.011
+      relation: equal
+    mapped_transcripts: 10
+  comparison:
+    type: two_group
+    comparator:
+      label: pathway background for the differential transcript set
+  notes: The reported probability is Benjamini corrected. Overrepresentation is distinct from pathway activation.

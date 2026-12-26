@@ -1,0 +1,202 @@
+schema_version: '0.4'
+paper_id: PMC6172476
+models:
+- model_id: mm
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dysf
+      id: ENSMUSG00000033788
+    detail: homozygous MMex38 L1360P
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: dysferlinopathy
+      id: MONDO:0016145
+    short_anchor: We generated a mouse model
+    sentence_sha256: 0a37f0f60730a495c83730a99a55da11e33d51d3a4dc152a6d9915ba78541205
+contexts:
+- context_id: t
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: age not specified
+  model_id: mm
+- context_id: q
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 through 60 weeks
+  model_id: mm
+- context_id: f
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: flexor digitorum brevis muscle
+    id: UBERON:0014380
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: age not specified
+  model_id: mm
+- context_id: s
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: newborn and 8 weeks
+  model_id: mm
+experiments:
+- experiment_id: e01
+  locator: Results
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: s
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Results
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: s
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Results
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: s
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1B
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 1B
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: t
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1B
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: t
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 1C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 1D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: q
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 1E
+  assay: UNRESOLVED:muscle fiber membrane repair assay
+  design: cross_sectional
+  context_id: f
+  reported_n: 20 fibers from 3 mutant animals and 24 fibers from 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
