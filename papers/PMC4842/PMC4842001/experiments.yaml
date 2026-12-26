@@ -1,0 +1,94 @@
+schema_version: '0.4'
+paper_id: PMC4842001
+models: []
+contexts:
+- context_id: cult
+  taxon: NCBITaxon:9606
+  age_or_stage: mobilized blood progenitors
+  sex: not_reported
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  strain_or_population: CD34-positive human hematopoietic progenitors
+  model_system: human_primary_ex_vivo
+- context_id: mouse
+  taxon: NCBITaxon:10090
+  co_taxa:
+  - NCBITaxon:9606
+  age_or_stage: neonatal at baseline
+  sex: not_reported
+  anatomy: []
+  cell_type: []
+  strain_or_population: NSG mice with human fetal liver hematopoietic progenitors
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: growth
+  locator: Figure 4a
+  assay: OBI:0000916
+  context_id: cult
+  design: controlled_laboratory_experiment
+  reported_n: one example from three experiments with different donors
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: combined treatment group in Figure 4a
+    delivery:
+      mode: in_culture
+- experiment_id: cfu
+  locator: Figure 4b
+  assay: UNRESOLVED:hematopoietic colony formation assay
+  context_id: cult
+  design: controlled_laboratory_experiment
+  reported_n: duplicate samples per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: treatment group in the four-arm colony assay
+    delivery:
+      mode: in_culture
+- experiment_id: rep
+  locator: Figure 6a
+  assay: OBI:0000916
+  context_id: mouse
+  design: controlled_laboratory_experiment
+  reported_n: two donor cohorts combined, recipient counts unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+    delivery:
+      mode: not_stated
+- experiment_id: diff
+  locator: Figure S7
+  assay: OBI:0000916
+  context_id: mouse
+  design: controlled_laboratory_experiment
+  reported_n: two donor cohorts, recipient counts unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+    delivery:
+      mode: not_stated

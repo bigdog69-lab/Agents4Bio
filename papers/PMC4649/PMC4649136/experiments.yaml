@@ -1,0 +1,189 @@
+schema_version: '0.4'
+paper_id: PMC4649136
+models: []
+contexts:
+- context_id: m
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+  age_or_stage: undifferentiated MCL clones
+  sex: not_reported
+  model_system: human_organoid_or_stem
+- context_id: t
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+  age_or_stage: MCL-derived teratoma
+  sex: not_reported
+  model_system: human_organoid_or_stem
+- context_id: r
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+  age_or_stage: RMCEL-derived teratoma
+  sex: not_reported
+  model_system: human_organoid_or_stem
+- context_id: d4
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+  age_or_stage: day 4 endodermal differentiation
+  sex: not_reported
+  model_system: human_organoid_or_stem
+- context_id: d12
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+  age_or_stage: day 12 hepatic differentiation
+  sex: not_reported
+  model_system: human_organoid_or_stem
+- context_id: hep
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: WA09
+    id: CVCL_9773
+  age_or_stage: during hepatic differentiation
+  sex: not_reported
+  model_system: human_organoid_or_stem
+experiments:
+- experiment_id: stain
+  locator: Figure 1D
+  assay: EFO:0022944
+  context_id: m
+  design: cross_sectional
+  reported_n: one representative clone
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: flow
+  locator: Figure 1D
+  assay: OBI:0000916
+  context_id: m
+  design: cross_sectional
+  reported_n: two clones
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: karyo
+  locator: Figure 1E
+  assay: UNRESOLVED:karyotyping
+  context_id: m
+  design: cross_sectional
+  reported_n: two clones
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ter1
+  locator: Figure 1G
+  assay: UNRESOLVED:teratoma histology
+  context_id: t
+  design: cross_sectional
+  reported_n: one MCL clone
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ter2
+  locator: Figure 2E
+  assay: UNRESOLVED:teratoma histology
+  context_id: r
+  design: cross_sectional
+  reported_n: two RMCE lines
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: day4
+  locator: Figure 4C
+  assay: OBI:0000911
+  context_id: d4
+  design: controlled_laboratory_experiment
+  reported_n: three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: day 4 GSC reporter-positive fraction
+    delivery:
+      mode: in_culture
+- experiment_id: day12
+  locator: Figure 4D
+  assay: OBI:0000911
+  context_id: d12
+  design: controlled_laboratory_experiment
+  reported_n: three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: day 12 AAT reporter-positive fraction
+    delivery:
+      mode: in_culture
+- experiment_id: neg12
+  locator: Figure 4D
+  assay: OBI:0000911
+  context_id: d12
+  design: controlled_laboratory_experiment
+  reported_n: three independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: day 12 AAT reporter-negative fraction
+    delivery:
+      mode: in_culture
+- experiment_id: diff
+  locator: Figure S4A-B
+  assay: UNRESOLVED:hepatic differentiation assessment
+  context_id: hep
+  design: controlled_laboratory_experiment
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: doxycycline
+    delivery:
+      mode: in_culture

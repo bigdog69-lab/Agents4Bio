@@ -1,0 +1,314 @@
+schema_version: '0.4'
+paper_id: PMC6546610
+models:
+- model_id: hg
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Lmna
+      id: ENSMUSG00000028063
+    detail: homozygous G609G
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Hutchinson-Gilford progeria syndrome
+      id: MONDO:0008310
+    short_anchor: We next tested in vivo
+    sentence_sha256: 2378a9d6698f4982d44367699bc252c6c714f6319b765d5eb6cc1c5d8a8e18bd
+contexts:
+- context_id: mixed
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: from 9 weeks
+  model_id: hg
+- context_id: male
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: from 9 weeks
+  model_id: hg
+- context_id: female
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: from 9 weeks
+  model_id: hg
+- context_id: heart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 3.5 months
+  model_id: hg
+- context_id: quad
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: quadriceps femoris
+    id: UBERON:0001377
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 3.5 months
+  model_id: hg
+- context_id: stom
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: stomach
+    id: UBERON:0000945
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 3.5 months
+  model_id: hg
+- context_id: kid
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 3.5 months
+  model_id: hg
+- context_id: mef
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: fibroblast
+    id: CL:0000057
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: embryonic
+  model_id: hg
+- context_id: patients
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: fibroblast
+    id: CL:0000057
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: donor age unspecified
+  disease_state:
+    kind: disease
+    label: Hutchinson-Gilford progeria syndrome
+    id: MONDO:0008310
+experiments:
+- experiment_id: e01
+  locator: Figure 1c
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: mef
+  reported_n: 3 independent replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1e
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: patients
+  reported_n: 3 independent replicates
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2e
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: mixed
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2e
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: mixed
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2e
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: mixed
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Extended Data Figure 6
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: male
+  reported_n: 4 treated, 6 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2h
+  assay: UNRESOLVED:blood glucose assay
+  design: cross_sectional
+  context_id: male
+  reported_n: 6 progeria controls and 5 other animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2h
+  assay: UNRESOLVED:blood glucose assay
+  design: cross_sectional
+  context_id: male
+  reported_n: 6 progeria controls and 5 other animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Extended Data Figure 7
+  assay: UNRESOLVED:body weight monitoring
+  design: prospective_cohort
+  context_id: male
+  reported_n: initial 8 treated, 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Extended Data Figure 7
+  assay: UNRESOLVED:body weight monitoring
+  design: prospective_cohort
+  context_id: male
+  reported_n: initial 8 treated, 9 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Extended Data Figure 6
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: female
+  reported_n: 6 treated, 4 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 2h
+  assay: UNRESOLVED:blood glucose assay
+  design: cross_sectional
+  context_id: female
+  reported_n: 4 progeria controls and 5 other animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2h
+  assay: UNRESOLVED:blood glucose assay
+  design: cross_sectional
+  context_id: female
+  reported_n: 4 progeria controls and 5 other animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Extended Data Figure 7
+  assay: UNRESOLVED:body weight monitoring
+  design: prospective_cohort
+  context_id: female
+  reported_n: initial 6 per arm
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 2f
+  assay: UNRESOLVED:body weight monitoring
+  design: prospective_cohort
+  context_id: mixed
+  reported_n: 14 treated and 15 controls at baseline
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 2f
+  assay: UNRESOLVED:body weight monitoring
+  design: prospective_cohort
+  context_id: mixed
+  reported_n: 14 treated and 15 controls at baseline
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 2g
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: mixed
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Supplementary Video
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: mixed
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 2i
+  assay: NCIT:C19815
+  design: cross_sectional
+  context_id: kid
+  reported_n: 4 treated and 5 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 2j
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: heart
+  reported_n: 4 treated and 5 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 2j
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: quad
+  reported_n: 4 treated and 5 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Extended Data Figure 9
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: stom
+  reported_n: 3 treated and 5 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

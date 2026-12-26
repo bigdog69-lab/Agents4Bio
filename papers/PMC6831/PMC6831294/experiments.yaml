@@ -1,0 +1,1310 @@
+schema_version: '0.4'
+paper_id: PMC6831294
+models:
+- model_id: 'null'
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Slc26a4
+      id: ENSMUSG00000020651
+    detail: homozygous null
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: pendrin-related hereditary hearing loss
+    short_anchor: The pathogenesis of hearing loss
+    sentence_sha256: 0384f81e317e9e3153123e3f1793777e2b75cbf71a75dbcaf734e83e76dfcd46
+- model_id: ki
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Slc26a4
+      id: ENSMUSG00000020651
+    detail: homozygous tm1Dontuh
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: pendrin-related hereditary hearing loss
+    short_anchor: The pathogenesis of hearing loss
+    sentence_sha256: 0384f81e317e9e3153123e3f1793777e2b75cbf71a75dbcaf734e83e76dfcd46
+contexts:
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 3 to 21 weeks
+- context_id: native
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: embryonic and neonatal
+- context_id: 'null'
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 3 to 21 weeks
+  model_id: 'null'
+  strain_or_population: 129S
+- context_id: nulldev
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: E14.5 to birth
+  model_id: 'null'
+  strain_or_population: 129S
+- context_id: nullhist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 5 weeks
+  model_id: 'null'
+  strain_or_population: 129S
+- context_id: nulllate
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 26 weeks
+  model_id: 'null'
+  strain_or_population: 129S
+- context_id: ki
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 3 to 21 weeks
+  model_id: ki
+  strain_or_population: C57BL/6
+- context_id: kidev
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: E14.5 to birth
+  model_id: ki
+  strain_or_population: C57BL/6
+- context_id: kihist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 5 weeks
+  model_id: ki
+  strain_or_population: C57BL/6
+- context_id: kilate
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: internal ear
+    id: UBERON:0001846
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 10 to 11 weeks
+  model_id: ki
+  strain_or_population: C57BL/6
+experiments:
+- experiment_id: e01
+  locator: Figure 2a,f,k
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: native
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 3A-D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e03
+  locator: Figure 3A-D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e04
+  locator: Figure 3A
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e05
+  locator: Figure 3A
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e06
+  locator: Figure 3B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e07
+  locator: Figure 3C
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e08
+  locator: Figure 3D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e09
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e10
+  locator: Figure 4B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e11
+  locator: Figure 4B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e12
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e13
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e14
+  locator: Figure 4D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e15
+  locator: Figure 4D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulldev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e16
+  locator: Figure 5k-o
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 5a-e
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 5f-j
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 7Af-j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e20
+  locator: Figure 7Af-j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e21
+  locator: Figure 7B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e22
+  locator: Figure 7B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e23
+  locator: Figure 7B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e24
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e25
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e26
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e27
+  locator: Figure 7D
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e28
+  locator: Figure 7E
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e29
+  locator: Figure 7D
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e30
+  locator: Figure 7D
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e31
+  locator: Figure 7E
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e32
+  locator: Figure 8B
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e33
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: 17 versus 18
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e34
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: 4 versus 18
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e35
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e36
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e37
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e38
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e39
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e40
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e41
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e42
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e43
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e44
+  locator: Supplementary Figure S10A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nulllate
+  reported_n: 1 mouse
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Supplementary Figure S10B
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nulllate
+  reported_n: 1 mouse
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Supplementary Figure S10C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nulllate
+  reported_n: 1 mouse
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e47
+  locator: Supplementary Figure S10C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nulllate
+  reported_n: 1 mouse
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e48
+  locator: Figure 9B
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e49
+  locator: Figure 9C
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e50
+  locator: Figure 9D
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: 4 treated versus 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e51
+  locator: Figure 9A,D
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e52
+  locator: Figure 9E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e53
+  locator: Figure 9A,D
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: nullhist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e54
+  locator: Figure 9E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e55
+  locator: Figure 9E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e56
+  locator: Figure 3A-D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e57
+  locator: Figure 3A-D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e58
+  locator: Figure 3A
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e59
+  locator: Figure 3A
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e60
+  locator: Figure 3B
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e61
+  locator: Figure 3C
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e62
+  locator: Figure 3D
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e63
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e64
+  locator: Figure 4B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e65
+  locator: Figure 4B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e66
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e67
+  locator: Figure 4C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e68
+  locator: Figure 4D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e69
+  locator: Figure 4D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kidev
+  reported_n: 3 ears per group
+  reported_unit: not_reported
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e70
+  locator: Figure 5k-o
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e71
+  locator: Figure 5a-e
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e72
+  locator: Figure 5f-j
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e73
+  locator: Figure 7Af-j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e74
+  locator: Figure 7Af-j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e75
+  locator: Figure 7B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e76
+  locator: Figure 7B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e77
+  locator: Figure 7B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e78
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e79
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e80
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e81
+  locator: Figure 7D
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e82
+  locator: Figure 7E
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e83
+  locator: Figure 7D
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e84
+  locator: Figure 7D
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e85
+  locator: Figure 7E
+  assay: UNRESOLVED:ion-selective microelectrode recording
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e86
+  locator: Figure 8B
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e87
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: 10 versus 16
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e88
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: 3 versus 16
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e89
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e90
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e91
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e92
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e93
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e94
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e95
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e96
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e97
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e98
+  locator: Supplementary Figure S10A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: kilate
+  reported_n: 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e99
+  locator: Supplementary Figure S10B
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kilate
+  reported_n: 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e100
+  locator: Supplementary Figure S10C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kilate
+  reported_n: 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e101
+  locator: Supplementary Figure S10C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: kilate
+  reported_n: 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e102
+  locator: Figure 9B
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e103
+  locator: Figure 9C
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e104
+  locator: Figure 9D
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: 4 treated versus 3 untreated
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e105
+  locator: Figure 9A,D
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e106
+  locator: Figure 9E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e107
+  locator: Figure 9A,D
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: kihist
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e108
+  locator: Figure 9E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e109
+  locator: Figure 9E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: ki
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: supplementary_table
+    accession_or_file: thnov09p7184s3.xlsx
+- experiment_id: e110
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e111
+  locator: Figure 8D
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e112
+  locator: Figure 8E
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e113
+  locator: Figure 8F
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e114
+  locator: Figure 8F
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e115
+  locator: Figure 8F
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: 'null'
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e116
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 17 versus 20
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx
+- experiment_id: e117
+  locator: Figure 8C
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10 versus 20
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: thnov09p7184s2.xlsx

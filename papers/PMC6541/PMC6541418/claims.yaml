@@ -1,0 +1,936 @@
+schema_version: '0.4'
+paper_id: PMC6541418
+claims:
+- claim_id: PMC6541418.c01
+  subject:
+    kind: measured_outcome
+    label: relative weight maintenance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    short_anchor: We observed that the treatment
+    sentence_sha256: da48832c1faf56fe9a5679e6be0b7dd592c45b220408dbd3817e2db3d529aaf7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0018
+  notes: Bracket spans the middle portion of follow-up.
+- claim_id: PMC6541418.c02
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2b
+    short_anchor: The median survival rates for
+    sentence_sha256: a65bef237338ca9509bec202d6c323906155312db3c3bf784e2f36c30ae8a2ad
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    median_weeks: 25.3
+    reference_median_weeks: 20
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Same composite background. The historical progeria cohort was excluded from this comparison.
+- claim_id: PMC6541418.c03
+  subject:
+    kind: measured_outcome
+    label: upright posture
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Videos 1 and 2
+    short_anchor: Consequently, the mice looked healthier
+    sentence_sha256: 58502276328742604a0e6e52e00fbe75b2a97ef19aa5e1c7446ca0316c5a78bf
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+- claim_id: PMC6541418.c04
+  subject:
+    kind: measured_outcome
+    label: spontaneous activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Videos 1 and 2
+    short_anchor: Moreover, they were more active,
+    sentence_sha256: 69c2fdaf3638b4d86036dad7dc11339490d646f36f6d9ff0d6c455bae7125279
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+- claim_id: PMC6541418.c05
+  subject:
+    kind: measured_outcome
+    label: gastric parietal cell number
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: 'null'
+  context_id: stom
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: The treated mice analyzed displayed
+    sentence_sha256: 4160f2702c8473ae88bfe92a9aa49f9d568513a69686de982db4944eaf6fa8f6
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Qualitative histology.
+- claim_id: PMC6541418.c06
+  subject:
+    kind: measured_outcome
+    label: gastric parietal cell number
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: stom
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: The treated mice analyzed displayed
+    sentence_sha256: 4160f2702c8473ae88bfe92a9aa49f9d568513a69686de982db4944eaf6fa8f6
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Qualitative histology.
+- claim_id: PMC6541418.c07
+  subject:
+    kind: measured_outcome
+    label: epidermal thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: The treatment also suppressed epidermal
+    sentence_sha256: a6d46568eea3c24b5432653be93bf033bb7bca09e56ccca10eecf2e86f53a0da
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 8.6e-06
+- claim_id: PMC6541418.c08
+  subject:
+    kind: measured_outcome
+    label: epidermal thickness
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: The treatment also suppressed epidermal
+    sentence_sha256: a6d46568eea3c24b5432653be93bf033bb7bca09e56ccca10eecf2e86f53a0da
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+- claim_id: PMC6541418.c09
+  subject:
+    kind: measured_outcome
+    label: dermal fat loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: decrease
+  context_id: skin
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: The treatment also suppressed epidermal
+    sentence_sha256: a6d46568eea3c24b5432653be93bf033bb7bca09e56ccca10eecf2e86f53a0da
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+- claim_id: PMC6541418.c10
+  subject:
+    kind: measured_outcome
+    label: medial nuclear density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: aorta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4a
+    short_anchor: The treatment ameliorated the degeneration
+    sentence_sha256: 657f2855bbadd656f447fdfcf3217eea37a12babb25c13b60c6c95222d9d6fcf
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.02
+- claim_id: PMC6541418.c11
+  subject:
+    kind: measured_outcome
+    label: heart rate in beats per minute
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: ecg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4b
+    short_anchor: Furthermore, although human HGPS patients
+    sentence_sha256: e028b9da8201fccf79a60730563face5e78139086537d98087b2d1b5a1a30307
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.02
+- claim_id: PMC6541418.c12
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4c
+    short_anchor: (c) Body weight of the
+    sentence_sha256: 33f468d74137c5e1623621b582b7a1179de5964752218dbd5bfe465ea653bcd8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC6541418.c13
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c14
+  subject:
+    kind: measured_outcome
+    label: hindlimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c15
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4c
+    short_anchor: (c) Body weight of the
+    sentence_sha256: 33f468d74137c5e1623621b582b7a1179de5964752218dbd5bfe465ea653bcd8
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.074
+- claim_id: PMC6541418.c16
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c17
+  subject:
+    kind: measured_outcome
+    label: hindlimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c18
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4c
+    short_anchor: (c) Body weight of the
+    sentence_sha256: 33f468d74137c5e1623621b582b7a1179de5964752218dbd5bfe465ea653bcd8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC6541418.c19
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c20
+  subject:
+    kind: measured_outcome
+    label: hindlimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c21
+  subject:
+    kind: measured_outcome
+    label: body mass
+    id: OBA:VT0001259
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4c
+    short_anchor: (c) Body weight of the
+    sentence_sha256: 33f468d74137c5e1623621b582b7a1179de5964752218dbd5bfe465ea653bcd8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.002
+- claim_id: PMC6541418.c22
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c23
+  subject:
+    kind: measured_outcome
+    label: hindlimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: The treated mice exhibited stronger
+    sentence_sha256: 4e01837f6749819112152c88ab07a03b364db9b7c82c55d54e9d25ddb159d13e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Five repeated measurements per animal.
+- claim_id: PMC6541418.c24
+  subject:
+    kind: measured_outcome
+    label: dark phase revolutions per hour
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: wheel
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: g, Quantitation of the running
+    sentence_sha256: 2583bdad7223ba0d681f4dd5c27d77a69f3dd129c04c7dfedcb60e6b5f33de76
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0457
+  notes: Ages span 10 to 18 weeks.
+- claim_id: PMC6541418.c25
+  subject:
+    kind: measured_outcome
+    label: dark phase revolutions per hour
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: 'null'
+  context_id: wheel
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: The treated mice retained their
+    sentence_sha256: 8775c71538cd5fdd2820c28cf45ab74d34b8096c38303115617451eb8da2ddef
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9051
+  notes: Ages span 10 to 18 weeks.
+- claim_id: PMC6541418.c26
+  subject:
+    kind: measured_outcome
+    label: light phase revolutions per hour
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: 'null'
+  context_id: wheel
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: g, Quantitation of the running
+    sentence_sha256: 2583bdad7223ba0d681f4dd5c27d77a69f3dd129c04c7dfedcb60e6b5f33de76
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1707
+  notes: Ages span 10 to 18 weeks.
+- claim_id: PMC6541418.c27
+  subject:
+    kind: measured_outcome
+    label: light phase revolutions per hour
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: 'null'
+  context_id: wheel
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: The treated mice retained their
+    sentence_sha256: 8775c71538cd5fdd2820c28cf45ab74d34b8096c38303115617451eb8da2ddef
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.3284
+  notes: Ages span 10 to 18 weeks.
+- claim_id: PMC6541418.c28
+  subject:
+    kind: measured_outcome
+    label: megacolon or megacaecum prevalence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: gut
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5a
+    short_anchor: (a) Prevalence of Megacolon/ Megacaecum
+    sentence_sha256: a86a3679a266d88bffc0488ab2256cd88df52482fede34ddd65b4633b997e160
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    percent: 48.7
+    reference_percent: 0
+    read_from_figure: true
+  notes: Control animals died earlier, limiting comparisons of late manifestations.
+- claim_id: PMC6541418.c29
+  subject:
+    kind: measured_outcome
+    label: acute weight loss
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: symptomatic treated mice
+  direction: present
+  context_id: gut
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5b
+    short_anchor: Before dying, they displayed acute
+    sentence_sha256: ad90bdefe957769f4eecc9029a83cd176e819fbe8b01f20f8fbe2feb88cda1cf
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6541418.c30
+  subject:
+    kind: measured_outcome
+    label: abdominal distension
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: symptomatic treated mice
+  direction: present
+  context_id: gut
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5a
+    short_anchor: Before dying, they displayed acute
+    sentence_sha256: ad90bdefe957769f4eecc9029a83cd176e819fbe8b01f20f8fbe2feb88cda1cf
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6541418.c31
+  subject:
+    kind: measured_outcome
+    label: difficulty defecating
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: symptomatic treated mice
+  direction: present
+  context_id: gut
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5a
+    short_anchor: Before dying, they displayed acute
+    sentence_sha256: ad90bdefe957769f4eecc9029a83cd176e819fbe8b01f20f8fbe2feb88cda1cf
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC6541418.c32
+  subject:
+    kind: measured_outcome
+    label: hardened fecal matter
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: symptomatic treated mice
+  direction: present
+  context_id: gut
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5c
+    short_anchor: The necropsy analyses indicated Megacolon/Megacaecum
+    sentence_sha256: e6441385756a83a3e2edff589ff40ad1604e8abd63deffe2cc8da02aedc7848e
+  significance: not_tested
+  claim_type: qualitative_result

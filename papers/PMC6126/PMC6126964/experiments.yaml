@@ -1,0 +1,146 @@
+schema_version: '0.4'
+paper_id: PMC6126964
+models: []
+contexts:
+- context_id: ht
+  taxon: NCBITaxon:10090
+  age_or_stage: five weeks at initial weight measurement
+  sex: mixed
+  anatomy: []
+  cell_type: []
+  strain_or_population: compound heterozygous tyrosinemia type I mice and wild-type reference
+  model_system: animal_in_vivo
+- context_id: mps
+  taxon: NCBITaxon:10090
+  age_or_stage: young adult
+  sex: male
+  anatomy: []
+  cell_type: []
+  strain_or_population: compound heterozygous mucopolysaccharidosis type I mice
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: ctrl
+  locator: Figure 2a
+  assay: UNRESOLVED:longitudinal body mass
+  context_id: ht
+  design: case_series
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: htgroup
+  locator: Figure 2a
+  assay: UNRESOLVED:longitudinal body mass
+  context_id: ht
+  design: case_series
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: delayed
+  locator: Figure S3a
+  assay: UNRESOLVED:longitudinal body mass
+  context_id: ht
+  design: case_series
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: liver
+  locator: Figure 2c
+  assay: UNRESOLVED:histopathology
+  context_id: ht
+  design: case_series
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: serumctrl
+  locator: Figure 2d
+  assay: UNRESOLVED:serum liver enzyme assay
+  context_id: ht
+  design: controlled_laboratory_experiment
+  reported_n: five mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: tyrosinemia controls
+    delivery:
+      mode: not_stated
+- experiment_id: serumfirst
+  locator: Figure 2d
+  assay: UNRESOLVED:serum liver enzyme assay
+  context_id: ht
+  design: controlled_laboratory_experiment
+  reported_n: five mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: primary recovery cohort
+    delivery:
+      mode: not_stated
+- experiment_id: serumlate
+  locator: Figure 2d
+  assay: UNRESOLVED:serum liver enzyme assay
+  context_id: ht
+  design: controlled_laboratory_experiment
+  reported_n: three mice and five controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: delayed recovery cohort
+    delivery:
+      mode: not_stated
+- experiment_id: hearte
+  locator: Figure S7e
+  assay: UNRESOLVED:cardiac tissue biochemistry
+  context_id: mps
+  design: controlled_laboratory_experiment
+  reported_n: four treated, five untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated mucopolysaccharidosis group
+    delivery:
+      mode: not_stated
+- experiment_id: heartf
+  locator: Figure S7f
+  assay: UNRESOLVED:cardiac tissue biochemistry
+  context_id: mps
+  design: controlled_laboratory_experiment
+  reported_n: four treated, five untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated mucopolysaccharidosis group
+    delivery:
+      mode: not_stated

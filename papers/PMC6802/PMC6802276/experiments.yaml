@@ -1,0 +1,454 @@
+schema_version: '0.4'
+paper_id: PMC6802276
+models:
+- model_id: bth
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Tmc1
+      id: ENSMUSG00000024749
+    detail: heterozygous Beethoven M412K
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: DFNA36 hearing loss
+    short_anchor: As a model for DFNA36,
+    sentence_sha256: 76b7831c6bbf6a5ce535e5f6ca7ba619badfd73ec2ea107209323a5c654e4472
+- model_id: bth2
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Tmc1
+      id: ENSMUSG00000024749
+    detail: Beethoven with null second allele
+  - action: knockout
+    entity:
+      kind: gene
+      label: Tmc2
+      id: ENSMUSG00000060332
+  delivery:
+    mode: germline
+  models_disease: []
+- model_id: ctrl
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Tmc2
+      id: ENSMUSG00000060332
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: b
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks through one year
+  model_id: bth
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 24 weeks
+- context_id: hist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 24 weeks
+  model_id: bth
+- context_id: wthist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 24 weeks
+- context_id: ih
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type:
+  - kind: cell_type
+    label: cochlear inner hair cell
+    id: CL:0000589
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P14 to P16
+  model_id: bth2
+- context_id: wih
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type:
+  - kind: cell_type
+    label: cochlear inner hair cell
+    id: CL:0000589
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P14 to P16
+  model_id: ctrl
+- context_id: oh
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type:
+  - kind: cell_type
+    label: cochlear outer hair cell
+    id: CL:0000601
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P14 to P16
+  model_id: bth2
+- context_id: woh
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: cochlea
+    id: UBERON:0001844
+  cell_type:
+  - kind: cell_type
+    label: cochlear outer hair cell
+    id: CL:0000601
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: P14 to P16
+  model_id: ctrl
+experiments:
+- experiment_id: e01
+  locator: Figure 3b
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: ih
+  reported_n: 7 treated versus 19 untreated
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Extended Data Figure 5b
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: wih
+  reported_n: 8 cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3b
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: oh
+  reported_n: 12 treated versus 10 untreated
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Extended Data Figure 5b
+  assay: OBI:0002178
+  design: cross_sectional
+  context_id: woh
+  reported_n: 6 cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3d
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 8 Beethoven mice in panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3d
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 8 Beethoven mice in panel
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3d
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 9 treated and 8 untreated in prose
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Extended Data Figure 5e
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: b
+  reported_n: 9 treated and 8 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Extended Data Figure 5e
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: b
+  reported_n: 9 treated and 8 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3f
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 9 at 8 weeks, 10 at 12 weeks and 4 at 24 weeks per prose
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 3f
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 8, 7, 7, 4 and 4 by plotted time in caption
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3f
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 2
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Extended Data Figure 5e
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: b
+  reported_n: 9
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Extended Data Figure 5e
+  assay: UNRESOLVED:auditory brainstem response
+  design: prospective_cohort
+  context_id: b
+  reported_n: 5 treated and 9 untreated per caption
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Extended Data Figure 6a
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: b
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Extended Data Figure 6b
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: b
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 3e
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: b
+  reported_n: 8 treated, 9 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Extended Data Figure 5d
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: wt
+  reported_n: 3 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Extended Data Figure 5d
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: wt
+  reported_n: 3 treated and 6 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Extended Data Figure 5d
+  assay: UNRESOLVED:distortion product otoacoustic emission recording
+  design: cross_sectional
+  context_id: wt
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Extended Data Figure 5g
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: wthist
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 treated and 4 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 treated and 4 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 treated and 4 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 3i
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: hist
+  reported_n: one per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 4 untreated and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Extended Data Figure 5g
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: wthist
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 treated and 4 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 treated and 4 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 3i
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: hist
+  reported_n: one per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 4 untreated and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 3i
+  assay: CHMO:0000073
+  design: cross_sectional
+  context_id: hist
+  reported_n: one per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 3h
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 treated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Extended Data Figure 6c
+  assay: UNRESOLVED:auditory brainstem response
+  design: cross_sectional
+  context_id: hist
+  reported_n: 6 plotted points
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

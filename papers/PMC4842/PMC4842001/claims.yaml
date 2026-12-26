@@ -1,0 +1,314 @@
+schema_version: '0.4'
+paper_id: PMC4842001
+claims:
+- claim_id: PMC4842001.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: combined treatment group in Figure 4a
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: absolute cell count
+  direction: decrease
+  context_id: cult
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: When the cells were grown
+    sentence_sha256: 2597a9b1117bbbaab758810dd1c87be6c0ecab813b6c4863736c40bd87822a14
+  significance: asserted_without_test
+  reported_stats:
+    percent_decrease: 23
+  comparison:
+    type: two_group
+    comparator:
+      label: other study arms
+    time:
+      value: 1
+      unit: days
+  notes: The percentage is reported for the day one count. No significance test is specified for this contrast.
+- claim_id: PMC4842001.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: combined treatment group in Figure 4a
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: growth rate of surviving progenitors
+  direction: 'null'
+  context_id: cult
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: However, by two days post-electroporation,
+    sentence_sha256: 7041d3b982f8cee99f06d3640bd72be06131908230888213b5b6f0da1e63c87c
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: mock-treated progenitors
+    time:
+      value: 2
+      unit: days
+  notes: The authors describe similar rates from day two. The absolute cell counts remain different.
+- claim_id: PMC4842001.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treatment group in the four-arm colony assay
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: erythroid CFU/BFU-E share of total colonies
+  direction: 'null'
+  context_id: cult
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cfu
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Here, we found no difference
+    sentence_sha256: a9b47f7adf33c8934fa2eb39ca2ad77e85e44521c92507b8e0ced5cd3cbcaa27
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: across the four groups including the untreated reference
+  notes: Panel b reports one-way ANOVA across conditions for colony composition. The panel does not establish equivalence.
+- claim_id: PMC4842001.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treatment group in the four-arm colony assay
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: myeloid CFU-G/M/GM share of total colonies
+  direction: 'null'
+  context_id: cult
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cfu
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Here, we found no difference
+    sentence_sha256: a9b47f7adf33c8934fa2eb39ca2ad77e85e44521c92507b8e0ced5cd3cbcaa27
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: across the four groups including the untreated reference
+  notes: Panel b reports one-way ANOVA across conditions for colony composition. The panel does not establish equivalence.
+- claim_id: PMC4842001.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treatment group in the four-arm colony assay
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: mixed CFU-GEMM share of total colonies
+  direction: 'null'
+  context_id: cult
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cfu
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Here, we found no difference
+    sentence_sha256: a9b47f7adf33c8934fa2eb39ca2ad77e85e44521c92507b8e0ced5cd3cbcaa27
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: across the four groups including the untreated reference
+  notes: Panel b reports one-way ANOVA across conditions for colony composition. The panel does not establish equivalence.
+- claim_id: PMC4842001.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: human CD45-positive fraction of cells in blood and tissues
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rep
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6a
+    short_anchor: Analysis of peripheral blood at
+    sentence_sha256: bcbaf683aa724fddc57dc170809b595656305b6e3454ac0f346b812c93543867
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: recipients of mock-treated progenitors
+  notes: Two-way ANOVA covered circulating cells at three visits (8, 12, 16 weeks) plus the final marrow and splenic measurements. No separate
+    P value is assigned to a tissue or time.
+- claim_id: PMC4842001.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: relative differentiation into the B cell lineage
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - diff
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: This revealed that the treated
+    sentence_sha256: f0c7c17052ca0637360b85285fbeb838dac97ee63cb4fbc390050287c790acda
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated human progenitors
+  notes: The authors list four lineages and describe similar rates for each. The text does not supply lineage-specific tests.
+- claim_id: PMC4842001.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: relative differentiation into the monocyte lineage
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - diff
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: This revealed that the treated
+    sentence_sha256: f0c7c17052ca0637360b85285fbeb838dac97ee63cb4fbc390050287c790acda
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated human progenitors
+  notes: The authors list four lineages and describe similar rates for each. The text does not supply lineage-specific tests.
+- claim_id: PMC4842001.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: relative differentiation into the CD4 T cell lineage
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - diff
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: This revealed that the treated
+    sentence_sha256: f0c7c17052ca0637360b85285fbeb838dac97ee63cb4fbc390050287c790acda
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated human progenitors
+  notes: The authors list four lineages and describe similar rates for each. The text does not supply lineage-specific tests.
+- claim_id: PMC4842001.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated human progenitor groups
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: relative differentiation into the CD8 T cell lineage
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - diff
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: This revealed that the treated
+    sentence_sha256: f0c7c17052ca0637360b85285fbeb838dac97ee63cb4fbc390050287c790acda
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated human progenitors
+  notes: The authors list four lineages and describe similar rates for each. The text does not supply lineage-specific tests.

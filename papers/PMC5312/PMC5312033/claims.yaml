@@ -1,0 +1,220 @@
+schema_version: '0.4'
+paper_id: PMC5312033
+claims:
+- claim_id: PMC5312033.c01
+  subject:
+    kind: measured_outcome
+    label: diploid chromosome complement
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: Olig2 locus mouse neural clones
+  direction: present
+  context_id: olig
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - oligcyto
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5B
+    short_anchor: The edited clonal lines were
+    sentence_sha256: e8bff34d757399ac89010b77b29fc7f99bc6f7e3070f0cd6dcfd0d6a094b7dae
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c02
+  subject:
+    kind: measured_outcome
+    label: neural stem cell morphology
+    id: OBA:0005629
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: Olig2 locus mouse neural clones
+  direction: present
+  context_id: olig
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - oligshape
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5B
+    short_anchor: The edited clonal lines were
+    sentence_sha256: e8bff34d757399ac89010b77b29fc7f99bc6f7e3070f0cd6dcfd0d6a094b7dae
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c03
+  subject:
+    kind: protein
+    label: Nes
+    id: ENSMUSG00000004891
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: Olig2 locus mouse neural clones
+  direction: present
+  context_id: olig
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - olignes
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5B
+    short_anchor: The edited clonal lines were
+    sentence_sha256: e8bff34d757399ac89010b77b29fc7f99bc6f7e3070f0cd6dcfd0d6a094b7dae
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Olig2 locus mouse neural clones
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: proliferation relative to the parental line
+  direction: 'null'
+  context_id: olig
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - oliggrowth
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S5B
+    short_anchor: The edited clonal lines were
+    sentence_sha256: e8bff34d757399ac89010b77b29fc7f99bc6f7e3070f0cd6dcfd0d6a094b7dae
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: parental cells
+  notes: The authors describe similar growth. They do not give a statistical comparison here.
+- claim_id: PMC5312033.c05
+  subject:
+    kind: measured_outcome
+    label: diploid chromosome complement
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: homozygous Sox2 reporter mouse neural clone
+  direction: present
+  context_id: sox
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - soxcyto
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S10C-D
+    short_anchor: This proliferated normally, displayed NSC
+    sentence_sha256: 7c801a1d40dcce50bdcf1313b2ce4e10f55ba211d2c834fa9e84fe035b5b0614
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c06
+  subject:
+    kind: measured_outcome
+    label: neural stem cell morphology
+    id: OBA:0005629
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: homozygous Sox2 reporter mouse neural clone
+  direction: present
+  context_id: sox
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - soxshape
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S10C-D
+    short_anchor: This proliferated normally, displayed NSC
+    sentence_sha256: 7c801a1d40dcce50bdcf1313b2ce4e10f55ba211d2c834fa9e84fe035b5b0614
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c07
+  subject:
+    kind: protein
+    label: Nes
+    id: ENSMUSG00000004891
+  predicate: expressed_in
+  object:
+    kind: measured_outcome
+    label: homozygous Sox2 reporter mouse neural clone
+  direction: present
+  context_id: sox
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - soxnes
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S10C-D
+    short_anchor: This proliferated normally, displayed NSC
+    sentence_sha256: 7c801a1d40dcce50bdcf1313b2ce4e10f55ba211d2c834fa9e84fe035b5b0614
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c08
+  subject:
+    kind: measured_outcome
+    label: normal proliferation
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: homozygous Sox2 reporter mouse neural clone
+  direction: present
+  context_id: sox
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - soxgrowth
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S10C-D
+    short_anchor: This proliferated normally, displayed NSC
+    sentence_sha256: 7c801a1d40dcce50bdcf1313b2ce4e10f55ba211d2c834fa9e84fe035b5b0614
+  significance: not_tested
+  notes: Observation from the text. The number screened for genotype is not a phenotype sample count.
+- claim_id: PMC5312033.c09
+  subject:
+    kind: measured_outcome
+    label: marker-positive oligodendrocyte precursors
+  predicate: component_of
+  object:
+    kind: measured_outcome
+    label: differentiation progeny of Olig2-negative PG1-1 mouse neural colonies
+  direction: absent
+  context_id: pg
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - diff
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S7
+    short_anchor: Puromocyin-resistant colonies were generated and,
+    sentence_sha256: e9d0f01fadd1a124393d43a95f6baea309899cc3285741d01e45c902fcfd19b2
+  significance: not_tested
+  notes: The statement refers to cells positive for the PG1-1 marker after differentiation. It cannot exclude other fates.
