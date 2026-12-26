@@ -1,0 +1,705 @@
+schema_version: '0.4'
+paper_id: PMC7438202
+claims:
+- claim_id: PMC7438202.c01
+  subject:
+    action: knockdown
+    entity:
+      kind: gene
+      label: Wfs1
+      id: ENSRNOG00000005108
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Manf
+    id: ENSRNOG00000014201
+  direction: 'null'
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - base
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1
+    short_anchor: Although Manf mRNA expression was
+    sentence_sha256: f042d5ae8fcbdf03fdfecc2371ba745a7aeb86cd1b23f953e14e73822e6991f9
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Cells with preserved Wfs1
+- claim_id: PMC7438202.c02
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+  predicate: increases
+  object:
+    kind: rna
+    label: Manf
+    id: ENSRNOG00000014201
+  direction: increase
+  context_id: r
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - rna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: Although Manf mRNA expression was
+    sentence_sha256: f042d5ae8fcbdf03fdfecc2371ba745a7aeb86cd1b23f953e14e73822e6991f9
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Untreated cells
+  notes: Significance indicated for the higher exposure groups.
+- claim_id: PMC7438202.c03
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Extracellular MANF abundance
+    measures:
+      kind: protein
+      label: Manf
+      id: ENSRNOG00000014201
+  direction: increase
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - out
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Although Manf mRNA expression was
+    sentence_sha256: f042d5ae8fcbdf03fdfecc2371ba745a7aeb86cd1b23f953e14e73822e6991f9
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Baseline
+- claim_id: PMC7438202.c04
+  subject:
+    action: knockout
+    entity:
+      kind: gene
+      label: Manf
+      id: ENSRNOG00000014201
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Caspase 3 and 7 activity normalized to viability
+  direction: increase
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - st
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: While Manf knockout INS-1 832/13
+    sentence_sha256: f66a2e6f2c3609f67f4193d79058be0143d358bf719b166cef870d50529e0863
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Thapsigargin
+        id: CHEBI:9516
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type cells under stress
+- claim_id: PMC7438202.c05
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Cleaved fraction of caspase 3
+  direction: decrease
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - cl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: While Manf knockout INS-1 832/13
+    sentence_sha256: f66a2e6f2c3609f67f4193d79058be0143d358bf719b166cef870d50529e0863
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Thapsigargin
+        id: CHEBI:9516
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Stressed cells alone
+- claim_id: PMC7438202.c06
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Caspase 3 and 7 activity
+  direction: decrease
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - act
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: While Manf knockout INS-1 832/13
+    sentence_sha256: f66a2e6f2c3609f67f4193d79058be0143d358bf719b166cef870d50529e0863
+  conditions:
+  - role: under
+    entity:
+      action: treatment
+      entity:
+        kind: chemical
+        label: Thapsigargin
+        id: CHEBI:9516
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Stressed cells alone
+- claim_id: PMC7438202.c07
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+  predicate: increases
+  object:
+    kind: rna
+    label: Ddit3
+    id: ENSRNOG00000006789
+  direction: increase
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - exp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Unstressed control cells
+- claim_id: PMC7438202.c08
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Spliced Xbp1 transcript
+    measures:
+      kind: rna
+      label: Xbp1
+      id: ENSRNOG00000010298
+  direction: increase
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - exp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Unstressed control cells
+- claim_id: PMC7438202.c09
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Thapsigargin
+      id: CHEBI:9516
+  predicate: increases
+  object:
+    kind: rna
+    label: Trib3
+    id: ENSRNOG00000007319
+  direction: increase
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - exp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: significant
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Unstressed control cells
+- claim_id: PMC7438202.c10
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Glucose-stimulated insulin secretion
+  direction: 'null'
+  context_id: r
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - insr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: As a consequence, MANF treatment
+    sentence_sha256: c938840c1ef9ef5b39417967ad3f2752208177d0229876b0fd460c6f8c9f88ee
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c11
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Glucose-stimulated insulin secretion
+  direction: 'null'
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - inswr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: As a consequence, MANF treatment
+    sentence_sha256: c938840c1ef9ef5b39417967ad3f2752208177d0229876b0fd460c6f8c9f88ee
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c12
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Glucose-stimulated insulin secretion
+  direction: 'null'
+  context_id: m
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - insm
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: As a consequence, MANF treatment
+    sentence_sha256: c938840c1ef9ef5b39417967ad3f2752208177d0229876b0fd460c6f8c9f88ee
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c13
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Glucose-stimulated insulin secretion
+  direction: 'null'
+  context_id: wm
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - inswm
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: As a consequence, MANF treatment
+    sentence_sha256: c938840c1ef9ef5b39417967ad3f2752208177d0229876b0fd460c6f8c9f88ee
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c14
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Islet cell proliferation
+  direction: increase
+  context_id: h
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hu
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+    short_anchor: Consequently, MANF treatment significantly induced
+    sentence_sha256: 52bd20e6f83e01028f102da56723bf73f7c40aaa6278d72215f4db9fb95e3895
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    numerator: 2
+    denominator: 6
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+  notes: Significance applies to the responding subset only. No pooled effect is implied.
+- claim_id: PMC7438202.c15
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Cleaved caspase 3 abundance relative to actin
+  direction: decrease
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - casp
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Cell death induced by Wfs1
+    sentence_sha256: 7e9edf478034b4ac2d2dd746712f0a9d3c3026ae6514dce55887eaca734b6f58
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c16
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: Caspase 3 and 7 activity
+  direction: decrease
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - enz
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Cell death induced by Wfs1
+    sentence_sha256: 7e9edf478034b4ac2d2dd746712f0a9d3c3026ae6514dce55887eaca734b6f58
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c17
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: Islet cell proliferation
+  direction: increase
+  context_id: wm
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - pro
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: The proliferation of primary islets
+    sentence_sha256: 40e9d639486ca96d2a01d504db2f613b8570b3aaa9451c477b25f76d5d1f3d0c
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c18
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: decreases
+  object:
+    kind: rna
+    label: Ddit3
+    id: ENSRNOG00000006789
+  direction: decrease
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Moreover, MANF treatment suppressed the
+    sentence_sha256: d1d147d4bc335f9a33023bd2ee41ac6ca4e20eb4b390849532de90142e5510e3
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c19
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: decreases
+  object:
+    kind: rna
+    label: Trib3
+    id: ENSRNOG00000007319
+  direction: decrease
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Moreover, MANF treatment suppressed the
+    sentence_sha256: d1d147d4bc335f9a33023bd2ee41ac6ca4e20eb4b390849532de90142e5510e3
+  significance: significant
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c20
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: Spliced Xbp1 transcript
+    measures:
+      kind: rna
+      label: Xbp1
+      id: ENSRNOG00000010298
+  direction: 'null'
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF
+- claim_id: PMC7438202.c21
+  subject:
+    action: treatment
+    entity:
+      kind: protein
+      label: MANF
+      id: ENSG00000145050
+      taxon: NCBITaxon:9606
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: Hspa5
+    id: ENSRNOG00000018294
+  direction: 'null'
+  context_id: wr
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - er
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Matched cells without added MANF

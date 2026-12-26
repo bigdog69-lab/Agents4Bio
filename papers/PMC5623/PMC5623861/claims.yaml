@@ -1,0 +1,464 @@
+schema_version: '0.4'
+paper_id: PMC5623861
+claims:
+- claim_id: PMC5623861.c01
+  subject:
+    kind: measured_outcome
+    label: plasma total bilirubin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: decrease
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure EV3E
+    short_anchor: All transduced mice showed a
+    sentence_sha256: c08f9283fff682eb688822ecc40cd44b1ac386db7c7b740c4d419d90a17a462a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: phototherapy-only controls
+    time:
+      label: P30
+  reported_stats:
+    overall_F: 38
+    overall_p_below: 0.0001
+  notes: Overall ANOVA. The text generalizes beyond the supported post hoc contrasts.
+- claim_id: PMC5623861.c02
+  subject:
+    kind: measured_outcome
+    label: postnatal survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: increase
+  context_id: growth
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: All rAAV‐treated mutant mice (n
+    sentence_sha256: 056b6f72043695bc382e16e1cb0ef26c20b81ef0a3a14385517c68ef2f3abc90
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mutant reference group
+  reported_stats:
+    surviving_treated: 5
+    surviving_reference: 0
+    p_upper_inclusive: 0.0001
+  notes: Reference animals died before P19. The treated series extends to 12 months.
+- claim_id: PMC5623861.c03
+  subject:
+    kind: measured_outcome
+    label: plasma total bilirubin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant reference group
+  direction: increase
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: AAV8‐Alb‐hUgt1a1‐treated mice showed low levels
+    sentence_sha256: 67e1530d9c53abb603c0d700e57c87a977abfaac6676b3a18024f7198880950a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier measurements
+    time:
+      label: neonatal period
+- claim_id: PMC5623861.c04
+  subject:
+    kind: measured_outcome
+    label: plasma total bilirubin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: increase
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: AAV8‐Alb‐hUgt1a1‐treated mice showed low levels
+    sentence_sha256: 67e1530d9c53abb603c0d700e57c87a977abfaac6676b3a18024f7198880950a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: month one
+    time:
+      label: first three months
+- claim_id: PMC5623861.c05
+  subject:
+    kind: measured_outcome
+    label: plasma total bilirubin
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: 'null'
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: In the following months, total
+    sentence_sha256: db7229ee7ef6a8c8f3998c48d30a8073b391ff7c88e0aebdab87ad59eb511e7e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: month three
+    time:
+      label: months 4 to 12
+- claim_id: PMC5623861.c06
+  subject:
+    kind: measured_outcome
+    label: plasma total bilirubin
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: increase
+  context_id: blood
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Despite bilirubin concentration in plasma
+    sentence_sha256: 8d881c30667e1f84bf157450b2dd27d96e52ed7421a42bbb59fdbb9291702679
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+    time:
+      label: follow-up
+- claim_id: PMC5623861.c07
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutants with established cerebellar injury
+  direction: decrease
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Mutant mice temporarily treated with
+    sentence_sha256: bb2d2d6973e790f2e92ccb4df93d650ccb7b4956732d846787f29b41a6beed66
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  reported_stats:
+    absolute_t: 4.612
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Bonferroni post hoc comparison.
+- claim_id: PMC5623861.c08
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutants with established cerebellar injury
+  direction: decrease
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Mutant mice temporarily treated with
+    sentence_sha256: bb2d2d6973e790f2e92ccb4df93d650ccb7b4956732d846787f29b41a6beed66
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: second wild-type group
+  reported_stats:
+    absolute_t: 4.381
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Bonferroni post hoc comparison.
+- claim_id: PMC5623861.c09
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutants with established cerebellar injury
+  direction: decrease
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Mutant mice temporarily treated with
+    sentence_sha256: bb2d2d6973e790f2e92ccb4df93d650ccb7b4956732d846787f29b41a6beed66
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated mutants
+  reported_stats:
+    absolute_t: 4.386
+    p_value:
+      relation: below
+      value: 0.01
+  notes: Bonferroni post hoc comparison.
+- claim_id: PMC5623861.c10
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: 'null'
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Treated mutant mice performed similarly
+    sentence_sha256: 47fa547f9e0dd0590f4826c14aeca79e9dd5699b5106b952fe19c95f657f5211
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+  notes: Bonferroni post hoc comparison.
+- claim_id: PMC5623861.c11
+  subject:
+    kind: measured_outcome
+    label: latency to fall
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: 'null'
+  context_id: motor
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Treated mutant mice performed similarly
+    sentence_sha256: 47fa547f9e0dd0590f4826c14aeca79e9dd5699b5106b952fe19c95f657f5211
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: second wild-type group
+  notes: Bonferroni post hoc comparison.
+- claim_id: PMC5623861.c12
+  subject:
+    kind: measured_outcome
+    label: preserved liver architecture
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: present
+  context_id: liver
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure EV5A
+    short_anchor: Histological analysis showed that liver
+    sentence_sha256: babfd29271bbb592644346ad665bffffa0ae5efa36a0f82c09663e561afd91af
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC5623861.c13
+  subject:
+    kind: measured_outcome
+    label: fibrosis
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: treated mutant liver
+  direction: absent
+  context_id: liver
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure EV5B
+    short_anchor: Livers of 12‐month‐old treated mice
+    sentence_sha256: 0b597318147cd2cdf0cdd13928f7bda7fe5e646b996c53ebd76d81a71b0ba42f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC5623861.c14
+  subject:
+    kind: measured_outcome
+    label: steatosis
+    id: EFO:0008527
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: treated mutant liver
+  direction: absent
+  context_id: liver
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure EV5C
+    short_anchor: Livers of 12‐month‐old treated mice
+    sentence_sha256: 0b597318147cd2cdf0cdd13928f7bda7fe5e646b996c53ebd76d81a71b0ba42f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC5623861.c15
+  subject:
+    kind: measured_outcome
+    label: hepatic cell infiltrates
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mutant reference group
+  direction: increase
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure EV5A
+    short_anchor: However, since we observed increased
+    sentence_sha256: 5ce1686cbbbe1de0509bb79697f0fe0b06922b5724def2cb96f90450a232e836
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+- claim_id: PMC5623861.c16
+  subject:
+    kind: measured_outcome
+    label: hepatic cell infiltrates
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mutants
+  direction: increase
+  context_id: liver
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure EV5A
+    short_anchor: However, since we observed increased
+    sentence_sha256: 5ce1686cbbbe1de0509bb79697f0fe0b06922b5724def2cb96f90450a232e836
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type controls
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC5623861.c01
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure EV3E
+    short_anchor: All transduced mice showed a
+    sentence_sha256: c08f9283fff682eb688822ecc40cd44b1ac386db7c7b740c4d419d90a17a462a
+  - locator:
+      section: Results
+      figure_or_table: Figure EV3E
+    read_from_figure: true
+    quote: One treated cohort has a nonsignificant comparison and one has a single point. Three cohorts have significant
+      reductions.

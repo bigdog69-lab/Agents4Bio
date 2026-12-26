@@ -1,0 +1,88 @@
+schema_version: '0.4'
+paper_id: PMC5536316
+models: []
+contexts:
+- context_id: mice
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: adult from eight weeks
+- context_id: cells
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: ventral tegmental area
+    id: UBERON:0002691
+  cell_type:
+  - kind: cell_type
+    label: dopaminergic neuron
+    id: CL:0000700
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: adult
+experiments:
+- experiment_id: e01
+  locator: Figure 2A
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: mice
+  reported_n: 24 deficient and 26 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2F
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: mice
+  reported_n: 24 deficient and 26 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3C
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: mice
+  reported_n: 10 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Results, intrinsic neuronal properties
+  assay: OBI:0002176
+  design: controlled_laboratory_experiment
+  context_id: cells
+  reported_n: 12 deficient cells and 20 neighboring cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Results, intrinsic neuronal properties
+  assay: OBI:0002176
+  design: controlled_laboratory_experiment
+  context_id: cells
+  reported_n: 12 deficient cells and 17 neighboring cells
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5B
+  assay: OBI:0002176
+  design: controlled_laboratory_experiment
+  context_id: cells
+  reported_n: 16 cells from 5 mice and 8 control cells from 3 mice
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 5B
+  assay: OBI:0002176
+  design: controlled_laboratory_experiment
+  context_id: cells
+  reported_n: 7 cells from 2 mice and 8 control cells from 3 mice
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited

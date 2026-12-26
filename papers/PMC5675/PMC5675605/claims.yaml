@@ -1,0 +1,266 @@
+schema_version: '0.4'
+paper_id: PMC5675605
+claims:
+- claim_id: PMC5675605.c01
+  subject:
+    kind: measured_outcome
+    label: serum Z-AAT concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: older NSG-PiZ mice
+  direction: decrease
+  context_id: aging
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: A prospective analysis of serum
+    sentence_sha256: e756df75571dbef33a31f00196917370c4281d8f5854f1b0f9d86637f59f2ae8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: younger NSG-PiZ mice
+  reported_stats:
+    r_squared: 0.8
+    p_upper_inclusive: 0.003
+  notes: Inverse age relation in the native liver cohort.
+- claim_id: PMC5675605.c02
+  subject:
+    kind: measured_outcome
+    label: globule-bearing hepatocyte prevalence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 14-week-old mice
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B-C
+    short_anchor: As NSG-PiZ mice age, the
+    sentence_sha256: f3113c94a742d0d7edf5f13e65deb6bf03512d470c24cbd2d349dab2d231620a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-week-old mice
+- claim_id: PMC5675605.c03
+  subject:
+    kind: measured_outcome
+    label: hepatic human AAT immunoreactivity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 14-week-old mice
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D-E
+    short_anchor: This is clearly visualized by
+    sentence_sha256: 5985c2f2451e67537ea9695185803fb6ee10dafcc4b132fad81d3280acbf7441
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-week-old mice
+- claim_id: PMC5675605.c04
+  subject:
+    kind: measured_outcome
+    label: size of residual globules
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: 14-week-old mice
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: suggested
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Interestingly, as the mice age
+    sentence_sha256: 9b41319a7c82958b19670fd82a8528309c4150c0ded0ca5e56baded25cafe19b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: 6-week-old mice
+- claim_id: PMC5675605.c05
+  subject:
+    kind: measured_outcome
+    label: serum Z-AAT concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: adult PiZ cohort
+  direction: decrease
+  context_id: follow
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Levels of serum Z-AAT were
+    sentence_sha256: b10532af220f99d52bd42ae27fab7126fd7e23a9d738e9bc83eaae77c97ca42a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched controls
+    time:
+      label: from month 6
+  reported_stats:
+    p_upper_inclusive: 0.0002
+- claim_id: PMC5675605.c06
+  subject:
+    kind: measured_outcome
+    label: serum Z-AAT concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: early PiZ cohort
+  direction: decrease
+  context_id: follow
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: Levels of serum Z-AAT were
+    sentence_sha256: b10532af220f99d52bd42ae27fab7126fd7e23a9d738e9bc83eaae77c97ca42a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched controls
+    time:
+      label: from month 4
+  reported_stats:
+    p_upper_inclusive: 0.0001
+- claim_id: PMC5675605.c07
+  subject:
+    kind: measured_outcome
+    label: fraction of PAS-D positive cells
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: As quantified in Figure 6B,
+    sentence_sha256: 3870385ec715cd973ede9a01d53fcaa7b58de0cf022431367e1faf413ab80717
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched controls
+    time:
+      label: 6 months
+  reported_stats:
+    reduction_factor_greater_than: 100
+    p_upper_inclusive: 0.0001
+  notes: Two-way ANOVA across the early cohort.
+- claim_id: PMC5675605.c08
+  subject:
+    kind: measured_outcome
+    label: fraction of PAS-D positive cells
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice
+  direction: decrease
+  context_id: cells
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: As quantified in Figure 6B,
+    sentence_sha256: 3870385ec715cd973ede9a01d53fcaa7b58de0cf022431367e1faf413ab80717
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched controls
+    time:
+      label: 8 months
+  reported_stats:
+    reduction_factor_greater_than: 100
+    p_upper_inclusive: 0.0001
+  notes: Two-way ANOVA across the early cohort.
+- claim_id: PMC5675605.c09
+  subject:
+    kind: measured_outcome
+    label: Sirius red positive fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated PiZ mice
+  direction: decrease
+  context_id: fib
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: Quantification of PSR+ cells showed
+    sentence_sha256: a9f05d3efd3add8870da913e46081088fc056c80b9343c0aed5fd3c1e60bc26e
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched controls
+    time:
+      label: 8 months
+  reported_stats:
+    percent_reduction_greater_than: 40
+  notes: A fibrosis marker, measured in males.

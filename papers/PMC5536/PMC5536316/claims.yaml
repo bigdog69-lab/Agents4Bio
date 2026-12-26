@@ -1,0 +1,549 @@
+schema_version: '0.4'
+paper_id: PMC5536316
+claims:
+- claim_id: PMC5536316.c01
+  subject:
+    kind: measured_outcome
+    label: body-weight-normalized nicotine intake
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: d0d865de2c75e4b7d633fd0da4c713448e2bd6605f1941e5040d44660659041e
+    short_anchor: significantly greater intake
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.04
+  notes: Higher at one of six levels only. The genotype interaction was reported at p = 0.05.
+- claim_id: PMC5536316.c02
+  subject:
+    kind: measured_outcome
+    label: body-weight-normalized nicotine intake
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female sex
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 95de0c5fde1af379db66457cf2a231aa048d465895c51168638a163982fe46e7
+    short_anchor: significant main effects
+  comparison:
+    type: two_group
+    comparator:
+      label: male mice
+  significance: significant
+  reported_stats:
+    p_value: 0.02
+  notes: Sex main effect.
+- claim_id: PMC5536316.c03
+  subject:
+    kind: measured_outcome
+    label: fraction of fluid intake containing nicotine
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: ed03ee10df4ecccd09198690a8a15c539c667a64f2a4c5e214813035ad523d39
+    short_anchor: only yielded a significant
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant genotype main effect.
+- claim_id: PMC5536316.c04
+  subject:
+    kind: measured_outcome
+    label: nicotine solution intake per body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: c74c829d3f510f73cdccbc74a1dc58f8e14e670badd4c21e6a81dcdec71048d1
+    short_anchor: main effects or interactions with genotype
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No genotype main effect or interaction.
+- claim_id: PMC5536316.c05
+  subject:
+    kind: measured_outcome
+    label: nicotine solution intake per body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female sex
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c74c829d3f510f73cdccbc74a1dc58f8e14e670badd4c21e6a81dcdec71048d1
+    short_anchor: main effects or interactions with genotype
+  comparison:
+    type: two_group
+    comparator:
+      label: male mice
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Sex main effect.
+- claim_id: PMC5536316.c06
+  subject:
+    kind: measured_outcome
+    label: water intake per body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: c74c829d3f510f73cdccbc74a1dc58f8e14e670badd4c21e6a81dcdec71048d1
+    short_anchor: main effects or interactions with genotype
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No genotype main effect or interaction.
+- claim_id: PMC5536316.c07
+  subject:
+    kind: measured_outcome
+    label: water intake per body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female sex
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c74c829d3f510f73cdccbc74a1dc58f8e14e670badd4c21e6a81dcdec71048d1
+    short_anchor: main effects or interactions with genotype
+  comparison:
+    type: two_group
+    comparator:
+      label: male mice
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Sex main effect.
+- claim_id: PMC5536316.c08
+  subject:
+    kind: measured_outcome
+    label: total fluid intake per body weight
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: c74c829d3f510f73cdccbc74a1dc58f8e14e670badd4c21e6a81dcdec71048d1
+    short_anchor: main effects or interactions with genotype
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No genotype main effect or interaction.
+- claim_id: PMC5536316.c09
+  subject:
+    kind: measured_outcome
+    label: total fluid intake per body weight
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: female sex
+  direction: increase
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: c74c829d3f510f73cdccbc74a1dc58f8e14e670badd4c21e6a81dcdec71048d1
+    short_anchor: main effects or interactions with genotype
+  comparison:
+    type: two_group
+    comparator:
+      label: male mice
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Sex main effect.
+- claim_id: PMC5536316.c10
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    sentence_sha256: ee9696e8cccd5189f29880769d63317f1f7cdd2039a5bbee603f94f43ac316ce
+    short_anchor: Body weight was also
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5536316.c11
+  subject:
+    kind: measured_outcome
+    label: nicotine conditioned place preference score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: decrease
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: d22db15fbc95ce0b46ce15555c6d42edfd409feed31b60f6e3a000996b37a7df
+    short_anchor: scores were significantly less
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.036
+  notes: Pooled unpaired test. The separate two-factor analysis did not detect a genotype effect.
+- claim_id: PMC5536316.c12
+  subject:
+    kind: measured_outcome
+    label: nicotine conditioned place preference score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a5ef8c84ccb1dcb7ebf14b5b1dd99ae30eab59bfee7fb611649c4cf11efa0643
+    short_anchor: significant main effect of sex
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  notes: Main effect of genotype in the two-factor analysis. Authors caution about limited power.
+- claim_id: PMC5536316.c13
+  subject:
+    kind: measured_outcome
+    label: nicotine conditioned place preference score
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: female sex
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: a5ef8c84ccb1dcb7ebf14b5b1dd99ae30eab59bfee7fb611649c4cf11efa0643
+    short_anchor: significant main effect of sex
+  comparison:
+    type: two_group
+    comparator:
+      label: male mice
+  significance: not_significant
+  notes: Main effect of sex in the two-factor analysis. Authors caution about limited power.
+- claim_id: PMC5536316.c14
+  subject:
+    kind: measured_outcome
+    label: locomotor activity during pre-test and post-test
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    sentence_sha256: 7e21ec38a58b1852013ee87ffa996bb4c4df0ae3a2aba29275ef76a99d0b4c8b
+    short_anchor: no differences in locomotor activity
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5536316.c15
+  subject:
+    kind: measured_outcome
+    label: locomotor activity during conditioning sessions
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: mice
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    sentence_sha256: 7e21ec38a58b1852013ee87ffa996bb4c4df0ae3a2aba29275ef76a99d0b4c8b
+    short_anchor: no differences in locomotor activity
+  comparison:
+    type: two_group
+    comparator:
+      label: matched α4-intact mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC5536316.c16
+  subject:
+    kind: measured_outcome
+    label: resting membrane potential
+    id: OBA:0000134
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 2b81efaf5b33fe5d7069d777693843b3a9231299618df4f94ac4230999cd1473
+    short_anchor: resting membrane potential
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring α4-intact neurons
+  significance: not_significant
+- claim_id: PMC5536316.c17
+  subject:
+    kind: measured_outcome
+    label: input resistance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: ventral midbrain α4 receptor deficiency
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 2b81efaf5b33fe5d7069d777693843b3a9231299618df4f94ac4230999cd1473
+    short_anchor: resting membrane potential
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring α4-intact neurons
+  significance: not_significant
+- claim_id: PMC5536316.c18
+  subject:
+    kind: measured_outcome
+    label: AMPA to NMDA synaptic current ratio
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: nicotine exposure in α4-intact mice
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 3f842f06df796a5652a264ca398ae8453316b27c0ca80be4c05d09721eb6ea11
+    short_anchor: significant increase in AMPA/NMDA ratio
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls of the same genotype
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Within-genotype post hoc comparison. The exposure by genotype interaction was significant at p = 0.0027.
+- claim_id: PMC5536316.c19
+  subject:
+    kind: measured_outcome
+    label: AMPA to NMDA synaptic current ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: nicotine exposure in α4-deficient mice
+  direction: 'null'
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 465098d0b5eab9eaae854642d5c45258fb31f8506eb44de2ced2b0beb0f83d87
+    short_anchor: no difference in AMPA/NMDA ratio
+  comparison:
+    type: two_group
+    comparator:
+      label: matched controls of the same genotype
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: above
+      value: 0.99
+  notes: Within-genotype post hoc comparison. The exposure by genotype interaction was significant at p = 0.0027.

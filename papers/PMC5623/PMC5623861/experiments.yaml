@@ -1,0 +1,209 @@
+schema_version: '0.4'
+paper_id: PMC5623861
+models:
+- model_id: mut
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Ugt1a1
+      id: ENSMUSG00000089960
+    detail: homozygous Ugt1 deficiency
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Crigler-Najjar syndrome type 1
+      id: MONDO:0021020
+    short_anchor: We applied an in vivo
+    sentence_sha256: adfe54643ac93356408662c27ab1be544ef174e78d71b4b0c92f0aef2f139276
+contexts:
+- context_id: liver
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 12 months
+  model_id: mut
+  strain_or_population: FVB/NJ background
+- context_id: blood
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: birth through month 12
+  model_id: mut
+  strain_or_population: FVB/NJ background
+- context_id: growth
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: birth through month 12
+  model_id: mut
+  strain_or_population: FVB/NJ background
+- context_id: motor
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: one month
+  model_id: mut
+  strain_or_population: FVB/NJ background
+experiments:
+- experiment_id: e01
+  locator: Figure EV3E
+  assay: UNRESOLVED:plasma bilirubin assay
+  design: cross_sectional
+  context_id: blood
+  reported_n: 1 to 6 per group by plotted points
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2B
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: growth
+  reported_n: 5 treated and 6 reference animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2C
+  assay: UNRESOLVED:plasma bilirubin assay
+  design: prospective_cohort
+  context_id: blood
+  reported_n: 3 to 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2C
+  assay: UNRESOLVED:plasma bilirubin assay
+  design: prospective_cohort
+  context_id: blood
+  reported_n: '5'
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2C
+  assay: UNRESOLVED:plasma bilirubin assay
+  design: prospective_cohort
+  context_id: blood
+  reported_n: '5'
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2C
+  assay: UNRESOLVED:plasma bilirubin assay
+  design: prospective_cohort
+  context_id: blood
+  reported_n: 5 treated, reference count unspecified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2D
+  assay: UNRESOLVED:accelerating rotarod
+  design: cross_sectional
+  context_id: motor
+  reported_n: 3 and 13
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2D
+  assay: UNRESOLVED:accelerating rotarod
+  design: cross_sectional
+  context_id: motor
+  reported_n: 3 and 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2D
+  assay: UNRESOLVED:accelerating rotarod
+  design: cross_sectional
+  context_id: motor
+  reported_n: 3 and 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2D
+  assay: UNRESOLVED:accelerating rotarod
+  design: cross_sectional
+  context_id: motor
+  reported_n: 5 and 13
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2D
+  assay: UNRESOLVED:accelerating rotarod
+  design: cross_sectional
+  context_id: motor
+  reported_n: 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure EV5A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure EV5B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure EV5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure EV5A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure EV5A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
