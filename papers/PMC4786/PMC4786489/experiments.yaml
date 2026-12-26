@@ -1,0 +1,230 @@
+schema_version: '0.4'
+paper_id: PMC4786489
+models:
+- model_id: spf
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Otc
+      id: ENSMUSG00000031173
+    detail: hemizygous sparse fur ash
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: ornithine carbamoyltransferase deficiency
+      id: MONDO:0010703
+    short_anchor: An animal model of OTC
+    sentence_sha256: c4f17f17c5540d3c02bbc3b8263bc1e0bc59c3e273ad0ca53ecf92079efa065d
+contexts:
+- context_id: liver
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 3 to 8 weeks
+  model_id: spf
+- context_id: surv
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 7 to 8 weeks
+  model_id: spf
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  model_id: spf
+experiments:
+- experiment_id: e01
+  locator: Figure 2e
+  assay: UNRESOLVED:OTC enzyme activity assay
+  design: cross_sectional
+  context_id: liver
+  reported_n: 5 treated, 3 untreated mutants, 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2e
+  assay: UNRESOLVED:OTC enzyme activity assay
+  design: cross_sectional
+  context_id: liver
+  reported_n: 8 treated, 3 untreated mutants, 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2e
+  assay: UNRESOLVED:OTC enzyme activity assay
+  design: cross_sectional
+  context_id: liver
+  reported_n: 8 later and 5 earlier
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2f
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: liver
+  reported_n: 5 treated, 3 untreated mutants, 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2f
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: liver
+  reported_n: 8 treated, 3 untreated mutants, 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2f
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: liver
+  reported_n: 8 later and 5 earlier
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3d
+  assay: UNRESOLVED:ammonia measurement
+  design: cross_sectional
+  context_id: surv
+  reported_n: 16 affected, 13 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3d
+  assay: UNRESOLVED:ammonia measurement
+  design: cross_sectional
+  context_id: surv
+  reported_n: 10 disease controls, 16 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3d
+  assay: UNRESOLVED:ammonia measurement
+  design: cross_sectional
+  context_id: surv
+  reported_n: 13 treated and 16 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3e
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: surv
+  reported_n: 13 treated, 20 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 3e
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: surv
+  reported_n: 13 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3e
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: surv
+  reported_n: 13 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Supplementary Figure 4
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: surv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure 4
+  assay: UNRESOLVED:serum transaminase assay
+  design: cross_sectional
+  context_id: surv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figure 4
+  assay: UNRESOLVED:serum transaminase assay
+  design: cross_sectional
+  context_id: surv
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 4c
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: adult
+  reported_n: 10 affected adults
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 4e
+  assay: UNRESOLVED:urine orotic acid assay
+  design: cross_sectional
+  context_id: adult
+  reported_n: 2 to 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4f
+  assay: UNRESOLVED:ammonia measurement
+  design: cross_sectional
+  context_id: adult
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Supplementary Figure 5a
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Supplementary Figure 5b
+  assay: UNRESOLVED:serum transaminase assay
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,55 @@
+schema_version: '0.4'
+paper_id: PMC6458988
+models: []
+contexts:
+- context_id: cb
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Umbilical cord blood
+    id: UBERON:0012168
+  cell_type:
+  - kind: cell_type
+    label: Hematopoietic stem cell
+    id: CL:0000037
+  - kind: cell_type
+    label: Hematopoietic multipotent progenitor cell
+    id: CL:0000837
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Neonatal cord blood progenitors
+experiments:
+- experiment_id: atlas
+  locator: Figure 2A-C
+  assay: EFO:0008913
+  context_id: cb
+  design: cross_sectional
+  reported_n: 15431
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE119597
+  datasets:
+  - dataset_id: GSE119597
+    repository: GEO
+    use: deposited
+    described_as: Human blood progenitor RNA expression
+    source_kind: repository
+    locatable: true
+- experiment_id: sub
+  locator: Figure 2E-F
+  assay: EFO:0008913
+  context_id: cb
+  design: cross_sectional
+  reported_n: Stem cell subclusters from the 15431-cell dataset
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE119597
+  datasets:
+  - dataset_id: GSE119597
+    repository: GEO
+    use: deposited
+    described_as: Human blood progenitor RNA expression
+    source_kind: repository
+    locatable: true

@@ -1,0 +1,513 @@
+schema_version: '0.4'
+paper_id: PMC4846381
+claims:
+- claim_id: PMC4846381.c01
+  subject:
+    kind: measured_outcome
+    label: sustained spike frequency
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 52L-positive piriform neurons
+  direction: decrease
+  context_id: pir
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9I
+    sentence_sha256: 2ed8e48f69f47a9ca1a3714e18334f874b5f9e9fb8686bc0e37a54142a1f391d
+    short_anchor: stuttering firing pattern
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring negative neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.025
+  notes: Mean of 11 versus 28 Hz at the upper end of the response curve.
+- claim_id: PMC4846381.c02
+  subject:
+    kind: measured_outcome
+    label: absolute afterhyperpolarization amplitude
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 52L-positive piriform neurons
+  direction: decrease
+  context_id: pir
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9J
+    sentence_sha256: 435ebb672bdf831cc730cc766734500a92b8e39766bd784dcab75862e0c05153
+    short_anchor: differ in their afterhyperpolarizations
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring negative neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0073
+  notes: Mean voltage excursions of −1.2 and −3.4 mV, respectively.
+- claim_id: PMC4846381.c03
+  subject:
+    kind: measured_outcome
+    label: initial instantaneous firing frequency
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 52L-positive piriform neurons
+  direction: increase
+  context_id: pir
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9K
+    sentence_sha256: b2e99334758f14fbdf18ad410ad62976109bfed2252fc4f8d6070e56907cf137
+    short_anchor: instantaneous firing frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: neighboring negative neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.00019
+  notes: Means of 131 and 58 Hz.
+- claim_id: PMC4846381.c04
+  subject:
+    kind: measured_outcome
+    label: stuttering spike pattern
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: 52L-positive piriform neurons
+  direction: present
+  context_id: pir
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9E
+    sentence_sha256: 2ed8e48f69f47a9ca1a3714e18334f874b5f9e9fb8686bc0e37a54142a1f391d
+    short_anchor: stuttering firing pattern
+  significance: not_tested
+  notes: No claim about which populations show an initial burst. The text and legend disagree on this point.
+- claim_id: PMC4846381.c05
+  subject:
+    kind: measured_outcome
+    label: basal dendrites without a distinct apical dendrite
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: 52L-positive piriform neurons
+  direction: present
+  context_id: pir
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9F
+    sentence_sha256: 841a10347a5a1d7918f8f949738b41cf9b1be0659e818c9c0a43e738cbc9d2a2
+    short_anchor: possessed basal dendrites
+  significance: not_tested
+- claim_id: PMC4846381.c06
+  subject:
+    kind: measured_outcome
+    label: distinct basal and apical dendrites
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: neighboring negative neurons
+  direction: present
+  context_id: pir
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9H
+    sentence_sha256: 8ebd31f2e5444575a63486fd50600b2349919a6d6039e09633a82120b3ffde74
+    short_anchor: distinct basal and apical dendrites
+  significance: not_tested
+- claim_id: PMC4846381.c07
+  subject:
+    kind: measured_outcome
+    label: superficial pyramidal cell morphology and deeper position within layer II
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: P113 piriform neurons
+  direction: present
+  context_id: pir
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9D
+    sentence_sha256: 52a8214313526124109a16029bd2650e964cdff6417c3cdc04501736888a373e
+    short_anchor: typical SP cells
+  significance: not_tested
+- claim_id: PMC4846381.c08
+  subject:
+    kind: measured_outcome
+    label: whole-cell capacitance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 56L cells in primary somatosensory cortex
+  direction: increase
+  context_id: l6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10 supplement 2E
+    sentence_sha256: 303129dc6dc89a15e9ec2c16133a99faede29613592baaa151cb051d4296b29c
+    short_anchor: larger whole cell capacitances
+  comparison:
+    type: two_group
+    comparator:
+      label: P162 primary somatosensory cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC4846381.c09
+  subject:
+    kind: measured_outcome
+    label: input resistance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 56L cells in primary somatosensory cortex
+  direction: decrease
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10 supplement 2D
+    sentence_sha256: 303129dc6dc89a15e9ec2c16133a99faede29613592baaa151cb051d4296b29c
+    short_anchor: larger whole cell capacitances
+  comparison:
+    type: two_group
+    comparator:
+      label: P162 primary somatosensory cells
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Only a trend in primary somatosensory cortex.
+- claim_id: PMC4846381.c10
+  subject:
+    kind: measured_outcome
+    label: whole-cell capacitance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 56L cells in secondary somatosensory cortex
+  direction: increase
+  context_id: l6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10 supplement 2E
+    sentence_sha256: 303129dc6dc89a15e9ec2c16133a99faede29613592baaa151cb051d4296b29c
+    short_anchor: larger whole cell capacitances
+  comparison:
+    type: two_group
+    comparator:
+      label: P139 secondary somatosensory cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC4846381.c11
+  subject:
+    kind: measured_outcome
+    label: input resistance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: 56L cells in secondary somatosensory cortex
+  direction: decrease
+  context_id: l6
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10 supplement 2D
+    sentence_sha256: 303129dc6dc89a15e9ec2c16133a99faede29613592baaa151cb051d4296b29c
+    short_anchor: larger whole cell capacitances
+  comparison:
+    type: two_group
+    comparator:
+      label: P139 secondary somatosensory cells
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC4846381.c12
+  subject:
+    kind: measured_outcome
+    label: tonic firing
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: identified layer VI neurons
+  direction: present
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10 supplement 2C
+    sentence_sha256: cc018e44142cec7ec634b733707a80c22f0632c3f81c58cde87778f24bdf6dda
+    short_anchor: fired tonically
+  significance: not_tested
+- claim_id: PMC4846381.c13
+  subject:
+    kind: measured_outcome
+    label: spike frequency
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: neighboring negative layer VI cells
+  direction: decrease
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10 supplement 2H
+    sentence_sha256: f83ae5b2cd577ccdaca0b8820293c4bb176bfb7cef4a6b11ed292e5d46b9de44
+    short_anchor: more phasically
+  comparison:
+    type: two_group
+    comparator:
+      label: 56L-positive layer VI neurons
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: The authors describe a more phasic firing pattern.
+- claim_id: PMC4846381.c14
+  subject:
+    kind: measured_outcome
+    label: axonal projection to dorsal VPM
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: P162 primary somatosensory cells
+  direction: present
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10V–W
+    sentence_sha256: de8daf68ca85d33aa86f6afcb478768c5f2fe5e8b5ed954a2b9bb6d2bb970257
+    short_anchor: dorsal part of VPM
+  significance: not_tested
+- claim_id: PMC4846381.c15
+  subject:
+    kind: measured_outcome
+    label: axonal projection to posterior thalamic nucleus
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: P139 secondary somatosensory cells
+  direction: present
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10X–Y
+    sentence_sha256: de8daf68ca85d33aa86f6afcb478768c5f2fe5e8b5ed954a2b9bb6d2bb970257
+    short_anchor: dorsal part of VPM
+  significance: not_tested
+- claim_id: PMC4846381.c16
+  subject:
+    kind: measured_outcome
+    label: axonal projection to posterior, ventral posteromedial and intralaminar nuclei
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: 56L primary somatosensory cells
+  direction: present
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10R–S
+    sentence_sha256: e6e62f872f1420c61088f495da99084dfc999ad3032473e3d4867974680eee10
+    short_anchor: intralaminar nucleus
+  significance: not_tested
+- claim_id: PMC4846381.c17
+  subject:
+    kind: measured_outcome
+    label: axonal projection to ventral VPM and the posterior nucleus
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: 56L secondary somatosensory cells
+  direction: present
+  context_id: l6
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10T–U
+    sentence_sha256: 4bfcd149710bec675c724cb183bb69c9f236993f2b59b35497f2939dbacf7088
+    short_anchor: ventral VPM
+  significance: not_tested
+- claim_id: PMC4846381.c18
+  subject:
+    kind: measured_outcome
+    label: distinct RNA expression cluster
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: 56L layer VI pyramidal neurons
+  direction: present
+  context_id: profile
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11A
+    sentence_sha256: 40f2c44592e09d261bc3794fdcca1754ad11a50fa9d22a3a980720dc0cba0fb9
+    short_anchor: two main clusters
+  significance: not_tested
+- claim_id: PMC4846381.c19
+  subject:
+    kind: measured_outcome
+    label: intermingled RNA expression profiles
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: P162 and P139 layer VI pyramidal neurons
+  direction: present
+  context_id: profile
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11A
+    sentence_sha256: e6d715ad8fb74505dc2d7f7ddacd2347049050c19c13b06375b2ae4e9aa48eab
+    short_anchor: similar RNA expression profiles
+  significance: not_tested
+- claim_id: PMC4846381.c20
+  subject:
+    kind: measured_outcome
+    label: rare Tle4 and Bmp3 coexpression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: wild-type somatosensory layer VI cells
+  direction: present
+  context_id: wild
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11F
+    sentence_sha256: 042724c9876cb513c9b3cb5e7222f07378dda6fc010d3ec37333e57ebdff7744
+    short_anchor: essentially non-overlapping expression
+  significance: not_tested
+  notes: 6 of 489 cells expressed both markers. Single-positive populations numbered 252 and 65, with 166 double negative.

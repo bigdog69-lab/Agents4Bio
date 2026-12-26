@@ -1,0 +1,218 @@
+schema_version: '0.4'
+paper_id: PMC5199195
+models: []
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subthalamic nucleus
+    id: UBERON:0001906
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 1 to 2 months
+- context_id: symptomatic
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subthalamic nucleus
+    id: UBERON:0001906
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 5 to 7 months
+- context_id: q
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subthalamic nucleus
+    id: UBERON:0001906
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 6 months
+- context_id: syn
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subthalamic nucleus
+    id: UBERON:0001906
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: adult
+- context_id: young
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subthalamic nucleus
+    id: UBERON:0001906
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 2 months
+- context_id: aged
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subthalamic nucleus
+    id: UBERON:0001906
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 12 months
+experiments:
+- experiment_id: e01
+  locator: Results, presymptomatic STN neurons
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: early
+  reported_n: 145 WT, 143 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Results, presymptomatic STN neurons
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: early
+  reported_n: 136 WT, 120 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1B
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: symptomatic
+  reported_n: 128 WT, 126 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 1B
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: symptomatic
+  reported_n: 124 WT, 110 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 12B
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: q
+  reported_n: 90 per genotype
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 12B
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: q
+  reported_n: 77 WT, 42 Q175
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1H
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: syn
+  reported_n: 12 WT, 11 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2A
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: syn
+  reported_n: 12 WT, 11 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2B
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: syn
+  reported_n: 12 WT cells in correlation analysis
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2B
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: syn
+  reported_n: 12 BACHD cells in correlation analysis
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2E
+  assay: OBI:0002176
+  design: cross_sectional
+  context_id: syn
+  reported_n: 6 per genotype
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4B
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: syn
+  reported_n: 23 WT, 24 BACHD
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 11C
+  assay: UNRESOLVED:stereological analysis
+  design: cross_sectional
+  context_id: young
+  reported_n: 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 11B
+  assay: UNRESOLVED:stereological analysis
+  design: cross_sectional
+  context_id: aged
+  reported_n: 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 12H
+  assay: UNRESOLVED:stereological analysis
+  design: cross_sectional
+  context_id: aged
+  reported_n: 7 reported
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

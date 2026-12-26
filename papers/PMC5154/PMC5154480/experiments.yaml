@@ -1,0 +1,570 @@
+schema_version: '0.4'
+paper_id: PMC5154480
+models:
+- model_id: def
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Mir21a
+      id: ENSMUSG00000065455
+    detail: global deficiency
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: human
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: heart left ventricle
+    id: UBERON:0002084
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: age not specified
+  disease_state:
+    kind: disease
+    label: dilated cardiomyopathy
+    id: MONDO:0005021
+- context_id: rat
+  taxon: NCBITaxon:10116
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type:
+  - kind: cell_type
+    label: cardiac muscle cell
+    id: CL:0000746
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: neonatal
+- context_id: globecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart left ventricle
+    id: UBERON:0002084
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  model_id: def
+  strain_or_population: global miR-21 deficiency
+- context_id: globtissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  model_id: def
+  strain_or_population: global miR-21 deficiency
+- context_id: cmecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart left ventricle
+    id: UBERON:0002084
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: reduced myocyte miR-21
+- context_id: cmtissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: reduced myocyte miR-21
+- context_id: nmecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart left ventricle
+    id: UBERON:0002084
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: reduced nonmyocyte miR-21
+- context_id: nmtissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: reduced nonmyocyte miR-21
+- context_id: hiecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart left ventricle
+    id: UBERON:0002084
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: high myocyte miR-21
+- context_id: hitissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: high myocyte miR-21
+- context_id: nhecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart left ventricle
+    id: UBERON:0002084
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: high nonmyocyte miR-21
+- context_id: nhtissue
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 8 to 10 weeks at baseline
+  strain_or_population: high nonmyocyte miR-21
+experiments:
+- experiment_id: e01
+  locator: Figure 4a
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: human
+  reported_n: 5 samples per group
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2c
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: globecho
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2d
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: globecho
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3a
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 3b
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 3c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2c
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: globecho
+  reported_n: 16 to 18 per group under load, 9 sham
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: globtissue
+  reported_n: 16 to 18 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2c
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: cmecho
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 2d
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: cmecho
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 3a
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: cmtissue
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 3b
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cmtissue
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 3c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cmtissue
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 2c
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: cmecho
+  reported_n: 5 to 9 per group under load, 6 to 7 sham
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: cmtissue
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: cmtissue
+  reported_n: 5 to 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 2c
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: nmecho
+  reported_n: 7 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 2d
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: nmecho
+  reported_n: 7 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 3a
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 3b
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 3c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 2c
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: nmecho
+  reported_n: 7 to 8 per group under load, 6 to 9 sham
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 3d
+  assay: OBI:0000893
+  design: cross_sectional
+  context_id: nmtissue
+  reported_n: 4 to 5 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 2d
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: nmecho
+  reported_n: 7 to 8 loaded, 6 to 9 sham
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Supplementary Figure S3a
+  assay: NCIT:C19815
+  design: cross_sectional
+  context_id: cmtissue
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Supplementary Figure S3b
+  assay: NCIT:C19815
+  design: cross_sectional
+  context_id: rat
+  reported_n: not specified
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 4c
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: hitissue
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 4c
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: hitissue
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 4d
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: hitissue
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 4e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: hitissue
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Figure 4f
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: hiecho
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Figure 4c
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: nhtissue
+  reported_n: 6 to 7 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Figure 4c
+  assay: UNRESOLVED:heart weight to tibia length ratio
+  design: cross_sectional
+  context_id: nhtissue
+  reported_n: 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Figure 4d
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nhtissue
+  reported_n: 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 4e
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: nhtissue
+  reported_n: 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 4f
+  assay: UNRESOLVED:echocardiography
+  design: cross_sectional
+  context_id: nhecho
+  reported_n: 9 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

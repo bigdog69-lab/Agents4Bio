@@ -1,0 +1,741 @@
+schema_version: '0.4'
+paper_id: PMC5199195
+claims:
+- claim_id: PMC5199195.c01
+  subject:
+    kind: measured_outcome
+    label: autonomously active neuron fraction
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: decrease
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 841544fd2d90206689425e32f1a50e1fe6a74ae5a0015359d4f4a65c4da605cc
+    short_anchor: autonomously active
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    p_value: 0.0086
+  notes: 84% versus 94%.
+- claim_id: PMC5199195.c02
+  subject:
+    kind: measured_outcome
+    label: spontaneous firing frequency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: decrease
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 69377ec0499e2fc556b49e1172f9a2e8e239e2a43f8265ff6c31f08e57e78e80
+    short_anchor: regularity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Medians of 7.1 versus 9.8 Hz.
+- claim_id: PMC5199195.c03
+  subject:
+    kind: measured_outcome
+    label: coefficient of variation of interspike intervals
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 69377ec0499e2fc556b49e1172f9a2e8e239e2a43f8265ff6c31f08e57e78e80
+    short_anchor: regularity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    p_value: 0.0016
+  notes: Active neurons only. A higher coefficient indicates less regular firing.
+- claim_id: PMC5199195.c04
+  subject:
+    kind: measured_outcome
+    label: autonomously active neuron fraction
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: decrease
+  context_id: symptomatic
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 4c4cc82c7744f68fa3513033e6204693cfedbd05f97768b299407f5b00b140d8
+    short_anchor: exhibited autonomous activity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0049
+  notes: 87% versus 97%.
+- claim_id: PMC5199195.c05
+  subject:
+    kind: measured_outcome
+    label: spontaneous firing frequency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: decrease
+  context_id: symptomatic
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 14e27cdb3a5067f78e58d22352d7068e5c28cc2a859309b1fc18db7c71e72e9c
+    short_anchor: regularity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: Medians of 6.3 versus 7.9 Hz.
+- claim_id: PMC5199195.c06
+  subject:
+    kind: measured_outcome
+    label: firing frequency distribution
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: not_stated
+  context_id: symptomatic
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 9feaf6891168abbd4b7df00b2ce9a33caf527c6fdafe6a576accd26887c200b2
+    short_anchor: relatively bimodal
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0002
+  notes: Bimodal distribution versus a single peak in wild type.
+- claim_id: PMC5199195.c07
+  subject:
+    kind: measured_outcome
+    label: coefficient of variation of interspike intervals
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: increase
+  context_id: symptomatic
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 14e27cdb3a5067f78e58d22352d7068e5c28cc2a859309b1fc18db7c71e72e9c
+    short_anchor: regularity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0012
+  notes: Active neurons only. A higher coefficient indicates less regular firing.
+- claim_id: PMC5199195.c08
+  subject:
+    kind: measured_outcome
+    label: autonomously active neuron fraction
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Q175
+  direction: decrease
+  context_id: q
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12B
+    sentence_sha256: d8efd90cb6d3953de6c5fc8d06448770bf7baee4609c050d8e008b5a141ccd27
+    short_anchor: proportion of active neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 47% versus 86%.
+- claim_id: PMC5199195.c09
+  subject:
+    kind: measured_outcome
+    label: spontaneous firing frequency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Q175
+  direction: decrease
+  context_id: q
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12B
+    sentence_sha256: 900f474a7aec868e637014afd3b456c4e199551fd8d33810a3373663b96cb2dd
+    short_anchor: rate of autonomous activity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Medians of 0 versus 7.8 Hz.
+- claim_id: PMC5199195.c10
+  subject:
+    kind: measured_outcome
+    label: coefficient of variation of interspike intervals
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Q175
+  direction: 'null'
+  context_id: q
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12B
+    sentence_sha256: 900f474a7aec868e637014afd3b456c4e199551fd8d33810a3373663b96cb2dd
+    short_anchor: rate of autonomous activity
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1506
+  notes: Active neurons only. A higher coefficient indicates less regular firing.
+- claim_id: PMC5199195.c11
+  subject:
+    kind: measured_outcome
+    label: NMDA receptor current weighted decay time
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: increase
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: f2d889e6e4902c2997d17fdc50073ff6d6887976f364cb964a7f91498929a16e
+    short_anchor: decay time constant
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0455
+  notes: Medians of 47.6 versus 38.1 ms.
+- claim_id: PMC5199195.c12
+  subject:
+    kind: measured_outcome
+    label: evoked current amplitude
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: BACHD
+  direction: 'null'
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 8464a5aad77ef56fafca8cd2df170b436c596276d03b5b3f6753363cc0a7c136
+    short_anchor: amplitudes of EPSCs
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.7399
+- claim_id: PMC5199195.c13
+  subject:
+    kind: measured_outcome
+    label: evoked current amplitude
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: weighted decay time
+  direction: 'null'
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 8464a5aad77ef56fafca8cd2df170b436c596276d03b5b3f6753363cc0a7c136
+    short_anchor: amplitudes of EPSCs
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.5871
+  notes: WT cells. The narrative gives 12 cells for each correlation and 11 BACHD cells for the separate amplitude comparison.
+- claim_id: PMC5199195.c14
+  subject:
+    kind: measured_outcome
+    label: evoked current amplitude
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: weighted decay time
+  direction: 'null'
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 8464a5aad77ef56fafca8cd2df170b436c596276d03b5b3f6753363cc0a7c136
+    short_anchor: amplitudes of EPSCs
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.6686
+  notes: BACHD cells. The narrative gives 12 cells for each correlation and 11 BACHD cells for the separate amplitude comparison.
+- claim_id: PMC5199195.c15
+  subject:
+    kind: measured_outcome
+    label: compound NMDA receptor current decay time
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: BACHD
+  direction: 'null'
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 9123dd2b3223bd3451573b591f075897b52b9772cda75c02db0a67348a330c3b
+    short_anchor: decay of compound
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.4848
+  notes: Baseline conditions.
+- claim_id: PMC5199195.c16
+  subject:
+    kind: measured_outcome
+    label: mitochondrial oxidant stress
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: increase
+  context_id: syn
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 4697cad845f5627a3971fa6c10d73550d895dadbfa2c8af9b2298a2cb42bcd63
+    short_anchor: relative oxidant stress
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0332
+  notes: The direction and test are consistent. The plotted BACHD median appears higher than the value given in the text.
+- claim_id: PMC5199195.c17
+  subject:
+    kind: measured_outcome
+    label: total neuron number
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: BACHD
+  direction: 'null'
+  context_id: young
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11C
+    sentence_sha256: 45371a2dc16c2e0432d23271b2fd5bdc80d6516fd1bebf66dce2b9893fcd5148
+    short_anchor: total number of STN neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.7104
+- claim_id: PMC5199195.c18
+  subject:
+    kind: measured_outcome
+    label: subthalamic nucleus volume
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: BACHD
+  direction: 'null'
+  context_id: young
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11C
+    sentence_sha256: 45371a2dc16c2e0432d23271b2fd5bdc80d6516fd1bebf66dce2b9893fcd5148
+    short_anchor: total number of STN neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1649
+- claim_id: PMC5199195.c19
+  subject:
+    kind: measured_outcome
+    label: neuronal density
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: BACHD
+  direction: 'null'
+  context_id: young
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11C
+    sentence_sha256: 45371a2dc16c2e0432d23271b2fd5bdc80d6516fd1bebf66dce2b9893fcd5148
+    short_anchor: total number of STN neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.1282
+- claim_id: PMC5199195.c20
+  subject:
+    kind: measured_outcome
+    label: total neuron number
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: decrease
+  context_id: aged
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11B
+    sentence_sha256: 109df0c0c4b5edb98bc3d47c65b85520143ed587ce84942b464bbff1d9d88182
+    short_anchor: volume of the STN
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0262
+  notes: Median neuron count reduced by 32.3%.
+- claim_id: PMC5199195.c21
+  subject:
+    kind: measured_outcome
+    label: subthalamic nucleus volume
+  predicate: differs_between
+  object:
+    kind: variant
+    label: BACHD
+  direction: decrease
+  context_id: aged
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11B
+    sentence_sha256: 109df0c0c4b5edb98bc3d47c65b85520143ed587ce84942b464bbff1d9d88182
+    short_anchor: volume of the STN
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0111
+- claim_id: PMC5199195.c22
+  subject:
+    kind: measured_outcome
+    label: neuronal density
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: BACHD
+  direction: 'null'
+  context_id: aged
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 11B
+    sentence_sha256: f371aff81290cffe514cf76b73989464458fae034ad1ea5b37e7fb6fea88a914
+    short_anchor: density of STN neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8048
+- claim_id: PMC5199195.c23
+  subject:
+    kind: measured_outcome
+    label: total neuron number
+  predicate: differs_between
+  object:
+    kind: variant
+    label: Q175
+  direction: decrease
+  context_id: aged
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12H
+    sentence_sha256: f439cc5fc174e505ddbcb87aa5113119a7d9254002e74f3c2d80faa3cd07f2a1
+    short_anchor: median 26% reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0111
+  notes: Median neuron count reduced by 26%.
+- claim_id: PMC5199195.c24
+  subject:
+    kind: measured_outcome
+    label: subthalamic nucleus volume
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Q175
+  direction: 'null'
+  context_id: aged
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12H
+    sentence_sha256: f439cc5fc174e505ddbcb87aa5113119a7d9254002e74f3c2d80faa3cd07f2a1
+    short_anchor: median 26% reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.62
+- claim_id: PMC5199195.c25
+  subject:
+    kind: measured_outcome
+    label: neuronal density
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: Q175
+  direction: 'null'
+  context_id: aged
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12H
+    sentence_sha256: f439cc5fc174e505ddbcb87aa5113119a7d9254002e74f3c2d80faa3cd07f2a1
+    short_anchor: median 26% reduction
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.2086

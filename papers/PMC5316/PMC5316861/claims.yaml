@@ -1,0 +1,321 @@
+schema_version: '0.4'
+paper_id: PMC5316861
+claims:
+- claim_id: PMC5316861.c01
+  subject:
+    kind: measured_outcome
+    label: myofiber cross-sectional area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin-positive fibers
+  direction: increase
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: Of note, dystrophin-positive myofibers in
+    sentence_sha256: 4ec1c274b50aedac91ca93736a7cdbbc8de868470275a604bdf2735103e74a27
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  notes: The stated direction applies to both sets of treated muscles. Counts refer to all fibers measured.
+- claim_id: PMC5316861.c02
+  subject:
+    kind: measured_outcome
+    label: myofiber cross-sectional area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin-positive fibers
+  direction: increase
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3g
+    short_anchor: Of note, dystrophin-positive myofibers in
+    sentence_sha256: 4ec1c274b50aedac91ca93736a7cdbbc8de868470275a604bdf2735103e74a27
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: dystrophin-negative fibers in the same muscles
+  notes: The stated direction applies to both sets of treated muscles. Counts refer to all fibers measured.
+- claim_id: PMC5316861.c03
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber percentage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin-positive fibers in the first treated cohort
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: Dystrophin-positive myofibers within treated muscles
+    sentence_sha256: 548f0f4c9979aef26610fce5a823477b28418e97d47df03364e093c4738450e6
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Cohorts are in left-to-right order among the treated groups.
+- claim_id: PMC5316861.c04
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber percentage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin-positive fibers in the second treated cohort
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: Dystrophin-positive myofibers within treated muscles
+    sentence_sha256: 548f0f4c9979aef26610fce5a823477b28418e97d47df03364e093c4738450e6
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Cohorts are in left-to-right order among the treated groups.
+- claim_id: PMC5316861.c05
+  subject:
+    kind: measured_outcome
+    label: centrally nucleated fiber percentage
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv muscles
+  direction: increase
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: (h) The percentage of myofibers
+    sentence_sha256: 78d24db3bad9536d8fd4f9895cdc2138071e764801371439324033d316a899d7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type muscles
+  notes: Descriptive comparison only.
+- claim_id: PMC5316861.c06
+  subject:
+    kind: protein
+    label: Nos1
+    id: ENSMUSG00000029361
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: sarcolemma of dystrophin-positive muscle
+  direction: present
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4a
+    short_anchor: Induction of dystrophin expression also
+    sentence_sha256: df85a62986728eb0d844ef5b5b73d0f1dd88244bfaa757b86e55892fbd6bf720
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC5316861.c07
+  subject:
+    kind: measured_outcome
+    label: muscle specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated mdx4cv muscles
+  direction: decrease
+  context_id: force
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: (b) Specific force generating levels
+    sentence_sha256: 23be6b7ef03e9eef42c8404b729c6b4f23ba71b092973c2c331d4bccc8ae9d17
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC5316861.c08
+  subject:
+    kind: measured_outcome
+    label: muscle specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: first treated muscle group
+  direction: increase
+  context_id: force
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Encouragingly, the observed dystrophin levels
+    sentence_sha256: 0b4f542c798882eed84a6b6892738c239af887c52456a8795a0c1924255cc57a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.001
+  notes: Treated groups are numbered from left to right in the panel.
+- claim_id: PMC5316861.c09
+  subject:
+    kind: measured_outcome
+    label: muscle specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: second treated muscle group
+  direction: increase
+  context_id: force
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Encouragingly, the observed dystrophin levels
+    sentence_sha256: 0b4f542c798882eed84a6b6892738c239af887c52456a8795a0c1924255cc57a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  reported_stats:
+    p_value:
+      relation: below
+      value: 0.05
+  notes: Treated groups are numbered from left to right in the panel.
+- claim_id: PMC5316861.c10
+  subject:
+    kind: measured_outcome
+    label: muscle specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: third treated muscle group
+  direction: increase
+  context_id: force
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: Conversely, muscles treated according to
+    sentence_sha256: fa19454b9d449ff0968678b49e0d9286542dc7d78cb40a67caa06506ff63798c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  notes: Treated groups are numbered from left to right in the panel.
+- claim_id: PMC5316861.c11
+  subject:
+    kind: measured_outcome
+    label: eccentric injury resistance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: first two treated cohorts
+  direction: increase
+  context_id: force
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Encouragingly, the observed dystrophin levels
+    sentence_sha256: 0b4f542c798882eed84a6b6892738c239af887c52456a8795a0c1924255cc57a
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mdx4cv muscles
+  notes: The curves retain more force under increasing strain. Significance is reported at the larger strains.

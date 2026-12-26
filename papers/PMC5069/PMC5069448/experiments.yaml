@@ -1,0 +1,99 @@
+schema_version: '0.4'
+paper_id: PMC5069448
+models: []
+contexts:
+- context_id: a
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: '5637'
+    id: CVCL_0126
+  age_or_stage: bladder carcinoma cells
+  sex: not_reported
+  model_system: human_cell_line
+- context_id: b
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: UM-UC-3
+    id: CVCL_1783
+  age_or_stage: bladder carcinoma cells
+  sex: not_reported
+  model_system: human_cell_line
+experiments:
+- experiment_id: growtha
+  locator: Figure 3A
+  assay: OBI:0003583
+  context_id: a
+  design: controlled_laboratory_experiment
+  reported_n: three repetitions, independence unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+    delivery:
+      mode: in_culture
+- experiment_id: edua
+  locator: Figure 3C
+  assay: UNRESOLVED:EdU incorporation assay
+  context_id: a
+  design: controlled_laboratory_experiment
+  reported_n: not reported
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+    delivery:
+      mode: in_culture
+- experiment_id: growthb
+  locator: Figure 3D
+  assay: OBI:0003583
+  context_id: b
+  design: controlled_laboratory_experiment
+  reported_n: three repetitions, independence unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+    delivery:
+      mode: in_culture
+- experiment_id: edub
+  locator: Figure 3F
+  assay: UNRESOLVED:EdU incorporation assay
+  context_id: b
+  design: controlled_laboratory_experiment
+  reported_n: not reported
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: overexpression
+    entity:
+      kind: gene
+      label: TP53
+      id: ENSG00000141510
+    delivery:
+      mode: in_culture

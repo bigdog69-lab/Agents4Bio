@@ -1,0 +1,408 @@
+schema_version: '0.4'
+paper_id: PMC5052629
+claims:
+- claim_id: PMC5052629.c01
+  subject:
+    kind: measured_outcome
+    label: ratio of kainate to AMPA receptor synaptic currents
+  predicate: differs_between
+  object:
+    kind: variant
+    label: GluK2 deficiency
+  direction: decrease
+  context_id: acute
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: eb33c3681e0c45e9cafc187fd14ab909aec862cf0b25a3f4fda52bf559df31f8
+    short_anchor: remaining synaptic current
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type CA3 neurons
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Mossy fiber synapses. Wild type versus deficiency, 13.2% versus 2.3%.
+- claim_id: PMC5052629.c02
+  subject:
+    kind: measured_outcome
+    label: ratio of kainate to AMPA receptor synaptic currents
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mossy fiber inputs
+  direction: increase
+  context_id: acute
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 0e6f9d58a392248cadd758301e492f7c4640db3c93cd0baeb4a6bd1e24a90fa5
+    short_anchor: both acute and organotypic slices
+  comparison:
+    type: two_group
+    comparator:
+      label: associational and commissural inputs
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Wild type only, 13.2% versus 2.0%.
+- claim_id: PMC5052629.c03
+  subject:
+    kind: measured_outcome
+    label: ratio of kainate to AMPA receptor synaptic currents
+  predicate: differs_between
+  object:
+    kind: variant
+    label: GluK2 deficiency
+  direction: decrease
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: eb33c3681e0c45e9cafc187fd14ab909aec862cf0b25a3f4fda52bf559df31f8
+    short_anchor: remaining synaptic current
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type CA3 neurons
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Mossy fiber synapses. Wild type versus deficiency, 12.4% versus 1.7%.
+- claim_id: PMC5052629.c04
+  subject:
+    kind: measured_outcome
+    label: ratio of kainate to AMPA receptor synaptic currents
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: mossy fiber inputs
+  direction: increase
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    sentence_sha256: 0e6f9d58a392248cadd758301e492f7c4640db3c93cd0baeb4a6bd1e24a90fa5
+    short_anchor: both acute and organotypic slices
+  comparison:
+    type: two_group
+    comparator:
+      label: associational and commissural inputs
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Wild type only, 12.4% versus 0.1%.
+- claim_id: PMC5052629.c05
+  subject:
+    kind: measured_outcome
+    label: AMPA receptor currents throughout soma and dendritic compartments
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: wild-type CA3 neurons
+  direction: present
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E–F
+    sentence_sha256: 174e259c03b5a6ee0fb61e2d4d27e2087242b395753f0b4d363888eb6ab952a4
+    short_anchor: proximal shaft and distal dendrites
+  significance: not_tested
+- claim_id: PMC5052629.c06
+  subject:
+    kind: measured_outcome
+    label: kainate receptor currents at thorny excrescences
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: wild-type CA3 neurons
+  direction: present
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G–H
+    sentence_sha256: e85bb0ef0b65628589864335ac522dbe6a79748025fa92177ed3e779f76ea15c
+    short_anchor: visually identified TEs
+  significance: not_tested
+  notes: Mean amplitude 59.4 ± 13.2 pA.
+- claim_id: PMC5052629.c07
+  subject:
+    kind: measured_outcome
+    label: absence of detectable kainate receptor currents on soma and dendritic shafts
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: wild-type CA3 neurons
+  direction: present
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G–H
+    sentence_sha256: 6826dea86b14ad42d796e82ace5b6d1f2343a8af8c0e09078ad6c9383fecd7fe
+    short_anchor: No KAR current
+  significance: not_tested
+- claim_id: PMC5052629.c08
+  subject:
+    kind: measured_outcome
+    label: absence of detectable kainate receptor currents across sampled compartments
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: GluK2-deficient CA3 neurons
+  direction: present
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1I–J
+    sentence_sha256: 0b04916d24316890702a5fa3b3733ebb913e15b6acaaafa421b69ff8708234e3
+    short_anchor: organotypic slices
+  significance: not_tested
+- claim_id: PMC5052629.c09
+  subject:
+    kind: measured_outcome
+    label: ratio of kainate to AMPA receptor synaptic currents
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: decrease
+  context_id: cultured
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: 88be70f812caa88852a3b4aaf2f025f9922ef9311d4ba0d4f5f5979cd9037c2c
+    short_anchor: marked reduction of KAR-EPSCs
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: 3.1% versus 10.9%. The results give a more specific probability bound than the plot.
+- claim_id: PMC5052629.c10
+  subject:
+    kind: measured_outcome
+    label: net synaptic AMPA receptor current amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: 'null'
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7D
+    sentence_sha256: 8038985b4898b100b8c89998c55472f58a35d2a14bdfe211a9a24c58095fb803
+    short_anchor: net amplitude of AMPAR-EPSCs
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: 132.5 versus 155.2 pA.
+- claim_id: PMC5052629.c11
+  subject:
+    kind: measured_outcome
+    label: miniature AMPA receptor synaptic current amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: 'null'
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 32c6e1167b9cebb9d7e1664800de3ad2d54abeacaaaf7809477396163486b917
+    short_anchor: amplitude and frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: not_significant
+- claim_id: PMC5052629.c12
+  subject:
+    kind: measured_outcome
+    label: miniature AMPA receptor synaptic current frequency
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: 'null'
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 32c6e1167b9cebb9d7e1664800de3ad2d54abeacaaaf7809477396163486b917
+    short_anchor: amplitude and frequency
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: not_significant
+- claim_id: PMC5052629.c13
+  subject:
+    kind: measured_outcome
+    label: kainate receptor current at thorny excrescences
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: decrease
+  context_id: cultured
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+    sentence_sha256: 43cc23c0c0209a2c376c630678ad762bcad4500469ed7a84a159af26282a0366
+    short_anchor: significant decrease in the amplitude
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+  notes: 18.9 versus 89.9 pA.
+- claim_id: PMC5052629.c14
+  subject:
+    kind: measured_outcome
+    label: somatic kainate receptor current
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: 'null'
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7F
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Nonsignificant comparison indicated by the bracket at the soma.
+- claim_id: PMC5052629.c15
+  subject:
+    kind: measured_outcome
+    label: combined AMPA and kainate receptor current at thorny excrescences
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: N-cadherin deficiency
+  direction: 'null'
+  context_id: cultured
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7H
+    sentence_sha256: 0371a9f0a18d15976afb21d80e8e194e345375c7e281b28d05b7fe796610b66a
+    short_anchor: not significantly reduced
+  comparison:
+    type: two_group
+    comparator:
+      label: matched CA3 controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Panel H labels the combined response, described in the text as predominantly AMPA-mediated.
