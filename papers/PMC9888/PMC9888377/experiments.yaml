@@ -1,0 +1,515 @@
+schema_version: '0.4'
+paper_id: PMC9888377
+models:
+- model_id: dmd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: humanized nonsense allele in exon 30
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: Also, the muscle fibers of
+    sentence_sha256: 56b1133692dead72513b859f57b49ebe51f22b43017a51b43216d396ef1978da
+contexts:
+- context_id: heart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: young mice
+  model_id: dmd
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: young mice
+  model_id: dmd
+- context_id: di
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: diaphragm
+    id: UBERON:0001103
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: young mice
+  model_id: dmd
+- context_id: sk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: young mice
+  model_id: dmd
+- context_id: base
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+  model_id: dmd
+- context_id: yo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 3–6 weeks
+  model_id: dmd
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: dmd
+- context_id: long
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: six-month follow-up
+  model_id: dmd
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: six-month follow-up
+  model_id: dmd
+experiments:
+- experiment_id: e01
+  locator: Figure 1E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: di
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: di
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 1F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: di
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: di
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: di
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: di
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 1E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 1F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 1F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Supplemental Figure 16
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 1E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 1E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 1E
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 1H
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: base
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 1I
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: base
+  reported_n: 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 5G
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 5F
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 5G
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 6D
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 6E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 5G
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 6D
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 6E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 5F
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Figure 5G
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 6D
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 6E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 5G
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 6D
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 6E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 5H
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Figure 6F
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: yo
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Supplemental Figure 21
+  assay: UNRESOLVED:collagen staining
+  design: cross_sectional
+  context_id: late
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Supplemental Figure 22D–F
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: long
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Supplemental Figure 22D–F
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: long
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Supplemental Figure 22D–F
+  assay: OBI:0000520
+  design: cross_sectional
+  context_id: long
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Supplemental Figure 23G
+  assay: OBI:0003711
+  design: cross_sectional
+  context_id: adult
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,670 @@
+schema_version: '0.4'
+paper_id: PMC9829537
+claims:
+- claim_id: PMC9829537.c01
+  subject:
+    kind: measured_outcome
+    label: balance beam traverse time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: decrease
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: While zQ175/+ HD mice exhibited
+    sentence_sha256: 2176f1f8565f8c459359c6521deea172023491c809256f8dce2a6a2ecbdb0c9b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated HD mice
+    time:
+      label: late follow-up
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value: 0.0004
+  notes: P values assigned by the stars and bracket endpoints in the figure. The ordering in the prose differs.
+- claim_id: PMC9829537.c02
+  subject:
+    kind: measured_outcome
+    label: balance beam traverse time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: decrease
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4b
+    short_anchor: While zQ175/+ HD mice exhibited
+    sentence_sha256: 2176f1f8565f8c459359c6521deea172023491c809256f8dce2a6a2ecbdb0c9b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: HD control group
+    time:
+      label: late follow-up
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value: 0.0057
+  notes: P values assigned by the stars and bracket endpoints in the figure. The ordering in the prose differs.
+- claim_id: PMC9829537.c03
+  subject:
+    kind: measured_outcome
+    label: balance beam traverse time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Importantly, Cas13d-CAGEX had no effect
+    sentence_sha256: 85cb977a958029f1893171d1a9984f627ed68da09122ac7c30492ae622ff074d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control and untreated wild types
+- claim_id: PMC9829537.c04
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: 'null'
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d
+    short_anchor: 4c) and did not alter
+    sentence_sha256: 178f8d78c82b3ffc06d57dcd9c6fca0e3aee8e119f93b8a304565aed4d7e68a9
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control and untreated HD mice
+- claim_id: PMC9829537.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: 4d) or WT mice (Fig.
+    sentence_sha256: 2cd1ef0452e5e7b0349c6079d5b1ae3676e585b4ecaff996d222059f3524d14c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control and untreated wild types
+- claim_id: PMC9829537.c06
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated HD mice
+  direction: decrease
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4a
+    short_anchor: Body weight in zQ175/+ HD
+    sentence_sha256: 90ac3e32087a3f0aff5752d63be51902d742ac92c143e006c24b7ffd6d01a021
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild type
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9829537.c07
+  subject:
+    kind: measured_outcome
+    label: balance beam traverse time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated HD mice
+  direction: increase
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4d
+    short_anchor: Mice were tested on a
+    sentence_sha256: 493ea31c8678e04000435f1a451eee0dc6957e230a77576a86d06c6e013d2936
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated wild type
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9829537.c08
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: HD control group
+  direction: decrease
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4b
+    short_anchor: Body weight in zQ175/+ HD
+    sentence_sha256: 90ac3e32087a3f0aff5752d63be51902d742ac92c143e006c24b7ffd6d01a021
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9829537.c09
+  subject:
+    kind: measured_outcome
+    label: balance beam traverse time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: HD control group
+  direction: increase
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4e
+    short_anchor: Mice were tested on a
+    sentence_sha256: 493ea31c8678e04000435f1a451eee0dc6957e230a77576a86d06c6e013d2936
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9829537.c10
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: decrease
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4c
+    short_anchor: Body weight in zQ175/+ HD
+    sentence_sha256: 90ac3e32087a3f0aff5752d63be51902d742ac92c143e006c24b7ffd6d01a021
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated wild type
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9829537.c11
+  subject:
+    kind: measured_outcome
+    label: balance beam traverse time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: 'null'
+  context_id: hd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4f
+    short_anchor: Mice were tested on a
+    sentence_sha256: 493ea31c8678e04000435f1a451eee0dc6957e230a77576a86d06c6e013d2936
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: treated wild type
+- claim_id: PMC9829537.c12
+  subject:
+    kind: measured_outcome
+    label: striatal volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: HD control group
+  direction: decrease
+  context_id: str
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    short_anchor: We demonstrate that zQ175/+ mice
+    sentence_sha256: 32544933db96f5aa546f32d0679409d2d0ed278f6a2f358d72093f810fd50e55
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.0241
+- claim_id: PMC9829537.c13
+  subject:
+    kind: measured_outcome
+    label: striatal volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: increase
+  context_id: str
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4g
+    short_anchor: We demonstrate that zQ175/+ mice
+    sentence_sha256: 32544933db96f5aa546f32d0679409d2d0ed278f6a2f358d72093f810fd50e55
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: HD control group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.0196
+- claim_id: PMC9829537.c14
+  subject:
+    kind: measured_outcome
+    label: neocortical volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: HD control group
+  direction: decrease
+  context_id: neo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4h
+    short_anchor: We demonstrate that zQ175/+ mice
+    sentence_sha256: 32544933db96f5aa546f32d0679409d2d0ed278f6a2f358d72093f810fd50e55
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control group
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    p_value: 0.0005
+- claim_id: PMC9829537.c15
+  subject:
+    kind: measured_outcome
+    label: neocortical volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: increase
+  context_id: neo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4h
+    short_anchor: We demonstrate that zQ175/+ mice
+    sentence_sha256: 32544933db96f5aa546f32d0679409d2d0ed278f6a2f358d72093f810fd50e55
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: HD control group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.0451
+- claim_id: PMC9829537.c16
+  subject:
+    kind: measured_outcome
+    label: striatal volume
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: balance beam traverse time
+  direction: 'null'
+  context_id: str
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4g
+    short_anchor: In addition, we performed correlation
+    sentence_sha256: 79a326d18565afe2ae7aa1679c170d1ba50bf318835b904d0e47c621ffdb3828
+  significance: not_significant
+  claim_type: quantitative_result
+  reported_stats:
+    r_squared: 0.1236
+    read_from_figure: true
+    p_value: 0.2625
+  notes: Panel P used. The legend assigns the R-squared value as P.
+  comparison:
+    type: continuous
+- claim_id: PMC9829537.c17
+  subject:
+    kind: measured_outcome
+    label: striatal volume
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  direction: 'null'
+  context_id: str
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 4h
+    short_anchor: 4g) or body weight (P
+    sentence_sha256: 4c6a146c83833e70bc7868418e1935f838a9dc931fddba237d8b0467f32acdbb
+  significance: not_significant
+  claim_type: quantitative_result
+  reported_stats:
+    r_squared: 0.004
+    read_from_figure: true
+    p_value: 0.8455
+  notes: Panel and legend agree. Results instead reports P = 0.3755.
+  comparison:
+    type: continuous
+- claim_id: PMC9829537.c18
+  subject:
+    kind: measured_outcome
+    label: mutant huntingtin aggregate density
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: decrease
+  context_id: st
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    short_anchor: The Cas13d-CAGEX-injected striatum of zQ175/+
+    sentence_sha256: 7165eaec0af65fe49b702f4b4af19b28468ae9b390902cac6a9f09a91a6a8e28
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: HD control group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value: 0.0261
+- claim_id: PMC9829537.c19
+  subject:
+    kind: measured_outcome
+    label: count of downregulated genes
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: HD control group versus wild-type littermates
+  direction: present
+  context_id: st
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 6
+    short_anchor: In doing so, we identified
+    sentence_sha256: b3843fdbe63356614da8de29ffcc341d26536ed1d6ae5f25558dff41b3b3edf2
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    count: 2413
+    adjusted_p_below: 0.01
+- claim_id: PMC9829537.c20
+  subject:
+    kind: measured_outcome
+    label: count of upregulated genes
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: HD control group versus wild-type littermates
+  direction: present
+  context_id: st
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 6
+    short_anchor: In doing so, we identified
+    sentence_sha256: b3843fdbe63356614da8de29ffcc341d26536ed1d6ae5f25558dff41b3b3edf2
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    count: 2368
+    adjusted_p_below: 0.01
+- claim_id: PMC9829537.c21
+  subject:
+    kind: measured_outcome
+    label: transcripts shifting at least halfway toward wild-type abundance
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated HD mice
+  direction: present
+  context_id: st
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Table 6
+    short_anchor: We next determined that approximately
+    sentence_sha256: 1cdf949432b20c6a8e9c0e1b5ed307cd5e3f90a07880f17b74fc9088b3b3349f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 2677
+    denominator: 4781
+    adjusted_p_below: 0.01
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC9829537.c02
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 4b
+    short_anchor: While zQ175/+ HD mice exhibited
+    sentence_sha256: 2176f1f8565f8c459359c6521deea172023491c809256f8dce2a6a2ecbdb0c9b
+  - locator:
+      section: Results
+      figure_or_table: Figure 4b
+    read_from_figure: true
+    quote: The outer bracket from the treated mice to the upper control series carries two stars. The inner bracket to
+      untreated mice carries three.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC9829537.c16
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Extended Data Figure 4g
+    short_anchor: No significant correlation was detected
+    sentence_sha256: a0c5fc9dd1ddfca99ae14eb7c739a05fd380ffcdc997d4f36afbfb9399cb86b3
+  - locator:
+      section: Results
+      figure_or_table: Extended Data Figure 4g
+    read_from_figure: true
+    quote: The plot labels the fit with R squared 0.1236 and P = 0.2625.
+- discrepancy_id: d03
+  kind: within_paper
+  claim_ids:
+  - PMC9829537.c17
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Extended Data Figure 4h
+    short_anchor: 4g) or body weight (P
+    sentence_sha256: 4c6a146c83833e70bc7868418e1935f838a9dc931fddba237d8b0467f32acdbb
+  - locator:
+      section: Results
+      figure_or_table: Extended Data Figure 4h
+    read_from_figure: true
+    quote: The plot labels the fit with R squared 0.004 and P = 0.8455.

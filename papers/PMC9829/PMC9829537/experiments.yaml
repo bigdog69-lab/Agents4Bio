@@ -1,0 +1,302 @@
+schema_version: '0.4'
+paper_id: PMC9829537
+models:
+- model_id: HD
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Htt
+      id: ENSMUSG00000029104
+    detail: heterozygous Q175 expansion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Huntington disease
+      id: MONDO:0007739
+    short_anchor: To determine if our approach
+    sentence_sha256: 0319d75a2466d928a215301cdd8a2a07adda311f89b52e5ec5b71f3c61390366
+contexts:
+- context_id: hd
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 2–10 months
+  model_id: HD
+- context_id: wt
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 2–10 months
+- context_id: str
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: striatum
+    id: UBERON:0002435
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 9 months
+  model_id: HD
+- context_id: neo
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: neocortex
+    id: UBERON:0001950
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 9 months
+  model_id: HD
+- context_id: st
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: striatum
+    id: UBERON:0002435
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 10 months
+  model_id: HD
+experiments:
+- experiment_id: e01
+  locator: Figure 4b
+  assay: UNRESOLVED:balance beam test
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e02
+  locator: Figure 4b
+  assay: UNRESOLVED:balance beam test
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e03
+  locator: Figure 4c
+  assay: UNRESOLVED:balance beam test
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e04
+  locator: Figure 4d
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e05
+  locator: Figure 4e
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: wt
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e06
+  locator: Extended Data Figure 4a
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4a
+- experiment_id: e07
+  locator: Extended Data Figure 4d
+  assay: UNRESOLVED:balance beam test
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e08
+  locator: Extended Data Figure 4b
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e09
+  locator: Extended Data Figure 4e
+  assay: UNRESOLVED:balance beam test
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e10
+  locator: Extended Data Figure 4c
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e11
+  locator: Extended Data Figure 4f
+  assay: UNRESOLVED:balance beam test
+  design: prospective_cohort
+  context_id: hd
+  reported_n: 10
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e12
+  locator: Figure 4g
+  assay: OBI:0002985
+  design: cross_sectional
+  context_id: str
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e13
+  locator: Figure 4g
+  assay: OBI:0002985
+  design: cross_sectional
+  context_id: str
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e14
+  locator: Figure 4h
+  assay: OBI:0002985
+  design: cross_sectional
+  context_id: neo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e15
+  locator: Figure 4h
+  assay: OBI:0002985
+  design: cross_sectional
+  context_id: neo
+  reported_n: 6
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 4
+- experiment_id: e16
+  locator: Extended Data Figure 4g
+  assay: OBI:0002985
+  design: cross_sectional
+  context_id: str
+  reported_n: 6 mice in each of two HD groups
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e17
+  locator: Extended Data Figure 4h
+  assay: OBI:0002985
+  design: cross_sectional
+  context_id: str
+  reported_n: 6 mice in each of two HD groups
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Extended Data Figure 4
+- experiment_id: e18
+  locator: Figure 5c
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: st
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source data for Figure 5
+- experiment_id: e19
+  locator: Supplementary Table 6
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: st
+  reported_n: 4–5 per group
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE214110
+  datasets:
+  - repository: GEO
+    dataset_id: GSE214110
+    use: deposited
+    described_as: Striatal expression profiles
+    source_kind: repository
+    locatable: true
+- experiment_id: e20
+  locator: Supplementary Table 6
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: st
+  reported_n: 4–5 per group
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE214110
+  datasets:
+  - repository: GEO
+    dataset_id: GSE214110
+    use: deposited
+    described_as: Striatal expression profiles
+    source_kind: repository
+    locatable: true
+- experiment_id: e21
+  locator: Supplementary Table 6
+  assay: OBI:0001177
+  design: cross_sectional
+  context_id: st
+  reported_n: 4–5 per group
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE214110
+  datasets:
+  - repository: GEO
+    dataset_id: GSE214110
+    use: deposited
+    described_as: Striatal expression profiles
+    source_kind: repository
+    locatable: true

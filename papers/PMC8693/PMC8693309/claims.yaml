@@ -1,0 +1,746 @@
+schema_version: '0.4'
+paper_id: PMC8693309
+claims:
+- claim_id: PMC8693309.c01
+  subject:
+    kind: measured_outcome
+    label: BrdU-positive nuclear fraction
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: cells beginning differentiation
+  direction: present
+  context_id: m
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, early differentiation
+    short_anchor: At D0 most cells were
+    sentence_sha256: 3a70f60bfb32680428bd6450119735029502be6682da8736171bd1967fe4429d
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    upper_bound_percent: 3
+- claim_id: PMC8693309.c02
+  subject:
+    kind: measured_outcome
+    label: MYOG-positive nuclei fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated DM1 cultures series 1
+  direction: 'null'
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, myotube differentiation
+    short_anchor: In both cases the percentage
+    sentence_sha256: 60927d4b3352eec35bc9bcc951af3c71f0dfc5dda84e75293e5d46a3ca83b18f
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 57.2
+    error: 3.1
+    reference_percent: 57.4
+    reference_error: 3.3
+- claim_id: PMC8693309.c03
+  subject:
+    kind: measured_outcome
+    label: MYOG-positive nuclei fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated DM1 cultures series 2
+  direction: 'null'
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Results, myotube differentiation
+    short_anchor: In both cases the percentage
+    sentence_sha256: 60927d4b3352eec35bc9bcc951af3c71f0dfc5dda84e75293e5d46a3ca83b18f
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 62.7
+    error: 2.1
+    reference_percent: 62.1
+    reference_error: 3.3
+- claim_id: PMC8693309.c04
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with zero RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3C
+  direction: increase
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In both GM and DM
+    sentence_sha256: 802aec9abc5054b7e11406ab1d5b6246e549696fe589197996d5465baced18a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 19.5
+    sem: 2.1
+    reference_percent: 2.3
+    reference_sem: 0.8
+    read_from_figure: true
+    stars: 2
+- claim_id: PMC8693309.c05
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 1–5 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3C
+  direction: increase
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In proliferating fibroblasts infected with
+    sentence_sha256: a3cd9e8c6300fb1d31fde4a2ccfddb417d43aba1fe7c6bf0a7c8586f8cd01f55
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 60.4
+    sem: 26.1
+    reference_percent: 45.3
+    reference_sem: 16.8
+    read_from_figure: true
+    stars: 1
+- claim_id: PMC8693309.c06
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with more than five RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3C
+  direction: decrease
+  context_id: g
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: In proliferating fibroblasts infected with
+    sentence_sha256: a3cd9e8c6300fb1d31fde4a2ccfddb417d43aba1fe7c6bf0a7c8586f8cd01f55
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 19.9
+    sem: 5.4
+    reference_percent: 52.4
+    reference_sem: 3.7
+    read_from_figure: true
+    stars: 2
+- claim_id: PMC8693309.c07
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with zero RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3D
+  direction: increase
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In both GM and DM
+    sentence_sha256: 802aec9abc5054b7e11406ab1d5b6246e549696fe589197996d5465baced18a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 28.7
+    sem: 2.8
+    reference_percent: 3.7
+    reference_sem: 0.2
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC8693309.c08
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 1–5 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3D
+  direction: decrease
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 25.9
+    sem: 0.8
+    reference_percent: 28.3
+    reference_sem: 2.3
+    read_from_figure: true
+  notes: The figure provides no statistical label for this category.
+- claim_id: PMC8693309.c09
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 6–20 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3D
+  direction: increase
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 33.2
+    sem: 3.2
+    reference_percent: 19.9
+    reference_sem: 2.3
+    read_from_figure: true
+    stars: 1
+- claim_id: PMC8693309.c10
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with more than twenty RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3D
+  direction: decrease
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 12
+    sem: 1.9
+    reference_percent: 47.4
+    reference_sem: 2.5
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC8693309.c11
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with zero RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3E
+  direction: increase
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In both GM and DM
+    sentence_sha256: 802aec9abc5054b7e11406ab1d5b6246e549696fe589197996d5465baced18a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 13.2
+    sem: 2.2
+    reference_percent: 0.4
+    reference_sem: 0.3
+    read_from_figure: true
+    stars: 2
+- claim_id: PMC8693309.c12
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 1–5 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3E
+  direction: increase
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 15
+    sem: 1.1
+    reference_percent: 5.3
+    reference_sem: 2.3
+    read_from_figure: true
+    stars: 2
+- claim_id: PMC8693309.c13
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 6–20 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3E
+  direction: increase
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 50.9
+    sem: 4.8
+    reference_percent: 15.6
+    reference_sem: 1.7
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC8693309.c14
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with more than twenty RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3E
+  direction: decrease
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 20.9
+    sem: 4.2
+    reference_percent: 78.7
+    reference_sem: 3.5
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC8693309.c15
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with zero RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3F
+  direction: increase
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: In both GM and DM
+    sentence_sha256: 802aec9abc5054b7e11406ab1d5b6246e549696fe589197996d5465baced18a5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 18.2
+    sem: 3.1
+    reference_percent: 0.6
+    reference_sem: 0.2
+    read_from_figure: true
+    stars: 2
+- claim_id: PMC8693309.c16
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 1–5 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3F
+  direction: increase
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 20.7
+    sem: 3
+    reference_percent: 7.6
+    reference_sem: 3.2
+    read_from_figure: true
+    stars: 1
+- claim_id: PMC8693309.c17
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with 6–20 RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3F
+  direction: increase
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 44.2
+    sem: 2.3
+    reference_percent: 14
+    reference_sem: 2
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC8693309.c18
+  subject:
+    kind: measured_outcome
+    label: fraction of nuclei with more than twenty RNA foci
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures in panel 3F
+  direction: decrease
+  context_id: a
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: In DM, a 4-fold decrease
+    sentence_sha256: e9f19e31bbcf49b54aac7259e357fde99041d1f17ee13ea1fe4ad9fb0993ef35
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent: 16
+    sem: 4.3
+    reference_percent: 77.7
+    reference_sem: 3.6
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC8693309.c19
+  subject:
+    kind: measured_outcome
+    label: repeat-containing DMPK RNA accumulation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures
+  direction: decrease
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3B
+    short_anchor: In agreement with the decrease
+    sentence_sha256: 01d8a24266847dd3fdfd1a2e47e2ec63eecae917b147c2e717c8c5f1850609bf
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+- claim_id: PMC8693309.c20
+  subject:
+    kind: measured_outcome
+    label: SERCA1 exon inclusion
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures series 1
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Indeed, both SERCA1 and INSR
+    sentence_sha256: be7ba040d0456b5d9e6aae73dbd97d178a415ce0ba7dfeec5c790f2b766ff300
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent_increase_as_labeled: 6.7
+    sem: 1.2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: As tabulated by the authors. Series numbers follow the order of rows in the panel.
+- claim_id: PMC8693309.c21
+  subject:
+    kind: measured_outcome
+    label: SERCA1 exon inclusion
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures series 2
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Indeed, both SERCA1 and INSR
+    sentence_sha256: be7ba040d0456b5d9e6aae73dbd97d178a415ce0ba7dfeec5c790f2b766ff300
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent_increase_as_labeled: 16.3
+    sem: 2.2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: As tabulated by the authors. Series numbers follow the order of rows in the panel.
+- claim_id: PMC8693309.c22
+  subject:
+    kind: measured_outcome
+    label: INSR exon inclusion
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures series 1
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Indeed, both SERCA1 and INSR
+    sentence_sha256: be7ba040d0456b5d9e6aae73dbd97d178a415ce0ba7dfeec5c790f2b766ff300
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent_increase_as_labeled: 4.5
+    sem: 0.29
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: As tabulated by the authors. Series numbers follow the order of rows in the panel.
+- claim_id: PMC8693309.c23
+  subject:
+    kind: measured_outcome
+    label: INSR exon inclusion
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated DM1 cultures series 2
+  direction: increase
+  context_id: m
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Indeed, both SERCA1 and INSR
+    sentence_sha256: be7ba040d0456b5d9e6aae73dbd97d178a415ce0ba7dfeec5c790f2b766ff300
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: matched untreated DM1 cultures
+  reported_stats:
+    percent_increase_as_labeled: 5.3
+    sem: 0.27
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+  notes: As tabulated by the authors. Series numbers follow the order of rows in the panel.

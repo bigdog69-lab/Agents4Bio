@@ -1,0 +1,1666 @@
+schema_version: '0.4'
+paper_id: PMC9579182
+claims:
+- claim_id: PMC9579182.c01
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ga
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    short_anchor: AAV treatment significantly reduced HO
+    sentence_sha256: 43798040d88316c437e01cf2cfec64e64068ea730dcea0750188c80f14cf679c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.002
+  notes: Four weeks after injury. Rightmost treatment group versus FOP control.
+- claim_id: PMC9579182.c02
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone volume
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type mice
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    short_anchor: delivery of amiR-RH6.ACVR1opt did not
+    sentence_sha256: b3c413c767c8b1ec40e2b77104f4564406b63e2980b0cf6f57b28a316a0ec92b
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type control mice
+    time:
+      label: four weeks after injury
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.6272
+- claim_id: PMC9579182.c03
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ga2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4c
+    short_anchor: Remarkably, amiR-RH6.ACVR1opt ablated the development
+    sentence_sha256: 61767efd405a2b7fa2587f79d9be341a1bb1bb8770b33814e4659117d8081c4b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0047
+  notes: Rightmost treatment group versus FOP control.
+- claim_id: PMC9579182.c04
+  subject:
+    kind: measured_outcome
+    label: muscle degeneration
+    id: MP:0000749
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: 'null'
+  context_id: ga2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: Notably, early injury responses at
+    sentence_sha256: d76dd32eec02cdc8b95d0a7fcff156873750cb611f11553eea17ba0119591c4c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: day 3
+  notes: The authors describe comparable early injury responses.
+- claim_id: PMC9579182.c05
+  subject:
+    kind: measured_outcome
+    label: fibroproliferation
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: 'null'
+  context_id: ga2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: Notably, early injury responses at
+    sentence_sha256: d76dd32eec02cdc8b95d0a7fcff156873750cb611f11553eea17ba0119591c4c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: day 3
+  notes: The authors describe comparable early injury responses.
+- claim_id: PMC9579182.c06
+  subject:
+    kind: measured_outcome
+    label: cartilage precursors at day seven
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: ga2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: As expected, positive HO control
+    sentence_sha256: fccbb2e5a6d41a7fab7b846107f80a096219f593e8bb02253cc00057e67adadc
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c07
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone containing marrow at day 14
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: ga2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: As expected, positive HO control
+    sentence_sha256: fccbb2e5a6d41a7fab7b846107f80a096219f593e8bb02253cc00057e67adadc
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c08
+  subject:
+    kind: measured_outcome
+    label: mature heterotopic ossification at day 28
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: ga2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4e
+    short_anchor: HO was fully developed at
+    sentence_sha256: 749a52e037bb3ab037e847769825db5cbc026a2fb8e19dc2ed63d44e1a0039d1
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c09
+  subject:
+    kind: measured_outcome
+    label: cartilage formation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ga2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: By contrast, there was little
+    sentence_sha256: 1adb04572b1b92fa76c2512e0d46447db921cb8dfee12e28dd510b758be781d3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: day 14
+- claim_id: PMC9579182.c10
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone formation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ga2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: By contrast, there was little
+    sentence_sha256: 1adb04572b1b92fa76c2512e0d46447db921cb8dfee12e28dd510b758be781d3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: day 14
+- claim_id: PMC9579182.c11
+  subject:
+    kind: measured_outcome
+    label: fibroproliferation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ga2
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4f
+    short_anchor: By contrast, there was little
+    sentence_sha256: 1adb04572b1b92fa76c2512e0d46447db921cb8dfee12e28dd510b758be781d3
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: day 14
+- claim_id: PMC9579182.c12
+  subject:
+    kind: measured_outcome
+    label: near-normal muscle architecture at day 28
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: ga2
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4d–f
+    short_anchor: By contrast, there was little
+    sentence_sha256: 1adb04572b1b92fa76c2512e0d46447db921cb8dfee12e28dd510b758be781d3
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c13
+  subject:
+    kind: measured_outcome
+    label: survival fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: Compared to control-treated WT littermate
+    sentence_sha256: 7c9eec101e2a6ca9cf89232d9c187cd2fcbd6a427713a644c7dc76e9e021b0bb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+    time:
+      label: 5 weeks
+  reported_stats:
+    percent: 19
+    reference_percent: 100
+  notes: Survival difference reported for the curves. Time-specific percentages were reported directly.
+- claim_id: PMC9579182.c14
+  subject:
+    kind: measured_outcome
+    label: survival fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: This survival rate was substantially
+    sentence_sha256: 21bd5bef4100ba90608610e41f791326650aa19b2d3955c77c0e47cb35146a39
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: 5 weeks
+  reported_stats:
+    percent: 93
+    reference_percent: 19
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c15
+  subject:
+    kind: measured_outcome
+    label: survival fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: Compared to control-treated WT littermate
+    sentence_sha256: 7c9eec101e2a6ca9cf89232d9c187cd2fcbd6a427713a644c7dc76e9e021b0bb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+    time:
+      label: 8 weeks
+  reported_stats:
+    percent: 0
+    reference_percent: 100
+  notes: Survival difference reported for the curves. Time-specific percentages were reported directly.
+- claim_id: PMC9579182.c16
+  subject:
+    kind: measured_outcome
+    label: survival fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5b
+    short_anchor: This survival rate was substantially
+    sentence_sha256: 21bd5bef4100ba90608610e41f791326650aa19b2d3955c77c0e47cb35146a39
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+    time:
+      label: 8 weeks
+  reported_stats:
+    percent: 67
+    reference_percent: 0
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c17
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    short_anchor: Likewise, control-treated FOP mice weighed
+    sentence_sha256: 1ec0702e45b421e3da6ca33d18d4606a6dbcc8bb2aefb43e61847a1b53a8de60
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    reduction_percent: 59
+    approximate: false
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9579182.c18
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5c
+    short_anchor: Likewise, control-treated FOP mice weighed
+    sentence_sha256: 1ec0702e45b421e3da6ca33d18d4606a6dbcc8bb2aefb43e61847a1b53a8de60
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c19
+  subject:
+    kind: measured_outcome
+    label: mouth opening distance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: tmj
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    short_anchor: These phenotypes were also significantly
+    sentence_sha256: f369d3c2d56c9f48b75cb7a78b1d59f88f4e94e6be4670395cd0445e69acec16
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9579182.c20
+  subject:
+    kind: measured_outcome
+    label: mouth opening distance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: tmj
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    short_anchor: These phenotypes were also significantly
+    sentence_sha256: f369d3c2d56c9f48b75cb7a78b1d59f88f4e94e6be4670395cd0445e69acec16
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c21
+  subject:
+    kind: measured_outcome
+    label: vertebral trabecular bone volume fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: l4
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    short_anchor: Control-treated FOP mice showed ~70%
+    sentence_sha256: 22a8149378f44b3abc4d700d61f53869ae1bc15f7c10f2945b35317fd32ca687
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    reduction_percent: 70
+    approximate: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9579182.c22
+  subject:
+    kind: measured_outcome
+    label: vertebral trabecular bone volume fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: l4
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f
+    short_anchor: Control-treated FOP mice showed ~70%
+    sentence_sha256: 22a8149378f44b3abc4d700d61f53869ae1bc15f7c10f2945b35317fd32ca687
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c23
+  subject:
+    kind: measured_outcome
+    label: bilateral temporomandibular ankylosis
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: tmj
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: Intriguingly, the majority of control-treated
+    sentence_sha256: 5f22a110191c5e39814225e1626e183df9c455e37b866cf0ebd2f57727740c1f
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Reported for most of the juvenile disease group by seven weeks.
+- claim_id: PMC9579182.c24
+  subject:
+    kind: measured_outcome
+    label: maxillary alveolar bone mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: head
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: Control-treated Acvr1(R206H)Fl;PDGFRα-cre mice displayed low
+    sentence_sha256: 1ed01790e2610c2081b7bbe7b412ef0a2a521831e0d86ebf38aec0c2c2525ac4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+- claim_id: PMC9579182.c25
+  subject:
+    kind: measured_outcome
+    label: maxillary alveolar bone mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: head
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: Similar to the vertebral bone,
+    sentence_sha256: fb461ea6a38942ee6997d31d00b1719a58fd7c2ca634fadd1727cfe8db3e4af6
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c26
+  subject:
+    kind: measured_outcome
+    label: mandibular alveolar bone mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: decrease
+  context_id: head
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: Control-treated Acvr1(R206H)Fl;PDGFRα-cre mice displayed low
+    sentence_sha256: 1ed01790e2610c2081b7bbe7b412ef0a2a521831e0d86ebf38aec0c2c2525ac4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+- claim_id: PMC9579182.c27
+  subject:
+    kind: measured_outcome
+    label: mandibular alveolar bone mass
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: head
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: Similar to the vertebral bone,
+    sentence_sha256: fb461ea6a38942ee6997d31d00b1719a58fd7c2ca634fadd1727cfe8db3e4af6
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c28
+  subject:
+    kind: measured_outcome
+    label: tooth morphology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: 'null'
+  context_id: head
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: However, tooth morphology and dentin
+    sentence_sha256: 1350ba3c66cf5585f496e54d54f1341a98a5ed4840511fa14900fe6fb05f14c8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  notes: Largely normal appearance described.
+- claim_id: PMC9579182.c29
+  subject:
+    kind: measured_outcome
+    label: dentin mass
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: 'null'
+  context_id: head
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5g
+    short_anchor: However, tooth morphology and dentin
+    sentence_sha256: 1350ba3c66cf5585f496e54d54f1341a98a5ed4840511fa14900fe6fb05f14c8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  notes: Largely normal appearance described.
+- claim_id: PMC9579182.c30
+  subject:
+    kind: measured_outcome
+    label: spontaneous heterotopic ossification in cervical spine
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: juv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: As previously reported11,52, whole body
+    sentence_sha256: 671e31cc6a6cc7d427fd24c4e17ce3f04ca1bbb65071f62a4c2d58de6c388e96
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Five-week observation.
+- claim_id: PMC9579182.c31
+  subject:
+    kind: measured_outcome
+    label: spontaneous heterotopic ossification in jaw
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: juv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: As previously reported11,52, whole body
+    sentence_sha256: 671e31cc6a6cc7d427fd24c4e17ce3f04ca1bbb65071f62a4c2d58de6c388e96
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Five-week observation.
+- claim_id: PMC9579182.c32
+  subject:
+    kind: measured_outcome
+    label: spontaneous heterotopic ossification in forelimb
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: juv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: As previously reported11,52, whole body
+    sentence_sha256: 671e31cc6a6cc7d427fd24c4e17ce3f04ca1bbb65071f62a4c2d58de6c388e96
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Five-week observation.
+- claim_id: PMC9579182.c33
+  subject:
+    kind: measured_outcome
+    label: spontaneous heterotopic ossification in hindlimb
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: juv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: As previously reported11,52, whole body
+    sentence_sha256: 671e31cc6a6cc7d427fd24c4e17ce3f04ca1bbb65071f62a4c2d58de6c388e96
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Five-week observation.
+- claim_id: PMC9579182.c34
+  subject:
+    kind: measured_outcome
+    label: spontaneous heterotopic ossification in hip
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: juv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: As previously reported11,52, whole body
+    sentence_sha256: 671e31cc6a6cc7d427fd24c4e17ce3f04ca1bbb65071f62a4c2d58de6c388e96
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Five-week observation.
+- claim_id: PMC9579182.c35
+  subject:
+    kind: measured_outcome
+    label: spontaneous heterotopic ossification in ankle
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: juv
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5h
+    short_anchor: As previously reported11,52, whole body
+    sentence_sha256: 671e31cc6a6cc7d427fd24c4e17ce3f04ca1bbb65071f62a4c2d58de6c388e96
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Five-week observation.
+- claim_id: PMC9579182.c36
+  subject:
+    kind: measured_outcome
+    label: clinical ossification incidence score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5i
+    short_anchor: Remarkably, systemic delivery of amiR-RH6.ACVR1opt
+    sentence_sha256: e7f1cca68967ecd5b32f218be7b208ce8309b40ee2265ad7ceec1c59dc5d60d3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c37
+  subject:
+    kind: measured_outcome
+    label: clinical ossification severity score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5i
+    short_anchor: Remarkably, systemic delivery of amiR-RH6.ACVR1opt
+    sentence_sha256: e7f1cca68967ecd5b32f218be7b208ce8309b40ee2265ad7ceec1c59dc5d60d3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c38
+  subject:
+    kind: measured_outcome
+    label: normal growth plate zonation
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: tib
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5j
+    short_anchor: j Safranin O staining of
+    sentence_sha256: a448ffa9341d324dd58d9eab29579f298eff7b18d659a4d2e5f7ea867d572cfe
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c39
+  subject:
+    kind: measured_outcome
+    label: bone-forming osteoblasts within ectopic lesions
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: mus
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5k
+    short_anchor: mCherry control-expressing PDGFRα+ FAPs differentiated
+    sentence_sha256: 4b26789946cc4491c34e14b205b2b2887d97e8ab0fc8c5c4c02489c3280693af
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c40
+  subject:
+    kind: measured_outcome
+    label: fibro-adipogenic progenitors in muscle interstitium
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: mus
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5k
+    short_anchor: 11b); GFP-expressing PDGFRα+ FAPs were
+    sentence_sha256: ba1a5540154f342129bcbbfff40e0990f31a846d7ee684747ca58b353ea28b50
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c41
+  subject:
+    kind: measured_outcome
+    label: mobility
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Movie 1
+    short_anchor: Overall mobility, activity levels, and
+    sentence_sha256: 778a92c4890166faeac2614877fbfb94ce5ebdd6efbe3050a8353461331576e7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c42
+  subject:
+    kind: measured_outcome
+    label: activity levels
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Movie 1
+    short_anchor: Overall mobility, activity levels, and
+    sentence_sha256: 778a92c4890166faeac2614877fbfb94ce5ebdd6efbe3050a8353461331576e7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c43
+  subject:
+    kind: measured_outcome
+    label: body stature
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: increase
+  context_id: juv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Movie 1
+    short_anchor: Overall mobility, activity levels, and
+    sentence_sha256: 778a92c4890166faeac2614877fbfb94ce5ebdd6efbe3050a8353461331576e7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  notes: Treated group is the final plotted arm in Figure 5.
+- claim_id: PMC9579182.c44
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: increase
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: 'Scale bars: 5 mm, b;'
+    sentence_sha256: 5786c79dfa9862a27d9dd48cab039a27aea763ce0822c3e30e8f2cc74a6e148e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0001
+- claim_id: PMC9579182.c45
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone volume
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: 6b and c), while total
+    sentence_sha256: 4ff23bcee6cbec40a659cf9f18d56940543a87cb87ceff3795b89a4683c46a6e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0003
+- claim_id: PMC9579182.c46
+  subject:
+    kind: measured_outcome
+    label: heterotopic bone volume
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: 'null'
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6d
+    short_anchor: 'Scale bars: 5 mm, b;'
+    sentence_sha256: 5786c79dfa9862a27d9dd48cab039a27aea763ce0822c3e30e8f2cc74a6e148e
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9264
+- claim_id: PMC9579182.c47
+  subject:
+    kind: measured_outcome
+    label: number of spontaneous ossification sites
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: increase
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e47
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: 'Scale bars: 5 mm, b;'
+    sentence_sha256: 5786c79dfa9862a27d9dd48cab039a27aea763ce0822c3e30e8f2cc74a6e148e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9579182.c48
+  subject:
+    kind: measured_outcome
+    label: number of spontaneous ossification sites
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e48
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: 6b and c), while total
+    sentence_sha256: 4ff23bcee6cbec40a659cf9f18d56940543a87cb87ceff3795b89a4683c46a6e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9579182.c49
+  subject:
+    kind: measured_outcome
+    label: number of spontaneous ossification sites
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: 'null'
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e49
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6f
+    short_anchor: 'Scale bars: 5 mm, b;'
+    sentence_sha256: 5786c79dfa9862a27d9dd48cab039a27aea763ce0822c3e30e8f2cc74a6e148e
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unaffected littermates
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8683
+- claim_id: PMC9579182.c50
+  subject:
+    kind: measured_outcome
+    label: ectopic bone bridging femur and fibular head
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: joint
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e50
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: Additionally, control-treated mice often developed
+    sentence_sha256: e0a5a0fb03fbc4a74a7e31e63eac6d804a354c767dd1e3f6152176a907d56e34
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c51
+  subject:
+    kind: measured_outcome
+    label: severe knee osteoarthritis
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: FOP control mice
+  direction: present
+  context_id: joint
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e51
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6h
+    short_anchor: 6g, Supplementary Movies 2 and
+    sentence_sha256: 555a249bb1dd0c2aef376cbde87e1115e8e29c120668bee3aa24a3cdbf37898e
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c52
+  subject:
+    kind: measured_outcome
+    label: growth plate abnormality
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: 'null'
+  context_id: joint
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e52
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6h
+    short_anchor: However, tamoxifen treatment of Acvr1(R206H)Fl;Cre-ERT2
+    sentence_sha256: d00a386de8cde50a7b911256db0a4016642fca19099ee5e52018f9ebdc4993f1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  notes: No obvious abnormalities in either adult group.
+- claim_id: PMC9579182.c53
+  subject:
+    kind: measured_outcome
+    label: heterotopic ossification incidence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e53
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Thus, Acvr1(R206H)Fl;Cre-ERT2 mice resemble multiple
+    sentence_sha256: f7ed6b347799499d5aacb190e250968d4e10bb0104f04be2f4548547ee8a6628
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    percent: 20
+    reference_percent: 100
+    read_from_figure: true
+- claim_id: PMC9579182.c54
+  subject:
+    kind: measured_outcome
+    label: cervical vertebral fusion incidence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e54
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Thus, Acvr1(R206H)Fl;Cre-ERT2 mice resemble multiple
+    sentence_sha256: f7ed6b347799499d5aacb190e250968d4e10bb0104f04be2f4548547ee8a6628
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    percent: 0
+    reference_percent: 50
+    read_from_figure: true
+- claim_id: PMC9579182.c55
+  subject:
+    kind: measured_outcome
+    label: thoracic and lumbar vertebral fusion incidence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e55
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Thus, Acvr1(R206H)Fl;Cre-ERT2 mice resemble multiple
+    sentence_sha256: f7ed6b347799499d5aacb190e250968d4e10bb0104f04be2f4548547ee8a6628
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    percent: 0
+    reference_percent: 50
+    read_from_figure: true
+- claim_id: PMC9579182.c56
+  subject:
+    kind: measured_outcome
+    label: osteochondroma incidence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e56
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Thus, Acvr1(R206H)Fl;Cre-ERT2 mice resemble multiple
+    sentence_sha256: f7ed6b347799499d5aacb190e250968d4e10bb0104f04be2f4548547ee8a6628
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    percent: 20
+    reference_percent: 100
+    read_from_figure: true
+- claim_id: PMC9579182.c57
+  subject:
+    kind: measured_outcome
+    label: early degenerative joint disease incidence
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: decrease
+  context_id: ad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e57
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: Thus, Acvr1(R206H)Fl;Cre-ERT2 mice resemble multiple
+    sentence_sha256: f7ed6b347799499d5aacb190e250968d4e10bb0104f04be2f4548547ee8a6628
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: FOP control mice
+  reported_stats:
+    percent: 0
+    reference_percent: 100
+    read_from_figure: true
+- claim_id: PMC9579182.c58
+  subject:
+    kind: measured_outcome
+    label: normal mobility
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: ad
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e58
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Movie 4
+    short_anchor: Accordingly, these mice displayed normal
+    sentence_sha256: 1faa171e51327c8f29e533a69aaa5aacba92ef0637b3af52267eac5d3db69614
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c59
+  subject:
+    kind: measured_outcome
+    label: normal activity
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: ad
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e59
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Movie 4
+    short_anchor: Accordingly, these mice displayed normal
+    sentence_sha256: 1faa171e51327c8f29e533a69aaa5aacba92ef0637b3af52267eac5d3db69614
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c60
+  subject:
+    kind: measured_outcome
+    label: normal body posture
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: ad
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e60
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Movie 4
+    short_anchor: Accordingly, these mice displayed normal
+    sentence_sha256: 1faa171e51327c8f29e533a69aaa5aacba92ef0637b3af52267eac5d3db69614
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9579182.c61
+  subject:
+    kind: measured_outcome
+    label: largely normal tissue morphology outside ossification sites
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated FOP mice
+  direction: present
+  context_id: ad
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e61
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 12d
+    short_anchor: Moreover, tissue morphology and structure
+    sentence_sha256: f28a105af90b8cf0a6eb8981c5b187cd87cf895f070c5ad822de65aeb529544a
+  significance: not_tested
+  claim_type: qualitative_result
