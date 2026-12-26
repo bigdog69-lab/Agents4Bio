@@ -1,0 +1,261 @@
+schema_version: '0.4'
+paper_id: PMC11763615
+models: []
+contexts:
+- context_id: all
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy to adulthood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, all diagnosed patients
+- context_id: deaths
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Early onset
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: Southern Brazilian historical cohort, deaths during follow-up
+- context_id: current
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy to adulthood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, patients still in follow-up
+- context_id: treated
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy to adulthood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, all treated patients, including those no longer in follow-up
+- context_id: assessed
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infancy to adulthood
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, treated patients with longitudinal motor assessment
+- context_id: early
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Early onset
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: Southern Brazilian historical cohort, treated type 1 with follow-up scores
+- context_id: late
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Late onset
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, treated types 2 and 3 with follow-up scores
+- context_id: pre
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Presymptomatic children
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, treated before symptoms with follow-up scores
+- context_id: gene
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Early onset or presymptomatic
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Southern Brazilian historical cohort, patients who received gene therapy and had more than two
+    motor assessments
+- context_id: t1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Early onset
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: Southern Brazilian historical cohort, patients with spinal muscular atrophy, type 1 still under
+    follow-up
+- context_id: t2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Late onset
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+  strain_or_population: Southern Brazilian historical cohort, patients with spinal muscular atrophy, type II still under
+    follow-up
+- context_id: t3
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Late onset
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type III
+    id: MONDO:0009672
+  strain_or_population: Southern Brazilian historical cohort, patients with spinal muscular atrophy, type III still under
+    follow-up
+experiments:
+- experiment_id: all
+  locator: Results, Table 1
+  assay: UNRESOLVED:clinical follow-up
+  design: retrospective_cohort
+  context_id: all
+  reported_n: 81
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: deaths
+  locator: Results
+  assay: UNRESOLVED:recorded cause of death
+  design: retrospective_cohort
+  context_id: deaths
+  reported_n: 7
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: current
+  locator: Results, Table 2
+  assay: UNRESOLVED:treatment history
+  design: retrospective_cohort
+  context_id: current
+  reported_n: 74
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: treated
+  locator: Results
+  assay: UNRESOLVED:motor outcome data availability
+  design: retrospective_cohort
+  context_id: treated
+  reported_n: 32
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: assessed
+  locator: Results, Figures 1 and 2
+  assay: UNRESOLVED:clinical motor outcome scales
+  design: retrospective_cohort
+  context_id: assessed
+  reported_n: 25
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: early
+  locator: Results, Figure 1
+  assay: UNRESOLVED:CHOP INTEND
+  design: retrospective_cohort
+  context_id: early
+  reported_n: 14
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: late
+  locator: Results, Figure 2
+  assay: UNRESOLVED:HFMSE
+  design: retrospective_cohort
+  context_id: late
+  reported_n: 8
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: pre
+  locator: Results
+  assay: UNRESOLVED:CHOP INTEND
+  design: retrospective_cohort
+  context_id: pre
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: gene
+  locator: Discussion
+  assay: UNRESOLVED:CHOP INTEND and HINE
+  design: retrospective_cohort
+  context_id: gene
+  reported_n: not reported
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: t1
+  locator: Table 2
+  assay: UNRESOLVED:medical records of clinical severity and access to care
+  design: retrospective_cohort
+  context_id: t1
+  reported_n: 18
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: t2
+  locator: Table 2
+  assay: UNRESOLVED:medical records of clinical severity and access to care
+  design: retrospective_cohort
+  context_id: t2
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: t3
+  locator: Table 2
+  assay: UNRESOLVED:medical records of clinical severity and access to care
+  design: retrospective_cohort
+  context_id: t3
+  reported_n: 27
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
