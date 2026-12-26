@@ -1,0 +1,412 @@
+schema_version: '0.4'
+paper_id: PMC3975812
+claims:
+- claim_id: PMC3975812.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: shared transcript set in panel 3b
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arrays
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Of these, 93 genes (0.5%)
+    sentence_sha256: 0aefc5508aad9c076ec351257fe83d89c4779707a807f5c6969ab9f5a7298c38
+  significance: asserted_without_test
+  reported_stats:
+    affected_genes: 93
+    denominator: 17719
+    percentage: 0.5
+  comparison:
+    type: two_group
+    comparator:
+      label: unmodified cord-lining epithelial cells
+  notes: Common to all eight cultures at the 2.5-fold threshold. The plotted category percentages refer to the affected subset.
+- claim_id: PMC3975812.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: shared transcript set in panel 3c
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arrays
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: Of these, 93 genes (0.5%)
+    sentence_sha256: 0aefc5508aad9c076ec351257fe83d89c4779707a807f5c6969ab9f5a7298c38
+  significance: asserted_without_test
+  reported_stats:
+    affected_genes: 248
+    denominator: 17719
+    percentage: 1.4
+  comparison:
+    type: two_group
+    comparator:
+      label: unmodified cord-lining epithelial cells
+  notes: Common to all eight cultures at the 2.5-fold threshold. The plotted category percentages refer to the affected subset.
+- claim_id: PMC3975812.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: DLC1
+    id: ENSG00000164741
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arrays
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: No changes were detected in
+    sentence_sha256: 227d22cfb16473586b21ac6c85e6b3f8ed96e15cd83a7aa6219137f695fb5957
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: unmodified cord-lining epithelial cells
+  notes: No shared change meeting the microarray criterion. This does not exclude smaller changes or clone-specific variation.
+- claim_id: PMC3975812.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: LONRF1
+    id: ENSG00000154359
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arrays
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: No changes were detected in
+    sentence_sha256: 227d22cfb16473586b21ac6c85e6b3f8ed96e15cd83a7aa6219137f695fb5957
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: unmodified cord-lining epithelial cells
+  notes: No shared change meeting the microarray criterion. This does not exclude smaller changes or clone-specific variation.
+- claim_id: PMC3975812.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: no_effect_on
+  object:
+    kind: rna
+    label: C8orf48
+    id: ENSG00000164743
+  direction: 'null'
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - arrays
+  rests_on: text
+  locator:
+    section: Results
+    short_anchor: No changes were detected in
+    sentence_sha256: 227d22cfb16473586b21ac6c85e6b3f8ed96e15cd83a7aa6219137f695fb5957
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: unmodified cord-lining epithelial cells
+  notes: No shared change meeting the microarray criterion. This does not exclude smaller changes or clone-specific variation.
+- claim_id: PMC3975812.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: proliferation of oligoclone 15
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Further characterization of oligoclonal CLECs
+    sentence_sha256: 2edb720b0c1c907c56148f5dfbc568fe6f9c4434371b186feab5efff4d463671
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: EP-only control culture at one month
+  notes: The supplementary caption gives the test against the control culture. Culture duration differed between groups. The reported 28
+    to 47 percent reduction spans all five affected cultures.
+- claim_id: PMC3975812.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: proliferation of oligoclone 39
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Further characterization of oligoclonal CLECs
+    sentence_sha256: 2edb720b0c1c907c56148f5dfbc568fe6f9c4434371b186feab5efff4d463671
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: EP-only control culture at one month
+  notes: The supplementary caption gives the test against the control culture. Culture duration differed between groups. The reported 28
+    to 47 percent reduction spans all five affected cultures.
+- claim_id: PMC3975812.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: proliferation of oligoclone 48
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Further characterization of oligoclonal CLECs
+    sentence_sha256: 2edb720b0c1c907c56148f5dfbc568fe6f9c4434371b186feab5efff4d463671
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: EP-only control culture at one month
+  notes: The supplementary caption gives the test against the control culture. Culture duration differed between groups. The reported 28
+    to 47 percent reduction spans all five affected cultures.
+- claim_id: PMC3975812.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: proliferation of oligoclone 50
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Further characterization of oligoclonal CLECs
+    sentence_sha256: 2edb720b0c1c907c56148f5dfbc568fe6f9c4434371b186feab5efff4d463671
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: EP-only control culture at one month
+  notes: The supplementary caption gives the test against the control culture. Culture duration differed between groups. The reported 28
+    to 47 percent reduction spans all five affected cultures.
+- claim_id: PMC3975812.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: proliferation of oligoclone 59
+  direction: 'null'
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Further characterization of oligoclonal CLECs
+    sentence_sha256: 2edb720b0c1c907c56148f5dfbc568fe6f9c4434371b186feab5efff4d463671
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.139
+      relation: equal
+  comparison:
+    type: two_group
+    comparator:
+      label: EP-only control culture at one month
+  notes: The supplementary caption gives the test against the control culture. Culture duration differed between groups. This was the one
+    nonsignificant result.
+- claim_id: PMC3975812.c11
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: proliferation of oligoclone 62
+  direction: decrease
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - mts
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Further characterization of oligoclonal CLECs
+    sentence_sha256: 2edb720b0c1c907c56148f5dfbc568fe6f9c4434371b186feab5efff4d463671
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: EP-only control culture at one month
+  notes: The supplementary caption gives the test against the control culture. Culture duration differed between groups. The reported 28
+    to 47 percent reduction spans all five affected cultures.
+- claim_id: PMC3975812.c12
+  subject:
+    kind: measured_outcome
+    label: absence of visible tumors through three months
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: unmodified cell recipients
+  direction: present
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ctrl
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: Although no tumours were observed
+    sentence_sha256: 51f0faad355fa0c6574838f4d627f23bbec1e2ef79c70a32e51c49c60f0114ca
+  significance: not_tested
+  reported_stats:
+    tumors_observed: 0
+    animals_observed: 4
+  notes: The text provides the zero count. The images show positive controls. The observation does not establish long-term safety.
+- claim_id: PMC3975812.c13
+  subject:
+    kind: measured_outcome
+    label: absence of visible tumors through three months
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: study cell recipients
+  direction: present
+  context_id: mice
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - test
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5d
+    short_anchor: Although no tumours were observed
+    sentence_sha256: 51f0faad355fa0c6574838f4d627f23bbec1e2ef79c70a32e51c49c60f0114ca
+  significance: not_tested
+  reported_stats:
+    tumors_observed: 0
+    animals_observed: 16
+  notes: The text provides the zero count. The images show positive controls. The observation does not establish long-term safety.

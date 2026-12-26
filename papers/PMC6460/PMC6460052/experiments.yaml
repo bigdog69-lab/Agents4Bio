@@ -1,0 +1,138 @@
+schema_version: '0.4'
+paper_id: PMC6460052
+models: []
+contexts:
+- context_id: cm
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: cardiac muscle cell
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: differentiated monolayer
+  strain_or_population: HES2-derived cardiac cultures
+- context_id: tissue
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: 3D human cardiac tissue
+  strain_or_population: HES2-derived heart cells and primary fibroblasts
+- context_id: c
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type:
+  - kind: cell_type
+    label: cardiac muscle cell
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: 3D human cardiac tissue
+  strain_or_population: HES2-derived heart cells and primary fibroblasts
+- context_id: f
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: myocardium
+    id: UBERON:0002349
+  cell_type:
+  - kind: cell_type
+    label: fibroblast
+    id: CL:0000057
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: 3D human cardiac tissue
+  strain_or_population: HES2-derived heart cells and primary fibroblasts
+- context_id: early
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: cardiac muscle cell
+    id: CL:0000746
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: during cardiac differentiation
+  strain_or_population: HES2-derived cardiac cultures
+experiments:
+- experiment_id: e01
+  locator: Figure 4C-F
+  assay: UNRESOLVED:glutathione redox imaging
+  design: cross_sectional
+  context_id: cm
+  reported_n: not independently specified
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5E
+  assay: UNRESOLVED:glutathione redox imaging
+  design: cross_sectional
+  context_id: c
+  reported_n: 5 tissues
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5F
+  assay: UNRESOLVED:glutathione redox imaging
+  design: cross_sectional
+  context_id: f
+  reported_n: 5 tissues
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5E-F
+  assay: UNRESOLVED:glutathione redox imaging
+  design: cross_sectional
+  context_id: tissue
+  reported_n: 5 tissues per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5C
+  assay: UNRESOLVED:isometric contraction recording
+  design: cross_sectional
+  context_id: tissue
+  reported_n: 17 and 33 tissues
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5D
+  assay: UNRESOLVED:isometric contraction recording
+  design: cross_sectional
+  context_id: tissue
+  reported_n: 36 and 42 tissues
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 3C
+  assay: UNRESOLVED:spontaneous contraction observation
+  design: cross_sectional
+  context_id: early
+  reported_n: 12 differentiation runs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3C
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: early
+  reported_n: not independently specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

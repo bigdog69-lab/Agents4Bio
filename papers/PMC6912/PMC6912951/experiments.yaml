@@ -1,0 +1,125 @@
+schema_version: '0.4'
+paper_id: PMC6912951
+models:
+- model_id: ha
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: F8
+      id: ENSMUSG00000031196
+    detail: exon 16 deficiency
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia A
+      id: MONDO:0010602
+    short_anchor: We purchased the hemophilia A
+    sentence_sha256: 2c6a4e94686be78e13941e18954c67cc73b4f5f140af65795b3d9d76fc97d1bd
+contexts:
+- context_id: hemo
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not specified at bleeding assessment
+  model_id: ha
+  strain_or_population: 129 × B6 background
+- context_id: biochem
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: one-year follow-up
+  model_id: ha
+  strain_or_population: 129 × B6 background
+- context_id: liver
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: one-year follow-up
+  model_id: ha
+  strain_or_population: 129 × B6 background
+experiments:
+- experiment_id: e01
+  locator: Figure 7b
+  assay: UNRESOLVED:survival monitoring
+  design: prospective_cohort
+  context_id: hemo
+  reported_n: 6 versus 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 7b
+  assay: UNRESOLVED:survival monitoring
+  design: prospective_cohort
+  context_id: hemo
+  reported_n: 5 versus 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 7c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: liver
+  reported_n: 5 mice represented
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 7c
+  assay: UNRESOLVED:gross examination
+  design: cross_sectional
+  context_id: liver
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 7d
+  assay: UNRESOLVED:serum chemistry panel
+  design: cross_sectional
+  context_id: biochem
+  reported_n: 10 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 7d
+  assay: UNRESOLVED:serum chemistry panel
+  design: cross_sectional
+  context_id: biochem
+  reported_n: 10 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 7d
+  assay: UNRESOLVED:serum chemistry panel
+  design: cross_sectional
+  context_id: biochem
+  reported_n: 10 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 7d
+  assay: UNRESOLVED:serum chemistry panel
+  design: cross_sectional
+  context_id: biochem
+  reported_n: 10 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

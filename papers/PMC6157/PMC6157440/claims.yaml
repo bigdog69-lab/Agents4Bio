@@ -1,0 +1,567 @@
+schema_version: '0.4'
+paper_id: PMC6157440
+claims:
+- claim_id: PMC6157440.c01
+  subject:
+    kind: rna
+    label: S100a4
+    id: ENSMUSG00000001020
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Lmna heterozygotes
+  direction: increase
+  context_id: d
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    short_anchor: Corresponding to previous findings of
+    sentence_sha256: b60b8512f305b916534eef214760efbf8043b61467a88b93ef1173217d38261e
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC6157440.c02
+  subject:
+    kind: rna
+    label: S100a4
+    id: ENSMUSG00000001020
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Mybpc3 mutant mice
+  direction: decrease
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: In the Mybpc3-KI animals, the
+    sentence_sha256: 2b4f8c4881a2c561920843689cefe6c94707cbebb3098254d6d6753576a76142
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC6157440.c03
+  subject:
+    kind: protein
+    label: S100a4
+    id: ENSMUSG00000001020
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Mybpc3 mutant mice
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: In the Mybpc3-KI animals, the
+    sentence_sha256: 2b4f8c4881a2c561920843689cefe6c94707cbebb3098254d6d6753576a76142
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    fold_change: 2.6
+    stars: 2
+    read_from_figure: true
+  notes: The reported fold difference is greater than suggested by the bar height.
+- claim_id: PMC6157440.c04
+  subject:
+    kind: rna
+    label: S100a4
+    id: ENSRNOG00000011821
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high afterload
+  direction: increase
+  context_id: hy
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Similarly, S100A4 steady-state mRNA concentration
+    sentence_sha256: 7c46376b9c538186ac3c8f6729a6334abcedfd7b21d16548763e5b8a428247fc
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed tissue
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC6157440.c05
+  subject:
+    kind: rna
+    label: S100a4
+    id: ENSRNOG00000011821
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: phenylephrine exposure
+  direction: increase
+  context_id: hy
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Similarly, S100A4 steady-state mRNA concentration
+    sentence_sha256: 7c46376b9c538186ac3c8f6729a6334abcedfd7b21d16548763e5b8a428247fc
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed tissue
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.057
+  notes: The panel and prose disagree on the exact value but both imply a nonsignificant difference.
+- claim_id: PMC6157440.c06
+  subject:
+    kind: measured_outcome
+    label: contractile force
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: 'null'
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    short_anchor: Neither force development (Figure 4A),
+    sentence_sha256: ce3083c33fd048dda1129ee58b9dc9a2ee127a2c80990a1d3f1cb2017953a71d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: days 10 to 22
+- claim_id: PMC6157440.c07
+  subject:
+    kind: measured_outcome
+    label: time to peak contraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: 'null'
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: Neither force development (Figure 4A),
+    sentence_sha256: ce3083c33fd048dda1129ee58b9dc9a2ee127a2c80990a1d3f1cb2017953a71d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: days 10 to 22
+- claim_id: PMC6157440.c08
+  subject:
+    kind: measured_outcome
+    label: relaxation time
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: 'null'
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Neither force development (Figure 4A),
+    sentence_sha256: ce3083c33fd048dda1129ee58b9dc9a2ee127a2c80990a1d3f1cb2017953a71d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: days 10 to 22
+- claim_id: PMC6157440.c09
+  subject:
+    kind: measured_outcome
+    label: contraction velocity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: 'null'
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    short_anchor: Neither force development (Figure 4A),
+    sentence_sha256: ce3083c33fd048dda1129ee58b9dc9a2ee127a2c80990a1d3f1cb2017953a71d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: days 10 to 22
+- claim_id: PMC6157440.c10
+  subject:
+    kind: measured_outcome
+    label: relaxation velocity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: 'null'
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 4
+    short_anchor: Neither force development (Figure 4A),
+    sentence_sha256: ce3083c33fd048dda1129ee58b9dc9a2ee127a2c80990a1d3f1cb2017953a71d
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: days 10 to 22
+- claim_id: PMC6157440.c11
+  subject:
+    kind: rna
+    label: Acta2
+    id: ENSRNOG00000058039
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: Compared to EV EHTs S100A4-transduced
+    sentence_sha256: 02854776e5521dfa38d6e688c1b4bc155ebf86c8a2b323a596769880e89fd5b7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+- claim_id: PMC6157440.c12
+  subject:
+    kind: rna
+    label: Bcl2
+    id: ENSRNOG00000077679
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: A threshold of −0.2- and
+    sentence_sha256: 9f45e4998f21e47b7c078cc78e81dd52dec4438dee605412b6e1091345cc582b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+- claim_id: PMC6157440.c13
+  subject:
+    kind: rna
+    label: Ccn2
+    id: ENSRNOG00000015036
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: Compared to EV EHTs S100A4-transduced
+    sentence_sha256: 02854776e5521dfa38d6e688c1b4bc155ebf86c8a2b323a596769880e89fd5b7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only. Ccn2 is shown as Ctgf.
+- claim_id: PMC6157440.c14
+  subject:
+    kind: rna
+    label: Fn1
+    id: ENSRNOG00000014288
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: Compared to EV EHTs S100A4-transduced
+    sentence_sha256: 02854776e5521dfa38d6e688c1b4bc155ebf86c8a2b323a596769880e89fd5b7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+- claim_id: PMC6157440.c15
+  subject:
+    kind: rna
+    label: Myh7
+    id: ENSRNOG00000016983
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: S100A4 overexpression in EHT led
+    sentence_sha256: e169edacf3b73082ac1aaaed85ad8598c9b2ae57c5cc3adc5f5c21350f40be55
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+- claim_id: PMC6157440.c16
+  subject:
+    kind: rna
+    label: Nppa
+    id: ENSRNOG00000008176
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: S100A4 overexpression in EHT led
+    sentence_sha256: e169edacf3b73082ac1aaaed85ad8598c9b2ae57c5cc3adc5f5c21350f40be55
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+- claim_id: PMC6157440.c17
+  subject:
+    kind: rna
+    label: Nppb
+    id: ENSRNOG00000008141
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: S100A4 overexpression in EHT led
+    sentence_sha256: e169edacf3b73082ac1aaaed85ad8598c9b2ae57c5cc3adc5f5c21350f40be55
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+- claim_id: PMC6157440.c18
+  subject:
+    kind: rna
+    label: Postn
+    id: ENSRNOG00000012660
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: high S100A4 cardiac tissue
+  direction: decrease
+  context_id: rh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+    short_anchor: Compared to EV EHTs S100A4-transduced
+    sentence_sha256: 02854776e5521dfa38d6e688c1b4bc155ebf86c8a2b323a596769880e89fd5b7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control cardiac tissue
+    time:
+      label: day 22
+  notes: Fold criterion only, without a significance test.
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC6157440.c03
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 1F
+    short_anchor: In the Mybpc3-KI animals, the
+    sentence_sha256: 2b4f8c4881a2c561920843689cefe6c94707cbebb3098254d6d6753576a76142
+  - locator:
+      section: Results
+      figure_or_table: Figure 1F
+    read_from_figure: true
+    quote: The mutant protein bar appears slightly above twofold relative to wild type.
+- discrepancy_id: d02
+  kind: within_paper
+  claim_ids:
+  - PMC6157440.c05
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 1D
+    short_anchor: Similarly, S100A4 steady-state mRNA concentration
+    sentence_sha256: 7c46376b9c538186ac3c8f6729a6334abcedfd7b21d16548763e5b8a428247fc
+  - locator:
+      section: Results
+      figure_or_table: Figure 1D
+    read_from_figure: true
+    quote: The annotation above the phenylephrine bar gives P of 0.057.

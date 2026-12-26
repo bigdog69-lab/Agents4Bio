@@ -1,0 +1,218 @@
+schema_version: '0.4'
+paper_id: PMC6460052
+claims:
+- claim_id: PMC6460052.c01
+  subject:
+    kind: measured_outcome
+    label: glutathione redox potential
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: human cardiomyocytes
+  direction: decrease
+  context_id: cm
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 4C-F
+    short_anchor: The estimated EGSH was -289
+    sentence_sha256: a6b10cc821b1220f351f0fba6848a0d0b636465f8d621e429d2ab6bde279a3b9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: human fibroblasts
+  reported_stats:
+    mean_mv: -289
+    reported_error_mv: 1
+    reference_mean_mv: -269
+    reference_error_mv: 2
+    p_value:
+      relation: below
+      value: 0.05
+  notes: The authors report calculated potentials for monolayers. Plots show the underlying signals.
+- claim_id: PMC6460052.c02
+  subject:
+    kind: measured_outcome
+    label: glutathione redox potential
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: cardiomyocyte subset
+  direction: present
+  context_id: c
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: The EGSH was -284 ±
+    sentence_sha256: 9ea5e75163188df8399da726bac668b8f16da2764952ef9ed167894ea7f82171
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_mv: -284
+    reported_error_mv: 4
+  notes: Calculated potential in three-dimensional myocardium.
+- claim_id: PMC6460052.c03
+  subject:
+    kind: measured_outcome
+    label: glutathione redox potential
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: fibroblast subset
+  direction: present
+  context_id: f
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: The EGSH was -284 ±
+    sentence_sha256: 9ea5e75163188df8399da726bac668b8f16da2764952ef9ed167894ea7f82171
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_mv: -297
+    reported_error_mv: 34
+  notes: Calculated potential in three-dimensional myocardium.
+- claim_id: PMC6460052.c04
+  subject:
+    kind: measured_outcome
+    label: glutathione redox potential
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: human cardiomyocytes
+  direction: 'null'
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Discussion
+    figure_or_table: Figure 5E-F
+    short_anchor: Interestingly, the cardiomyocyte and fibroblast
+    sentence_sha256: 61556dcbd56a07d5d1f42654fdb9c99aa2e4b65aece59e28ff7a8abc3eb39562
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: human fibroblasts
+  notes: Authors describe similar estimates in tissue. No equivalence test was reported.
+- claim_id: PMC6460052.c05
+  subject:
+    kind: measured_outcome
+    label: isometric contractile force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: higher extracellular calcium
+  direction: increase
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: Analysis of force of contraction
+    sentence_sha256: d806d3567b5b82e9f81d70e1a5a84b27f9306a134476da34e9ba64d73c43cdb2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: lower extracellular calcium
+  notes: Shared rise to plateau across the tissue groups in this panel.
+- claim_id: PMC6460052.c06
+  subject:
+    kind: measured_outcome
+    label: isometric contractile force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: higher extracellular calcium
+  direction: increase
+  context_id: tissue
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: Analysis of force of contraction
+    sentence_sha256: d806d3567b5b82e9f81d70e1a5a84b27f9306a134476da34e9ba64d73c43cdb2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: lower extracellular calcium
+  notes: Shared rise to plateau across the tissue groups in this panel.
+- claim_id: PMC6460052.c07
+  subject:
+    kind: measured_outcome
+    label: limited spontaneous beating
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: cardiac differentiation cohorts
+  direction: present
+  context_id: early
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: These findings were however, compromised
+    sentence_sha256: dde053f30bef3658a153b90cef919f62c91ffb2b7c1beaa7ed2ecf0499d4f403
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    runs_with_beating_cells: 2
+    total_runs: 12
+- claim_id: PMC6460052.c08
+  subject:
+    kind: measured_outcome
+    label: impaired sarcomere organization
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: cardiac differentiation cohorts
+  direction: present
+  context_id: early
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: These findings were however, compromised
+    sentence_sha256: dde053f30bef3658a153b90cef919f62c91ffb2b7c1beaa7ed2ecf0499d4f403
+  significance: not_tested
+  claim_type: qualitative_result

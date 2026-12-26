@@ -1,0 +1,655 @@
+schema_version: '0.4'
+paper_id: PMC7709977
+models:
+- model_id: nur
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Aspa
+      id: ENSMUSG00000020774
+    detail: homozygous Nur7 Q193X
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Canavan disease
+      id: MONDO:0010079
+    short_anchor: The Aspanur7/nur7 mouse contains a
+    sentence_sha256: 13b49178fbc0f69dbf3d80ce82fe0f2a776b896dffc75ca6548e26893802b300
+- model_id: het
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Aspa
+      id: ENSMUSG00000020774
+    detail: heterozygous Nur7
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: brain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 to 10 months
+  model_id: nur
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: 3 to 10 months
+  model_id: nur
+- context_id: sc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: subcortical white matter
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 to 10 months
+  model_id: nur
+- context_id: bs
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brainstem
+    id: UBERON:0002298
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 to 10 months
+  model_id: nur
+- context_id: cb
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: white matter of cerebellum
+    id: UBERON:0002317
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 to 10 months
+  model_id: nur
+- context_id: het
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3 months
+  model_id: het
+experiments:
+- experiment_id: e01
+  locator: Figure 2E
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: het
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2E
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2F
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2E
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2F
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 5A
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 5B
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 5A
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5B
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2E
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 5, 6 and 6 recipients versus 6 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2F
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 5, 6 and 6 recipients versus 6 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 5A
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 5B
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 7A
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 5 versus 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 7B
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: 5 versus 6
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Supplementary Figure S4A
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figure S4B
+  assay: OBI:0000623
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sc
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sc
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sc
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sc
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sc
+  reported_n: 9 fields from 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bs
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bs
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bs
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bs
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: bs
+  reported_n: 9 fields from 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cb
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Figure 3C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cb
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Figure 5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cb
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Figure 5C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cb
+  reported_n: 3 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Figure 7C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: cb
+  reported_n: 9 fields from 3 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e33
+  locator: Supplementary Figure S4C,D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e34
+  locator: Figure 4B
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: brain
+  reported_n: 15 sheaths from one animal per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e35
+  locator: Figure 4B
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: brain
+  reported_n: 15 sheaths from one animal per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e36
+  locator: Figure 4B
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: brain
+  reported_n: 15 sheaths from one animal per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e37
+  locator: Figure 4C
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: brain
+  reported_n: 15 sheaths from one animal per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e38
+  locator: Figure 4C
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: brain
+  reported_n: 15 sheaths from one animal per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e39
+  locator: Figure 4C
+  assay: CHMO:0000080
+  design: cross_sectional
+  context_id: brain
+  reported_n: 15 sheaths from one animal per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e40
+  locator: Supplementary Figure S5
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e41
+  locator: Supplementary Figure S5
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e42
+  locator: Supplementary Figure S5
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e43
+  locator: Supplementary Figure S4E
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e44
+  locator: Supplementary Figure S4F
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e45
+  locator: Figure 4D
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e46
+  locator: Figure 4D
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e47
+  locator: Figure 4D
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 23, 25 and 25 recipients versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e48
+  locator: Figure 4E
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e49
+  locator: Figure 4E
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e50
+  locator: Figure 4E
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 23, 25 and 25 recipients versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e51
+  locator: Figure 5F
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e52
+  locator: Figure 5F
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e53
+  locator: Figure 5F
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 6, 8 and 7 recipients versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e54
+  locator: Figure 5G
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e55
+  locator: Figure 5G
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 8 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e56
+  locator: Figure 5G
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 6, 8 and 7 recipients versus 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e57
+  locator: Figure 7F
+  assay: UNRESOLVED:rotarod test
+  design: cross_sectional
+  context_id: body
+  reported_n: 7 versus 8 animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e58
+  locator: Figure 7G
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: body
+  reported_n: 7 versus 8 animals
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e59
+  locator: Figure 5H
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: body
+  reported_n: 20 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e60
+  locator: Figure 5I-K
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: body
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e61
+  locator: Figure 7H
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: body
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e62
+  locator: Figure 5I-K
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: brain
+  reported_n: not separately specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

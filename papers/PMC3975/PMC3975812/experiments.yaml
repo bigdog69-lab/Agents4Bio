@@ -1,0 +1,77 @@
+schema_version: '0.4'
+paper_id: PMC3975812
+models: []
+contexts:
+- context_id: cells
+  taxon: NCBITaxon:9606
+  model_system: human_primary_ex_vivo
+  cell_type: []
+  anatomy: []
+  sex: not_reported
+  age_or_stage: umbilical cord epithelium
+  strain_or_population: human cord lining epithelial cells
+- context_id: mice
+  taxon: NCBITaxon:10090
+  co_taxa:
+  - NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  age_or_stage: not reported
+  sex: not_reported
+  model_system: animal_in_vivo
+  strain_or_population: NSG mice with human cord lining epithelial cells
+experiments:
+- experiment_id: arrays
+  locator: Figure 3b-c
+  assay: UNRESOLVED:gene expression microarray
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: eight oligoclonal cultures
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+    delivery:
+      mode: in_culture
+- experiment_id: mts
+  locator: Figure S3
+  assay: UNRESOLVED:MTS proliferation assay
+  context_id: cells
+  design: controlled_laboratory_experiment
+  reported_n: six observations per group per caption
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: oligoclonal DLC1 study cell cultures
+    delivery:
+      mode: in_culture
+- experiment_id: ctrl
+  locator: Figure 5d
+  assay: UNRESOLVED:gross tumor assessment
+  context_id: mice
+  design: case_series
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: test
+  locator: Figure 5d
+  assay: UNRESOLVED:gross tumor assessment
+  context_id: mice
+  design: case_series
+  reported_n: 16
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
