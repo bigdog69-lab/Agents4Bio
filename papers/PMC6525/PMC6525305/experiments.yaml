@@ -1,0 +1,281 @@
+schema_version: '0.4'
+paper_id: PMC6525305
+models: []
+contexts:
+- context_id: end
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Definitive endoderm
+- context_id: time
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Pluripotency through definitive endoderm
+- context_id: fg
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Foregut endoderm
+- context_id: mid
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Mid and hindgut endoderm
+- context_id: liv
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Hepatic endoderm
+experiments:
+- experiment_id: sc
+  locator: Figure 1G-H,2C
+  assay: EFO:0008913
+  context_id: end
+  design: cross_sectional
+  reported_n: 16110 cells from two biological replicates
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Endoderm single-cell transcriptomes
+    source_kind: repository
+    locatable: true
+- experiment_id: time
+  locator: Figure 2C
+  assay: OBI:0001271
+  context_id: time
+  design: cross_sectional
+  reported_n: Two biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Endoderm differentiation time course
+    source_kind: repository
+    locatable: true
+- experiment_id: est
+  locator: Figure 3C
+  assay: EFO:0022944
+  context_id: end
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+- experiment_id: early
+  locator: Figure 3A
+  assay: EFO:0008913
+  context_id: end
+  design: controlled_laboratory_experiment
+  reported_n: Cluster 0 contains 12754 cells in total
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Definitive endoderm markers
+    source_kind: repository
+    locatable: true
+- experiment_id: access
+  locator: Figure 3D-E
+  assay: EFO:0007045
+  context_id: end
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Definitive endoderm chromatin state
+    source_kind: repository
+    locatable: true
+- experiment_id: hist
+  locator: Figure 3D-E
+  assay: EFO:0002692
+  context_id: end
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Definitive endoderm chromatin state
+    source_kind: repository
+    locatable: true
+- experiment_id: fg
+  locator: Figure 4B
+  assay: OBI:0000893
+  context_id: fg
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+- experiment_id: mid
+  locator: Figure 4C
+  assay: OBI:0000893
+  context_id: mid
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+- experiment_id: liv
+  locator: Figure 4E
+  assay: OBI:0000893
+  context_id: liv
+  design: controlled_laboratory_experiment
+  reported_n: Three biological replicates
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+- experiment_id: livp
+  locator: Figure 4F
+  assay: EFO:0022944
+  context_id: liv
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+- experiment_id: livsc
+  locator: Figure 4H-L
+  assay: EFO:0008913
+  context_id: liv
+  design: controlled_laboratory_experiment
+  reported_n: 903 cells from two biological replicates
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  variable:
+    action: knockdown
+    entity:
+      kind: gene
+      label: FOXA2
+      id: ENSG00000125798
+    delivery:
+      mode: in_culture
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Single-cell hepatic endoderm expression
+    source_kind: repository
+    locatable: true
+- experiment_id: livcls
+  locator: Figure 4H-J
+  assay: EFO:0008913
+  context_id: liv
+  design: cross_sectional
+  reported_n: 903 cells across two biological replicates
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE127202
+  datasets:
+  - dataset_id: GSE127202
+    repository: GEO
+    use: deposited
+    described_as: Hepatic endoderm clusters
+    source_kind: repository
+    locatable: true

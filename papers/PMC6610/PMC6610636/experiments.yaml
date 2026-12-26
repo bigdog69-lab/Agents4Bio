@@ -1,0 +1,160 @@
+schema_version: '0.4'
+paper_id: PMC6610636
+models: []
+contexts:
+- context_id: ip
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Pluripotent stem cell
+    id: CL:0002248
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Induced pluripotent cells
+  disease_state:
+    kind: disease
+    label: Hemophilia A
+    id: MONDO:0010602
+- context_id: ec
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Endothelial cell
+    id: CL:0000115
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Differentiated endothelium
+  disease_state:
+    kind: disease
+    label: Hemophilia A
+    id: MONDO:0010602
+- context_id: ep
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Endothelial progenitor cells
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Endothelial progenitors
+  disease_state:
+    kind: disease
+    label: Hemophilia A
+    id: MONDO:0010602
+- context_id: mat
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: Endothelial cell
+    id: CL:0000115
+  model_system: human_organoid_or_stem
+  sex: not_reported
+  age_or_stage: Mature endothelial derivatives of progenitors
+  disease_state:
+    kind: disease
+    label: Hemophilia A
+    id: MONDO:0010602
+experiments:
+- experiment_id: stem
+  locator: Figure 1E
+  assay: EFO:0022944
+  context_id: ip
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cyto
+  locator: Figure 1C
+  assay: UNRESOLVED:karyotype analysis
+  context_id: ip
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: shape
+  locator: Figure 1B
+  assay: OBI:0003854
+  context_id: ip
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: tran
+  locator: Figure 3B
+  assay: OBI:0001170
+  context_id: ec
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: pep
+  locator: Figure 3C
+  assay: OBI:0000661
+  context_id: ec
+  design: cross_sectional
+  reported_n: 3
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: act
+  locator: Figure 3D
+  assay: UNRESOLVED:factor VIII activity assay
+  context_id: ec
+  design: cross_sectional
+  reported_n: 3
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: imm
+  locator: Figure 4A
+  assay: OBI:0000916
+  context_id: ep
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: prna
+  locator: Figure 4C
+  assay: OBI:0001170
+  context_id: ep
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: psec
+  locator: Figure 4D
+  assay: OBI:0000661
+  context_id: ep
+  design: cross_sectional
+  reported_n: 3
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mat
+  locator: Figure 4E-G
+  assay: EFO:0022944
+  context_id: mat
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

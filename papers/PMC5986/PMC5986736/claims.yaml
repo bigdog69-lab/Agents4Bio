@@ -1,0 +1,178 @@
+schema_version: '0.4'
+paper_id: PMC5986736
+claims:
+- claim_id: PMC5986736.c01
+  subject:
+    kind: measured_outcome
+    label: sarcolemmal neuronal nitric oxide synthase staining
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: dystrophin-positive skeletal muscle fiber
+  direction: present
+  context_id: hist
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: b101ec92e0edcde6d7a8fb7dc92cb19abe4830aed060fe3f13c2d865cbf90d9d
+    short_anchor: sarcolemmal localization
+  significance: not_tested
+  notes: Descriptive localization in dystrophin-positive fibers.
+- claim_id: PMC5986736.c02
+  subject:
+    kind: measured_outcome
+    label: maximal specific muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: partial dystrophin restoration
+  direction: increase
+  context_id: force
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 01f697e02ff4bea0adba5a2bc72f6a6024796f14b78a52b04a39367f72d2cbbd
+    short_anchor: increase in specific maximal force
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral dystrophin-deficient muscle
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: The lower significance marker at 180 Hz corresponds to the paired muscle types.
+- claim_id: PMC5986736.c03
+  subject:
+    kind: measured_outcome
+    label: maximal specific muscle force
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial dystrophin restoration
+  direction: 'null'
+  context_id: force
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: c9cf8f4ca7363a68f42846108364252487985db30c409ec0a8d60f9e7970260f
+    short_anchor: maximal specific force
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type muscle
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: 180 Hz. This nonsignificant comparison does not establish equivalence.
+- claim_id: PMC5986736.c04
+  subject:
+    kind: measured_outcome
+    label: submaximal specific muscle force
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial dystrophin restoration
+  direction: 'null'
+  context_id: force
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral dystrophin-deficient muscle
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Lower annotation at 80 Hz, the first frequency with a between-group annotation.
+- claim_id: PMC5986736.c05
+  subject:
+    kind: measured_outcome
+    label: submaximal specific muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: partial dystrophin restoration
+  direction: increase
+  context_id: force
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral dystrophin-deficient muscle
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: At 100, 120 and 150 Hz the middle trace exceeds the lower trace. Each difference is marked with one star.
+- claim_id: PMC5986736.c06
+  subject:
+    kind: measured_outcome
+    label: submaximal specific muscle force
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: partial dystrophin restoration
+  direction: decrease
+  context_id: force
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type muscle
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: At 80–150 Hz the middle trace remains below the upper trace. All four annotated comparisons meet this threshold, with the 100 Hz comparison
+    meeting p < 0.01.

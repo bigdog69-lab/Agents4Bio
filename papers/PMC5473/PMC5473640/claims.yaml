@@ -1,0 +1,246 @@
+schema_version: '0.4'
+paper_id: PMC5473640
+claims:
+- claim_id: PMC5473640.c01
+  subject:
+    kind: measured_outcome
+    label: choroidal neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: partial loss of Vegfa function in the eye
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: 63b8ff93f30373d51f71d09990bd44a3e9ecf14dbd97454f6457602cf73a32ef
+    short_anchor: reduced the area of CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Reported reduction of 24 ± 4% relative to untreated eyes.
+- claim_id: PMC5473640.c02
+  subject:
+    kind: measured_outcome
+    label: photopic b-wave amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial loss of Vegfa function in the eye
+  direction: 'null'
+  context_id: function
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: 6cb9f20d844a265c434b980124307a92ca10932454a0d23e9d3fe1a567ee9663
+    short_anchor: decrease in photopic response
+  comparison:
+    type: two_group
+    comparator:
+      label: normal control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant decrease in the full-field response.
+- claim_id: PMC5473640.c03
+  subject:
+    kind: measured_outcome
+    label: flicker response amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial loss of Vegfa function in the eye
+  direction: 'null'
+  context_id: function
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 8bcf2bd2fdf0621d9b6a019f5232cb7fa3f24869bc372f2330659e38089a6278
+    short_anchor: flicker response
+  comparison:
+    type: two_group
+    comparator:
+      label: normal control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant decrease in the full-field response.
+- claim_id: PMC5473640.c04
+  subject:
+    kind: measured_outcome
+    label: local opsin-positive area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: partial loss of Vegfa function in the eye
+  direction: decrease
+  context_id: cones
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    sentence_sha256: 8bd719ecb9b3f166e86593f38945234953797c291cff8b429263fd748ff2fc16
+    short_anchor: reduced the size
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Reduction of 30 ± 10% against untreated eyes.
+- claim_id: PMC5473640.c05
+  subject:
+    kind: measured_outcome
+    label: choroidal neovascular lesion area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: partial loss of Hif1a function in the eye
+  direction: decrease
+  context_id: cnv
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    sentence_sha256: 63b8ff93f30373d51f71d09990bd44a3e9ecf14dbd97454f6457602cf73a32ef
+    short_anchor: reduced the area of CNV
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated control eyes
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Reported reduction of 20 ± 4% relative to untreated eyes.
+- claim_id: PMC5473640.c06
+  subject:
+    kind: measured_outcome
+    label: photopic b-wave amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial loss of Hif1a function in the eye
+  direction: 'null'
+  context_id: function
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: 6cb9f20d844a265c434b980124307a92ca10932454a0d23e9d3fe1a567ee9663
+    short_anchor: decrease in photopic response
+  comparison:
+    type: two_group
+    comparator:
+      label: normal control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant decrease in the full-field response.
+- claim_id: PMC5473640.c07
+  subject:
+    kind: measured_outcome
+    label: flicker response amplitude
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial loss of Hif1a function in the eye
+  direction: 'null'
+  context_id: function
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 8bcf2bd2fdf0621d9b6a019f5232cb7fa3f24869bc372f2330659e38089a6278
+    short_anchor: flicker response
+  comparison:
+    type: two_group
+    comparator:
+      label: normal control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No significant decrease in the full-field response.
+- claim_id: PMC5473640.c08
+  subject:
+    kind: measured_outcome
+    label: local opsin-positive area
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: partial loss of Hif1a function in the eye
+  direction: 'null'
+  context_id: cones
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    sentence_sha256: dc7b9f07d42b33f9ac8bddf8824892f00aeaa03fee4ec2cfa8bb5169acb5e29e
+    short_anchor: any such cone dysfunction
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated control eyes
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true

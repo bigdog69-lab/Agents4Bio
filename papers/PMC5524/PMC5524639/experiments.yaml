@@ -1,0 +1,100 @@
+schema_version: '0.4'
+paper_id: PMC5524639
+models: []
+contexts:
+- context_id: oir
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: oxygen-induced retinopathy, postnatal day 17
+  strain_or_population: C57BL/6J
+- context_id: cnv
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: adult choroidal neovascularization, days 7 and 14
+  strain_or_population: C57BL/6J
+- context_id: safety
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: retinal safety assessment
+experiments:
+- experiment_id: e01
+  locator: Figure 3B
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: oir
+  reported_n: 6 retinas
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4B
+  assay: UNRESOLVED:fluorescein angiography
+  design: controlled_laboratory_experiment
+  context_id: cnv
+  reported_n: 6, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4C
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: cnv
+  reported_n: 6, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4E
+  assay: UNRESOLVED:fluorescein angiography
+  design: controlled_laboratory_experiment
+  context_id: cnv
+  reported_n: 6, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4F
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: cnv
+  reported_n: 6, independent unit unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure 6
+  assay: UNRESOLVED:optical coherence tomography
+  design: controlled_laboratory_experiment
+  context_id: safety
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Supplementary Figure 6
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: safety
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

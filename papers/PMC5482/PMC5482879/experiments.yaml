@@ -1,0 +1,209 @@
+schema_version: '0.4'
+paper_id: PMC5482879
+models:
+- model_id: hb
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: F9
+      id: ENSMUSG00000031138
+    detail: inherited factor IX deficiency
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: hemophilia B
+      id: MONDO:0010604
+    short_anchor: We further examined whether simultaneous
+    sentence_sha256: afca30b49dc36927c43ec269e7be08a4db23b4a86833c41c59c2e46253af5e6c
+contexts:
+- context_id: base
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: neonatal through adulthood
+  model_id: hb
+- context_id: f2
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: second generation
+  model_id: hb
+- context_id: second
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 4 to 8 weeks at entry
+  model_id: hb
+- context_id: tail
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: age not specified
+  model_id: hb
+- context_id: fibrin
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 7 to 8 weeks at entry
+  model_id: hb
+- context_id: coag
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 7 to 8 weeks at entry
+  model_id: hb
+experiments:
+- experiment_id: e01
+  locator: Extended Figure 1C-D
+  assay: UNRESOLVED:factor IX activity assay
+  design: cross_sectional
+  context_id: base
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Extended Figure 1E
+  assay: UNRESOLVED:factor IX activity assay
+  design: cross_sectional
+  context_id: f2
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2b
+  assay: UNRESOLVED:factor IX activity assay
+  design: cross_sectional
+  context_id: base
+  reported_n: 10, 4 and 5 mice across treatment groups
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2c
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: base
+  reported_n: 3 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2c
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: base
+  reported_n: 3 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2d
+  assay: UNRESOLVED:bleeding volume measurement
+  design: cross_sectional
+  context_id: tail
+  reported_n: 3 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2d
+  assay: UNRESOLVED:bleeding volume measurement
+  design: cross_sectional
+  context_id: tail
+  reported_n: 3 to 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 3c
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: second
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 3c
+  assay: OBI:0000820
+  design: cross_sectional
+  context_id: second
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 3f
+  assay: UNRESOLVED:factor IX activity assay
+  design: prospective_cohort
+  context_id: base
+  reported_n: 3 to 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4a
+  assay: UNRESOLVED:antithrombin activity assay
+  design: prospective_cohort
+  context_id: coag
+  reported_n: 8 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4c-d
+  assay: OBI:0003857
+  design: cross_sectional
+  context_id: fibrin
+  reported_n: at least 3 experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4c-d
+  assay: OBI:0003857
+  design: cross_sectional
+  context_id: fibrin
+  reported_n: at least 3 experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 4e
+  assay: UNRESOLVED:thrombin generation assay
+  design: cross_sectional
+  context_id: coag
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
