@@ -1,0 +1,430 @@
+schema_version: '0.4'
+paper_id: PMC12917110
+claims:
+- claim_id: PMC12917110.c01
+  subject:
+    kind: protein
+    label: Pcsk9
+    id: ENSMUSG00000044254
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated wild-type cohort
+  direction: decrease
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6g
+    short_anchor: The levels of Pcsk9, total
+    sentence_sha256: f666e0470618bcc0f5190b4db1f729f9a70df5f603deea684df8fe31d0cb11ca
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+- claim_id: PMC12917110.c02
+  subject:
+    kind: measured_outcome
+    label: total cholesterol measurement
+    id: EFO:0004574
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated wild-type cohort
+  direction: decrease
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6h
+    short_anchor: The levels of Pcsk9, total
+    sentence_sha256: f666e0470618bcc0f5190b4db1f729f9a70df5f603deea684df8fe31d0cb11ca
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+- claim_id: PMC12917110.c03
+  subject:
+    kind: measured_outcome
+    label: LDL cholesterol concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated wild-type cohort
+  direction: decrease
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6i
+    short_anchor: The levels of Pcsk9, total
+    sentence_sha256: f666e0470618bcc0f5190b4db1f729f9a70df5f603deea684df8fe31d0cb11ca
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+- claim_id: PMC12917110.c04
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type cohort
+  direction: 'null'
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6j
+    short_anchor: The levels of liver function
+    sentence_sha256: 90836ac2416c5e9dd1349987a185948035132999a0ec18440f44bc4d2123fce2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  notes: Authors report no elevation. No equivalence test is shown.
+- claim_id: PMC12917110.c05
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild-type cohort
+  direction: 'null'
+  context_id: serum
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 6k
+    short_anchor: The levels of liver function
+    sentence_sha256: 90836ac2416c5e9dd1349987a185948035132999a0ec18440f44bc4d2123fce2
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+  notes: Authors report no elevation. No equivalence test is shown.
+- claim_id: PMC12917110.c06
+  subject:
+    kind: measured_outcome
+    label: circulating creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated dystrophic mice
+  direction: increase
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8d
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c07
+  subject:
+    kind: measured_outcome
+    label: circulating creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin restoration group
+  direction: decrease
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8d
+    short_anchor: Additionally, the levels of serum
+    sentence_sha256: eed19402056bcbccbaf469cfe593c22c6587b95f6d2ed5b41d528a9283ba1862
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated dystrophic mice
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c08
+  subject:
+    kind: measured_outcome
+    label: serum alpha-hydroxybutyrate dehydrogenase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated dystrophic mice
+  direction: increase
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8e
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c09
+  subject:
+    kind: measured_outcome
+    label: serum alpha-hydroxybutyrate dehydrogenase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin restoration group
+  direction: decrease
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8e
+    short_anchor: Additionally, the levels of serum
+    sentence_sha256: eed19402056bcbccbaf469cfe593c22c6587b95f6d2ed5b41d528a9283ba1862
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated dystrophic mice
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c10
+  subject:
+    kind: measured_outcome
+    label: serum lactate dehydrogenase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated dystrophic mice
+  direction: increase
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8f
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c11
+  subject:
+    kind: measured_outcome
+    label: serum lactate dehydrogenase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin restoration group
+  direction: decrease
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8f
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated dystrophic mice
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c12
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated dystrophic mice
+  direction: increase
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8g
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c13
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin restoration group
+  direction: decrease
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8g
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated dystrophic mice
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c14
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: vehicle-treated dystrophic mice
+  direction: increase
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8h
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.
+- claim_id: PMC12917110.c15
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: dystrophin restoration group
+  direction: decrease
+  context_id: dmd
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8h
+    short_anchor: d-h Serum CK (d), α-HBDH
+    sentence_sha256: d914e5593398b3803d36db29efde17d9f1789067f163ca417323db3bfb65ff9c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle-treated dystrophic mice
+    time:
+      label: 7 weeks
+  notes: Descriptive mean differences from two mice per arm.

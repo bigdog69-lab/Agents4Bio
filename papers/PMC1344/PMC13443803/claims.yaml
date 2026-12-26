@@ -1,0 +1,482 @@
+schema_version: '0.4'
+paper_id: PMC13443803
+claims:
+- claim_id: PMC13443803.c01
+  subject:
+    kind: measured_outcome
+    label: hyperpolarization-activated current
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: ventral tegmental neurons
+  direction: present
+  context_id: slice
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+    short_anchor: Consistent with these published reports,
+    sentence_sha256: 3202f6aa3fb2b49065696b88213f6432b694657bcc5099aaf693d1d8125fbb6f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_pA: 139
+    error_pA: 37
+- claim_id: PMC13443803.c02
+  subject:
+    kind: measured_outcome
+    label: action potential duration
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: ventral tegmental neurons
+  direction: present
+  context_id: slice
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+    short_anchor: Consistent with these published reports,
+    sentence_sha256: 3202f6aa3fb2b49065696b88213f6432b694657bcc5099aaf693d1d8125fbb6f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    mean_ms: 3
+    error_ms: 0.3
+- claim_id: PMC13443803.c03
+  subject:
+    kind: measured_outcome
+    label: spontaneous firing
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: ventral tegmental neurons
+  direction: present
+  context_id: slice
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+    short_anchor: Consistent with these published reports,
+    sentence_sha256: 3202f6aa3fb2b49065696b88213f6432b694657bcc5099aaf693d1d8125fbb6f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    numerator: 6
+    denominator: 8
+    mean_Hz: 2.1
+    error_Hz: 0.7
+- claim_id: PMC13443803.c04
+  subject:
+    kind: measured_outcome
+    label: low active-port responding
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: control mice over five sessions
+  direction: present
+  context_id: behavior
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Control (EYFP-expressing) C57BL/6J mice (yellow
+    sentence_sha256: 29c4830f3a96b156c8897f8707c5738924faf13d9abfd4e66eb78f17bc838afb
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13443803.c05
+  subject:
+    kind: measured_outcome
+    label: active responses during acquisition
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: later sessions
+  direction: increase
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Two-way repeated measures ANOVA of
+    sentence_sha256: 8b9d676548d18d5968ee76f6f5f572f046eb4572d5ce1905379bdb3cd1f8f5c3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier sessions
+  reported_stats:
+    F_statistic: 108.5
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC13443803.c06
+  subject:
+    kind: measured_outcome
+    label: active responses during acquisition
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: increase
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Two-way repeated measures ANOVA of
+    sentence_sha256: 8b9d676548d18d5968ee76f6f5f572f046eb4572d5ce1905379bdb3cd1f8f5c3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 8.54
+    p_value: 0.0063
+- claim_id: PMC13443803.c07
+  subject:
+    kind: measured_outcome
+    label: session dependence of active responses
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Two-way repeated measures ANOVA of
+    sentence_sha256: 8b9d676548d18d5968ee76f6f5f572f046eb4572d5ce1905379bdb3cd1f8f5c3
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 1.47
+    p_value: 0.2327
+- claim_id: PMC13443803.c08
+  subject:
+    kind: measured_outcome
+    label: active port discrimination
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: later sessions
+  direction: increase
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: 749fae7fe2d44fdbad36f936fd45a49966299ba07e16e7fdd272da2d3ca24287
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier sessions
+  reported_stats:
+    F_statistic: 46.15
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC13443803.c09
+  subject:
+    kind: measured_outcome
+    label: active port discrimination
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: 749fae7fe2d44fdbad36f936fd45a49966299ba07e16e7fdd272da2d3ca24287
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 3.35
+    p_value: 0.0766
+- claim_id: PMC13443803.c10
+  subject:
+    kind: measured_outcome
+    label: early improvement of port discrimination
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: increase
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: 749fae7fe2d44fdbad36f936fd45a49966299ba07e16e7fdd272da2d3ca24287
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 6.63
+    p_value: 0.0051
+  notes: Session-by-genotype interaction, with no significant individual session contrast.
+- claim_id: PMC13443803.c11
+  subject:
+    kind: measured_outcome
+    label: individual-session discrimination contrasts
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Pairwise comparison did not detect
+    sentence_sha256: 708ba3d647b764f582fa01dbfddd099c4d2d7bae7a558294dbf4e3ef970c79c0
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+- claim_id: PMC13443803.c12
+  subject:
+    kind: measured_outcome
+    label: acquisition day
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: (E) Acquisition day for C57BL/6J
+    sentence_sha256: a2420c0ae1ba2beb595726a454db1a632350a4078a57266ba53ddea9dc1d7642
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    p_value: 0.22
+- claim_id: PMC13443803.c13
+  subject:
+    kind: measured_outcome
+    label: normalized behavioral response
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: ef02fe2248c51bcd637f387063ddf9e967d9751a311d5a554ecb8ba3242c8330
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 1.45
+    p_value: 0.24
+- claim_id: PMC13443803.c14
+  subject:
+    kind: measured_outcome
+    label: stimulus dependence of responding
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: ef02fe2248c51bcd637f387063ddf9e967d9751a311d5a554ecb8ba3242c8330
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 1.39
+    p_value: 0.23
+- claim_id: PMC13443803.c15
+  subject:
+    kind: measured_outcome
+    label: active responses during extinction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: later extinction sessions
+  direction: decrease
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: 1c9c1eaeb18438f157d36a6bc24eb08de3f67e3d5552cff258825233b524e4e5
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier extinction sessions
+  reported_stats:
+    F_statistic: 36.4
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC13443803.c16
+  subject:
+    kind: measured_outcome
+    label: active responses during extinction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Two-way repeated measures ANOVA revealed
+    sentence_sha256: 1c9c1eaeb18438f157d36a6bc24eb08de3f67e3d5552cff258825233b524e4e5
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 1.0
+    p_value: 0.32
+- claim_id: PMC13443803.c17
+  subject:
+    kind: measured_outcome
+    label: rate of extinction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: C57BL/6J
+  direction: 'null'
+  context_id: behavior
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Moreover, no session x genotype
+    sentence_sha256: dab6c08e04f90492492da004a9bd0c2feea5071175d318d2586105f75d912494
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DAT-Cre
+  reported_stats:
+    F_statistic: 1.59
+    p_value: 0.21

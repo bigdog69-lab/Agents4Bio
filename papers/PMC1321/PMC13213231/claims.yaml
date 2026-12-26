@@ -1,0 +1,1574 @@
+schema_version: '0.4'
+paper_id: PMC13213231
+claims:
+- claim_id: PMC13213231.c01
+  subject:
+    kind: measured_outcome
+    label: weight gain
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: Mice that remained on the
+    sentence_sha256: 058b8d540d2650199ed5c1c69e252ca644af051bb160c137f1091a1576420a2b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: first two weeks
+- claim_id: PMC13213231.c02
+  subject:
+    kind: measured_outcome
+    label: rate of weight gain
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    short_anchor: This effect was transient; in
+    sentence_sha256: 12596918760752721ce5cb68b8f1d53f5149900d5d9c47e96f13426c62935a35
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: after week 2
+- claim_id: PMC13213231.c03
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Assessment of food intake revealed
+    sentence_sha256: 08f1966adb37e068777a73a0bf4a73ee94e1b10b982dceb19cc874ab7b5fd357
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+- claim_id: PMC13213231.c04
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: The experimental cohort started losing
+    sentence_sha256: 3371e82599710c27a2e748f4fd7111e7da243d9769b4e8c7ca13b6052398468c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  notes: Adjusted loss exceeded 15 percent.
+- claim_id: PMC13213231.c05
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Between week 3 and 5,
+    sentence_sha256: 02a99f5caa3b4a426c72898dc626fd2c2ecbe96d1cd73f70df5c850394a2ad1c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: study end
+  reported_stats:
+    placebo_adjusted_percent_loss: 5
+    approximate: true
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC13213231.c06
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: 'null'
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Similar to the HFD groups,
+    sentence_sha256: f419c2816a8de2880f34d2e06522dcb002473051178effdecacead2a29399adc
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+- claim_id: PMC13213231.c07
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: Since GLP-1 is known to
+    sentence_sha256: 9bd9e0671a5af17f55721613308475dbfd62b75ad48528e5fd1d6a053180cec6
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC13213231.c08
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: However, by week 8, when
+    sentence_sha256: 8f5bc59c07598f7b5b59878d209a521d9d56bec6bb602b2ef6530d8f5166b547
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 8
+- claim_id: PMC13213231.c09
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    short_anchor: (H) Week 2 and (I)
+    sentence_sha256: 13caed71c4b585023d78a9d5666a55373b3b3fbd2286d0b5c72bf9f371293b02
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13213231.c10
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 1
+  direction: 'null'
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1I
+    short_anchor: (H) Week 2 and (I)
+    sentence_sha256: 13caed71c4b585023d78a9d5666a55373b3b3fbd2286d0b5c72bf9f371293b02
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 8
+- claim_id: PMC13213231.c11
+  subject:
+    kind: measured_outcome
+    label: weight loss
+    id: MP:0001263
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: In the HFD groups, GLP-1-mIgG1(Fc)
+    sentence_sha256: 34efd3daeba1bd5dc9b739e8911f13bc38841a8dd22b2c14253d3d598d745c89
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: semaglutide
+- claim_id: PMC13213231.c12
+  subject:
+    kind: measured_outcome
+    label: weight rebound after withdrawal
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: In the HFD groups, GLP-1-mIgG1(Fc)
+    sentence_sha256: 34efd3daeba1bd5dc9b739e8911f13bc38841a8dd22b2c14253d3d598d745c89
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: semaglutide
+- claim_id: PMC13213231.c13
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: In the HFD groups, GLP-1-mIgG1(Fc)
+    sentence_sha256: 34efd3daeba1bd5dc9b739e8911f13bc38841a8dd22b2c14253d3d598d745c89
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: semaglutide
+- claim_id: PMC13213231.c14
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    short_anchor: (J) AUC derived from GTT
+    sentence_sha256: e8970c96857764ddfd0ef0a2db894cb5a2a20b1bd392ffb5ea8d4ceaa3085128
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: day 10
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c15
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: semaglutide
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    short_anchor: (J) AUC derived from GTT
+    sentence_sha256: e8970c96857764ddfd0ef0a2db894cb5a2a20b1bd392ffb5ea8d4ceaa3085128
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: day 10
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c16
+  subject:
+    kind: measured_outcome
+    label: weight loss
+    id: MP:0001263
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: 'null'
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    short_anchor: Comparable results between GLP-1-mIgG1(Fc) and
+    sentence_sha256: 22a4c251b419fac86d0d99ee7c654ddd8c39158f11ef14e249da9f602b4e8cc4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: semaglutide
+- claim_id: PMC13213231.c17
+  subject:
+    kind: measured_outcome
+    label: weight rebound after withdrawal
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: 'null'
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    short_anchor: Comparable results between GLP-1-mIgG1(Fc) and
+    sentence_sha256: 22a4c251b419fac86d0d99ee7c654ddd8c39158f11ef14e249da9f602b4e8cc4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: semaglutide
+- claim_id: PMC13213231.c18
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: 'null'
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    short_anchor: Comparable results between GLP-1-mIgG1(Fc) and
+    sentence_sha256: 22a4c251b419fac86d0d99ee7c654ddd8c39158f11ef14e249da9f602b4e8cc4
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: semaglutide
+- claim_id: PMC13213231.c19
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: study incretin in Figure 2
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    short_anchor: (J) AUC derived from GTT
+    sentence_sha256: e8970c96857764ddfd0ef0a2db894cb5a2a20b1bd392ffb5ea8d4ceaa3085128
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: day 10
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c20
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: semaglutide
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    short_anchor: (J) AUC derived from GTT
+    sentence_sha256: e8970c96857764ddfd0ef0a2db894cb5a2a20b1bd392ffb5ea8d4ceaa3085128
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: day 10
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c21
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Similar to the first study
+    sentence_sha256: e32ef9f54b8e77e5cb8be4f35498a48adc4d9cda8c6fe61498ba29992119ed16
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c22
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Similar to the first study
+    sentence_sha256: e32ef9f54b8e77e5cb8be4f35498a48adc4d9cda8c6fe61498ba29992119ed16
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+- claim_id: PMC13213231.c23
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Nonetheless, placebo-adjusted weight loss remained
+    sentence_sha256: 5b326ba9033131ef8b3535ba16f306c3492386f540022bb51dcca01e53b73243
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 6
+  reported_stats:
+    placebo_adjusted_percent_loss: 10
+    approximate: true
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c24
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    short_anchor: Importantly, the weight loss corresponded
+    sentence_sha256: f9409f752adcfe60ec6d7ce188df7e1ac4c99183215830289dd09e176a97bb61
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c25
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: The difference was significant 2
+    sentence_sha256: 988d12903bd59bd08149b6c5e2ffe300c980667916b29650f7682c3131290bff
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c26
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    short_anchor: The difference was significant 2
+    sentence_sha256: 988d12903bd59bd08149b6c5e2ffe300c980667916b29650f7682c3131290bff
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 6
+- claim_id: PMC13213231.c27
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    short_anchor: The difference was significant 2
+    sentence_sha256: 988d12903bd59bd08149b6c5e2ffe300c980667916b29650f7682c3131290bff
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c28
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 3
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    short_anchor: The difference was significant 2
+    sentence_sha256: 988d12903bd59bd08149b6c5e2ffe300c980667916b29650f7682c3131290bff
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 6
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c29
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: Mice maintained on HFD lost
+    sentence_sha256: 37a3e1101f2696231ff728d772b33c439d6b7e618e6ce2ba9b0d4508e4e22c08
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: first two weeks
+  reported_stats:
+    placebo_adjusted_percent_loss: 7
+    approximate: true
+- claim_id: PMC13213231.c30
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: (C) Normalized (top) and placebo
+    sentence_sha256: 0b0c2db7bcc952f2672a2f16c578a93af2bf48879b66b683a59b59cd5c1dfb84
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 34
+- claim_id: PMC13213231.c31
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: In contrast, obese mice switched
+    sentence_sha256: 91cf00c2dbf8be80afe7690ead928e9feb0c42f85c4b198bc41439c7eb029e51
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: over one year
+  reported_stats:
+    placebo_adjusted_percent_loss: 15
+    approximate: true
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c32
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Food intake was reduced in
+    sentence_sha256: 7249125e5be08710f872d9fe0baa4935bf63484b5d78a69a00d9d94e55fe8dfb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c33
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Food intake was reduced in
+    sentence_sha256: 7249125e5be08710f872d9fe0baa4935bf63484b5d78a69a00d9d94e55fe8dfb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c34
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In the HFD cohort, by
+    sentence_sha256: 6cf1e3ca87556e22eb52875fa4d891ff5271585b5cee22a1c79647e0b10eb2c7
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c35
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In the HFD cohort, by
+    sentence_sha256: 6cf1e3ca87556e22eb52875fa4d891ff5271585b5cee22a1c79647e0b10eb2c7
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 6
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC13213231.c36
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In the HFD cohort, by
+    sentence_sha256: 6cf1e3ca87556e22eb52875fa4d891ff5271585b5cee22a1c79647e0b10eb2c7
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 12
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.056
+- claim_id: PMC13213231.c37
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In the HFD cohort, by
+    sentence_sha256: 6cf1e3ca87556e22eb52875fa4d891ff5271585b5cee22a1c79647e0b10eb2c7
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 16
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c38
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In the HFD cohort, by
+    sentence_sha256: 6cf1e3ca87556e22eb52875fa4d891ff5271585b5cee22a1c79647e0b10eb2c7
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 24
+- claim_id: PMC13213231.c39
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The effect in animals on
+    sentence_sha256: d4e41abd3eacd2094f51138468e4f92a2026b8f46dd13bc3b95492dc2a6942f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 2
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC13213231.c40
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The effect in animals on
+    sentence_sha256: d4e41abd3eacd2094f51138468e4f92a2026b8f46dd13bc3b95492dc2a6942f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 6
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c41
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The effect in animals on
+    sentence_sha256: d4e41abd3eacd2094f51138468e4f92a2026b8f46dd13bc3b95492dc2a6942f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 12
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+- claim_id: PMC13213231.c42
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The effect in animals on
+    sentence_sha256: d4e41abd3eacd2094f51138468e4f92a2026b8f46dd13bc3b95492dc2a6942f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 16
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13213231.c43
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The effect in animals on
+    sentence_sha256: d4e41abd3eacd2094f51138468e4f92a2026b8f46dd13bc3b95492dc2a6942f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 24
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC13213231.c44
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 4
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The effect in animals on
+    sentence_sha256: d4e41abd3eacd2094f51138468e4f92a2026b8f46dd13bc3b95492dc2a6942f8
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 42
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+- claim_id: PMC13213231.c45
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e45
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: In mice maintained on HFD,
+    sentence_sha256: b6cd03c5458e9f7156a63b87ff89e46c95832d0652d641e0ccfce775e0864d4f
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 4
+  reported_stats:
+    placebo_adjusted_percent_loss: 7
+    approximate: true
+- claim_id: PMC13213231.c46
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e46
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    short_anchor: (C) Normalized (left) and placebo
+    sentence_sha256: 9416198e7abd19a73f24de3704cafa4e317275db30fe18acfe84f84ce4b24dd8
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 10
+- claim_id: PMC13213231.c47
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e47
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6D
+    short_anchor: In mice maintained on HFD,
+    sentence_sha256: b6cd03c5458e9f7156a63b87ff89e46c95832d0652d641e0ccfce775e0864d4f
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+- claim_id: PMC13213231.c48
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e48
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: The study arm in which
+    sentence_sha256: e0126882936db9cba4a117dd7c1f5f4aaea723f3595513156a4dcb04b0ff195e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: through week 10
+  reported_stats:
+    placebo_adjusted_percent_loss: 10
+    approximate: true
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c49
+  subject:
+    kind: measured_outcome
+    label: cumulative food intake
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e49
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: The study arm in which
+    sentence_sha256: e0126882936db9cba4a117dd7c1f5f4aaea723f3595513156a4dcb04b0ff195e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+- claim_id: PMC13213231.c50
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e50
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: Furthermore, in animals on HFD
+    sentence_sha256: 1dac00107b16839462d18902c7768b2d610a8b3045b87b0dfc8ba9b0785e4b5c
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 4
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC13213231.c51
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: 'null'
+  context_id: high
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e51
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6H
+    short_anchor: Furthermore, in animals on HFD
+    sentence_sha256: 1dac00107b16839462d18902c7768b2d610a8b3045b87b0dfc8ba9b0785e4b5c
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 10
+- claim_id: PMC13213231.c52
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e52
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6I
+    short_anchor: In animals on SD, the
+    sentence_sha256: 11982383998e894bd9561fe36bb0655113911676e918e28c36e28f1b7cc49acb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 4
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+- claim_id: PMC13213231.c53
+  subject:
+    kind: measured_outcome
+    label: glucose tolerance curve area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: incretin treatment cohort in Figure 6
+  direction: decrease
+  context_id: std
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e53
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6I
+    short_anchor: In animals on SD, the
+    sentence_sha256: 11982383998e894bd9561fe36bb0655113911676e918e28c36e28f1b7cc49acb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: diet-matched controls
+    time:
+      label: week 10
+  reported_stats:
+    stars: 2
+    read_from_figure: true

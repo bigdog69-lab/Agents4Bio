@@ -1,0 +1,1265 @@
+schema_version: '0.4'
+paper_id: PMC13243584
+models:
+- model_id: ee
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mitochondrial disease
+      id: MONDO:0044970
+    sentence_sha256: ecbab1f54d56626e848d8a2b73496e974fbe18ec341520b630a5f24444825056
+    short_anchor: cardiac and muscular dysfunction
+- model_id: en
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: mitochondrial disease
+      id: MONDO:0044970
+    sentence_sha256: ecbab1f54d56626e848d8a2b73496e974fbe18ec341520b630a5f24444825056
+    short_anchor: cardiac and muscular dysfunction
+contexts:
+- context_id: eemale
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 20 weeks
+  model_id: ee
+- context_id: eefemale
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 20 weeks
+  model_id: ee
+- context_id: eeage
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: early growth through 12 weeks
+  model_id: ee
+- context_id: eelife
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: survival cohort
+  model_id: ee
+- context_id: eehw
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 12 weeks
+  model_id: ee
+- context_id: eefib
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 12 weeks in caption, 14 weeks in text
+  model_id: ee
+- context_id: eeecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: week 12
+  model_id: ee
+- context_id: eemuscle
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: metabolic and motor phenotyping
+  model_id: ee
+- context_id: eeheart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: cardiac mitochondria
+  model_id: ee
+- context_id: eeskeletal
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: muscle mitochondria
+  model_id: ee
+- context_id: enmale
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 20 weeks
+  model_id: en
+- context_id: enfemale
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 20 weeks
+  model_id: en
+- context_id: enage
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: early growth through 12 weeks
+  model_id: en
+- context_id: enlife
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: survival cohort
+  model_id: en
+- context_id: enhw
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 12 weeks
+  model_id: en
+- context_id: enfib
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 12 weeks in caption, 14 weeks in text
+  model_id: en
+- context_id: enecho
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: week 12
+  model_id: en
+- context_id: enmuscle
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: metabolic and motor phenotyping
+  model_id: en
+- context_id: enheart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: cardiac mitochondria
+  model_id: en
+- context_id: enskeletal
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: muscle mitochondria
+  model_id: en
+- context_id: cardiac
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: cardiac tissue at 3 months
+  model_id: en
+- context_id: size
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: week 10 per caption
+  model_id: en
+- context_id: function
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: week 16
+  model_id: en
+- context_id: sk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: skeletal muscle at 3 months
+  model_id: en
+experiments:
+- experiment_id: e01
+  locator: Figure 6A
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: eemale
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e02
+  locator: Figure 6A
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: eefemale
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e03
+  locator: Figure S13
+  assay: UNRESOLVED:body length measurement
+  design: controlled_laboratory_experiment
+  context_id: eeage
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e04
+  locator: Figure 6A
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: eeage
+  reported_n: 3 per sex per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e05
+  locator: Figure 6B
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: eelife
+  reported_n: 19 mutant and 12 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e06
+  locator: Figure 6D
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: eehw
+  reported_n: 6 mutant and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e07
+  locator: Figure 6F
+  assay: UNRESOLVED:Masson trichrome staining
+  design: controlled_laboratory_experiment
+  context_id: eefib
+  reported_n: 5 mutant and 8 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e08
+  locator: Figure 6H
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: eeecho
+  reported_n: 6 mutant and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e09
+  locator: Figure 6I
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: eeecho
+  reported_n: 7 mutant and 5 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e10
+  locator: Figure 6J
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: eeecho
+  reported_n: 8 mutant and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e11
+  locator: Figure 6K
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: eeecho
+  reported_n: 8 mutant and 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e12
+  locator: Figure 6L
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: eeecho
+  reported_n: 8 mutant and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e13
+  locator: Figure S13
+  assay: UNRESOLVED:indirect calorimetry
+  design: controlled_laboratory_experiment
+  context_id: eemuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e14
+  locator: Figure S13
+  assay: UNRESOLVED:indirect calorimetry
+  design: controlled_laboratory_experiment
+  context_id: eemuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e15
+  locator: Figure S13
+  assay: UNRESOLVED:indirect calorimetry
+  design: controlled_laboratory_experiment
+  context_id: eemuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e16
+  locator: Figure S13
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: eemuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e17
+  locator: Figure S13
+  assay: UNRESOLVED:grip strength test
+  design: controlled_laboratory_experiment
+  context_id: eemuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e18
+  locator: Figure S14C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: eeheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e19
+  locator: Figure S14D
+  assay: UNRESOLVED:blue native gel electrophoresis
+  design: controlled_laboratory_experiment
+  context_id: eeheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e20
+  locator: Figure S14E
+  assay: EFO:0022947
+  design: controlled_laboratory_experiment
+  context_id: eeheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e21
+  locator: Figure S14F-H
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: eeheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e22
+  locator: Figure S14C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: eeskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e23
+  locator: Figure S14D
+  assay: UNRESOLVED:blue native gel electrophoresis
+  design: controlled_laboratory_experiment
+  context_id: eeskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e24
+  locator: Figure S14E
+  assay: EFO:0022947
+  design: controlled_laboratory_experiment
+  context_id: eeskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e25
+  locator: Figure S14I-K
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: eeskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: homozygous E230P
+- experiment_id: e26
+  locator: Figure 6A
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: enmale
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e27
+  locator: Figure 6A
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: enfemale
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e28
+  locator: Figure S13
+  assay: UNRESOLVED:body length measurement
+  design: controlled_laboratory_experiment
+  context_id: enage
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e29
+  locator: Figure 6A
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: enage
+  reported_n: 3 per sex per genotype
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e30
+  locator: Figure 6B
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: enlife
+  reported_n: 49 mutant and 12 wild-type mice
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e31
+  locator: Figure 6D
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: enhw
+  reported_n: 5 mutant and 3 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e32
+  locator: Figure 6F
+  assay: UNRESOLVED:Masson trichrome staining
+  design: controlled_laboratory_experiment
+  context_id: enfib
+  reported_n: 5 mutant and 8 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e33
+  locator: Figure 6H
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: enecho
+  reported_n: 7 mutant and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e34
+  locator: Figure 6I
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: enecho
+  reported_n: 7 mutant and 5 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e35
+  locator: Figure 6J
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: enecho
+  reported_n: 8 mutant and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e36
+  locator: Figure 6K
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: enecho
+  reported_n: 7 mutant and 6 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e37
+  locator: Figure 6L
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: enecho
+  reported_n: 4 mutant and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e38
+  locator: Figure S13
+  assay: UNRESOLVED:indirect calorimetry
+  design: controlled_laboratory_experiment
+  context_id: enmuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e39
+  locator: Figure S13
+  assay: UNRESOLVED:indirect calorimetry
+  design: controlled_laboratory_experiment
+  context_id: enmuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e40
+  locator: Figure S13
+  assay: UNRESOLVED:indirect calorimetry
+  design: controlled_laboratory_experiment
+  context_id: enmuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e41
+  locator: Figure S13
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: enmuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e42
+  locator: Figure S13
+  assay: UNRESOLVED:grip strength test
+  design: controlled_laboratory_experiment
+  context_id: enmuscle
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e43
+  locator: Figure S14C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: enheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e44
+  locator: Figure S14D
+  assay: UNRESOLVED:blue native gel electrophoresis
+  design: controlled_laboratory_experiment
+  context_id: enheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e45
+  locator: Figure S14E
+  assay: EFO:0022947
+  design: controlled_laboratory_experiment
+  context_id: enheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e46
+  locator: Figure S14F-H
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: enheart
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e47
+  locator: Figure S14C
+  assay: OBI:0000854
+  design: controlled_laboratory_experiment
+  context_id: enskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e48
+  locator: Figure S14D
+  assay: UNRESOLVED:blue native gel electrophoresis
+  design: controlled_laboratory_experiment
+  context_id: enskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e49
+  locator: Figure S14E
+  assay: EFO:0022947
+  design: controlled_laboratory_experiment
+  context_id: enskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e50
+  locator: Figure S14I-K
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: enskeletal
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: Gtpbp3
+      id: ENSMUSG00000007610
+    detail: compound heterozygous E230P and N374D
+- experiment_id: e51
+  locator: Figure 7C
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: size
+  reported_n: 3 treated and 4 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e52
+  locator: Figure 7E
+  assay: UNRESOLVED:Masson trichrome staining
+  design: controlled_laboratory_experiment
+  context_id: cardiac
+  reported_n: 5 treated and 5 wild type
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e53
+  locator: Figure 7N
+  assay: EFO:0022947
+  design: controlled_laboratory_experiment
+  context_id: cardiac
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e54
+  locator: Figure 7N
+  assay: EFO:0022947
+  design: controlled_laboratory_experiment
+  context_id: cardiac
+  reported_n: 3
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e55
+  locator: Figure 7G
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 6 treated, 4 reference
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e56
+  locator: Figure 7H
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e57
+  locator: Figure 7I
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e58
+  locator: Figure 7J
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e59
+  locator: Figure 7K
+  assay: UNRESOLVED:echocardiography
+  design: controlled_laboratory_experiment
+  context_id: function
+  reported_n: 4 treated, 3 reference
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e60
+  locator: Figure 7P
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: cardiac
+  reported_n: 297 treated and 301 control mitochondria
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e61
+  locator: Figure 7Q
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: cardiac
+  reported_n: 10 samples per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e62
+  locator: Figure 7Q
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: cardiac
+  reported_n: 10 treated and 11 wild-type samples
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e63
+  locator: Figure S15
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: sk
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e64
+  locator: Figure S15
+  assay: CHMO:0000080
+  design: controlled_laboratory_experiment
+  context_id: sk
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data

@@ -1,0 +1,186 @@
+schema_version: '0.4'
+paper_id: PMC13598159
+models:
+- model_id: ls
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Syngap1 haploinsufficiency, +/ls
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: SYNGAP1-associated developmental and epileptic encephalopathy
+    short_anchor: Because SYNGAP1 Developmental and Epileptic
+    sentence_sha256: b7d4031e4df3db4522d3abd0384230644899de6f99de81b2ac7a8536da9044d6
+- model_id: het
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Syngap1
+      id: ENSMUSG00000067629
+    detail: Constitutive Syngap1 heterozygosity
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: SYNGAP1-associated developmental and epileptic encephalopathy
+    short_anchor: Because SYNGAP1 Developmental and Epileptic
+    sentence_sha256: b7d4031e4df3db4522d3abd0384230644899de6f99de81b2ac7a8536da9044d6
+contexts:
+- context_id: ls
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Cerebral cortex neuron
+    id: CL:0010012
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Newborn-derived cortical cultures
+  model_id: ls
+- context_id: het
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: Cerebral cortex
+    id: UBERON:0000956
+  cell_type:
+  - kind: cell_type
+    label: Cerebral cortex neuron
+    id: CL:0010012
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Newborn-derived cortical cultures
+  model_id: het
+experiments:
+- experiment_id: wb
+  locator: Figure 4F-G
+  assay: OBI:0000854
+  context_id: ls
+  design: controlled_laboratory_experiment
+  reported_n: 12 technical replicates per group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 4
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: spines
+  locator: Figure 4H
+  assay: OBI:0003855
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 32 neurons for density, 129 control and 130 treated spines for size
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 4
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: length
+  locator: Figure 4I
+  assay: OBI:0003855
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 32 neurons
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 4
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: map
+  locator: Figure 4J
+  assay: EFO:0022944
+  context_id: het
+  design: controlled_laboratory_experiment
+  reported_n: 108 images in each group
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 4
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: pair
+  locator: Figure 4A-D
+  assay: OBI:0001271
+  context_id: ls
+  design: controlled_laboratory_experiment
+  reported_n: Proteomics n=6 with parallel RNA measurements
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 4
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: early
+  locator: Figure 4E
+  assay: OBI:0001271
+  context_id: ls
+  design: controlled_laboratory_experiment
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 4
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture
+- experiment_id: splice
+  locator: Figure 6B-C
+  assay: OBI:0001271
+  context_id: ls
+  design: controlled_laboratory_experiment
+  reported_n: 5
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data, Figure 6
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: SR-1815
+    delivery:
+      mode: in_culture

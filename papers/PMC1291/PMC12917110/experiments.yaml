@@ -1,0 +1,195 @@
+schema_version: '0.4'
+paper_id: PMC12917110
+models:
+- model_id: dmd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: exon 51 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: To verify the ability of
+    sentence_sha256: 4301b64bb28d7363b7797acb6bc965f9bc555b7f0ca39ec111eced08011bab11
+contexts:
+- context_id: serum
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks at entry
+  strain_or_population: C57BL/6J
+- context_id: dmd
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: 5 weeks at entry
+  model_id: dmd
+experiments:
+- experiment_id: e01
+  locator: Figure 6g
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: serum panel count not given separately
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 6h
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: serum panel count not given separately
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 6i
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: serum panel count not given separately
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e04
+  locator: Figure 6j
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: serum panel count not given separately
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 6k
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: serum
+  reported_n: serum panel count not given separately
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e06
+  locator: Figure 8d
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 8d
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e08
+  locator: Figure 8e
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e09
+  locator: Figure 8e
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 8f
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e11
+  locator: Figure 8f
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e12
+  locator: Figure 8g
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e13
+  locator: Figure 8g
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e14
+  locator: Figure 8h
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
+- experiment_id: e15
+  locator: Figure 8h
+  assay: UNRESOLVED:serum biochemistry
+  design: cross_sectional
+  context_id: dmd
+  reported_n: 2 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2026_68469_MOESM10_ESM.xlsx
