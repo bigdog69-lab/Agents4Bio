@@ -1,0 +1,403 @@
+schema_version: '0.4'
+paper_id: PMC5873894
+claims:
+- claim_id: PMC5873894.c01
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Met-enkephalin
+      id: CHEBI:6618
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: outward current
+  direction: 'null'
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eme
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: (A) from a MOR knockout
+    sentence_sha256: 8c11a38ed9a11118f8d476ee69e6fe69363683c720514dada1d25dc37ddd78de
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: alpha-2 adrenoceptor agonist
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: outward current
+  direction: increase
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - euk
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: (A) from a MOR knockout
+    sentence_sha256: 8c11a38ed9a11118f8d476ee69e6fe69363683c720514dada1d25dc37ddd78de
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c03
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: orphanin FQ
+      id: CHEBI:80266
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: outward current
+  direction: increase
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eofq
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: (A) from a MOR knockout
+    sentence_sha256: 8c11a38ed9a11118f8d476ee69e6fe69363683c720514dada1d25dc37ddd78de
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c04
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Met-enkephalin
+      id: CHEBI:6618
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: firing rate
+  direction: 'null'
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - emer
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1A-B
+    short_anchor: Application of ME (30 µM)
+    sentence_sha256: 3987443358ecb448e5b0fc5e44183dbf94185282dc403fbb961e7166c7698eb5
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c05
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Met-enkephalin
+      id: CHEBI:6618
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: membrane hyperpolarization
+    id: GO:0060081
+  direction: 'null'
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - emev
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1A-B
+    short_anchor: Recordings from LC neurons in
+    sentence_sha256: a0a5c9423cbc5d6b6100f77cfc6e2935956f81a7ccbe9f0a1797cc1c6ffaad36
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: alpha-2 adrenoceptor agonist
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: firing rate
+  direction: decrease
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eukr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1A
+    short_anchor: Application of ME (30 µM)
+    sentence_sha256: 3987443358ecb448e5b0fc5e44183dbf94185282dc403fbb961e7166c7698eb5
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported. The supplement labels the agonist differently from the caption, so only
+    its receptor class is assigned.
+- claim_id: PMC5873894.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: alpha-2 adrenoceptor agonist
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: membrane hyperpolarization
+    id: GO:0060081
+  direction: increase
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eukv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1A
+    short_anchor: Application of ME (30 µM)
+    sentence_sha256: 3987443358ecb448e5b0fc5e44183dbf94185282dc403fbb961e7166c7698eb5
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported. The supplement labels the agonist differently from the caption, so only
+    its receptor class is assigned.
+- claim_id: PMC5873894.c08
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: orphanin FQ
+      id: CHEBI:80266
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: firing rate
+  direction: decrease
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eofqr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1B
+    short_anchor: Application of ME (30 µM)
+    sentence_sha256: 3987443358ecb448e5b0fc5e44183dbf94185282dc403fbb961e7166c7698eb5
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c09
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: orphanin FQ
+      id: CHEBI:80266
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: membrane hyperpolarization
+    id: GO:0060081
+  direction: increase
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - eofqv
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1B
+    short_anchor: Application of ME (30 µM)
+    sentence_sha256: 3987443358ecb448e5b0fc5e44183dbf94185282dc403fbb961e7166c7698eb5
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c10
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: firing rate
+  direction: increase
+  context_id: ko
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - emr
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2 supplement 1C
+    short_anchor: (C) application of muscarine (10
+    sentence_sha256: 451b0d13adea28da1d086746caaf1d3039d9d92e5528450586d4fc5e20528aea
+  significance: not_tested
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same neuron
+  notes: Representative trace, with no population test reported.
+- claim_id: PMC5873894.c11
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: initial hyperpolarization elicited by Met-enkephalin
+  direction: decrease
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - initial
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: (E) summary of the inhibition
+    sentence_sha256: 36940ad21c6781cd9b784be2292699152cbec5d390b980a181db90581caf0554
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: paired response without muscarine
+  notes: Wild-type group only. Paired two-tailed t test.
+- claim_id: PMC5873894.c12
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: initial hyperpolarization elicited by noradrenaline
+  direction: decrease
+  context_id: wt
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - initial
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    short_anchor: (E) summary of the inhibition
+    sentence_sha256: 36940ad21c6781cd9b784be2292699152cbec5d390b980a181db90581caf0554
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    stars: 4
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: paired response without muscarine
+  notes: Wild-type group only. Paired two-tailed t test.
+- claim_id: PMC5873894.c13
+  subject:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: decline from peak Met-enkephalin response
+  direction: increase
+  context_id: wt
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - timecourse
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    short_anchor: The muscarine-induced increase in decline
+    sentence_sha256: f9b5d75294fe313d75ae289f4bcbd2ae39865489e5b74b6896ea46e815215b6f
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type recordings without muscarine
+  notes: The wild-type response decays further in the muscarine group. The adjacent significance statement concerns a different group.

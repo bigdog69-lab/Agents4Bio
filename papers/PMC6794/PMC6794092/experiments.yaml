@@ -1,0 +1,117 @@
+schema_version: '0.4'
+paper_id: PMC6794092
+models: []
+contexts:
+- context_id: brain
+  taxon: NCBITaxon:10090
+  model_system: animal_primary_ex_vivo
+  cell_type: []
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  age_or_stage: not specified
+  sex: not_reported
+  strain_or_population: mouse brain sections
+- context_id: u
+  taxon: NCBITaxon:9606
+  model_system: human_cell_line
+  cell_type: []
+  anatomy: []
+  age_or_stage: not specified
+  sex: not_reported
+  strain_or_population: U2OS
+  cell_line:
+    kind: cell_line
+    label: U2OS
+    id: CVCL_0042
+- context_id: h
+  taxon: NCBITaxon:9606
+  model_system: human_cell_line
+  cell_type: []
+  anatomy: []
+  age_or_stage: not specified
+  sex: not_reported
+  strain_or_population: HEK293
+  cell_line:
+    kind: cell_line
+    label: HEK293
+    id: CVCL_0045
+experiments:
+- experiment_id: tissue
+  locator: Figure 5A
+  assay: OBI:0001986
+  context_id: brain
+  design: cross_sectional
+  reported_n: representative sections, animal count not assigned to panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: local
+  locator: Figure 6A-B
+  assay: EFO:0022944
+  context_id: u
+  design: controlled_laboratory_experiment
+  reported_n: 228 to 262 lysosomes from at least 9 cells, 3 independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rabs
+  locator: Figure 6 supplement 1A-B
+  assay: EFO:0022944
+  context_id: u
+  design: cross_sectional
+  reported_n: 8 to 12 regions from at least 5 cells for each marker
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: lys
+  locator: Figure 6C
+  assay: OBI:0000854
+  context_id: h
+  design: cross_sectional
+  reported_n: representative blot, independent count not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: cyto
+  locator: Figure 6 supplement 2C
+  assay: OBI:0000854
+  context_id: u
+  design: cross_sectional
+  reported_n: representative blot, independent count not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: pool
+  locator: Figure 6 supplement 2B
+  assay: EFO:0022944
+  context_id: u
+  design: controlled_laboratory_experiment
+  reported_n: 9 cells for both conditions, 3 independent experiments
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: nutrient deprivation
+    delivery:
+      mode: in_culture
+- experiment_id: mito
+  locator: Figure 6 supplement 2A
+  assay: OBI:0000854
+  context_id: h
+  design: cross_sectional
+  reported_n: representative blot, independent count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

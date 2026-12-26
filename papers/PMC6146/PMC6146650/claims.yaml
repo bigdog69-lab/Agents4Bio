@@ -1,0 +1,383 @@
+schema_version: '0.4'
+paper_id: PMC6146650
+claims:
+- claim_id: PMC6146650.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated tyrosinemia study groups
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: preservation of body weight relative to baseline
+  direction: increase
+  context_id: fah
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Overall, all sgHpd1 and sgHpd2
+    sentence_sha256: 415183e31c9906d6990822264af44278f7edeac1d9589088427a13dd0673eea5
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle group during overlapping observation
+  notes: The vehicle series ended early after severe weight loss. Three treated animals needed temporary supportive treatment. No full-period
+    control comparison is possible.
+- claim_id: PMC6146650.c02
+  subject:
+    kind: measured_outcome
+    label: weight loss triggering the humane endpoint
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: vehicle control animals
+  direction: present
+  context_id: fah
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - weight
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: Mice injected with PBS suffered
+    sentence_sha256: f957aff3cabfc743a065471b5cc60954d2593058ad0103dd3b237bc370d0fd18
+  significance: not_tested
+  reported_stats:
+    weight_loss_percent: 20
+  notes: The reported endpoint was euthanasia, not spontaneous mortality.
+- claim_id: PMC6146650.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: treated tyrosinemia study groups
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: multinucleated hepatocyte burden
+  direction: decrease
+  context_id: fah
+  claim_type: qualitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - liver
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Liver histology revealed that liver
+    sentence_sha256: f4523ed54217e29bf2eb0af021ecc1be4e374b79100f06cfa9c0d76d34b83e78
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle control tyrosinemia livers
+  notes: Qualitative histology summary from the main text.
+- claim_id: PMC6146650.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+  predicate: no_effect_on
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: 'null'
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholblue
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+    time:
+      label: day 0
+  notes: Unpaired t test. Bracket explicitly marked nonsignificant.
+- claim_id: PMC6146650.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+  predicate: decreases
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: decrease
+  context_id: lipids
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholblue
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Using a colorimetric endpoint assay,
+    sentence_sha256: 556766898de53773827fd3730fd8220ca86a39e3d34092e833a7f9a4d1385acc
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+    time:
+      label: day 25
+  notes: Unpaired t test. The plotted contrast is labeled below 0.01. The text gives a blanket threshold below 0.001. I use the panel threshold.
+- claim_id: PMC6146650.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+  predicate: decreases
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: decrease
+  context_id: lipids
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholblue
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Using a colorimetric endpoint assay,
+    sentence_sha256: 556766898de53773827fd3730fd8220ca86a39e3d34092e833a7f9a4d1385acc
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+    time:
+      label: day 50
+  notes: 'Unpaired t test. '
+- claim_id: PMC6146650.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+  predicate: no_effect_on
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: 'null'
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholblue
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Rosa26 control cohort
+    time:
+      label: day 0
+  notes: Unpaired t test. Bracket explicitly marked nonsignificant.
+- claim_id: PMC6146650.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+  predicate: decreases
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: decrease
+  context_id: lipids
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholblue
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Using a colorimetric endpoint assay,
+    sentence_sha256: 556766898de53773827fd3730fd8220ca86a39e3d34092e833a7f9a4d1385acc
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Rosa26 control cohort
+    time:
+      label: day 25
+  notes: Unpaired t test. The Results text includes this comparator but the plot lacks its own bracket.
+- claim_id: PMC6146650.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Pcsk9 study cohort
+  predicate: decreases
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: decrease
+  context_id: lipids
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholblue
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: Using a colorimetric endpoint assay,
+    sentence_sha256: 556766898de53773827fd3730fd8220ca86a39e3d34092e833a7f9a4d1385acc
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Rosa26 control cohort
+    time:
+      label: day 50
+  notes: Unpaired t test. The Results text includes this comparator but the plot lacks its own bracket.
+- claim_id: PMC6146650.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Rosa26 control cohort
+  predicate: no_effect_on
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: 'null'
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholred
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+    time:
+      label: day 0
+  notes: Unpaired t test. Bracket explicitly marked nonsignificant.
+- claim_id: PMC6146650.c11
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Rosa26 control cohort
+  predicate: no_effect_on
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: 'null'
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholred
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+    time:
+      label: day 25
+  notes: Unpaired t test. Bracket explicitly marked nonsignificant.
+- claim_id: PMC6146650.c12
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: Rosa26 control cohort
+  predicate: no_effect_on
+  object:
+    kind: chemical
+    label: cholesterol
+    id: CHEBI:16113
+  direction: 'null'
+  context_id: lipids
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cholred
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle controls
+    time:
+      label: day 50
+  notes: Unpaired t test. Bracket explicitly marked nonsignificant.

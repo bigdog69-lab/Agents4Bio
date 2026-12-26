@@ -1,0 +1,106 @@
+schema_version: '0.4'
+paper_id: PMC5379209
+models: []
+contexts:
+- context_id: line
+  taxon: NCBITaxon:9606
+  model_system: human_cell_line
+  anatomy: []
+  cell_type: []
+  cell_line:
+    kind: cell_line
+    label: 293T-SNCA-3′NL
+  sex: not_reported
+  age_or_stage: not applicable
+  strain_or_population: HEK293T derivative
+experiments:
+- experiment_id: tx3a
+  locator: Figure 3a
+  assay: OBI:0001361
+  context_id: line
+  design: controlled_laboratory_experiment
+  reported_n: representative gel, biological replicate count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: decitabine
+      id: CHEBI:50131
+    delivery:
+      mode: in_culture
+- experiment_id: tx3c
+  locator: Figure 3c
+  assay: OBI:0001361
+  context_id: line
+  design: controlled_laboratory_experiment
+  reported_n: representative gel, biological replicate count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: dopamine
+      id: CHEBI:18243
+    delivery:
+      mode: in_culture
+- experiment_id: tx3d
+  locator: Figure 3d
+  assay: OBI:0001361
+  context_id: line
+  design: controlled_laboratory_experiment
+  reported_n: representative gel, biological replicate count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: sodium butyrate
+      id: CHEBI:64103
+    delivery:
+      mode: in_culture
+- experiment_id: methyl
+  locator: Figure 3b
+  assay: OBI:0000748
+  context_id: line
+  design: controlled_laboratory_experiment
+  reported_n: 10 clones per sample, 23 CpG sites
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: decitabine
+      id: CHEBI:50131
+    delivery:
+      mode: in_culture
+- experiment_id: prot
+  locator: Figure S4c
+  assay: OBI:0000854
+  context_id: line
+  design: controlled_laboratory_experiment
+  reported_n: 3 lanes per group, independence unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: dopamine
+      id: CHEBI:18243
+    delivery:
+      mode: in_culture

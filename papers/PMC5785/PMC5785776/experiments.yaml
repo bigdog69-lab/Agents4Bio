@@ -1,0 +1,127 @@
+schema_version: '0.4'
+paper_id: PMC5785776
+models: []
+contexts:
+- context_id: mt
+  taxon: NCBITaxon:9606
+  model_system: human_primary_ex_vivo
+  cell_type:
+  - kind: cell_type
+    label: myotube
+    id: CL:0002372
+  age_or_stage: differentiated
+  sex: not_reported
+  anatomy: []
+- context_id: mb
+  taxon: NCBITaxon:9606
+  model_system: human_primary_ex_vivo
+  cell_type:
+  - kind: cell_type
+    label: myoblast
+    id: CL:0000056
+  age_or_stage: undifferentiated
+  sex: not_reported
+  anatomy: []
+- context_id: ph
+  taxon: NCBITaxon:9606
+  model_system: human_primary_ex_vivo
+  cell_type:
+  - kind: cell_type
+    label: hepatocyte
+    id: CL:0000182
+  age_or_stage: primary
+  sex: not_reported
+  anatomy: []
+- context_id: rg
+  taxon: NCBITaxon:9606
+  model_system: human_cell_line
+  cell_type: []
+  age_or_stage: differentiated
+  sex: not_reported
+  anatomy: []
+  cell_line:
+    kind: cell_line
+    label: HepaRG
+    id: CVCL_9720
+- context_id: nd
+  taxon: NCBITaxon:9606
+  model_system: human_cell_line
+  cell_type: []
+  age_or_stage: undifferentiated
+  sex: not_reported
+  anatomy: []
+  cell_line:
+    kind: cell_line
+    label: HepaRG
+    id: CVCL_9720
+experiments:
+- experiment_id: mt
+  locator: Figure S1A
+  assay: OBI:0001361
+  context_id: mt
+  design: cross_sectional
+  reported_n: three independent donor batches
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: mb
+  locator: Figure S1A
+  assay: OBI:0001361
+  context_id: mb
+  design: cross_sectional
+  reported_n: one representative batch
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ph
+  locator: Figure S1B
+  assay: OBI:0001361
+  context_id: ph
+  design: cross_sectional
+  reported_n: three independent donor batches
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: rg
+  locator: Figure S1B
+  assay: OBI:0001361
+  context_id: rg
+  design: cross_sectional
+  reported_n: one lane, independent sample count not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: nd
+  locator: Figure S1B
+  assay: OBI:0001361
+  context_id: nd
+  design: cross_sectional
+  reported_n: one lane, independent sample count not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: immt
+  locator: Figure S2
+  assay: EFO:0022944
+  context_id: mt
+  design: cross_sectional
+  reported_n: three donor batches
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: immb
+  locator: Figure S2
+  assay: EFO:0022944
+  context_id: mb
+  design: cross_sectional
+  reported_n: one representative batch
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

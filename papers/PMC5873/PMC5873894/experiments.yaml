@@ -1,0 +1,243 @@
+schema_version: '0.4'
+paper_id: PMC5873894
+models: []
+contexts:
+- context_id: ko
+  taxon: NCBITaxon:10116
+  model_system: animal_primary_ex_vivo
+  anatomy:
+  - kind: anatomy
+    label: locus ceruleus
+    id: UBERON:0002148
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  sex: not_reported
+  age_or_stage: adult
+  strain_or_population: mu-opioid receptor knockout rat brain slices, sex not resolved by trace
+- context_id: wt
+  taxon: NCBITaxon:10116
+  model_system: animal_primary_ex_vivo
+  anatomy:
+  - kind: anatomy
+    label: locus ceruleus
+    id: UBERON:0002148
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  sex: not_reported
+  age_or_stage: adult
+  strain_or_population: wild-type rat brain slices, sex not resolved by trace
+experiments:
+- experiment_id: eme
+  locator: Figure 2A
+  assay: OBI:0002177
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one representative recording
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Met-enkephalin
+      id: CHEBI:6618
+    delivery:
+      mode: not_stated
+- experiment_id: euk
+  locator: Figure 2A
+  assay: OBI:0002177
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one representative recording
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: alpha-2 adrenoceptor agonist
+    delivery:
+      mode: not_stated
+- experiment_id: eofq
+  locator: Figure 2A
+  assay: OBI:0002177
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one representative recording
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: orphanin FQ
+      id: CHEBI:80266
+    delivery:
+      mode: not_stated
+- experiment_id: emer
+  locator: Figure 2 supplement 1A-B
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: 3 example neurons across the supplement, two traces shown here
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Met-enkephalin
+      id: CHEBI:6618
+    delivery:
+      mode: not_stated
+- experiment_id: emev
+  locator: Figure 2 supplement 1A-B
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: 3 example neurons across the supplement, two traces shown here
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: Met-enkephalin
+      id: CHEBI:6618
+    delivery:
+      mode: not_stated
+- experiment_id: eukr
+  locator: Figure 2 supplement 1A
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one of three example neurons in the supplement
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: alpha-2 adrenoceptor agonist
+    delivery:
+      mode: not_stated
+- experiment_id: eukv
+  locator: Figure 2 supplement 1A
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one of three example neurons in the supplement
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: alpha-2 adrenoceptor agonist
+    delivery:
+      mode: not_stated
+- experiment_id: eofqr
+  locator: Figure 2 supplement 1B
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one of three example neurons in the supplement
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: orphanin FQ
+      id: CHEBI:80266
+    delivery:
+      mode: not_stated
+- experiment_id: eofqv
+  locator: Figure 2 supplement 1B
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one of three example neurons in the supplement
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: orphanin FQ
+      id: CHEBI:80266
+    delivery:
+      mode: not_stated
+- experiment_id: emr
+  locator: Figure 2 supplement 1C
+  assay: OBI:0000447
+  context_id: ko
+  design: controlled_laboratory_experiment
+  reported_n: one of three example neurons in the supplement
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+    delivery:
+      mode: not_stated
+- experiment_id: initial
+  locator: Figure 6E
+  assay: OBI:0000447
+  context_id: wt
+  design: controlled_laboratory_experiment
+  reported_n: paired observations, number not stated for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+    delivery:
+      mode: not_stated
+- experiment_id: timecourse
+  locator: Figure 6F
+  assay: OBI:0000447
+  context_id: wt
+  design: controlled_laboratory_experiment
+  reported_n: 15 control and 11 with muscarine
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: chemical
+      label: muscarine
+    delivery:
+      mode: not_stated

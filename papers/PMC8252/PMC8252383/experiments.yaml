@@ -1,0 +1,359 @@
+schema_version: '0.4'
+paper_id: PMC8252383
+models:
+- model_id: ko
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Mmut
+      id: ENSMUSG00000023921
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: methylmalonic acidemia
+      id: MONDO:0002012
+    short_anchor: Because the severe lethality of
+    sentence_sha256: 3a66fcbb07abaded4cbfdfed1dd10c92eeb84a89b243403710945f26fd3af805
+- model_id: mck
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: knockout
+    entity:
+      kind: gene
+      label: Mmut
+      id: ENSMUSG00000023921
+  - action: overexpression
+    entity:
+      kind: gene
+      label: Mmut
+      taxon: NCBITaxon:10090
+      id: ENSMUSG00000023921
+    detail: muscle transgene
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: methylmalonic acidemia
+      id: MONDO:0002012
+    short_anchor: Because the severe lethality of
+    sentence_sha256: 3a66fcbb07abaded4cbfdfed1dd10c92eeb84a89b243403710945f26fd3af805
+contexts:
+- context_id: ko
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: birth to 15 months
+  model_id: ko
+  strain_or_population: C57BL/6 × 129SV/Ev × FvBN
+- context_id: kop
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: birth to 15 months
+  model_id: ko
+  strain_or_population: C57BL/6 × 129SV/Ev × FvBN
+- context_id: mck
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: birth to 15 months
+  model_id: mck
+  strain_or_population: C57BL/6 × 129SV/Ev × FvBN
+- context_id: mckp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood plasma
+    id: UBERON:0001969
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: birth to 15 months
+  model_id: mck
+  strain_or_population: C57BL/6 × 129SV/Ev × FvBN
+- context_id: l
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 3–26 months
+experiments:
+- experiment_id: e01
+  locator: Figure 1B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 1B
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: ko
+  reported_n: 4 vs 7
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 1C
+  assay: OBI:0003110
+  design: prospective_cohort
+  context_id: kop
+  reported_n: 4 treated at baseline, historical reference
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Supporting Figure S1A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: ko
+  reported_n: 4 treated at baseline
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supporting Figure S1A
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: ko
+  reported_n: 4 treated at baseline
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1D
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1D
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1D
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 1D
+  assay: OBI:0003110
+  design: prospective_cohort
+  context_id: mckp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Supporting Figure S1B
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: mck
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4A
+  assay: OBI:0000699
+  design: prospective_cohort
+  context_id: mck
+  reported_n: 18 vs 42
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 18 and 4 treated, 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 18 and 3 treated, 11 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 15 and 0 treated, 10 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 7 and 2 treated, 5 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 9 and 2 treated, 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 4 and 2 treated, 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Figure 4B
+  assay: OBI:0003110
+  design: cross_sectional
+  context_id: mckp
+  reported_n: 1 and 2 treated, 7 untreated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: mck
+  reported_n: 7 vs 18
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 4C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: mck
+  reported_n: 9 vs 8
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 4C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: mck
+  reported_n: 4 vs 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 4C
+  assay: CHMO:0002827
+  design: cross_sectional
+  context_id: mck
+  reported_n: 9 vs 12
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 4C
+  assay: CHMO:0002827
+  design: prospective_cohort
+  context_id: mck
+  reported_n: counts vary over time
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 4F
+  assay: UNRESOLVED:propionate oxidation measurement
+  design: cross_sectional
+  context_id: mck
+  reported_n: 5
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 4F
+  assay: UNRESOLVED:propionate oxidation measurement
+  design: cross_sectional
+  context_id: mck
+  reported_n: 1–3 treated per group, 5 per reference
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 4F
+  assay: UNRESOLVED:propionate oxidation measurement
+  design: cross_sectional
+  context_id: mck
+  reported_n: 1–3 treated per group, 5 per reference
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 5A
+  assay: OBI:0000661
+  design: cross_sectional
+  context_id: mckp
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Figure 7E
+  assay: UNRESOLVED:liver histology
+  design: cross_sectional
+  context_id: l
+  reported_n: 21 MMA mice and 35 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Supporting Figure S2D
+  assay: UNRESOLVED:hepatic expression assay
+  design: cross_sectional
+  context_id: l
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,199 @@
+schema_version: '0.4'
+paper_id: PMC6019861
+models: []
+contexts:
+- context_id: skin
+  taxon: NCBITaxon:9606
+  model_system: human_primary_ex_vivo
+  anatomy: []
+  cell_type: []
+  age_or_stage: not stated
+  sex: not_reported
+  strain_or_population: primary fibroblasts from one Friedreich ataxia line
+- context_id: muscle
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  anatomy: []
+  cell_type: []
+  age_or_stage: not stated
+  sex: not_reported
+  strain_or_population: YG8R mice, muscle samples
+- context_id: heart
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  anatomy: []
+  cell_type: []
+  age_or_stage: not stated
+  sex: not_reported
+  strain_or_population: YG8R mice, heart samples
+experiments:
+- experiment_id: enzskin
+  locator: Figure 4C
+  assay: UNRESOLVED:aconitase activity assay
+  context_id: skin
+  design: controlled_laboratory_experiment
+  reported_n: n = 3 reported, one line
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: treated fibroblasts
+    delivery:
+      mode: in_culture
+- experiment_id: enzheart
+  locator: Figure 8C
+  assay: UNRESOLVED:aconitase activity assay
+  context_id: heart
+  design: controlled_laboratory_experiment
+  reported_n: n = 4 reported in legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: treated YG8R mice
+    delivery:
+      mode: not_stated
+- experiment_id: proteinB0
+  locator: Figure 9B
+  assay: OBI:0000854
+  context_id: muscle
+  design: controlled_laboratory_experiment
+  reported_n: group labels 4 through 6 versus 1 through 3, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 4 through 6 in panel B
+    delivery:
+      mode: not_stated
+- experiment_id: proteinB1
+  locator: Figure 9B
+  assay: OBI:0000854
+  context_id: muscle
+  design: controlled_laboratory_experiment
+  reported_n: group labels 7 through 10 versus 1 through 3, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 7 through 10 in panel B
+    delivery:
+      mode: not_stated
+- experiment_id: proteinC0
+  locator: Figure 9C
+  assay: OBI:0000854
+  context_id: muscle
+  design: controlled_laboratory_experiment
+  reported_n: group labels 4 through 6 versus 1 through 3, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 4 through 6 in panel C
+    delivery:
+      mode: not_stated
+- experiment_id: proteinC1
+  locator: Figure 9C
+  assay: OBI:0000854
+  context_id: muscle
+  design: controlled_laboratory_experiment
+  reported_n: group labels 7 through 11 versus 1 through 3, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 7 through 11 in panel C
+    delivery:
+      mode: not_stated
+- experiment_id: proteinD0
+  locator: Figure 9D
+  assay: OBI:0000854
+  context_id: heart
+  design: controlled_laboratory_experiment
+  reported_n: group labels 3 through 6 versus 1 and 2, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 3 through 6 in panel D
+    delivery:
+      mode: not_stated
+- experiment_id: proteinD1
+  locator: Figure 9D
+  assay: OBI:0000854
+  context_id: heart
+  design: controlled_laboratory_experiment
+  reported_n: group labels 7 through 9 versus 1 and 2, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 7 through 9 in panel D
+    delivery:
+      mode: not_stated
+- experiment_id: proteinE0
+  locator: Figure 9E
+  assay: OBI:0000854
+  context_id: heart
+  design: controlled_laboratory_experiment
+  reported_n: group labels 4 and 5 versus 1 through 3, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 4 and 5 in panel E
+    delivery:
+      mode: not_stated
+- experiment_id: proteinE1
+  locator: Figure 9E
+  assay: OBI:0000854
+  context_id: heart
+  design: controlled_laboratory_experiment
+  reported_n: group labels 6 through 9 versus 1 through 3, independent n not separately given
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: YG8R study group labeled 6 through 9 in panel E
+    delivery:
+      mode: not_stated

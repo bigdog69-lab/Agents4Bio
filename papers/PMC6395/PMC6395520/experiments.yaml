@@ -1,0 +1,58 @@
+schema_version: '0.4'
+paper_id: PMC6395520
+models: []
+contexts:
+- context_id: muscle
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  anatomy: []
+  cell_type: []
+  age_or_stage: adult
+  sex: not_reported
+  strain_or_population: adult mdx mice, tibialis anterior
+- context_id: liver
+  taxon: NCBITaxon:10090
+  model_system: animal_in_vivo
+  anatomy: []
+  cell_type: []
+  age_or_stage: adult
+  sex: male
+  strain_or_population: adult spfash mice, liver
+experiments:
+- experiment_id: stain
+  locator: Figure 2b
+  assay: EFO:0022944
+  context_id: muscle
+  design: controlled_laboratory_experiment
+  reported_n: representative images, animal count unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: treated mdx group shown in row two
+    delivery:
+      mode: not_stated
+- experiment_id: muscleblot
+  locator: Figure S12b
+  assay: OBI:0000854
+  context_id: muscle
+  design: controlled_laboratory_experiment
+  reported_n: not stated in the accompanying results
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: liverblot
+  locator: Figure S13e
+  assay: OBI:0000854
+  context_id: liver
+  design: controlled_laboratory_experiment
+  reported_n: not stated in the accompanying results
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
