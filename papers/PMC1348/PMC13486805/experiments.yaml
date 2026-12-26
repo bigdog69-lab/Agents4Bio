@@ -1,0 +1,211 @@
+schema_version: '0.4'
+paper_id: PMC13486805
+models:
+- model_id: als
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: amyotrophic lateral sclerosis
+      id: MONDO:0004976
+    sentence_sha256: e5b15024e14d632e201ab29b9b9a877b99885754ffaefba97a63a576da6eab6f
+    short_anchor: SOD1-ALS
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lumbar spinal cord
+    id: UBERON:0002792
+  cell_type:
+  - kind: cell_type
+    label: motor neuron
+    id: CL:0000100
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: neonatal reference cohort at 19 weeks of follow-up
+  model_id: als
+- context_id: earlymuscle
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: neonatal reference cohort at 19 weeks of follow-up
+  model_id: als
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lumbar spinal cord
+    id: UBERON:0002792
+  cell_type:
+  - kind: cell_type
+    label: motor neuron
+    id: CL:0000100
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult reference cohort at 19 weeks of follow-up
+  model_id: als
+- context_id: adultmuscle
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult reference cohort at 19 weeks of follow-up
+  model_id: als
+- context_id: progression
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: vehicle-only arm, Figure 1
+  model_id: als
+- context_id: followup
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: vehicle-only arm, Figure 5
+  model_id: als
+experiments:
+- experiment_id: e01
+  locator: Figure 2D
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 5–6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+- experiment_id: e02
+  locator: Figure 2F
+  assay: UNRESOLVED:reticulin staining
+  design: controlled_laboratory_experiment
+  context_id: earlymuscle
+  reported_n: 5–6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+- experiment_id: e03
+  locator: Figure 2J
+  assay: EFO:0022944
+  design: controlled_laboratory_experiment
+  context_id: adult
+  reported_n: 5–8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+- experiment_id: e04
+  locator: Figure 2L
+  assay: UNRESOLVED:reticulin staining
+  design: controlled_laboratory_experiment
+  context_id: adultmuscle
+  reported_n: 5–8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: mutation
+    entity:
+      kind: gene
+      label: human SOD1 transgene
+    detail: G93A human allele
+- experiment_id: e05
+  locator: Figure 1D
+  assay: OBI:0000520
+  design: controlled_laboratory_experiment
+  context_id: progression
+  reported_n: 9–11 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 1E
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: progression
+  reported_n: 9–11 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 1F
+  assay: UNRESOLVED:grip strength test
+  design: controlled_laboratory_experiment
+  context_id: progression
+  reported_n: 9–11 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 1G
+  assay: UNRESOLVED:electromyography
+  design: controlled_laboratory_experiment
+  context_id: progression
+  reported_n: 9–11 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 5C
+  assay: OBI:0000520
+  design: controlled_laboratory_experiment
+  context_id: followup
+  reported_n: 5–12 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 5D
+  assay: UNRESOLVED:electromyography
+  design: controlled_laboratory_experiment
+  context_id: followup
+  reported_n: 5–12 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 5E
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: followup
+  reported_n: 5–12 at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

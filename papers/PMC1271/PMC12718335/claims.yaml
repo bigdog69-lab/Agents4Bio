@@ -1,0 +1,155 @@
+schema_version: '0.4'
+paper_id: PMC12718335
+claims:
+- claim_id: PMC12718335.c01
+  subject:
+    kind: measured_outcome
+    label: newly generated neurons in the olfactory bulb
+  predicate: not_associated_with
+  object:
+    kind: anatomy
+    label: right olfactory bulb
+  direction: 'null'
+  context_id: bulbs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 84b2206ae74ba630de2516f06e940e8023762202de0ee54a365405f4c9b79286
+    short_anchor: no differences in migration
+  comparison:
+    type: two_group
+    comparator:
+      label: left olfactory bulb in control mice
+  significance: not_reported
+  notes: Control mean right to left ratio was 1.14.
+- claim_id: PMC12718335.c02
+  subject:
+    kind: measured_outcome
+    label: ipsilateral newly generated neurons in the olfactory bulb
+  predicate: differs_between
+  object:
+    kind: variant
+    label: miR-124 loss
+  direction: decrease
+  context_id: bulbs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: af5f36fc50c2a4217a15182ed1898ea2704e4e11a0488eb88615087f93299e24
+    short_anchor: no difference in the contralateral
+  comparison:
+    type: two_group
+    comparator:
+      label: reference mice
+  significance: not_reported
+- claim_id: PMC12718335.c03
+  subject:
+    kind: measured_outcome
+    label: contralateral newly generated neurons in the olfactory bulb
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: miR-124 loss
+  direction: 'null'
+  context_id: bulbs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: af5f36fc50c2a4217a15182ed1898ea2704e4e11a0488eb88615087f93299e24
+    short_anchor: no difference in the contralateral
+  comparison:
+    type: two_group
+    comparator:
+      label: reference mice
+  significance: not_reported
+- claim_id: PMC12718335.c04
+  subject:
+    kind: measured_outcome
+    label: right to left ratio of labeled neuroblasts
+  predicate: differs_between
+  object:
+    kind: variant
+    label: miR-124 loss
+  direction: decrease
+  context_id: bulbs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 39ec3fa5165971a4d771023e1e94c255a6ee394be2c4bb1c1520b6575385d7dc
+    short_anchor: P = 0.0452
+  comparison:
+    type: two_group
+    comparator:
+      label: reference mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0452
+  notes: Mean ratios were 0.62 and 1.14. The caption instead gives P=0.0462.
+- claim_id: PMC12718335.c05
+  subject:
+    kind: measured_outcome
+    label: AMPA receptor current rectification index
+  predicate: differs_between
+  object:
+    kind: variant
+    label: miR-124 loss
+  direction: decrease
+  context_id: ca1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: e990f24b390995799942ee94e0354e97bb116a7be0ab2ce25705058c74f464e0
+    short_anchor: lower in the absence
+  comparison:
+    type: two_group
+    comparator:
+      label: control CA1 neurons
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0294
+  notes: The reported unpaired test used cells, with six mice per group.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC12718335.c04
+  statements:
+  - sentence_sha256: 39ec3fa5165971a4d771023e1e94c255a6ee394be2c4bb1c1520b6575385d7dc
+    short_anchor: P = 0.0452
+    locator:
+      section: Results
+  - sentence_sha256: f75b3f2fffb87b9f72e09275c1cc2eba7e4ef50e34f238753b4c1589639d97f2
+    short_anchor: P = 0.0462
+    locator:
+      section: Results
+      figure_or_table: Figure 4A

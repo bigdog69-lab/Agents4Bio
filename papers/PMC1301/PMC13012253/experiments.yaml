@@ -1,0 +1,168 @@
+schema_version: '0.4'
+paper_id: PMC13012253
+models: []
+contexts:
+- context_id: surgery
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Gallbladder
+    id: UBERON:0002110
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: Resected cancer
+  disease_state:
+    kind: disease
+    label: Gallbladder cancer
+    id: MONDO:0005411
+- context_id: sc
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Gallbladder
+    id: UBERON:0002110
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Resected cancer
+  disease_state:
+    kind: disease
+    label: Gallbladder cancer
+    id: MONDO:0005411
+- context_id: hist
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Gallbladder
+    id: UBERON:0002110
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Resected cancer
+  disease_state:
+    kind: disease
+    label: Gallbladder cancer
+    id: MONDO:0005411
+- context_id: positive
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Gallbladder
+    id: UBERON:0002110
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Resected cancer with perineural invasion
+  disease_state:
+    kind: disease
+    label: Gallbladder cancer
+    id: MONDO:0005411
+experiments:
+- experiment_id: km
+  locator: Figure 1B
+  assay: OBI:0600020
+  context_id: surgery
+  design: retrospective_cohort
+  reported_n: 66
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: adj
+  locator: Figure 1C
+  assay: OBI:0600020
+  context_id: surgery
+  design: retrospective_cohort
+  reported_n: 66
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: oga
+  locator: Figure 1K
+  assay: OBI:0001986
+  context_id: surgery
+  design: retrospective_cohort
+  reported_n: Medium and high staining strata of 39 positive cases
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: he
+  locator: Figure 1A
+  assay: OBI:0600020
+  context_id: hist
+  design: cross_sectional
+  reported_n: 66
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: talk
+  locator: Figure 1D
+  assay: EFO:0008913
+  context_id: sc
+  design: cross_sectional
+  reported_n: Six tumors plus eleven cases in the external dataset
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  datasets:
+  - source_kind: repository
+    locatable: true
+    repository: NODE
+    dataset_id: OEP001237
+    use: reused
+    described_as: Published gallbladder tumor and adjacent tissue single-cell atlas
+- experiment_id: mass
+  locator: Figure 1F-G
+  assay: OBI:0000470
+  context_id: hist
+  design: cross_sectional
+  reported_n: Eleven tumors in each group
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: if
+  locator: Figure 1H
+  assay: EFO:0022944
+  context_id: hist
+  design: cross_sectional
+  reported_n: No exact sample size provided for this panel
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: ih
+  locator: Figure 1I
+  assay: OBI:0001986
+  context_id: hist
+  design: cross_sectional
+  reported_n: Results describes 11 patients and the legend reports 12 per group
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: levels
+  locator: Figure 1J
+  assay: OBI:0001986
+  context_id: positive
+  design: cross_sectional
+  reported_n: 39
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: grade
+  locator: Figure 1L
+  assay: OBI:0001986
+  context_id: hist
+  design: cross_sectional
+  reported_n: 66
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

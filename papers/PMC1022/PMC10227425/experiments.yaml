@@ -1,0 +1,105 @@
+schema_version: '0.4'
+paper_id: PMC10227425
+models: []
+contexts:
+- context_id: blood
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood serum
+    id: UBERON:0001977
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 4 to 6 weeks at baseline
+- context_id: organ
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 4 to 6 weeks at baseline
+experiments:
+- experiment_id: e01
+  locator: Figure 5H
+  assay: OBI:0000520
+  design: controlled_laboratory_experiment
+  context_id: blood
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: immune-mediated acute liver injury
+    delivery:
+      mode: not_stated
+- experiment_id: e02
+  locator: Figure 5H
+  assay: OBI:0000520
+  design: controlled_laboratory_experiment
+  context_id: blood
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 3 in Figure 5H
+    delivery:
+      mode: not_stated
+- experiment_id: e03
+  locator: Figure 5I–J
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: organ
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 3 in Figure 5H
+    delivery:
+      mode: not_stated
+- experiment_id: e04
+  locator: Figure 5H
+  assay: OBI:0000520
+  design: controlled_laboratory_experiment
+  context_id: blood
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 4 in Figure 5H
+    delivery:
+      mode: not_stated
+- experiment_id: e05
+  locator: Figure 5I–J
+  assay: OBI:0002564
+  design: controlled_laboratory_experiment
+  context_id: organ
+  reported_n: 4 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: liver injury treatment group 4 in Figure 5H
+    delivery:
+      mode: not_stated

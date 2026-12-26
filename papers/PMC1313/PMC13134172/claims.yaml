@@ -1,0 +1,1223 @@
+schema_version: '0.4'
+paper_id: PMC13134172
+claims:
+- claim_id: PMC13134172.c01
+  subject:
+    kind: measured_outcome
+    label: predominance of nucleus pulposus cells
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: human disc cell atlas
+  direction: present
+  context_id: geo
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Consistent with prior literature, NPCs
+    sentence_sha256: 46f73327f7ffadaa21840b9bbe4dc6e6b455f42f7d94e7cf70d44203affda321
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13134172.c02
+  subject:
+    kind: rna
+    label: LGMN
+    id: ENSG00000100600
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: severe degeneration
+  direction: increase
+  context_id: geo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    short_anchor: LGMN was selected for further
+    sentence_sha256: 0c9d500fb304572f5fa20aae408bb1ff93e93cc54799f3b82610676dff76ceea
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: mild degeneration
+- claim_id: PMC13134172.c03
+  subject:
+    kind: rna
+    label: LGMN
+    id: ENSG00000100600
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: CD68-positive disc macrophages
+  direction: present
+  context_id: geo
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B-L
+    short_anchor: Expression pattern analysis confirmed that
+    sentence_sha256: ec6eeda1a9edb20181a4c7bb344af549836b90f70180e435571f7764f09f9bc8
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13134172.c04
+  subject:
+    kind: rna
+    label: LGMN
+    id: ENSG00000100600
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: mid to late macrophage pseudotime
+  direction: increase
+  context_id: geo
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2P
+    short_anchor: Pseudotime trajectory analysis of LGMN
+    sentence_sha256: a60a1884bded0303f13a4ac6b9c30d6a2b3cab57f2663c7d54f1d34a854508d1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier pseudotime
+- claim_id: PMC13134172.c05
+  subject:
+    kind: measured_outcome
+    label: disc structural integrity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pfirrmann IV
+  direction: decrease
+  context_id: hscan
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    short_anchor: Magnetic resonance imaging confirmed the
+    sentence_sha256: b8b324a0cc0f752e2d6c587d57aea905dbb4f2c444da33cc2f9bc46333059dba
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Pfirrmann II
+- claim_id: PMC13134172.c06
+  subject:
+    kind: measured_outcome
+    label: nucleus pulposus cell abundance
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pfirrmann IV
+  direction: decrease
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Histological analysis using hematoxylin and
+    sentence_sha256: 9b349d6f9a7f7aac28b71197b4f8e2a0f231eac9158e5dac3e3c59ba9294ad34
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Pfirrmann II
+- claim_id: PMC13134172.c07
+  subject:
+    kind: measured_outcome
+    label: proteoglycan content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pfirrmann IV
+  direction: decrease
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    short_anchor: Histological analysis using hematoxylin and
+    sentence_sha256: 9b349d6f9a7f7aac28b71197b4f8e2a0f231eac9158e5dac3e3c59ba9294ad34
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Pfirrmann II
+- claim_id: PMC13134172.c08
+  subject:
+    kind: protein
+    label: LGMN
+    id: ENSG00000100600
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pfirrmann IV
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: Consistent with these degenerative features,
+    sentence_sha256: f0664b0ce4db31e41787a02b32f9a198483df25ac09e737a4cf5d273078ca1d5
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Pfirrmann II
+- claim_id: PMC13134172.c09
+  subject:
+    kind: rna
+    label: LGMN
+    id: ENSG00000100600
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: Pfirrmann IV
+  direction: increase
+  context_id: h
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    short_anchor: Western blot analysis (F) and
+    sentence_sha256: f969c493cecae6a3c2a2bbcf74e862299b54ff0ff233861690bcf37412913555
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: Pfirrmann II
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c10
+  subject:
+    kind: protein
+    label: LGMN
+    id: ENSG00000100600
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: CD68-positive disc macrophages
+  direction: present
+  context_id: h
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3H-J
+    short_anchor: LGMN signal prominently colocalized with
+    sentence_sha256: 59cefe411d494f22626cd76f9bd39a0f479c4c38377dd78ddfa2430cc181a6be
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13134172.c11
+  subject:
+    kind: measured_outcome
+    label: T2 signal intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: decrease
+  context_id: mousescan
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    short_anchor: At 8 weeks postsurgery, T2-weighted
+    sentence_sha256: 8ed68bb2b610099d1046b68158b08574875426f0da6ebd468976bd1dc35b26fd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c12
+  subject:
+    kind: measured_outcome
+    label: Pfirrmann grade
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: increase
+  context_id: mousescan
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: At 8 weeks postsurgery, T2-weighted
+    sentence_sha256: 8ed68bb2b610099d1046b68158b08574875426f0da6ebd468976bd1dc35b26fd
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c13
+  subject:
+    kind: measured_outcome
+    label: disc histopathology score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    short_anchor: Histological evaluation with H&E and
+    sentence_sha256: 0dacd8f31d0e2916ca136f92c88bfa827fd2767c90ff20a1016464fb31f9ebfb
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c14
+  subject:
+    kind: rna
+    label: Lgmn
+    id: ENSMUSG00000021190
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4I
+    short_anchor: Consistent with the protein distribution,
+    sentence_sha256: 2f6d854c7a6774dfbb2797179e1b6289fab69a8e1e28db7170ac1c7ac15f3359
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c15
+  subject:
+    kind: protein
+    label: Lgmn
+    id: ENSMUSG00000021190
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    short_anchor: Consistent with the protein distribution,
+    sentence_sha256: 2f6d854c7a6774dfbb2797179e1b6289fab69a8e1e28db7170ac1c7ac15f3359
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c16
+  subject:
+    kind: measured_outcome
+    label: nucleus pulposus cellularity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Histological evaluation with H&E and
+    sentence_sha256: 0dacd8f31d0e2916ca136f92c88bfa827fd2767c90ff20a1016464fb31f9ebfb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c17
+  subject:
+    kind: measured_outcome
+    label: annular fissuring
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: increase
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Histological evaluation with H&E and
+    sentence_sha256: 0dacd8f31d0e2916ca136f92c88bfa827fd2767c90ff20a1016464fb31f9ebfb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c18
+  subject:
+    kind: measured_outcome
+    label: proteoglycan content
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: lumbar instability
+  direction: decrease
+  context_id: mouse
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    short_anchor: Histological evaluation with H&E and
+    sentence_sha256: 0dacd8f31d0e2916ca136f92c88bfa827fd2767c90ff20a1016464fb31f9ebfb
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c19
+  subject:
+    kind: protein
+    label: Lgmn
+    id: ENSMUSG00000021190
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: CD68-positive disc macrophages
+  direction: present
+  context_id: mouse
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    short_anchor: Immunofluorescence costaining demonstrated clear colocalization
+    sentence_sha256: fe64f494a0eecaeb8d5271a9d8a650ef3092217649dd0ed1ad9ea7235805bc42
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13134172.c20
+  subject:
+    kind: measured_outcome
+    label: T2 signal intensity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: decrease
+  context_id: ratscan
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+    short_anchor: Similarly, MRI analysis at 8
+    sentence_sha256: 47e6bfa40d12e3e2b41449592727af3b6586fc3108ca79304214bf6e7408f084
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c21
+  subject:
+    kind: measured_outcome
+    label: Pfirrmann grade
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: increase
+  context_id: ratscan
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4M
+    short_anchor: Similarly, MRI analysis at 8
+    sentence_sha256: 47e6bfa40d12e3e2b41449592727af3b6586fc3108ca79304214bf6e7408f084
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c22
+  subject:
+    kind: measured_outcome
+    label: disc histopathology score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: increase
+  context_id: rat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4O
+    short_anchor: Histological staining revealed typical degenerative
+    sentence_sha256: 709dd66bab42b2d77d36fab28edc64b2ed7f3b103393cf708da8489b6cf741ad
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c23
+  subject:
+    kind: rna
+    label: Lgmn
+    id: ENSRNOG00000007089
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: increase
+  context_id: rat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4S
+    short_anchor: Moreover, both transcriptional and protein
+    sentence_sha256: 1da91ed5209801d2ee95781c81a5859c36bf27515abc6ee5f48d6a8fc2d3ef61
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c24
+  subject:
+    kind: protein
+    label: Lgmn
+    id: ENSRNOG00000007089
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: increase
+  context_id: rat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4T
+    short_anchor: Moreover, both transcriptional and protein
+    sentence_sha256: 1da91ed5209801d2ee95781c81a5859c36bf27515abc6ee5f48d6a8fc2d3ef61
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c25
+  subject:
+    kind: measured_outcome
+    label: nucleus pulposus disorganization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: increase
+  context_id: rat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4N
+    short_anchor: Histological staining revealed typical degenerative
+    sentence_sha256: 709dd66bab42b2d77d36fab28edc64b2ed7f3b103393cf708da8489b6cf741ad
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c26
+  subject:
+    kind: measured_outcome
+    label: endplate sclerosis
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compressed caudal discs
+  direction: increase
+  context_id: rat
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4N
+    short_anchor: Histological staining revealed typical degenerative
+    sentence_sha256: 709dd66bab42b2d77d36fab28edc64b2ed7f3b103393cf708da8489b6cf741ad
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: sham
+    time:
+      label: 8 weeks
+- claim_id: PMC13134172.c27
+  subject:
+    kind: protein
+    label: Lgmn
+    id: ENSRNOG00000007089
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: CD68-positive disc macrophages
+  direction: present
+  context_id: rat
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4P
+    short_anchor: Immunofluorescence staining in rat IVD
+    sentence_sha256: a263d0fc2a20484f918776065a9bcb6516d60d74cdfb753c1b50ac92a2612e6a
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC13134172.c28
+  subject:
+    kind: protein
+    label: Col2a1
+    id: ENSRNOG00000058560
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Prolonged compression induced a time‑dependent
+    sentence_sha256: e9460d82e56c74c56940c94a5f06b0810eac06b64a50be641c7dff1ce09f17b0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c29
+  subject:
+    kind: protein
+    label: Acan
+    id: ENSRNOG00000028992
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Prolonged compression induced a time‑dependent
+    sentence_sha256: e9460d82e56c74c56940c94a5f06b0810eac06b64a50be641c7dff1ce09f17b0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c30
+  subject:
+    kind: protein
+    label: Mmp3
+    id: ENSRNOG00000032626
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Prolonged compression induced a time‑dependent
+    sentence_sha256: e9460d82e56c74c56940c94a5f06b0810eac06b64a50be641c7dff1ce09f17b0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c31
+  subject:
+    kind: protein
+    label: Adamts5
+    id: ENSRNOG00000057794
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: Prolonged compression induced a time‑dependent
+    sentence_sha256: e9460d82e56c74c56940c94a5f06b0810eac06b64a50be641c7dff1ce09f17b0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c32
+  subject:
+    kind: protein
+    label: Tfrc
+    id: ENSRNOG00000001766
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    short_anchor: With increasing duration of in
+    sentence_sha256: 726841d79be11f3045b78da2228ad2ee8efed768cc27ae5e8aa4554a162ef90b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c33
+  subject:
+    kind: protein
+    label: Acsl4
+    id: ENSRNOG00000019180
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    short_anchor: With increasing duration of in
+    sentence_sha256: 726841d79be11f3045b78da2228ad2ee8efed768cc27ae5e8aa4554a162ef90b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c34
+  subject:
+    kind: protein
+    label: Gpx4
+    id: ENSRNOG00000013604
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8D
+    short_anchor: With increasing duration of in
+    sentence_sha256: 726841d79be11f3045b78da2228ad2ee8efed768cc27ae5e8aa4554a162ef90b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c35
+  subject:
+    kind: measured_outcome
+    label: cell viability
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e35
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8F
+    short_anchor: F Representative images of Calcein-AM/Propidium
+    sentence_sha256: bb907cbba4a7f5bc3ffd84825fca171efae904e26a7f498c1a3a9bf468999a3e
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c36
+  subject:
+    kind: measured_outcome
+    label: ferrous iron accumulation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e36
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8G
+    short_anchor: G Representative images of FerroOrange
+    sentence_sha256: 079f6b76defdbb44da7819627c0d89e8723deb523f637800e405daf10ca95393
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c37
+  subject:
+    kind: measured_outcome
+    label: lipid peroxidation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e37
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 8H
+    short_anchor: H Representative images of lipid
+    sentence_sha256: db17d33e257e5ba43159b90e550580e0ccefae00912046c825f00c6e52a94e38
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c38
+  subject:
+    kind: measured_outcome
+    label: malondialdehyde
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e38
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8I
+    short_anchor: rLegumain also suppressed stress-induced increases
+    sentence_sha256: 396a2be4942d531072b2d9dbd867a599eb91782fa1b5ae34cd5e9708106fa186
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c39
+  subject:
+    kind: measured_outcome
+    label: reactive oxygen species
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e39
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8J
+    short_anchor: rLegumain also suppressed stress-induced increases
+    sentence_sha256: 396a2be4942d531072b2d9dbd867a599eb91782fa1b5ae34cd5e9708106fa186
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c40
+  subject:
+    kind: measured_outcome
+    label: 4-hydroxynonenal
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e40
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 8K
+    short_anchor: rLegumain also suppressed stress-induced increases
+    sentence_sha256: 396a2be4942d531072b2d9dbd867a599eb91782fa1b5ae34cd5e9708106fa186
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+- claim_id: PMC13134172.c41
+  subject:
+    kind: measured_outcome
+    label: RhoA phosphorylation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e41
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    short_anchor: With increasing duration of in
+    sentence_sha256: a87425c9522e39fd1ef5d40ef22a640dd027bbb083065c7176fed202f1c21e58
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c42
+  subject:
+    kind: measured_outcome
+    label: LATS1 phosphorylation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e42
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    short_anchor: With increasing duration of in
+    sentence_sha256: a87425c9522e39fd1ef5d40ef22a640dd027bbb083065c7176fed202f1c21e58
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c43
+  subject:
+    kind: measured_outcome
+    label: YAP1 phosphorylation
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: decrease
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e43
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    short_anchor: Consistent with reduced LATS1 activity,
+    sentence_sha256: 0ca7c5a5b8a28eaa2c3b763daafc40159bbe572d7c139b2b691c07b2a9c5100b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+- claim_id: PMC13134172.c44
+  subject:
+    kind: measured_outcome
+    label: nuclear YAP1 signal
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: compression-associated degeneration
+  direction: increase
+  context_id: cell
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e44
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 9E
+    short_anchor: Immunofluorescence showed that compression increased
+    sentence_sha256: 906f7f51cc247da881679b6980f4c744e89b06f6c8e76403aad8478b76f071ff
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: unstressed cells
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC13134172.c01
+  - PMC13134172.c02
+  - PMC13134172.c03
+  - PMC13134172.c04
+  statements:
+  - locator:
+      section: Results
+    short_anchor: We integrated the GSE244889 and
+    sentence_sha256: b3f439dd579f4eff34ff9ff478abffe26da8aae5ca3ed8496f82b4546e8c3eb0
+  - locator:
+      section: Data availability
+    short_anchor: No datasets were generated or
+    sentence_sha256: 3c1666c3a74b5732feb3fedd5daf715b79932312c6cec680aad6c38e75bea530
