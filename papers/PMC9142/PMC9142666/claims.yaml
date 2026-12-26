@@ -1,0 +1,522 @@
+schema_version: '0.4'
+paper_id: PMC9142666
+claims:
+- claim_id: PMC9142666.c01
+  subject:
+    kind: measured_outcome
+    label: Normal chromosome complement
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Induced pluripotent stem cell
+  direction: present
+  context_id: ip
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ch
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S1F
+    short_anchor: Cytogenetic analysis confirmed normal karyotype
+    sentence_sha256: d805ab212f116d22cad0f359685ee6de75719f300083eab2cb1c4b46e22a7214
+  significance: not_tested
+- claim_id: PMC9142666.c02
+  subject:
+    kind: protein
+    label: PAX6
+    id: ENSG00000007372
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Neural progenitor cell
+    id: CL:0011020
+  direction: present
+  context_id: np
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mark
+  - blot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+  significance: not_tested
+  notes: Parental disease group only.
+- claim_id: PMC9142666.c03
+  subject:
+    kind: protein
+    label: SOX1
+    id: ENSG00000182968
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Neural progenitor cell
+    id: CL:0011020
+  direction: present
+  context_id: np
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mark
+  - blot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+  significance: not_tested
+  notes: Parental disease group only.
+- claim_id: PMC9142666.c04
+  subject:
+    kind: protein
+    label: SOX2
+    id: ENSG00000181449
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Neural progenitor cell
+    id: CL:0011020
+  direction: present
+  context_id: np
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mark
+  - blot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+  significance: not_tested
+  notes: Parental disease group only.
+- claim_id: PMC9142666.c05
+  subject:
+    kind: protein
+    label: CDH2
+    id: ENSG00000170558
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Neural progenitor cell
+    id: CL:0011020
+  direction: present
+  context_id: np
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mark
+  - blot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+  significance: not_tested
+  notes: Parental disease group only.
+- claim_id: PMC9142666.c06
+  subject:
+    kind: protein
+    label: NES
+    id: ENSG00000132688
+  predicate: expressed_in
+  object:
+    kind: cell_type
+    label: Neural progenitor cell
+    id: CL:0011020
+  direction: present
+  context_id: np
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - mark
+  - blot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+  significance: not_tested
+  notes: Parental disease group only.
+- claim_id: PMC9142666.c07
+  subject:
+    kind: measured_outcome
+    label: Brain aspartoacylase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: decrease
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - aa
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls
+- claim_id: PMC9142666.c08
+  subject:
+    kind: chemical
+    label: N-acetyl-L-aspartic acid
+    id: CHEBI:21547
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bm
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls
+- claim_id: PMC9142666.c09
+  subject:
+    kind: measured_outcome
+    label: Brain aspartoacylase activity
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: decrease
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - aa
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c10
+  subject:
+    kind: chemical
+    label: N-acetyl-L-aspartic acid
+    id: CHEBI:21547
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - bm
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c11
+  subject:
+    kind: chemical
+    label: N-acetyl-L-aspartic acid
+    id: CHEBI:21547
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: cs
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - cm
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c12
+  subject:
+    kind: measured_outcome
+    label: Subcortical vacuolated fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - vac
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: We indeed found extensive vacuolation
+    sentence_sha256: a039537453b5ef54c5381478c1582d97d99503b0148043fcbfa8fe49a86b9479
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c13
+  subject:
+    kind: measured_outcome
+    label: Brainstem vacuolated fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - vac
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: We indeed found extensive vacuolation
+    sentence_sha256: a039537453b5ef54c5381478c1582d97d99503b0148043fcbfa8fe49a86b9479
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c14
+  subject:
+    kind: measured_outcome
+    label: Cerebellar vacuolated fraction
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: br
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - vac
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    short_anchor: We indeed found extensive vacuolation
+    sentence_sha256: a039537453b5ef54c5381478c1582d97d99503b0148043fcbfa8fe49a86b9479
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c15
+  subject:
+    kind: measured_outcome
+    label: Myelin lamellae per axon
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: decrease
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - th
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    short_anchor: In keeping with extensive vacuolation
+    sentence_sha256: 3fa76af759af36646da6cc1ce33bdd8db5a82bd3e503d27efd54466a945a3a26
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls
+  notes: Only one animal per group. The comparison is at axon level.
+- claim_id: PMC9142666.c16
+  subject:
+    kind: measured_outcome
+    label: Myelin sheath splitting
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: increase
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - th
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A-B
+    short_anchor: Intact and thick myelin sheaths
+    sentence_sha256: e45eb6b14184c4e3eb72039b99065992457cb92cf3f910893a02d0e420d81f20
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls
+  notes: Descriptive ultrastructure in one animal per group.
+- claim_id: PMC9142666.c17
+  subject:
+    kind: measured_outcome
+    label: Compact myelin proportion
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: decrease
+  context_id: stem
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - comp
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Wild-type controls
+  notes: Eight fields per animal with only one animal in each group.
+- claim_id: PMC9142666.c18
+  subject:
+    kind: measured_outcome
+    label: Time to fall
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: decrease
+  context_id: mot
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - rot
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls
+- claim_id: PMC9142666.c19
+  subject:
+    kind: measured_outcome
+    label: Forepaw grip strength
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Canavan disease
+    id: MONDO:0010079
+  direction: decrease
+  context_id: mot
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - grip
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Heterozygous controls

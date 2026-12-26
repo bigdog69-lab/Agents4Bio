@@ -1,0 +1,48 @@
+schema_version: '0.4'
+paper_id: PMC9421536
+models: []
+contexts:
+- context_id: vip
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: visual cortex
+    id: UBERON:0000411
+  cell_type:
+  - kind: cell_type
+    label: VIP GABAergic interneuron
+    id: CL:4023016
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult, responses to visual experience
+- context_id: other
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: visual cortex
+    id: UBERON:0000411
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult, cells outside the VIP population
+experiments:
+- experiment_id: e01
+  locator: Figure 4B
+  assay: OBI:0001177
+  design: controlled_laboratory_experiment
+  context_id: other
+  reported_n: three biological replicates per condition, one mouse per sample
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE185221
+- experiment_id: e02
+  locator: Figure 4C
+  assay: OBI:0001177
+  design: controlled_laboratory_experiment
+  context_id: vip
+  reported_n: three biological replicates per condition, one mouse per sample
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: GSE185221

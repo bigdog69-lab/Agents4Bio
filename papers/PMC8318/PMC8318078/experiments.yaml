@@ -1,0 +1,95 @@
+schema_version: '0.4'
+paper_id: PMC8318078
+models: []
+contexts:
+- context_id: cells
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: mouse olfactory atlas
+- context_id: atlas
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: Allen Brain Atlas, olfactory bulb
+- context_id: olf
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: six weeks
+- context_id: odor
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  cell_type:
+  - kind: cell_type
+    label: neuron
+    id: CL:0000540
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: odor responses in mitral cells
+experiments:
+- experiment_id: e01
+  locator: Figure 1E–H
+  assay: EFO:0008913
+  design: in_silico_reanalysis
+  context_id: cells
+  reported_n: 10745 olfactory bulb cells in the Zeisel et al. dataset
+  reported_unit: cell
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: Zeisel et al. (2018) olfactory neuron data, level 2
+- experiment_id: e02
+  locator: Figure 3B
+  assay: UNRESOLVED:RNA in situ hybridization
+  design: in_silico_reanalysis
+  context_id: atlas
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: Allen Brain Atlas mouse in situ hybridization database
+- experiment_id: e03
+  locator: Figure 10C
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: olf
+  reported_n: 2 mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 10F
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: odor
+  reported_n: 4 mice in Results, 3 in panel F legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

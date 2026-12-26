@@ -1,0 +1,105 @@
+schema_version: '0.4'
+paper_id: PMC8841566
+models:
+- model_id: hd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Htt
+      id: ENSMUSG00000029104
+    detail: heterozygous Q175 expansion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Huntington disease
+      id: MONDO:0007739
+    sentence_sha256: 8a91b8ec6818ece41627aa3797d561622497390369ad7a391edf8c094f512389
+    short_anchor: All data was obtained from
+contexts:
+- context_id: striatum
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: striatum
+    id: UBERON:0002435
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: aged adults
+  model_id: hd
+- context_id: behavior
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: mixed
+  age_or_stage: aged adults
+  model_id: hd
+experiments:
+- experiment_id: e01
+  locator: Figure 4E
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: striatum
+  reported_n: 2 animals per genotype, 12 astrocytes and 360 synapses per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5D
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: striatum
+  reported_n: 4 mice in each group, 46 wild-type and 36 heterozygote astrocytes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 6B
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: striatum
+  reported_n: 14 wild-type mice and 21 heterozygotes, 48 and 46 synapses respectively
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 7C
+  assay: UNRESOLVED:open field test
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 14 wild types and 15 heterozygotes
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 7F
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 14 wild types and 15 heterozygotes shown in Figure 7F. Table 2 lists 18 and 19.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 7E
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: 49 pooled observations
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 7L
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: behavior
+  reported_n: Table 2 lists 21 controls and 22 heterozygotes. Panel L displays 14 and 15.
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

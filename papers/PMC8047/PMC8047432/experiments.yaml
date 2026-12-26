@@ -1,0 +1,153 @@
+schema_version: '0.4'
+paper_id: PMC8047432
+models:
+- model_id: dup
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: exon 2 duplication
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: However, skipping of both copies
+    sentence_sha256: ac124c4f3f087916904f42e2b1f299ba29cf9f2be7d240770f16243cfdefb1d5
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 12 weeks
+  model_id: dup
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 20 to 21 weeks
+  model_id: dup
+experiments:
+- experiment_id: e01
+  locator: Figure 4A
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4B
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4C
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 11A
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: late
+  reported_n: at least 12 limbs in the study cohort
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 11B
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: late
+  reported_n: at least 12 limbs in the study cohort
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 11C
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: late
+  reported_n: at least 12 limbs in the study cohort
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4A
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4A
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 4B
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 4B
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 4C
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 4C
+  assay: UNRESOLVED:muscle force measurement
+  design: cross_sectional
+  context_id: early
+  reported_n: at least 5 limbs
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

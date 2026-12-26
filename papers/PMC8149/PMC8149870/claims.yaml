@@ -1,0 +1,602 @@
+schema_version: '0.4'
+paper_id: PMC8149870
+claims:
+- claim_id: PMC8149870.c01
+  subject:
+    kind: measured_outcome
+    label: proliferating satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3c
+    short_anchor: Co-staining these muscles for BrdU
+    sentence_sha256: 3521c8a3f95eecd9005c2d4f166fa06b46cdd0d73c1860fccdd725632efa60a8
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    fold_change: 3
+    p_value: 0.0001
+- claim_id: PMC8149870.c02
+  subject:
+    kind: measured_outcome
+    label: Pax7 positive cell count per field
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: As a consequence, Cre+ muscles
+    sentence_sha256: 2dbc016d96c8ee6082eae9a5386a5b08e0488dfb778a50de4f49d92c0f3f673c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.01
+- claim_id: PMC8149870.c03
+  subject:
+    kind: measured_outcome
+    label: activated satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Co-staining for Pax7 and MyoD
+    sentence_sha256: 17392c6991ff72c33d94f6c6c5b6d8f89b07b11325d59288c7cbe433c6d85bb1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.002
+- claim_id: PMC8149870.c04
+  subject:
+    kind: measured_outcome
+    label: quiescent satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: decrease
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Co-staining for Pax7 and MyoD
+    sentence_sha256: 17392c6991ff72c33d94f6c6c5b6d8f89b07b11325d59288c7cbe433c6d85bb1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.001
+- claim_id: PMC8149870.c05
+  subject:
+    kind: measured_outcome
+    label: Pax7 negative MyoD positive fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: 'null'
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: The percentage of SCs-derived myocytes
+    sentence_sha256: 57b9b3ccd179fb57d9163d96cce541dddc4c40a64c383eceab1e6c6c6718b936
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.56
+- claim_id: PMC8149870.c06
+  subject:
+    kind: measured_outcome
+    label: Pax7 positive cell count per fiber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    short_anchor: Cre+ myofibers were associated with
+    sentence_sha256: fdbdcc112e05b28112c05907e56819e2fd53830830d55db52890528f726ffbd1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    fold_change: 2
+    p_value: 1.0e-05
+- claim_id: PMC8149870.c07
+  subject:
+    kind: measured_outcome
+    label: activated satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    short_anchor: Moreover, the percentage of activated
+    sentence_sha256: e852fa651c646b397a92666b84dc9f98d1fcfb3b7f41c2fc58467f1147571e73
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    fold_change: 3
+    p_value: 0.003
+- claim_id: PMC8149870.c08
+  subject:
+    kind: measured_outcome
+    label: quiescent satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: decrease
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    short_anchor: Conversely, the percentage of quiescent
+    sentence_sha256: 17f551a1247e3d76af666031538494fa720c52f92ac7cdc2dcc9028663742910
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    fold_change: 0.5
+    p_value: 0.003
+- claim_id: PMC8149870.c09
+  subject:
+    kind: measured_outcome
+    label: Pax7 negative MyoD positive fraction
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: 'null'
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3j
+    short_anchor: Conversely, the percentage of quiescent
+    sentence_sha256: 17f551a1247e3d76af666031538494fa720c52f92ac7cdc2dcc9028663742910
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: uninjured muscle
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.27
+- claim_id: PMC8149870.c10
+  subject:
+    kind: measured_outcome
+    label: cell clusters per fiber
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3l
+    short_anchor: The number of cell clusters
+    sentence_sha256: 3b2e29a665374111456b8022e5a33b15e3195a4e65b5be1a5f97c3a73cfa5297
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: day three in culture
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.0e-05
+- claim_id: PMC8149870.c11
+  subject:
+    kind: measured_outcome
+    label: myoblasts per cluster
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3m
+    short_anchor: The number of Pax7+MyoD+ myoblast
+    sentence_sha256: da99001634a66e6a2c27f0d1371c9ffd95d27b12799aa9ce3dc6229f7e0ba7a1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+    time:
+      label: day three in culture
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.007
+- claim_id: PMC8149870.c12
+  subject:
+    kind: measured_outcome
+    label: muscle histology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: 'null'
+  context_id: ta
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5a
+    short_anchor: H&E staining did not reveal
+    sentence_sha256: ce4141af9334d2cbc40b0d6b9c937c8470187a031a71aa885cdf7b787a4c2706
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+- claim_id: PMC8149870.c13
+  subject:
+    kind: measured_outcome
+    label: central myonuclei
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: uninjured fibers in both groups
+  direction: absent
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5a
+    short_anchor: H&E staining did not reveal
+    sentence_sha256: ce4141af9334d2cbc40b0d6b9c937c8470187a031a71aa885cdf7b787a4c2706
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8149870.c14
+  subject:
+    kind: protein
+    label: Myh3
+    id: ENSMUSG00000020908
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: uninjured fibers in both groups
+  direction: absent
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5b
+    short_anchor: In addition, immunostaining showed that
+    sentence_sha256: b942a9337dfeade7ee58a7d95395c802e0ef4095ff13176d725ff6e70edc62f5
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8149870.c15
+  subject:
+    kind: measured_outcome
+    label: satellite cell doublets
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: present
+  context_id: ed
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 5d
+    short_anchor: As expected, we found SC
+    sentence_sha256: 81c5fcb35d09378b13e06670578274245d5ddde8acc926e2037ed96cbd1090fa
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8149870.c16
+  subject:
+    kind: protein
+    label: Myod1
+    id: ENSMUSG00000009471
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: Pax7 positive cells after three days in both groups
+  direction: present
+  context_id: ed
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3k
+    short_anchor: Additionally, all Pax7+ cells expressed
+    sentence_sha256: 26217440e9e4975fbef9c642bed7d7be2b1dfef2adcd34a2c0df55420501d0fa
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8149870.c17
+  subject:
+    kind: measured_outcome
+    label: Pax7 positive cell count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: aged
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 8b-d
+    short_anchor: Cre+ muscles had 1.8-fold more
+    sentence_sha256: 20c5ea441f47c6e46a3720f5e1261656c06440e839c3eeda5657de459cd97389
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+  reported_stats:
+    fold_change: 1.8
+- claim_id: PMC8149870.c18
+  subject:
+    kind: measured_outcome
+    label: activated satellite cell count
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: aged
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 8b-d
+    short_anchor: Cre+ muscles had 1.8-fold more
+    sentence_sha256: 20c5ea441f47c6e46a3720f5e1261656c06440e839c3eeda5657de459cd97389
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+  reported_stats:
+    fold_change: 2.8
+- claim_id: PMC8149870.c19
+  subject:
+    kind: measured_outcome
+    label: proliferating satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: aged
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 8e-f
+    short_anchor: Co-staining of BrdU and Pax7
+    sentence_sha256: bedc81911532c76bc652594208f76ef9fc8bb5e0dab104e164d1a567ec36aa49
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+  reported_stats:
+    fold_change: 3
+- claim_id: PMC8149870.c20
+  subject:
+    kind: measured_outcome
+    label: activated satellite cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: increase
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9b-c
+    short_anchor: We found that the percentage
+    sentence_sha256: 444bd40b8535bbabf0d0cd0c41551edb74169643706e14e3d71b4a3cbbd50696
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls
+  reported_stats:
+    fold_change: 1.7
+- claim_id: PMC8149870.c21
+  subject:
+    kind: measured_outcome
+    label: Pax7 positive cell count
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: induced four-factor group
+  direction: 'null'
+  context_id: old
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure 9b,d
+    short_anchor: We did not observe a
+    sentence_sha256: 2b0d5e5069908916e3dd6b84022d17c538634657bcff4af7be44fa30dd1a6974
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: corresponding controls

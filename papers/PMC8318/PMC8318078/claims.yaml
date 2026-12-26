@@ -1,0 +1,464 @@
+schema_version: '0.4'
+paper_id: PMC8318078
+claims:
+- claim_id: PMC8318078.c01
+  subject:
+    kind: measured_outcome
+    label: Cck-positive clusters
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: neuron
+    id: CL:0000540
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    sentence_sha256: 2622b2927bcaea579b2fc6a5b9f860a0994b5515f4e6d4bb66265ef6e6af1adc
+    short_anchor: 1682 cells belong
+  significance: not_tested
+  notes: 1,682 cells in Cck-positive clusters. The Tbx21-rich cluster comprised 101 cells.
+- claim_id: PMC8318078.c02
+  subject:
+    kind: measured_outcome
+    label: partial overlap of Cck and Slc17a7 expression
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: neuron
+    id: CL:0000540
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    sentence_sha256: ed2fb33f75443df1b3d6f4073c5ef50768ebaeb9a2b5664ac97aacb2bc23d2b8
+    short_anchor: did not overlap
+  significance: not_tested
+  notes: A small Cck-positive population fell outside the Slc17a7-positive cluster.
+- claim_id: PMC8318078.c03
+  subject:
+    kind: measured_outcome
+    label: Cck expression
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: decrease
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 39a3eefbdb8b7e0601fc6b4b1c65a52293d356214d063cda4b06e85bfdf48d1d
+    short_anchor: lowest Cck expression level
+  comparison:
+    type: two_group
+    comparator:
+      label: other Tbx21-rich subclusters
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Putative mitral cells defined in part by low Cck levels.
+- claim_id: PMC8318078.c04
+  subject:
+    kind: measured_outcome
+    label: Myh8 transcript abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 765269a0471c2f48383dbd170622abd5db64e99f691de97dff4164571f9ddc56
+    short_anchor: significantly enriched in MCs
+  comparison:
+    type: two_group
+    comparator:
+      label: putative tufted cell clusters
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.57e-09
+  notes: Inferred cell classes. Table 2 reports the Benjamini–Hochberg adjusted p value.
+- claim_id: PMC8318078.c05
+  subject:
+    kind: measured_outcome
+    label: Fxyd7 transcript abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 765269a0471c2f48383dbd170622abd5db64e99f691de97dff4164571f9ddc56
+    short_anchor: significantly enriched in MCs
+  comparison:
+    type: two_group
+    comparator:
+      label: putative tufted cell clusters
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.41e-05
+  notes: Inferred cell classes. Table 2 reports the Benjamini–Hochberg adjusted p value.
+- claim_id: PMC8318078.c06
+  subject:
+    kind: measured_outcome
+    label: Ebf1 transcript abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 765269a0471c2f48383dbd170622abd5db64e99f691de97dff4164571f9ddc56
+    short_anchor: significantly enriched in MCs
+  comparison:
+    type: two_group
+    comparator:
+      label: putative tufted cell clusters
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.55e-05
+  notes: Inferred cell classes. Table 2 reports the Benjamini–Hochberg adjusted p value.
+- claim_id: PMC8318078.c07
+  subject:
+    kind: measured_outcome
+    label: Calb2 transcript abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 765269a0471c2f48383dbd170622abd5db64e99f691de97dff4164571f9ddc56
+    short_anchor: significantly enriched in MCs
+  comparison:
+    type: two_group
+    comparator:
+      label: putative tufted cell clusters
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.55e-05
+  notes: Inferred cell classes. Table 2 reports the Benjamini–Hochberg adjusted p value.
+- claim_id: PMC8318078.c08
+  subject:
+    kind: measured_outcome
+    label: Snca transcript abundance
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: increase
+  context_id: cells
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 765269a0471c2f48383dbd170622abd5db64e99f691de97dff4164571f9ddc56
+    short_anchor: significantly enriched in MCs
+  comparison:
+    type: two_group
+    comparator:
+      label: putative tufted cell clusters
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 1.55e-05
+  notes: Inferred cell classes. Table 2 reports the Benjamini–Hochberg adjusted p value.
+- claim_id: PMC8318078.c09
+  subject:
+    kind: measured_outcome
+    label: low-level Myh8 expression outside the principal clusters
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: neuron
+    id: CL:0000540
+  direction: present
+  context_id: cells
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: 7a5523735af1898b88007622d10834fc39d40a050a0726a4aac1c51498cb4064
+    short_anchor: low levels of Myh8 expression
+  significance: not_tested
+- claim_id: PMC8318078.c10
+  subject:
+    kind: measured_outcome
+    label: Fxyd7 RNA distribution
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 5eda11677a62c8c95d623d5e3661b079bff7b1c18b791e515640a0dd86df82ab
+    short_anchor: deep in the granule cell layer
+  significance: not_tested
+  notes: Apparent in deep granule layer cells and superficial cells.
+- claim_id: PMC8318078.c11
+  subject:
+    kind: measured_outcome
+    label: Snca RNA distribution
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 8a6ed9dd31ce6cf864bdb4893fa3d78f61c92d8f9095b5f87c6933acdb593d68
+    short_anchor: some superficially located neurons
+  significance: not_tested
+  notes: Visible in a subset of superficial neurons.
+- claim_id: PMC8318078.c12
+  subject:
+    kind: measured_outcome
+    label: Ebf1 RNA distribution
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 71dc6393d016019ef63113ffde6ab8ff97d014552d7ff28628ca2804a6f7f404
+    short_anchor: hardly detectable in the OB
+  significance: not_tested
+  notes: Barely detectable in the olfactory bulb.
+- claim_id: PMC8318078.c13
+  subject:
+    kind: measured_outcome
+    label: Calb2 RNA distribution
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: olfactory bulb
+    id: UBERON:0002264
+  direction: present
+  context_id: atlas
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 8acc2c52c1664f2e2802f1cc56e118005857134a1e70fda00b55a730602c207a
+    short_anchor: Dense Calb2 hybridization signal
+  significance: not_tested
+  notes: Dense signal in glomerular, external plexiform, mitral and granule cell layers.
+- claim_id: PMC8318078.c14
+  subject:
+    kind: measured_outcome
+    label: fraction of excitatory odor responses
+  predicate: differs_between
+  object:
+    kind: cell_type
+    label: tufted cell
+  direction: increase
+  context_id: olf
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10C
+    sentence_sha256: 4d66054040cb16588ca83816643e3d71ed84b4a4d14cfa7ccfdb6d3dfd4524f4
+    short_anchor: odors excited TCs more
+  comparison:
+    type: two_group
+    comparator:
+      label: mitral cells
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive prevalence only.
+- claim_id: PMC8318078.c15
+  subject:
+    kind: measured_outcome
+    label: distribution of odor response amplitudes
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: neuronal population
+  direction: 'null'
+  context_id: olf
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 10D
+    sentence_sha256: 3debd6613b021c3ec171da647ee5cc5af3dd2a8313eab3e036d43f0990f41928
+    short_anchor: Overall distributions are not significantly different
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.56
+  notes: Overall distribution comparison as reported in the legend.
+- claim_id: PMC8318078.c16
+  subject:
+    kind: measured_outcome
+    label: odor-evoked fluorescence rise
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: mitral cell
+    id: CL:1001502
+  direction: present
+  context_id: odor
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 8f2e2fe1b3c65db66eb6b04ca1536549e98ea88dad5609392d0b5625da2503b2
+    short_anchor: a fraction of cell-odor pairs
+  significance: not_tested
+  notes: Reported in 22.2% of 270 cell-odor pairs from 45 cells in the text. Panel F lists 228 pairs from 38 cells. Denominators differ.
+- claim_id: PMC8318078.c17
+  subject:
+    kind: measured_outcome
+    label: detectable response in most mitral cells
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: odor presentation
+  direction: 'null'
+  context_id: odor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 10G
+    sentence_sha256: d1c62b447b2cc75ca1814107de28fe93c8f62c8a2408e9fce319ceed3e79a94b
+    short_anchor: majority of cells
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-odor baseline
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: A majority had no detected response to any of the six odors.

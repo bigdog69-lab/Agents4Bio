@@ -1,0 +1,280 @@
+schema_version: '0.4'
+paper_id: PMC8149870
+models:
+- model_id: four
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: overexpression
+    entity:
+      kind: gene
+      label: Pou5f1
+      id: ENSMUSG00000024406
+  - action: overexpression
+    entity:
+      kind: gene
+      label: Sox2
+      id: ENSMUSG00000074637
+  - action: overexpression
+    entity:
+      kind: gene
+      label: Klf4
+      id: ENSMUSG00000003032
+  - action: overexpression
+    entity:
+      kind: gene
+      label: Myc
+      id: ENSMUSG00000022346
+  delivery:
+    mode: germline
+  models_disease: []
+contexts:
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 weeks to 4 months
+  model_id: four
+  strain_or_population: young myofiber cohort
+- context_id: ed
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 6 weeks to 4 months
+  model_id: four
+  strain_or_population: single myofiber cohort
+- context_id: aged
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 15 months
+  model_id: four
+  strain_or_population: older myofiber cohort
+- context_id: old
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: mixed
+  age_or_stage: 12 to 15 months
+  model_id: four
+  strain_or_population: older whole-animal cohort
+experiments:
+- experiment_id: e01
+  locator: Figure 3c
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e02
+  locator: Figure 3e
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e03
+  locator: Figure 3f
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e04
+  locator: Figure 3f
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e05
+  locator: Figure 3f
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: 5 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e06
+  locator: Figure 3i
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: 35 versus 31 fibers
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e07
+  locator: Figure 3j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6 versus 4 muscles
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e08
+  locator: Figure 3j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6 versus 4 muscles
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e09
+  locator: Figure 3j
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: 6 versus 4 muscles
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e10
+  locator: Figure 3l
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: 30 versus 28 fibers
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e11
+  locator: Figure 3m
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: 128 versus 76 cell clusters
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e12
+  locator: Supplementary Figure 5a
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Supplementary Figure 5a
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Supplementary Figure 5b
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figure 5d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 3k
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ed
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: 41467_2021_23353_MOESM4_ESM.xlsx
+- experiment_id: e17
+  locator: Supplementary Figure 8b-d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: aged
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Supplementary Figure 8b-d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: aged
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Supplementary Figure 8e-f
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: aged
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Supplementary Figure 9b-c
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: old
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Supplementary Figure 9b,d
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: old
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,688 @@
+schema_version: '0.4'
+paper_id: PMC9218507
+claims:
+- claim_id: PMC9218507.c01
+  subject:
+    kind: measured_outcome
+    label: OMP-positive cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: decrease
+  context_id: epithelium
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    sentence_sha256: 3d81174295475ace7c86283e7c09d320827fd84b62678f9f03a6fd56495679d9
+    short_anchor: almost all mOSNs
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9218507.c02
+  subject:
+    kind: measured_outcome
+    label: olfactory epithelium thickness
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: decrease
+  context_id: epithelium
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    sentence_sha256: 3d81174295475ace7c86283e7c09d320827fd84b62678f9f03a6fd56495679d9
+    short_anchor: almost all mOSNs
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Significance reported in prose. Panel A is representative.
+- claim_id: PMC9218507.c03
+  subject:
+    kind: measured_outcome
+    label: citral sniffing relative to water
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: decrease
+  context_id: epithelium
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 42e726dfdb8b6a5c0c78868e644df1dcea45d0acc32a009546af72a790b7db48
+    short_anchor: unable to detect citral
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9218507.c04
+  subject:
+    kind: measured_outcome
+    label: propyl propionate sniffing relative to water
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: decrease
+  context_id: epithelium
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    sentence_sha256: 42e726dfdb8b6a5c0c78868e644df1dcea45d0acc32a009546af72a790b7db48
+    short_anchor: unable to detect citral
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9218507.c05
+  subject:
+    kind: measured_outcome
+    label: main olfactory bulb mitral layer c-Fos-positive cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: decrease
+  context_id: bulb
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 18b3d49c541654e5becfe46c27b4fa462a0a6a6312754fc72654e3098bbf03bc
+    short_anchor: number of c-Fos+ cells
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 3
+    p_value:
+      value: 0.001
+      relation: below
+- claim_id: PMC9218507.c06
+  subject:
+    kind: measured_outcome
+    label: accessory olfactory bulb mitral layer c-Fos-positive cell density
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: 'null'
+  context_id: bulb
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    sentence_sha256: 18b3d49c541654e5becfe46c27b4fa462a0a6a6312754fc72654e3098bbf03bc
+    short_anchor: number of c-Fos+ cells
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c07
+  subject:
+    kind: measured_outcome
+    label: main olfactory bulb granular layer c-Fos-positive cell density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: decrease
+  context_id: bulb
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1H
+    sentence_sha256: 18b3d49c541654e5becfe46c27b4fa462a0a6a6312754fc72654e3098bbf03bc
+    short_anchor: number of c-Fos+ cells
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 4
+    p_value:
+      value: 0.0001
+      relation: below
+- claim_id: PMC9218507.c08
+  subject:
+    kind: measured_outcome
+    label: accessory olfactory bulb granular layer c-Fos-positive cell density
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: main olfactory epithelial injury
+  direction: 'null'
+  context_id: bulb
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1J
+    sentence_sha256: 18b3d49c541654e5becfe46c27b4fa462a0a6a6312754fc72654e3098bbf03bc
+    short_anchor: number of c-Fos+ cells
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c09
+  subject:
+    kind: measured_outcome
+    label: OMP-positive cell count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced epithelial AC3
+  direction: 'null'
+  context_id: sensory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 120899add7be69aa78eda5b9ee3720f572f9fb1a4304e50ba23dda93125ffc4d
+    short_anchor: OMP+ and Tuj1+ cells
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+- claim_id: PMC9218507.c10
+  subject:
+    kind: measured_outcome
+    label: Tuj1-positive cell count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced epithelial AC3
+  direction: 'null'
+  context_id: sensory
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 120899add7be69aa78eda5b9ee3720f572f9fb1a4304e50ba23dda93125ffc4d
+    short_anchor: OMP+ and Tuj1+ cells
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+- claim_id: PMC9218507.c11
+  subject:
+    kind: measured_outcome
+    label: main olfactory bulb c-Fos-positive cell count
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced epithelial AC3
+  direction: decrease
+  context_id: bulb
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b81dd318a82c90cb9896c1d750d0c646f2f9441f0b86f9a2e97746b23601dcb3
+    short_anchor: but no difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+- claim_id: PMC9218507.c12
+  subject:
+    kind: measured_outcome
+    label: accessory olfactory bulb c-Fos-positive cell count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced epithelial AC3
+  direction: 'null'
+  context_id: bulb
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: b81dd318a82c90cb9896c1d750d0c646f2f9441f0b86f9a2e97746b23601dcb3
+    short_anchor: but no difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+- claim_id: PMC9218507.c13
+  subject:
+    kind: measured_outcome
+    label: spontaneous locomotor activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced epithelial AC3
+  direction: 'null'
+  context_id: whole
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: cf4b49172aabc4e1f7799a9b7335267538f32bd012e6190ff73f6cfb60fd8ed6
+    short_anchor: spontaneous locomotor activity
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c14
+  subject:
+    kind: measured_outcome
+    label: spontaneous locomotor activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: 'null'
+  context_id: whole
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: d692416666356317b82665b0b76a5916a7eb0edc3004c62d6c9c26e17cc6ba48
+    short_anchor: indistinguishable from that of the control
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c15
+  subject:
+    kind: measured_outcome
+    label: spontaneous locomotor activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced anterior olfactory nucleus AC3
+  direction: 'null'
+  context_id: whole
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 52aa65c094316ad76cc978099a1458233e32998c2bef8e6a28eda3816b37d2a0
+    short_anchor: spontaneous locomotor activity
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c16
+  subject:
+    kind: measured_outcome
+    label: spontaneous locomotor activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced ventromedial hypothalamic AC3
+  direction: 'null'
+  context_id: whole
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5G
+    sentence_sha256: 96332650de384bb3a94f101b7fe3ebb56cc4da1b6b7614ffab60d59babeca878
+    short_anchor: spontaneous locomotor activity
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c17
+  subject:
+    kind: measured_outcome
+    label: female urine sniffing relative to water
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: 'null'
+  context_id: anterior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 69efc05680b3d02d423a94ee5a51f629220a0b69aa6d9f68e17203536ef8a025
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC9218507.c18
+  subject:
+    kind: measured_outcome
+    label: male urine sniffing relative to water
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: decrease
+  context_id: anterior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 5de10ea8384041a9e92b2bd1128046a7e5fa3ed053811519e62b177b9b32c82c
+    short_anchor: olfactory detection was partially impaired
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9218507.c19
+  subject:
+    kind: measured_outcome
+    label: citral sniffing relative to water
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: decrease
+  context_id: anterior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 5de10ea8384041a9e92b2bd1128046a7e5fa3ed053811519e62b177b9b32c82c
+    short_anchor: olfactory detection was partially impaired
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+- claim_id: PMC9218507.c20
+  subject:
+    kind: measured_outcome
+    label: propyl propionate sniffing relative to water
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: decrease
+  context_id: anterior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: 5de10ea8384041a9e92b2bd1128046a7e5fa3ed053811519e62b177b9b32c82c
+    short_anchor: olfactory detection was partially impaired
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC9218507.c21
+  subject:
+    kind: measured_outcome
+    label: AC3-positive cell count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: 'null'
+  context_id: epithelium
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 308f223c83f43f01f6a325e51180b37cd5cca347df571c27854760f494961a5e
+    short_anchor: staining results revealed no difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+- claim_id: PMC9218507.c22
+  subject:
+    kind: measured_outcome
+    label: OMP-positive cell count
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: 'null'
+  context_id: epithelium
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 308f223c83f43f01f6a325e51180b37cd5cca347df571c27854760f494961a5e
+    short_anchor: staining results revealed no difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+- claim_id: PMC9218507.c23
+  subject:
+    kind: measured_outcome
+    label: olfactory epithelium thickness
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: anterior olfactory nucleus injury
+  direction: 'null'
+  context_id: epithelium
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 308f223c83f43f01f6a325e51180b37cd5cca347df571c27854760f494961a5e
+    short_anchor: staining results revealed no difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+- claim_id: PMC9218507.c24
+  subject:
+    kind: measured_outcome
+    label: odorant habituation and dishabituation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced anterior olfactory nucleus AC3
+  direction: 'null'
+  context_id: anterior
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 8e2acdbcc64fd338074d666782b5bc54b58df460629e8dfe22710019db29fdf2
+    short_anchor: exhibited no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: matched control mice
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No reported differences in the panel of four odors.
