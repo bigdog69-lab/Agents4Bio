@@ -1,0 +1,98 @@
+schema_version: '0.4'
+paper_id: PMC6423967
+models: []
+contexts:
+- context_id: host
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: six months
+- context_id: mur
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: zone of skin
+    id: UBERON:0000014
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: postnatal
+  strain_or_population: mouse skin
+- context_id: hum
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: zone of skin
+    id: UBERON:0000014
+  cell_type: []
+  model_system: human_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: postnatal
+  strain_or_population: human skin in mouse hosts
+  host_taxon: NCBITaxon:10090
+experiments:
+- experiment_id: e01
+  locator: Figure 2C
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: mur
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Supplementary Figure 2B–C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: mur
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Supplementary Figure 2B–C
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: mur
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4F
+  assay: OBI:0003855
+  design: cross_sectional
+  context_id: hum
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Supplementary Figure 3C–D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: hum
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure 3C–D
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: hum
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Discussion, animal health
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: host
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

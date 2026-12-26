@@ -1,0 +1,253 @@
+schema_version: '0.4'
+paper_id: PMC9664411
+claims:
+- claim_id: PMC9664411.c01
+  subject:
+    kind: measured_outcome
+    label: body weight gain
+    id: EFO:0004566
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated double mutants
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6A
+    short_anchor: No difference in the weight
+    sentence_sha256: 63dca863a1ee4f62c086bf581f61e6a7f31c93b94c2ca1af55ca7a3ffc4d4519
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline double mutants
+- claim_id: PMC9664411.c02
+  subject:
+    kind: measured_outcome
+    label: age at humane endpoint
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated group 1
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: This was not significantly different
+    sentence_sha256: 7efb6ce15e2aa35c64a0f5175ec50c1489c542e5ee47aab7e334981278f95576
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline double mutants
+  reported_stats:
+    approximate: true
+    mean_weeks: 7
+    reference_mean_weeks: 8
+    p_value: 0.7857
+  notes: Cohort order follows the two treated bars in Figure 6B.
+- claim_id: PMC9664411.c03
+  subject:
+    kind: measured_outcome
+    label: age at humane endpoint
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated group 2
+  direction: 'null'
+  context_id: co
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    short_anchor: This was not significantly different
+    sentence_sha256: 7efb6ce15e2aa35c64a0f5175ec50c1489c542e5ee47aab7e334981278f95576
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline double mutants
+  reported_stats:
+    approximate: true
+    mean_weeks: 8
+    reference_mean_weeks: 8
+    p_value:
+      relation: above
+      value: 0.9999
+  notes: Cohort order follows the two treated bars in Figure 6B.
+- claim_id: PMC9664411.c04
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated double mutants
+  direction: absent
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    short_anchor: Untreated WT, untreated dKO, and
+    sentence_sha256: 630e45202ac25feb170680a30c472af72ded5f4a22d9b6e128fd8c60e6a10d37
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9664411.c05
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: present
+  context_id: wt
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    short_anchor: Untreated WT, untreated dKO, and
+    sentence_sha256: 630e45202ac25feb170680a30c472af72ded5f4a22d9b6e128fd8c60e6a10d37
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9664411.c06
+  subject:
+    kind: measured_outcome
+    label: interrupted sarcolemmal dystrophin pattern
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated double mutants
+  direction: present
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 7
+    short_anchor: Such a patchy dystrophin distribution
+    sentence_sha256: 374b79d5f8a3aa4203c2b45c0ef6416698d83e2f11d90d2fc20976c93284f595
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Adjacent positive and negative segments occurred within individual fibers.
+- claim_id: PMC9664411.c07
+  subject:
+    kind: measured_outcome
+    label: low overall beta-dystroglycan signal
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated double mutants
+  direction: present
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4
+    short_anchor: β-dystroglycan (DAG1) was expressed at
+    sentence_sha256: 57cd8a211a146e6bdf34a62cc7d94b8ca27507051bd52da0a1582156d8eb343b
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9664411.c08
+  subject:
+    kind: measured_outcome
+    label: strong focal beta-dystroglycan staining
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: dystrophin-positive sarcolemmal regions
+  direction: present
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4
+    short_anchor: However, regions of intense staining
+    sentence_sha256: c418202aa1c5ee053f6f6776ae17f23f7c69c9cc0b3620ce5c66c3e371756209
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9664411.c09
+  subject:
+    kind: measured_outcome
+    label: patchy alpha-dystrobrevin staining
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated double mutants
+  direction: present
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S5
+    short_anchor: The additional DAPC factors, DTNA
+    sentence_sha256: 50e6e37f5824c19c695b4ea5792fad9b009fd6d28881c9eb1e94016495c74cfa
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9664411.c10
+  subject:
+    kind: measured_outcome
+    label: patchy neuronal nitric oxide synthase staining
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: treated double mutants
+  direction: present
+  context_id: ta
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6
+    short_anchor: The additional DAPC factors, DTNA
+    sentence_sha256: 50e6e37f5824c19c695b4ea5792fad9b009fd6d28881c9eb1e94016495c74cfa
+  significance: not_tested
+  claim_type: qualitative_result

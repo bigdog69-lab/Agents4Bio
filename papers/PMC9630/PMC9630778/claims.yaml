@@ -1,0 +1,423 @@
+schema_version: '0.4'
+paper_id: PMC9630778
+claims:
+- claim_id: PMC9630778.c01
+  subject:
+    kind: measured_outcome
+    label: cholesterol distribution across plasma fractions
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: hemizygous LPA mice
+  direction: 'null'
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Cholesterol was distributed as expected
+    sentence_sha256: 27ef668a65e632958b65e268cb12a0337f84a16244aeecd6e1724d62a8ba84ec
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: LPA-negative Ldlr-null mice
+- claim_id: PMC9630778.c02
+  subject:
+    kind: measured_outcome
+    label: apolipoprotein(a)
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: VLDL-sized particles
+  direction: present
+  context_id: male
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Interestingly, apo(a) was found only
+    sentence_sha256: e560890bd2e5b8f1217135902d8581c3320f2c45389f21d79d7657ed3b3390ca
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9630778.c03
+  subject:
+    kind: measured_outcome
+    label: apolipoprotein(a)
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: IDL and LDL-sized particles
+  direction: present
+  context_id: male
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Interestingly, apo(a) was found only
+    sentence_sha256: e560890bd2e5b8f1217135902d8581c3320f2c45389f21d79d7657ed3b3390ca
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9630778.c04
+  subject:
+    kind: measured_outcome
+    label: apolipoprotein(a)
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: HDL-sized particles
+  direction: absent
+  context_id: male
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Interestingly, apo(a) was found only
+    sentence_sha256: e560890bd2e5b8f1217135902d8581c3320f2c45389f21d79d7657ed3b3390ca
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9630778.c05
+  subject:
+    kind: measured_outcome
+    label: apolipoprotein(a)
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: lipoprotein-free fractions
+  direction: absent
+  context_id: male
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Interestingly, apo(a) was found only
+    sentence_sha256: e560890bd2e5b8f1217135902d8581c3320f2c45389f21d79d7657ed3b3390ca
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9630778.c06
+  subject:
+    kind: measured_outcome
+    label: plasma apolipoprotein(a) concentration
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: male mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    short_anchor: We also observed that apo(a)
+    sentence_sha256: 42e739b5d911d6bfe59ecacf7d8179b3497da6b4a08ee64c433e4186ca9b2d47
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: female mice
+    time:
+      label: baseline
+  reported_stats:
+    approximate: true
+    fold_difference: 2
+- claim_id: PMC9630778.c07
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: There were no significant differences
+    sentence_sha256: b1c89505d391b34c770aaddd4a22365c5bcf723b5363f61c172e1a75fc322165
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+    time:
+      label: through 12 weeks of age
+- claim_id: PMC9630778.c08
+  subject:
+    kind: measured_outcome
+    label: liver to body weight ratio
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Liver to body weight ratios
+    sentence_sha256: d71e9cad46f79efef29a600162dabf9b1cdcfa63d54c3724b03dacb0ef3e067a
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC9630778.c09
+  subject:
+    kind: measured_outcome
+    label: fasting plasma cholesterol
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Cholesterol levels also remained unchanged
+    sentence_sha256: aee4cb8455b62d62d56eaf6ff0bf2f220289e0dc356231a3cce6e098a0d4b5f1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+- claim_id: PMC9630778.c10
+  subject:
+    kind: measured_outcome
+    label: body weight
+    id: EFO:0004338
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    short_anchor: There were no significant differences
+    sentence_sha256: b1c89505d391b34c770aaddd4a22365c5bcf723b5363f61c172e1a75fc322165
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+    time:
+      label: through 12 weeks of age
+- claim_id: PMC9630778.c11
+  subject:
+    kind: measured_outcome
+    label: liver to body weight ratio
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    short_anchor: Liver to body weight ratios
+    sentence_sha256: d71e9cad46f79efef29a600162dabf9b1cdcfa63d54c3724b03dacb0ef3e067a
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+- claim_id: PMC9630778.c12
+  subject:
+    kind: measured_outcome
+    label: fasting plasma cholesterol
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    short_anchor: Cholesterol levels also remained unchanged
+    sentence_sha256: aee4cb8455b62d62d56eaf6ff0bf2f220289e0dc356231a3cce6e098a0d4b5f1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+- claim_id: PMC9630778.c13
+  subject:
+    kind: measured_outcome
+    label: fraction of proliferating cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3
+    short_anchor: Liver histology for proliferation (Ki-67)
+    sentence_sha256: 78552c49ce394884e5d3cede57af0c5c80c9e9590d852ba170eeb12667c44435
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+- claim_id: PMC9630778.c14
+  subject:
+    kind: measured_outcome
+    label: fraction of dying cells
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S3
+    short_anchor: Liver histology for proliferation (Ki-67)
+    sentence_sha256: 78552c49ce394884e5d3cede57af0c5c80c9e9590d852ba170eeb12667c44435
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+- claim_id: PMC9630778.c15
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4
+    short_anchor: Alanine transaminase (ALT) and aspartate
+    sentence_sha256: fc9e63aede2ab57bb006007e0f4f23ec7696ead8202ba5fca0298878d80c6985
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+  notes: Within the normal range throughout follow-up.
+- claim_id: PMC9630778.c16
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S4
+    short_anchor: Alanine transaminase (ALT) and aspartate
+    sentence_sha256: fc9e63aede2ab57bb006007e0f4f23ec7696ead8202ba5fca0298878d80c6985
+  significance: not_significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control group
+  notes: Within the normal range throughout follow-up.

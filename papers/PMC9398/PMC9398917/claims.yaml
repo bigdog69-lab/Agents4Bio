@@ -1,0 +1,728 @@
+schema_version: '0.4'
+paper_id: PMC9398917
+claims:
+- claim_id: PMC9398917.c01
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: h51KI muscle membranes
+  direction: present
+  context_id: ref
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2C
+    short_anchor: Similar to wild-type (WT) mice,
+    sentence_sha256: 4a7cb6a5302d39ec155e2a95ebd2800c43557c5d1895a41992ff5b3ca94f100c
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9398917.c02
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: h51KI reference mice
+  direction: 'null'
+  context_id: ref
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S2D–E
+    short_anchor: Similar to wild-type (WT) mice,
+    sentence_sha256: 4a7cb6a5302d39ec155e2a95ebd2800c43557c5d1895a41992ff5b3ca94f100c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+- claim_id: PMC9398917.c03
+  subject:
+    kind: measured_outcome
+    label: myofibers with central nuclei
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated dystrophic mice
+  direction: present
+  context_id: tri
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    short_anchor: Note centralized nuclei in Δ50;h51KI
+    sentence_sha256: 2b583ed515c1d444e88526783837580b066a34b1f3091056f47677074c5479f1
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9398917.c04
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: dystrophic triceps membranes
+  direction: absent
+  context_id: tri
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Absence of dystrophin in muscle
+    sentence_sha256: e379cf792456deef9a53f639e6b6df8aeecbbcdc989ed7536c9743be1e1c767f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9398917.c05
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: dystrophic triceps
+  direction: absent
+  context_id: tri
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: (F) Western blot shows complete
+    sentence_sha256: 15a6d040e35580429154e4f98c2fda930fab26f128f73367967cde732f3ab1c1
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9398917.c06
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: localizes_to
+  object:
+    kind: phenotype
+    label: dystrophic heart membranes
+  direction: absent
+  context_id: ht
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: Absence of dystrophin in muscle
+    sentence_sha256: e379cf792456deef9a53f639e6b6df8aeecbbcdc989ed7536c9743be1e1c767f
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9398917.c07
+  subject:
+    kind: protein
+    label: Dmd
+    id: ENSMUSG00000045103
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: dystrophic heart
+  direction: absent
+  context_id: ht
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    short_anchor: (F) Western blot shows complete
+    sentence_sha256: 15a6d040e35580429154e4f98c2fda930fab26f128f73367967cde732f3ab1c1
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC9398917.c08
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated dystrophic mice
+  direction: increase
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1G
+    short_anchor: The serum CK level in
+    sentence_sha256: 543ae8461ba857a2595b4dbad9805da6ab4fc7d78b9053929f0c404b5fefe456
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    fold_change: 34
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9398917.c09
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: increase
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: Compared with h51KI control mice,
+    sentence_sha256: 466100f1a779c3e1a32feb5098713b6cf966a7d9a19ccc8aa470588b2ee15e8d
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    fold_change: 33.4
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9398917.c10
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: increase
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In contrast, the serum CK
+    sentence_sha256: dcc51c8885dd0c9d54ce9edcd71336e392a5cb94527559a62985f9d382a2eccb
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    fold_change: 3.2
+  notes: Residual elevation. No statistical comparison to reference is marked.
+- claim_id: PMC9398917.c11
+  subject:
+    kind: measured_outcome
+    label: serum creatine kinase activity
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: decrease
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: In contrast, the serum CK
+    sentence_sha256: dcc51c8885dd0c9d54ce9edcd71336e392a5cb94527559a62985f9d382a2eccb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC9398917.c12
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force relative to body weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: decrease
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: The grip strength of Δ50;h51KI
+    sentence_sha256: 002dc38a6c7c317de6abf614ed22ea43cc465cf96d46b5725df2173021148eba
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    percent_reduction: 45
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+- claim_id: PMC9398917.c13
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force relative to body weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: decrease
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In contrast, the grip strength
+    sentence_sha256: 4282d83c32b18d26da2d271e3b2efa03f0d5f1ea7093689ae7185dafcee5b97f
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    percent_reduction: 11
+- claim_id: PMC9398917.c14
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force relative to body weight
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: increase
+  context_id: whole
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: In contrast, the grip strength
+    sentence_sha256: 4282d83c32b18d26da2d271e3b2efa03f0d5f1ea7093689ae7185dafcee5b97f
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC9398917.c15
+  subject:
+    kind: measured_outcome
+    label: necrotic tissue
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6–7
+    short_anchor: In the saline-treated control group,
+    sentence_sha256: e66470f496c6b1b863c7ee31b9a90a04c2a671c41c516585010d351ceb4fe1c0
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: Tibialis anterior, triceps and diaphragm.
+- claim_id: PMC9398917.c16
+  subject:
+    kind: measured_outcome
+    label: myofibers with central nuclei
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S8
+    short_anchor: The percentage of regenerating myofibers
+    sentence_sha256: a1b0b2150565caacb1ef5f70e3fd4798d71617c622bdcf0b1cc99587534a6341
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    minimum_percent: 26
+    maximum_percent: 45
+  notes: Range across muscle groups.
+- claim_id: PMC9398917.c17
+  subject:
+    kind: measured_outcome
+    label: myofibers with central nuclei
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: decrease
+  context_id: sk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S8
+    short_anchor: After systemic CRISPR-SpCas9-VRQR gene editing,
+    sentence_sha256: ca90593cdf33737b1eab75280895ef01d4d8f9a099688fe18a2964054e7f1137
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+- claim_id: PMC9398917.c18
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: decrease
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: In the cohort administered saline,
+    sentence_sha256: 97336c3bd9e82caac3ed6f01cdb75408b7a295ab0af1e03ccbae27e8c1c4f2b4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    percent_reduction: 58
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.005
+- claim_id: PMC9398917.c19
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: increase
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: After systemic CRISPR-SpCas9-VRQR gene editing,
+    sentence_sha256: febfee2c1834c829537d8039d09a26460bc778ddfd32d6083c383b255bb43ff4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+  reported_stats:
+    percent_increase: 82
+    stars: 3
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.001
+- claim_id: PMC9398917.c20
+  subject:
+    kind: measured_outcome
+    label: maximal tetanic force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: decrease
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: A similar pattern was seen
+    sentence_sha256: 4e0378769dcf8eba369bd439952fc1030a88235e5112f7a411966ab50d42befc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  notes: Single representative trace for each cohort. No group test presented for this panel.
+- claim_id: PMC9398917.c21
+  subject:
+    kind: measured_outcome
+    label: maximal tetanic force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: increase
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: A similar pattern was seen
+    sentence_sha256: 4e0378769dcf8eba369bd439952fc1030a88235e5112f7a411966ab50d42befc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+  notes: Single representative trace for each cohort. No group test presented for this panel.
+- claim_id: PMC9398917.c22
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: decrease
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: In the cohort administered saline,
+    sentence_sha256: 97336c3bd9e82caac3ed6f01cdb75408b7a295ab0af1e03ccbae27e8c1c4f2b4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  reported_stats:
+    percent_reduction: 43
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.005
+- claim_id: PMC9398917.c23
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: After systemic CRISPR-SpCas9-VRQR gene editing,
+    sentence_sha256: febfee2c1834c829537d8039d09a26460bc778ddfd32d6083c383b255bb43ff4
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+  reported_stats:
+    percent_increase: 47
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC9398917.c24
+  subject:
+    kind: measured_outcome
+    label: maximal tetanic force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: saline dystrophic mice
+  direction: decrease
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: A similar pattern was seen
+    sentence_sha256: 4e0378769dcf8eba369bd439952fc1030a88235e5112f7a411966ab50d42befc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: h51KI reference mice
+  notes: Single representative trace for each cohort. No group test presented for this panel.
+- claim_id: PMC9398917.c25
+  subject:
+    kind: measured_outcome
+    label: maximal tetanic force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated dystrophic mice
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: A similar pattern was seen
+    sentence_sha256: 4e0378769dcf8eba369bd439952fc1030a88235e5112f7a411966ab50d42befc
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: saline dystrophic mice
+  notes: Single representative trace for each cohort. No group test presented for this panel.
+- claim_id: PMC9398917.c26
+  subject:
+    kind: measured_outcome
+    label: muscle contraction
+    id: GO:0006936
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: degree of muscle degeneration
+  direction: decrease
+  context_id: sk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figures S9–10
+    short_anchor: Improvement of muscle contraction in
+    sentence_sha256: e8c095b4c22b2d24ce59a3b0f3bb68ddbb6d6568c081103745d039871f817776
+  significance: not_reported
+  claim_type: qualitative_result
+  notes: The Results report corresponding changes across soleus and extensor digitorum longus without a coefficient.
+  comparison:
+    type: continuous

@@ -1,0 +1,184 @@
+schema_version: '0.4'
+paper_id: PMC8809250
+claims:
+- claim_id: PMC8809250.c01
+  subject:
+    kind: measured_outcome
+    label: scotopic a-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated rd12 mice
+  direction: decrease
+  context_id: erg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: 8e-LV, ABE8e-NG-LV; 8e-eVLP, v4 ABE8e-NG-eVLP.(E)
+    sentence_sha256: 2af7df30a660eb4fcfecdff193f9ff3feef6d9f71a3a6303288c54ae2748fbe0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Untreated genotype contrast only. Same reference groups also appear in 7H.
+- claim_id: PMC8809250.c02
+  subject:
+    kind: measured_outcome
+    label: scotopic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated rd12 mice
+  direction: decrease
+  context_id: erg
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7E
+    short_anchor: 8e-LV, ABE8e-NG-LV; 8e-eVLP, v4 ABE8e-NG-eVLP.(E)
+    sentence_sha256: 2af7df30a660eb4fcfecdff193f9ff3feef6d9f71a3a6303288c54ae2748fbe0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  notes: Untreated genotype contrast only. Same reference groups also appear in 7H.
+- claim_id: PMC8809250.c03
+  subject:
+    kind: protein
+    label: Rpe65
+    id: ENSMUSG00000028174
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: untreated rd12 mice
+  direction: absent
+  context_id: rpe
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7I
+    short_anchor: p values were calculated using
+    sentence_sha256: 60b50e3a5adb7bff738eb2d6151afc1cbb7f23205ca18334a969a27683632621
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8809250.c04
+  subject:
+    kind: protein
+    label: Rpe65
+    id: ENSMUSG00000028174
+  predicate: expressed_in
+  object:
+    kind: phenotype
+    label: wild-type mice
+  direction: present
+  context_id: wt
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 7I
+    short_anchor: p values were calculated using
+    sentence_sha256: 60b50e3a5adb7bff738eb2d6151afc1cbb7f23205ca18334a969a27683632621
+  significance: not_tested
+  claim_type: qualitative_result
+- claim_id: PMC8809250.c05
+  subject:
+    kind: measured_outcome
+    label: serum ALT activity
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A
+    short_anchor: All mice exhibited AST and
+    sentence_sha256: 128f098bd293664ccf51b16311efcbe56ee4c8cf79a98fbdcb8f5610808e09e5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice
+  notes: Both within normal range. Counts taken from plotted points.
+- claim_id: PMC8809250.c06
+  subject:
+    kind: measured_outcome
+    label: aspartate aminotransferase measurement
+    id: EFO:0004736
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: body
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6A
+    short_anchor: All mice exhibited AST and
+    sentence_sha256: 128f098bd293664ccf51b16311efcbe56ee4c8cf79a98fbdcb8f5610808e09e5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice
+  notes: Both within normal range. Counts taken from plotted points.
+- claim_id: PMC8809250.c07
+  subject:
+    kind: measured_outcome
+    label: liver morphology
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated mice
+  direction: 'null'
+  context_id: liv
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S6B–C
+    short_anchor: Additionally, we performed liver histology
+    sentence_sha256: 23a719b7b1553262699deb9b51e5f97dfe04c08bc1289edceb7c1f258f1acfb1
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated mice

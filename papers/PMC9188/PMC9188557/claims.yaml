@@ -1,0 +1,358 @@
+schema_version: '0.4'
+paper_id: PMC9188557
+claims:
+- claim_id: PMC9188557.c01
+  subject:
+    kind: measured_outcome
+    label: Myofiber count per square millimeter
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelA
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1A
+    quote: mdx mice, the number of myofibers per mm2 and the cross-sectional area mean (CSA) were identical
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+- claim_id: PMC9188557.c02
+  subject:
+    kind: measured_outcome
+    label: Mean myofiber cross-sectional area
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelB
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: mdx mice, the number of myofibers per mm2 and the cross-sectional area mean (CSA) were identical
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+- claim_id: PMC9188557.c03
+  subject:
+    kind: measured_outcome
+    label: Muscle mass
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelC
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: mdx muscles presented a mass superior to wt ones by 39% and 61% respectively
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    threshold_p: 0.001
+    percent_increase: 61
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: The second reported increase corresponds to mdx muscle.
+- claim_id: PMC9188557.c04
+  subject:
+    kind: measured_outcome
+    label: Proportion of fibers with a cross-sectional area of 4000–5000 square micrometers
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelD
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+    quote: Mdx muscles presented also an increase in the number of big fibers representative of dystrophic hypertrophy.
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    threshold_p: 0.05
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: The plus symbol marks the contrast with wild type in this size bin at P ≤ 0.05.
+- claim_id: PMC9188557.c05
+  subject:
+    kind: measured_outcome
+    label: Fraction of fibers expressing myosin heavy chain I
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelE
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: The wt and mdx TA muscles were almost entirely composed of fast‐twitch fibers expressing respectively 23 and 16% of type IIa,
+      26 and 40% of type IIx and of 42 and 46% of type IIb myosin heavy chains (MHC) isoforms with rare fibers expressing the MHC‐I isoform
+      (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: Rare in both groups. The panel shows a shared nonsignificance marker.
+- claim_id: PMC9188557.c06
+  subject:
+    kind: measured_outcome
+    label: Fraction of fibers expressing myosin heavy chain IIa
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelE
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: The wt and mdx TA muscles were almost entirely composed of fast‐twitch fibers expressing respectively 23 and 16% of type IIa,
+      26 and 40% of type IIx and of 42 and 46% of type IIb myosin heavy chains (MHC) isoforms with rare fibers expressing the MHC‐I isoform
+      (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: 16% in mdx muscle and 23% in wild type. The significance call is from the outer bracket.
+- claim_id: PMC9188557.c07
+  subject:
+    kind: measured_outcome
+    label: Fraction of fibers expressing myosin heavy chain IIx
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelE
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: The wt and mdx TA muscles were almost entirely composed of fast‐twitch fibers expressing respectively 23 and 16% of type IIa,
+      26 and 40% of type IIx and of 42 and 46% of type IIb myosin heavy chains (MHC) isoforms with rare fibers expressing the MHC‐I isoform
+      (Fig.
+  significance: significant
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    threshold_p: 0.01
+    mdx_percent: 40
+    wild_type_percent: 26
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: 40% in mdx muscle and 26% in wild type. The significance call is from the outer bracket.
+- claim_id: PMC9188557.c08
+  subject:
+    kind: measured_outcome
+    label: Fraction of fibers expressing myosin heavy chain IIb
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelE
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    quote: The wt and mdx TA muscles were almost entirely composed of fast‐twitch fibers expressing respectively 23 and 16% of type IIa,
+      26 and 40% of type IIx and of 42 and 46% of type IIb myosin heavy chains (MHC) isoforms with rare fibers expressing the MHC‐I isoform
+      (Fig.
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: 46% in mdx muscle and 42% in wild type. The significance call is from the outer bracket.
+- claim_id: PMC9188557.c09
+  subject:
+    kind: measured_outcome
+    label: Interstitial nuclei per myofiber
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelF
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: The number of interstitial nuclei per fiber was similar in the three conditions (1.5).
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: The panel marks the overall comparison as nonsignificant.
+- claim_id: PMC9188557.c10
+  subject:
+    kind: measured_outcome
+    label: Peripheral nuclei per myofiber
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: 'null'
+  context_id: muscle
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelF
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: the number of peripheral nuclei per fiber was similar in the three conditions (around 0.8)
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: Approximately 0.8 in all groups. The shared bracket is nonsignificant.
+- claim_id: PMC9188557.c11
+  subject:
+    kind: measured_outcome
+    label: Central nuclei per myofiber
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelF
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    threshold_p: 0.001
+    mdx_mean: 0.7
+    wild_type_mean: 0
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: Mean bar heights. Centrally situated nuclei are evident in mdx muscle and absent from the wild-type group.
+- claim_id: PMC9188557.c12
+  subject:
+    kind: measured_outcome
+    label: Total nuclei per myofiber
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Duchenne muscular dystrophy
+    id: MONDO:0010679
+  direction: increase
+  context_id: muscle
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - panelF
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1F
+    quote: The number of total nuclei was 1.7- and 1.5-fold higher respectively
+  significance: significant
+  reported_stats:
+    stars: 3
+    read_from_figure: true
+    threshold_p: 0.001
+    fold_change: 1.5
+  comparison:
+    type: two_group
+    comparator:
+      label: Uninjured wild-type tibialis anterior muscle
+  notes: The second fold change is for mdx muscle. The significance marker is from the outer bracket.

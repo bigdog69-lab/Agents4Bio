@@ -1,0 +1,271 @@
+schema_version: '0.4'
+paper_id: PMC9168036
+claims:
+- claim_id: PMC9168036.c01
+  subject:
+    kind: measured_outcome
+    label: SAP-positive cell percentage
+    measures:
+      kind: protein
+      label: SH2D1A
+      id: ENSG00000183918
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked lymphoproliferative disease due to SH2D1A deficiency
+    id: MONDO:0024551
+  direction: decrease
+  context_id: base
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference T cells
+  notes: Untreated bars only. The marker is labeled SAP and no test is inferred.
+- claim_id: PMC9168036.c02
+  subject:
+    kind: measured_outcome
+    label: Mean SAP fluorescence intensity
+    measures:
+      kind: protein
+      label: SH2D1A
+      id: ENSG00000183918
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked lymphoproliferative disease due to SH2D1A deficiency
+    id: MONDO:0024551
+  direction: decrease
+  context_id: base
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - sap
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference T cells
+  notes: Untreated bars only. The marker is labeled SAP and no test is inferred.
+- claim_id: PMC9168036.c03
+  subject:
+    kind: measured_outcome
+    label: Percentage of CD3-positive cells expressing CD4
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: hc
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hclineage
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_tested
+  reported_stats:
+    percent: 49
+    read_from_figure: true
+    approximate: true
+  notes: Approximate segment of the initial baseline bar. No test of group differences.
+- claim_id: PMC9168036.c04
+  subject:
+    kind: measured_outcome
+    label: Central memory fraction among CD4 T cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: hc
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hcmemory
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  significance: not_tested
+  reported_stats:
+    percent: 19
+    read_from_figure: true
+    approximate: true
+  notes: Approximate lower segment of the initial baseline bar. Small values are near the resolution limit. No between-group test.
+- claim_id: PMC9168036.c05
+  subject:
+    kind: measured_outcome
+    label: Percentage of CD3-positive cells expressing CD8
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: hc
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hclineage
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_tested
+  reported_stats:
+    percent: 43
+    read_from_figure: true
+    approximate: true
+  notes: Approximate segment of the initial baseline bar. No test of group differences.
+- claim_id: PMC9168036.c06
+  subject:
+    kind: measured_outcome
+    label: Central memory fraction among CD8 T cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: hc
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - hcmemory
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  significance: not_tested
+  reported_stats:
+    percent: 3
+    read_from_figure: true
+    approximate: true
+  notes: Approximate lower segment of the initial baseline bar. Small values are near the resolution limit. No between-group test.
+- claim_id: PMC9168036.c07
+  subject:
+    kind: measured_outcome
+    label: Percentage of CD3-positive cells expressing CD4
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: xlp
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - xlplineage
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_tested
+  reported_stats:
+    percent: 54
+    read_from_figure: true
+    approximate: true
+  notes: Approximate segment of the initial baseline bar. No test of group differences.
+- claim_id: PMC9168036.c08
+  subject:
+    kind: measured_outcome
+    label: Central memory fraction among CD4 T cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: xlp
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - xlpmemory
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  significance: not_tested
+  reported_stats:
+    percent: 5
+    read_from_figure: true
+    approximate: true
+  notes: Approximate lower segment of the initial baseline bar. Small values are near the resolution limit. No between-group test.
+- claim_id: PMC9168036.c09
+  subject:
+    kind: measured_outcome
+    label: Percentage of CD3-positive cells expressing CD8
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: xlp
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - xlplineage
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+  significance: not_tested
+  reported_stats:
+    percent: 37
+    read_from_figure: true
+    approximate: true
+  notes: Approximate segment of the initial baseline bar. No test of group differences.
+- claim_id: PMC9168036.c10
+  subject:
+    kind: measured_outcome
+    label: Central memory fraction among CD8 T cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: T cell
+    id: CL:0000084
+  direction: present
+  context_id: xlp
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - xlpmemory
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  significance: not_tested
+  reported_stats:
+    percent: 1
+    read_from_figure: true
+    approximate: true
+  notes: Approximate lower segment of the initial baseline bar. Small values are near the resolution limit. No between-group test.

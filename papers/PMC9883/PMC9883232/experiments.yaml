@@ -1,0 +1,57 @@
+schema_version: '0.4'
+paper_id: PMC9883232
+models: []
+contexts:
+- context_id: cortex
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: primary somatosensory cortex
+    id: UBERON:0008933
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: postnatal, age unspecified for this panel
+- context_id: gaba
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: primary somatosensory cortex
+    id: UBERON:0008933
+  cell_type:
+  - kind: cell_type
+    label: cerebral cortex GABAergic interneuron
+    id: CL:0010011
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: postnatal, age unspecified for this panel
+experiments:
+- experiment_id: e01
+  locator: Figure 2c-d
+  assay: UNRESOLVED:fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: cortex
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e02
+  locator: Figure 2f-g
+  assay: UNRESOLVED:fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: gaba
+  reported_n: 427
+  reported_unit: cell
+  data_availability:
+    kind: source_data_file
+    accession_or_file: Source Data
+- experiment_id: e03
+  locator: Supplementary Figure 9c
+  assay: UNRESOLVED:fluorescence in situ hybridization
+  design: cross_sectional
+  context_id: cortex
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

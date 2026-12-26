@@ -1,0 +1,332 @@
+schema_version: '0.4'
+paper_id: PMC9846165
+claims:
+- claim_id: PMC9846165.c01
+  subject:
+    kind: measured_outcome
+    label: Viable cell fraction
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - viability
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+  significance: not_tested
+  reported_stats:
+    percent: 92
+    read_from_figure: true
+    approximate: true
+  notes: Day 2 untreated XSCID mean estimated from the bar height.
+- claim_id: PMC9846165.c02
+  subject:
+    kind: measured_outcome
+    label: Cleaved PARP1-positive cell fraction
+    measures:
+      kind: protein
+      label: PARP1
+      id: ENSG00000143799
+      form:
+        modifications:
+        - type: cleavage
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - apoptosis
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1D
+  significance: not_tested
+  reported_stats:
+    percent: 3.5
+    read_from_figure: true
+    approximate: true
+  notes: Mean of the untreated XSCID group at 24 hours estimated from the bar height.
+- claim_id: PMC9846165.c03
+  subject:
+    kind: measured_outcome
+    label: Hematopoietic stem cell fraction among CD34-positive cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - composition
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+  significance: not_tested
+  reported_stats:
+    percent: 18
+    read_from_figure: true
+    approximate: true
+  notes: Approximate height of the indicated segment in the untreated day 2 disease group. No normalization to the bar total.
+- claim_id: PMC9846165.c04
+  subject:
+    kind: measured_outcome
+    label: Multipotent progenitor fraction among CD34-positive cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - composition
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+  significance: not_tested
+  reported_stats:
+    percent: 18
+    read_from_figure: true
+    approximate: true
+  notes: Approximate height of the indicated segment in the untreated day 2 disease group. No normalization to the bar total.
+- claim_id: PMC9846165.c05
+  subject:
+    kind: measured_outcome
+    label: Common myeloid progenitor fraction among CD34-positive cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - composition
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+  significance: not_tested
+  reported_stats:
+    percent: 31
+    read_from_figure: true
+    approximate: true
+  notes: Approximate height of the indicated segment in the untreated day 2 disease group. No normalization to the bar total.
+- claim_id: PMC9846165.c06
+  subject:
+    kind: measured_outcome
+    label: MLP fraction among CD34-positive cells
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Hematopoietic precursor cell
+    id: CL:0008001
+  direction: present
+  context_id: primary
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - composition
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+  significance: not_tested
+  reported_stats:
+    percent: 28
+    read_from_figure: true
+    approximate: true
+  notes: Approximate height of the indicated segment in the untreated day 2 disease group. No normalization to the bar total.
+- claim_id: PMC9846165.c07
+  subject:
+    kind: measured_outcome
+    label: Developmental arrest at the CD34-positive pro-T stage
+  predicate: occurs_in
+  object:
+    kind: cell_type
+    label: Pro-T cell
+    id: CL:0000827
+  direction: present
+  context_id: thymus
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - stages
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: The ATOs seeded with Naive XSCID HSPCs were blocked at the CD34+ Pro-T stage with very few that had progressed to pre-T-I stage
+      ( Figure 3A ).
+  significance: not_tested
+  notes: Very few cells progressed beyond this stage.
+- claim_id: PMC9846165.c08
+  subject:
+    kind: measured_outcome
+    label: Pre-T-I cell percentage
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  direction: decrease
+  context_id: thymus
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stages
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: The ATOs seeded with Naive XSCID HSPCs were blocked at the CD34+ Pro-T stage with very few that had progressed to pre-T-I stage
+      ( Figure 3A ).
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference samples at the same developmental time
+  notes: The untreated disease bar shows very little of the pre-T-I segment. No pairwise test is indicated.
+- claim_id: PMC9846165.c09
+  subject:
+    kind: measured_outcome
+    label: Pre-T-II cell percentage
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  direction: decrease
+  context_id: thymus
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stages
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference samples at the same developmental time
+  notes: The untreated disease bar shows no clearly resolved pre-T-II segment. No pairwise test is indicated.
+- claim_id: PMC9846165.c10
+  subject:
+    kind: measured_outcome
+    label: IL2RG-positive fraction among T cells
+    measures:
+      kind: protein
+      label: IL2RG
+      id: ENSG00000147168
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  direction: decrease
+  context_id: thymus
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - tmarker
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference samples at the same developmental time
+  notes: Group mean for untreated XSCID lies below the healthy reference. The panel measures the common gamma chain. No significance marker
+    for this pair.
+- claim_id: PMC9846165.c11
+  subject:
+    kind: measured_outcome
+    label: IL2RG-positive fraction among NK cells
+    measures:
+      kind: protein
+      label: IL2RG
+      id: ENSG00000147168
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  direction: decrease
+  context_id: nk
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - nkmarker
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference samples at the same developmental time
+  notes: Group mean for untreated XSCID lies below the healthy reference. The panel measures the common gamma chain. No significance marker
+    for this pair.
+- claim_id: PMC9846165.c12
+  subject:
+    kind: measured_outcome
+    label: CD3-negative CD56-positive cell percentage
+  predicate: differs_between
+  object:
+    kind: disease
+    label: X-linked severe combined immunodeficiency
+    id: MONDO:0010315
+  direction: decrease
+  context_id: nk
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - nkprop
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Healthy reference samples at the same developmental time
+  notes: The untreated XSCID mean lies near the baseline. The significance bracket belongs to a different comparison.

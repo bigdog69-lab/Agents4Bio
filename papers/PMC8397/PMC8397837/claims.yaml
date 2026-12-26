@@ -1,0 +1,629 @@
+schema_version: '0.4'
+paper_id: PMC8397837
+claims:
+- claim_id: PMC8397837.c01
+  subject:
+    kind: measured_outcome
+    label: calcium transient time to peak
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD cardiomyocytes
+  direction: increase
+  context_id: ip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: Calcium transient kinetics, including time
+    sentence_sha256: 41c8a7b8c18af38c924ba2d3311944c1a44183056cb7f4d7a2ed1d1482cd4bfb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy cardiomyocytes
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8397837.c02
+  subject:
+    kind: measured_outcome
+    label: calcium transient time to peak
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocytes
+  direction: decrease
+  context_id: ip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: After KKH SaCas9 gene editing,
+    sentence_sha256: 6ceee0884b75d7352090bfd49d81d6aa5f6a4163a75fa84e1c0e95f614b4c12c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DMD cardiomyocytes
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8397837.c03
+  subject:
+    kind: measured_outcome
+    label: calcium transient time to peak
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocytes
+  direction: 'null'
+  context_id: ip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    short_anchor: After KKH SaCas9 gene editing,
+    sentence_sha256: 6ceee0884b75d7352090bfd49d81d6aa5f6a4163a75fa84e1c0e95f614b4c12c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy cardiomyocytes
+  notes: The similarity to healthy cells is descriptive.
+- claim_id: PMC8397837.c04
+  subject:
+    kind: measured_outcome
+    label: calcium transient decay time constant
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: DMD cardiomyocytes
+  direction: increase
+  context_id: ip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: Calcium transient kinetics, including time
+    sentence_sha256: 41c8a7b8c18af38c924ba2d3311944c1a44183056cb7f4d7a2ed1d1482cd4bfb
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy cardiomyocytes
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8397837.c05
+  subject:
+    kind: measured_outcome
+    label: calcium transient decay time constant
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocytes
+  direction: decrease
+  context_id: ip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: After KKH SaCas9 gene editing,
+    sentence_sha256: 6ceee0884b75d7352090bfd49d81d6aa5f6a4163a75fa84e1c0e95f614b4c12c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: DMD cardiomyocytes
+  reported_stats:
+    stars: 4
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.0001
+- claim_id: PMC8397837.c06
+  subject:
+    kind: measured_outcome
+    label: calcium transient decay time constant
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: corrected DMD cardiomyocytes
+  direction: 'null'
+  context_id: ip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    short_anchor: After KKH SaCas9 gene editing,
+    sentence_sha256: 6ceee0884b75d7352090bfd49d81d6aa5f6a4163a75fa84e1c0e95f614b4c12c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: healthy cardiomyocytes
+  notes: The similarity to healthy cells is descriptive.
+- claim_id: PMC8397837.c07
+  subject:
+    kind: measured_outcome
+    label: regenerating fibers with central nuclei
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S8A–C
+    short_anchor: The percentage of regenerating myofibers
+    sentence_sha256: ab47e886a1987b3aa2cb9adca4911f21349dd58ff18652d4c7a6980b46f46e44
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    minimum_percent: 25
+    maximum_percent: 35
+- claim_id: PMC8397837.c08
+  subject:
+    kind: measured_outcome
+    label: fibrotic and necrotic area
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: present
+  context_id: sk
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9–10
+    short_anchor: Masson's trichrome staining showed substantial
+    sentence_sha256: 006f8891ef21ad22a1d7ee18bdc33b3f18b93649cfb2196e2f31b5a9e601332f
+  significance: not_tested
+  claim_type: quantitative_result
+  reported_stats:
+    minimum_percent: 10
+    maximum_percent: 15
+- claim_id: PMC8397837.c09
+  subject:
+    kind: measured_outcome
+    label: fibrotic and necrotic area
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: decrease
+  context_id: sk
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S9–11
+    short_anchor: After All-In-One AAV treatment, the
+    sentence_sha256: 479e7cca2992ffde53e2656a72a83c55ba6b13147c331018ddedb5d5affde35a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated exon 50 deletion mice
+- claim_id: PMC8397837.c10
+  subject:
+    kind: measured_outcome
+    label: forelimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: decrease
+  context_id: grip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S12
+    short_anchor: ΔEx50 mice without gene editing
+    sentence_sha256: 572f86bb047104b66161983931a59f8d9c9873c9ff6e61bfce60002dec2c06b8
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    percent_reduction: 56
+- claim_id: PMC8397837.c11
+  subject:
+    kind: measured_outcome
+    label: hindlimb grip force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: decrease
+  context_id: grip
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Figure S12
+    short_anchor: ΔEx50 mice without gene editing
+    sentence_sha256: 572f86bb047104b66161983931a59f8d9c9873c9ff6e61bfce60002dec2c06b8
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    percent_reduction: 45
+- claim_id: PMC8397837.c12
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: decrease
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: Without KKH SaCas9 gene editing,
+    sentence_sha256: 1ee964e34e58b5fe6286a26f58cb9b7185cf34f1b2183870d3c15cf3ce6dbc58
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    percent_reduction: 30
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8397837.c13
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    short_anchor: After systemic delivery of All-In-One
+    sentence_sha256: 4ee5d2e0bcf775a4c787f0bdd0f4e3a1e7b857b77c63404d717920555de593b1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated exon 50 deletion mice
+  reported_stats:
+    percent_increase: 51
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8397837.c14
+  subject:
+    kind: measured_outcome
+    label: maximum tetanic force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5C
+    short_anchor: The maximal tetanic force of
+    sentence_sha256: 482d1366e447881747658d3baf9e438a6cd9ce526a6087f1bccbebe6fd9a3b7c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated exon 50 deletion mice
+  notes: Representative traces with no pairwise test.
+- claim_id: PMC8397837.c15
+  subject:
+    kind: measured_outcome
+    label: time to half force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: decrease
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: The average time for 50%
+    sentence_sha256: e75651307780e17c6cc5aa02680c1d1409172429c7d012a5af8547816bd4f45a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    seconds: 4.213
+    reference_seconds: 6.744
+    read_from_figure: true
+    percent_reduction: 38
+  notes: Panel P below 0.0001 refers to the curve comparison, not an individual pair.
+- claim_id: PMC8397837.c16
+  subject:
+    kind: measured_outcome
+    label: time to half force
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: so
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    short_anchor: After KKH SaCas9-mediated gene editing,
+    sentence_sha256: ad57f50b3f1cd24c4e1816e7a4e45447971880e166850dc5f881b8dea144346b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    seconds: 7.472
+    reference_seconds: 6.744
+    read_from_figure: true
+  notes: Panel P below 0.0001 refers to the curve comparison, not an individual pair.
+- claim_id: PMC8397837.c17
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: decrease
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: Without KKH SaCas9 gene editing,
+    sentence_sha256: 1ee964e34e58b5fe6286a26f58cb9b7185cf34f1b2183870d3c15cf3ce6dbc58
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    percent_reduction: 69
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.005
+- claim_id: PMC8397837.c18
+  subject:
+    kind: measured_outcome
+    label: specific force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    short_anchor: After systemic delivery of All-In-One
+    sentence_sha256: 4ee5d2e0bcf775a4c787f0bdd0f4e3a1e7b857b77c63404d717920555de593b1
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated exon 50 deletion mice
+  reported_stats:
+    percent_increase: 78
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+- claim_id: PMC8397837.c19
+  subject:
+    kind: measured_outcome
+    label: maximum tetanic force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: increase
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5D
+    short_anchor: The maximal tetanic force of
+    sentence_sha256: 482d1366e447881747658d3baf9e438a6cd9ce526a6087f1bccbebe6fd9a3b7c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated exon 50 deletion mice
+  notes: Representative traces with no pairwise test.
+- claim_id: PMC8397837.c20
+  subject:
+    kind: measured_outcome
+    label: time to half force
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated exon 50 deletion mice
+  direction: decrease
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: The average time for 50%
+    sentence_sha256: e75651307780e17c6cc5aa02680c1d1409172429c7d012a5af8547816bd4f45a
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    seconds: 1.202
+    reference_seconds: 1.694
+    read_from_figure: true
+    percent_reduction: 29
+  notes: Panel P below 0.0001 refers to the curve comparison, not an individual pair.
+- claim_id: PMC8397837.c21
+  subject:
+    kind: measured_outcome
+    label: time to half force
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated deletion mice
+  direction: 'null'
+  context_id: ed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5F
+    short_anchor: After KKH SaCas9-mediated gene editing,
+    sentence_sha256: ad57f50b3f1cd24c4e1816e7a4e45447971880e166850dc5f881b8dea144346b
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  reported_stats:
+    seconds: 1.654
+    reference_seconds: 1.694
+    read_from_figure: true
+  notes: Panel P below 0.0001 refers to the curve comparison, not an individual pair.

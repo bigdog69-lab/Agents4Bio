@@ -1,0 +1,80 @@
+schema_version: '0.4'
+paper_id: PMC8796356
+models: []
+contexts:
+- context_id: projections
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+- context_id: ventilation
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 6–12 weeks
+experiments:
+- experiment_id: e01
+  locator: Figure 5B-CC
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: projections
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 6B-M
+  assay: OBI:0003855
+  design: controlled_laboratory_experiment
+  context_id: projections
+  reported_n: not reported for this comparison
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 8C-G
+  assay: UNRESOLVED:whole-body plethysmography
+  design: controlled_laboratory_experiment
+  context_id: ventilation
+  reported_n: 12
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.5781763
+- experiment_id: e04
+  locator: Figure 8H
+  assay: UNRESOLVED:body temperature measurement
+  design: controlled_laboratory_experiment
+  context_id: ventilation
+  reported_n: 12 experimental and 12 sibling controls
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.5781763
+- experiment_id: e05
+  locator: Figure 9C-G
+  assay: UNRESOLVED:whole-body plethysmography
+  design: controlled_laboratory_experiment
+  context_id: ventilation
+  reported_n: 16
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.5781775
+- experiment_id: e06
+  locator: Figure 9H
+  assay: UNRESOLVED:body temperature measurement
+  design: controlled_laboratory_experiment
+  context_id: ventilation
+  reported_n: 16 experimental and 14 sibling controls
+  reported_unit: animal
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: 10.5281/zenodo.5781775
