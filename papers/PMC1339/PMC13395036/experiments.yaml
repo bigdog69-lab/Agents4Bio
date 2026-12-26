@@ -1,0 +1,152 @@
+schema_version: '0.4'
+paper_id: PMC13395036
+models: []
+contexts:
+- context_id: restore
+  anatomy: []
+  taxon: NCBITaxon:9606
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Infants and young children
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+  strain_or_population: Japanese RESTORE surveillance cohort with spinal muscular atrophy
+experiments:
+- experiment_id: baseline
+  locator: Patient characteristics and Table 1
+  assay: UNRESOLVED:Registry clinical phenotype
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 80
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: aes
+  locator: Safety and Table 2
+  assay: UNRESOLVED:Postmarketing safety surveillance
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 80
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: efs
+  locator: Event-Free Survival
+  assay: UNRESOLVED:Event-free survival
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 80
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: milestones
+  locator: Motor Milestones
+  assay: UNRESOLVED:Developmental milestone follow-up
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 39
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: screen
+  locator: Figure 1
+  assay: UNRESOLVED:Age at milestone achievement
+  design: prospective_cohort
+  context_id: restore
+  reported_n: Recorded ages vary by milestone, 5 to 53 per group
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: chop
+  locator: Figure 2 and CHOP INTEND
+  assay: UNRESOLVED:CHOP INTEND motor assessment
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 66
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: chop6
+  locator: Table 3
+  assay: UNRESOLVED:CHOP INTEND assessments at least six months apart
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 56
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: hine
+  locator: HINE-2
+  assay: UNRESOLVED:Hammersmith Infant Neurological Examination Section 2
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 20
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
+- experiment_id: hfmse
+  locator: HFMSE
+  assay: UNRESOLVED:Hammersmith Functional Motor Scale Expanded
+  design: prospective_cohort
+  context_id: restore
+  reported_n: 30
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: consortium
+    described_as: RESTORE registry
+    dataset_id: NCT04174157
+    locatable: true
