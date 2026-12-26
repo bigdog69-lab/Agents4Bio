@@ -1,0 +1,957 @@
+schema_version: '0.4'
+paper_id: PMC12206364
+claims:
+- claim_id: PMC12206364.c001
+  subject:
+    kind: measured_outcome
+    label: Mortality hazard
+  predicate: differs_between
+  object:
+    kind: other
+    label: Long-term hypnotic users
+    description: Women with primary breast cancer and recorded long-term use of benzodiazepines or related Z-drugs in TMUCRD.
+  direction: increase
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Cumulative mortality plotter analysis revealed that long-term use of hypnotics, including Estazolam (benzodiazepine
+      derivatives, N05CD), Zolpidem (related Z-drugs, N05CF) and Zopiclone (related Z-drugs, N05CF), was associated with increased
+      mortality rate in BRCA patients (HR (95% CI) = 1.34 (1.02-1.76); p-value = 0.034) (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: Women with breast cancer without recorded hypnotic use in the same cohort
+  reported_stats:
+    hazard_ratio: 1.34
+    p_value: 0.034
+    ci:
+      low: 1.02
+      high: 1.76
+      level: 95
+  notes: Observational comparison of all reported deaths. Residual confounding is possible. The Results do not identify the
+    hazard ratio as adjusted.
+- claim_id: PMC12206364.c002
+  subject:
+    kind: measured_outcome
+    label: Five-year cumulative mortality probability
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Long-term hypnotic users
+    description: Women with primary breast cancer and recorded long-term use of benzodiazepines or related Z-drugs in TMUCRD.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: Specifically, the 5-year cumulative mortality probabilities in competing for the risk of death was 15.6% for users
+      vs.
+  reported_stats:
+    percent: 15.6
+  notes: Cumulative probability reported in the text and illustrated by the mortality curve. The p-value applies to the group
+    comparison.
+- claim_id: PMC12206364.c003
+  subject:
+    kind: measured_outcome
+    label: Five-year cumulative mortality probability
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Nonusers of hypnotics
+    description: Women with primary breast cancer in the comparison group from TMUCRD.
+  direction: present
+  context_id: c1
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - e1
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B
+    quote: 11.7% for non-users of hypnotics among BRCA patients.
+  reported_stats:
+    percent: 11.7
+  notes: Cumulative probability reported in the text and illustrated by the mortality curve. The p-value applies to the group
+    comparison.
+- claim_id: PMC12206364.c004
+  subject:
+    kind: rna
+    label: GABRA3
+    id: ENSG00000011677
+  predicate: differs_between
+  object:
+    kind: other
+    label: Breast carcinoma tissues
+    description: Primary breast tumors in the TCGA-BRCA transcript cohort.
+  direction: increase
+  context_id: c2
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Gene expression of GABRA3 and GABRD was upregulated in carcinoma tissues, compared to normal tissues throughout
+      stagings (C, J).
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The study describes the direction across stages.
+    The figure shows separate comparisons for individual stages.
+- claim_id: PMC12206364.c005
+  subject:
+    kind: rna
+    label: GABRD
+    id: ENSG00000187730
+  predicate: differs_between
+  object:
+    kind: other
+    label: Breast carcinoma tissues
+    description: Primary breast tumors in the TCGA-BRCA transcript cohort.
+  direction: increase
+  context_id: c2
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    quote: Gene expression of GABRA3 and GABRD was upregulated in carcinoma tissues, compared to normal tissues throughout
+      stagings (C, J).
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The study describes the direction across stages.
+    The figure shows separate comparisons for individual stages.
+- claim_id: PMC12206364.c006
+  subject:
+    kind: rna
+    label: GABRA2
+    id: ENSG00000151834
+  predicate: differs_between
+  object:
+    kind: other
+    label: Breast carcinoma tissues
+    description: Primary breast tumors in the TCGA-BRCA transcript cohort.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Throughout cancer staging, TCGA database showed consistent reduction in expression levels of GABRA2, GABRE, GABRG1
+      and GABRP by up to 32.7%, 18.7%, 15.4% and 5.9%, respectively (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  reported_stats:
+    maximum_reported_percent_reduction: 32.7
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The study describes the direction across stages.
+    The figure shows separate comparisons for individual stages.
+- claim_id: PMC12206364.c007
+  subject:
+    kind: rna
+    label: GABRE
+    id: ENSG00000102287
+  predicate: differs_between
+  object:
+    kind: other
+    label: Breast carcinoma tissues
+    description: Primary breast tumors in the TCGA-BRCA transcript cohort.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3K
+    quote: Throughout cancer staging, TCGA database showed consistent reduction in expression levels of GABRA2, GABRE, GABRG1
+      and GABRP by up to 32.7%, 18.7%, 15.4% and 5.9%, respectively (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  reported_stats:
+    maximum_reported_percent_reduction: 18.7
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The study describes the direction across stages.
+    The figure shows separate comparisons for individual stages.
+- claim_id: PMC12206364.c008
+  subject:
+    kind: rna
+    label: GABRG1
+    id: ENSG00000163285
+  predicate: differs_between
+  object:
+    kind: other
+    label: Breast carcinoma tissues
+    description: Primary breast tumors in the TCGA-BRCA transcript cohort.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3L
+    quote: Throughout cancer staging, TCGA database showed consistent reduction in expression levels of GABRA2, GABRE, GABRG1
+      and GABRP by up to 32.7%, 18.7%, 15.4% and 5.9%, respectively (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  reported_stats:
+    maximum_reported_percent_reduction: 15.4
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The study describes the direction across stages.
+    The figure shows separate comparisons for individual stages.
+- claim_id: PMC12206364.c009
+  subject:
+    kind: rna
+    label: GABRP
+    id: ENSG00000094755
+  predicate: differs_between
+  object:
+    kind: other
+    label: Breast carcinoma tissues
+    description: Primary breast tumors in the TCGA-BRCA transcript cohort.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3O
+    quote: Throughout cancer staging, TCGA database showed consistent reduction in expression levels of GABRA2, GABRE, GABRG1
+      and GABRP by up to 32.7%, 18.7%, 15.4% and 5.9%, respectively (Fig.
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  reported_stats:
+    maximum_reported_percent_reduction: 5.9
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The study describes the direction across stages.
+    The figure shows separate comparisons for individual stages.
+- claim_id: PMC12206364.c010
+  subject:
+    kind: rna
+    label: GABRA3
+    id: ENSG00000011677
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage III or IV breast cancer
+    description: TCGA-BRCA tumors in the combined advanced-stage category.
+  direction: increase
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: In advanced status of the disease (stage III/IV), GABRA3 was significantly over-expressed compared to early stage
+      I (C).
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I breast cancer in TCGA-BRCA
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The comparison is cross-sectional.
+- claim_id: PMC12206364.c011
+  subject:
+    kind: rna
+    label: GABRP
+    id: ENSG00000094755
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage III or IV breast cancer
+    description: TCGA-BRCA tumors in the combined advanced-stage category.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3O
+    quote: However, GABRP was further reduced in stage III/IV of BRCA, compared to early stage (stage I) (O).
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I breast cancer in TCGA-BRCA
+  reported_stats:
+    stars: 1
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.05
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. The comparison is cross-sectional.
+- claim_id: PMC12206364.c012
+  subject:
+    kind: rna
+    label: GABRA4
+    id: ENSG00000109158
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage I breast cancer
+    description: TCGA-BRCA primary breast tumors.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Direction reflects the lower central values
+    and the marked comparison with normal tissue in this panel.
+- claim_id: PMC12206364.c013
+  subject:
+    kind: rna
+    label: GABRA4
+    id: ENSG00000109158
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage III or IV breast cancer
+    description: TCGA-BRCA primary breast tumors.
+  direction: decrease
+  context_id: c2
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e2
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+  comparison:
+    type: two_group
+    comparator:
+      label: Normal breast tissues in TCGA-BRCA
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+    p_value:
+      relation: below
+      value: 0.01
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Direction reflects the lower central values
+    and the marked comparison with normal tissue in this panel.
+- claim_id: PMC12206364.c014
+  subject:
+    kind: rna
+    label: RSPO1
+    id: ENSG00000169218
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.045
+    late_expression: 134.828
+    read_from_figure: true
+    early_expression: 477.559
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c015
+  subject:
+    kind: rna
+    label: RSPO1
+    id: ENSG00000169218
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.0294
+    late_expression: 99.88
+    read_from_figure: true
+    early_expression: 218.648
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear.
+- claim_id: PMC12206364.c016
+  subject:
+    kind: rna
+    label: FGF16
+    id: ENSG00000196468
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.002
+    late_expression: 0.651
+    read_from_figure: true
+    early_expression: 1.738
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c017
+  subject:
+    kind: rna
+    label: FGF16
+    id: ENSG00000196468
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.002
+    late_expression: 2.932
+    read_from_figure: true
+    early_expression: 4.813
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear.
+- claim_id: PMC12206364.c018
+  subject:
+    kind: rna
+    label: ADAMTS8
+    id: ENSG00000134917
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.01
+    late_expression: 45.276
+    read_from_figure: true
+    early_expression: 118.344
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c019
+  subject:
+    kind: rna
+    label: ADAMTS8
+    id: ENSG00000134917
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.009
+    late_expression: 109.865
+    read_from_figure: true
+    early_expression: 175.785
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear.
+- claim_id: PMC12206364.c020
+  subject:
+    kind: rna
+    label: S100B
+    id: ENSG00000160307
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.026
+    late_expression: 2009.382
+    read_from_figure: true
+    early_expression: 4333.221
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c021
+  subject:
+    kind: rna
+    label: S100B
+    id: ENSG00000160307
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.044
+    late_expression: 210.001
+    read_from_figure: true
+    early_expression: 300.12
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear.
+- claim_id: PMC12206364.c022
+  subject:
+    kind: rna
+    label: COL6A6
+    id: ENSG00000206384
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.002
+    late_expression: 84.883
+    read_from_figure: true
+    early_expression: 214.08
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c023
+  subject:
+    kind: rna
+    label: COL6A6
+    id: ENSG00000206384
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.012
+    late_expression: 125.394
+    read_from_figure: true
+    early_expression: 182.935
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear.
+- claim_id: PMC12206364.c024
+  subject:
+    kind: rna
+    label: VIT
+    id: ENSG00000205221
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.015
+    late_expression: 280.553
+    read_from_figure: true
+    early_expression: 703.814
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c025
+  subject:
+    kind: rna
+    label: VIT
+    id: ENSG00000205221
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.038
+    late_expression: 117.039
+    read_from_figure: true
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The early value is omitted because its printed digits are separated.
+- claim_id: PMC12206364.c026
+  subject:
+    kind: rna
+    label: FBN3
+    id: ENSG00000142449
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the triple-negative subgroup.
+  direction: decrease
+  context_id: c3
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e3
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I triple-negative breast cancer
+  reported_stats:
+    p_value: 0.016
+    late_expression: 740.144
+    read_from_figure: true
+    early_expression: 1360.987
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear. The Results and figure caption disagree about sample size.
+- claim_id: PMC12206364.c027
+  subject:
+    kind: rna
+    label: FBN3
+    id: ENSG00000142449
+  predicate: differs_between
+  object:
+    kind: other
+    label: Stage II–IV non-triple-negative breast cancer
+    description: TCGA-BRCA stage comparison within the non-triple-negative subgroup.
+  direction: decrease
+  context_id: c4
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e4
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: 'We showed that 7 ECMs: RSPO1, FGF16, ADAMTS8, S100B, COL6A6, VIT and FBN3, were significantly down-regulated in
+      later stages II, III, IV of BRCA, compared to early stage I of the disease.'
+  comparison:
+    type: two_group
+    comparator:
+      label: Stage I non-triple-negative breast cancer
+  reported_stats:
+    p_value: 0.047
+    late_expression: 27.347
+    read_from_figure: true
+    early_expression: 59.816
+  notes: TCGA tissue analysis did not stratify patients by hypnotic exposure. Values are the panel’s early and late summaries.
+    Adjustment for screening multiple transcripts is unclear.
+- claim_id: PMC12206364.c028
+  subject:
+    kind: measured_outcome
+    label: Five-year survival
+  predicate: differs_between
+  object:
+    kind: other
+    label: High GABRA3 expression
+    description: Patients with breast cancer in the survival analysis reported in Supplementary Figure S3.
+  direction: decrease
+  context_id: c5
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - e5
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: This is consistent with our clinical observations that highly expressed GABRA3 is associated with lower five-year
+      survival rate of BRCA patients (p = 0.012) (Supplementary Figure S3).
+  comparison:
+    type: two_group
+    comparator:
+      label: Lower GABRA3 expression
+  reported_stats:
+    p_value: 0.012
+  notes: The main text gives no effect size or independent validation of this association.
+discrepancies:
+- discrepancy_id: PMC12206364.d01
+  kind: within_paper
+  statements:
+  - quote: To better understand how carcinogenesis-associated ECMs may participate in BZDR-promoted BRCA advancement, we analyzed
+      these 1516 ECMs in the TCGA database and examined 1067 primary tissues, including 189 Triple negative breast cancer
+      (TNBC) and 878 non-TNBC (including HER2, LumA, LumB, normal-like).
+    locator:
+      section: Results
+  - quote: In A, 187 primary samples were examined, including 25 stage I, 132 stage II, 27 stage III and 3 stage IV.
+    locator:
+      section: Results
+      figure_or_table: Figure 4A
+  claim_ids:
+  - PMC12206364.c014
+  - PMC12206364.c016
+  - PMC12206364.c018
+  - PMC12206364.c020
+  - PMC12206364.c022
+  - PMC12206364.c024
+  - PMC12206364.c026
