@@ -1,0 +1,55 @@
+schema_version: '0.4'
+paper_id: PMC8955318
+models: []
+contexts:
+- context_id: followup
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: three weeks of observation
+- context_id: acute
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: acute pain assessment
+experiments:
+- experiment_id: e01
+  locator: Figure 4B
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: followup
+  reported_n: 7 with S10A and 6 matched controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4C
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: followup
+  reported_n: 3 to 7 per group across behavioral assessments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 4D
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: acute
+  reported_n: 3 to 7 per group across behavioral assessments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4E
+  assay: UNRESOLVED:body weight measurement
+  design: controlled_laboratory_experiment
+  context_id: followup
+  reported_n: 3 to 7 per group across behavioral assessments
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

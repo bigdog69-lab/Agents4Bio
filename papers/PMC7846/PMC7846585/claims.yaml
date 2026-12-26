@@ -1,0 +1,151 @@
+schema_version: '0.4'
+paper_id: PMC7846585
+claims:
+- claim_id: PMC7846585.c01
+  subject:
+    kind: measured_outcome
+    label: odor investigation time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: positively conditioned odor
+  direction: increase
+  context_id: odor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: da1f2a24764542d8c8ce68d9f485ff00e664f85c4fcb5a7fb4071904ad92dd0e
+    short_anchor: spending significantly more time
+  comparison:
+    type: two_group
+    comparator:
+      label: negatively conditioned odor
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0395
+  notes: One-tailed paired test on repeated trials from six mice.
+- claim_id: PMC7846585.c02
+  subject:
+    kind: measured_outcome
+    label: odor investigation time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: negatively conditioned odor
+  direction: decrease
+  context_id: odor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 31bcf9a012173bc01d4b07882ac33454eedd772ecb78d7fc02d8cbf92ea90330
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: novel valeric acid odor
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0497
+  notes: One-tailed paired test on repeated trials from six mice.
+- claim_id: PMC7846585.c03
+  subject:
+    kind: measured_outcome
+    label: odor investigation time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: positively conditioned odor
+  direction: 'null'
+  context_id: odor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 31bcf9a012173bc01d4b07882ac33454eedd772ecb78d7fc02d8cbf92ea90330
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: novel valeric acid odor
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No separate probability reported for this contrast.
+- claim_id: PMC7846585.c04
+  subject:
+    kind: measured_outcome
+    label: odor investigation time
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: negatively conditioned odor
+  direction: decrease
+  context_id: odor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 31bcf9a012173bc01d4b07882ac33454eedd772ecb78d7fc02d8cbf92ea90330
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: novel acetophenone odor
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0311
+  notes: One-tailed paired test on repeated trials from six mice.
+- claim_id: PMC7846585.c05
+  subject:
+    kind: measured_outcome
+    label: odor investigation time
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: positively conditioned odor
+  direction: 'null'
+  context_id: odor
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    sentence_sha256: 31bcf9a012173bc01d4b07882ac33454eedd772ecb78d7fc02d8cbf92ea90330
+    short_anchor: no significant difference
+  comparison:
+    type: two_group
+    comparator:
+      label: novel acetophenone odor
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No separate probability reported for this contrast.

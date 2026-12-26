@@ -1,0 +1,885 @@
+schema_version: '0.4'
+paper_id: PMC8982555
+claims:
+- claim_id: PMC8982555.c01
+  subject:
+    kind: measured_outcome
+    label: action tremor severity
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: increase
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8982555.c02
+  subject:
+    kind: measured_outcome
+    label: action tremor severity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: decrease
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 4a68e832c5b3b429937d2bc19c5eb3b039d7363150a200b9380740014f24646d
+    short_anchor: most severe tremor phenotype
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+  notes: Five blinded assessors rated severity.
+- claim_id: PMC8982555.c03
+  subject:
+    kind: measured_outcome
+    label: rotarod latency
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c04
+  subject:
+    kind: measured_outcome
+    label: rotarod latency
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: motor
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 6c5b5f91583301f033adb7fcc67a48fdc8abd6a17b6c19661b700aabd9f8891a
+    short_anchor: performance on a rotarod
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Mean of three measurements for each mouse.
+- claim_id: PMC8982555.c05
+  subject:
+    kind: measured_outcome
+    label: early juvenile mortality
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: present
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: 4b931df256f6857e239ed657cc07f8a9dfca8065cb0f7d7b17aca24b59776b62
+    short_anchor: survived up to 30 days
+  significance: not_tested
+  notes: The plotted untreated survival curve falls to half by the first week. The textual percentages differ from the plotted estimates.
+- claim_id: PMC8982555.c06
+  subject:
+    kind: measured_outcome
+    label: survival time
+    id: EFO:0000714
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: course
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: d409adf638931b9e27950547c46378deff505f0efa069a1a17fc9a558671c8d4
+    short_anchor: bypassed juvenile lethality
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Later decline in the treated curve. The text reports 8 treated and 10 untreated, while panel C reverses the group labels. No significance
+    test claimed.
+- claim_id: PMC8982555.c07
+  subject:
+    kind: measured_outcome
+    label: shrunken and pyknotic neurons
+  predicate: occurs_in
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: present
+  context_id: bs
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: d14f380566dfc1477c42f9dd13bd1645e0730e175749f2f122ac4c6ddaf0cafd
+    short_anchor: highly vacuolated cells
+  significance: not_tested
+- claim_id: PMC8982555.c08
+  subject:
+    kind: measured_outcome
+    label: vacuolated cell density in the medulla
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: increase
+  context_id: bs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c09
+  subject:
+    kind: measured_outcome
+    label: vacuolated cell density in the medulla
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: decrease
+  context_id: bs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 65677fd32d90f6e78dcc2784e6f8d2c5aeb705fc5e11bf8bbbd6fe25f47807a7
+    short_anchor: significant reduction of vacuolated cells
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c10
+  subject:
+    kind: measured_outcome
+    label: vacuolated cell density in the midbrain
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: increase
+  context_id: bs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c11
+  subject:
+    kind: measured_outcome
+    label: vacuolated cell density in the midbrain
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: decrease
+  context_id: bs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 65677fd32d90f6e78dcc2784e6f8d2c5aeb705fc5e11bf8bbbd6fe25f47807a7
+    short_anchor: significant reduction of vacuolated cells
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c12
+  subject:
+    kind: measured_outcome
+    label: vacuolated cell density in the pons
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: increase
+  context_id: bs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c13
+  subject:
+    kind: measured_outcome
+    label: vacuolated cell density in the pons
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: decrease
+  context_id: bs
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 65677fd32d90f6e78dcc2784e6f8d2c5aeb705fc5e11bf8bbbd6fe25f47807a7
+    short_anchor: significant reduction of vacuolated cells
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c14
+  subject:
+    kind: measured_outcome
+    label: NeuN signal intensity in the dorsal zone
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c15
+  subject:
+    kind: measured_outcome
+    label: NeuN signal intensity in the dorsal zone
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 82d57bb8fe1574c26e33d5f400a2dbe83fdc56388754d1117e1c33826369e081
+    short_anchor: partial restoration
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Partial restoration. Statistics use mice as units.
+- claim_id: PMC8982555.c16
+  subject:
+    kind: measured_outcome
+    label: NeuN signal intensity in the intermediate zone
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c17
+  subject:
+    kind: measured_outcome
+    label: NeuN signal intensity in the intermediate zone
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 82d57bb8fe1574c26e33d5f400a2dbe83fdc56388754d1117e1c33826369e081
+    short_anchor: partial restoration
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Partial restoration. Statistics use mice as units.
+- claim_id: PMC8982555.c18
+  subject:
+    kind: measured_outcome
+    label: NeuN signal intensity in the ventral zone
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c19
+  subject:
+    kind: measured_outcome
+    label: NeuN signal intensity in the ventral zone
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: 82d57bb8fe1574c26e33d5f400a2dbe83fdc56388754d1117e1c33826369e081
+    short_anchor: partial restoration
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Partial restoration. Statistics use mice as units.
+- claim_id: PMC8982555.c20
+  subject:
+    kind: measured_outcome
+    label: median NeuN-positive cell area in the dorsal zone
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c21
+  subject:
+    kind: measured_outcome
+    label: median NeuN-positive cell area in the dorsal zone
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 82d57bb8fe1574c26e33d5f400a2dbe83fdc56388754d1117e1c33826369e081
+    short_anchor: partial restoration
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Partial restoration. Statistics use mice as units.
+- claim_id: PMC8982555.c22
+  subject:
+    kind: measured_outcome
+    label: median NeuN-positive cell area in the intermediate zone
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c23
+  subject:
+    kind: measured_outcome
+    label: median NeuN-positive cell area in the intermediate zone
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 82d57bb8fe1574c26e33d5f400a2dbe83fdc56388754d1117e1c33826369e081
+    short_anchor: partial restoration
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Partial restoration. Statistics use mice as units.
+- claim_id: PMC8982555.c24
+  subject:
+    kind: measured_outcome
+    label: median NeuN-positive cell area in the ventral zone
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c25
+  subject:
+    kind: measured_outcome
+    label: median NeuN-positive cell area in the ventral zone
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 82d57bb8fe1574c26e33d5f400a2dbe83fdc56388754d1117e1c33826369e081
+    short_anchor: partial restoration
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Partial restoration. Statistics use mice as units.
+- claim_id: PMC8982555.c26
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive motor neurons per section
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c27
+  subject:
+    kind: measured_outcome
+    label: ChAT-positive motor neurons per section
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    sentence_sha256: 31721aa646488ca534c6067b5f3a44e125ac1c5a3a737c91ad73fbd7389bed38
+    short_anchor: number and size of motor neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c28
+  subject:
+    kind: measured_outcome
+    label: median ChAT-positive motor neuron area
+  predicate: differs_between
+  object:
+    kind: variant
+    label: homozygous vibrator mice
+  direction: decrease
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+- claim_id: PMC8982555.c29
+  subject:
+    kind: measured_outcome
+    label: median ChAT-positive motor neuron area
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: treated vibrator mice
+  direction: increase
+  context_id: sp
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: 31721aa646488ca534c6067b5f3a44e125ac1c5a3a737c91ad73fbd7389bed38
+    short_anchor: number and size of motor neurons
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated vibrator mice
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below

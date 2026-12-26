@@ -1,0 +1,315 @@
+schema_version: '0.4'
+paper_id: PMC8240967
+claims:
+- claim_id: PMC8240967.c01
+  subject:
+    kind: measured_outcome
+    label: dopamine transporter protein
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: decrease
+  context_id: dorsal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 584e3f6d403ed851cd536c63bf65775416a073b439aff571cddba985beb6cf70
+    short_anchor: significant decrease in DAT protein
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0259
+  notes: Two striatal samples averaged for each mouse.
+- claim_id: PMC8240967.c02
+  subject:
+    kind: measured_outcome
+    label: tyrosine hydroxylase protein
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: 'null'
+  context_id: dorsal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 43393b914442a64130f95a026d660c0ce9aefb1f731414fa388fe29b718721dd
+    short_anchor: no significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9639
+  notes: Two striatal samples averaged for each mouse.
+- claim_id: PMC8240967.c03
+  subject:
+    kind: measured_outcome
+    label: vesicular monoamine transporter 2 protein
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: 'null'
+  context_id: dorsal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: 43393b914442a64130f95a026d660c0ce9aefb1f731414fa388fe29b718721dd
+    short_anchor: no significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.093
+  notes: Two striatal samples averaged for each mouse.
+- claim_id: PMC8240967.c04
+  subject:
+    kind: measured_outcome
+    label: peak evoked extracellular dopamine concentration
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: increase
+  context_id: dorsal
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: 3470007a449d31d30e72c4458b65d4005c05e7f6b438b1f943a1d2ceede89d87
+    short_anchor: average 32% increase
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Mean elevation of 32 percent across 80 transients per genotype. No site-specific p value inferred.
+- claim_id: PMC8240967.c05
+  subject:
+    kind: measured_outcome
+    label: peak evoked extracellular dopamine concentration
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: increase
+  context_id: accumbens
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    sentence_sha256: 3470007a449d31d30e72c4458b65d4005c05e7f6b438b1f943a1d2ceede89d87
+    short_anchor: average 32% increase
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Mean elevation of 30 percent across 32 transients per genotype. No site-specific p value inferred.
+- claim_id: PMC8240967.c06
+  subject:
+    kind: measured_outcome
+    label: dopamine decay time constant
+  predicate: differs_between
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: increase
+  context_id: dorsal
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2G
+    sentence_sha256: a412ab9a9a8bf44cec7d6fc85943fb12a27639e37aaf68c862019e1c2a72d4c8
+    short_anchor: decay phase
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.0001
+      relation: below
+  notes: Time constants of 0.648 and 0.409 indicate slower uptake in heterozygotes.
+- claim_id: PMC8240967.c07
+  subject:
+    kind: measured_outcome
+    label: distance traveled
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: 'null'
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2H
+    sentence_sha256: 473cc02f224d99214ee70df40696a6f283547c00c4bbc44d421f7495f7bf69ad
+    short_anchor: no significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.268
+- claim_id: PMC8240967.c08
+  subject:
+    kind: measured_outcome
+    label: number of rears
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: 'null'
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2I
+    sentence_sha256: 473cc02f224d99214ee70df40696a6f283547c00c4bbc44d421f7495f7bf69ad
+    short_anchor: no significant differences
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8847
+- claim_id: PMC8240967.c09
+  subject:
+    kind: measured_outcome
+    label: time spent in the center
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: 'null'
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2J
+    sentence_sha256: 28a8471a29177b4d532ce97ab396490f2a71a113142950146e3d4ec0b7a12663
+    short_anchor: time spent in center
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.9981
+- claim_id: PMC8240967.c10
+  subject:
+    kind: measured_outcome
+    label: grooming time
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: heterozygotes at the dopamine transporter locus studied in Figure 2
+  direction: 'null'
+  context_id: behavior
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2K
+    sentence_sha256: 28a8471a29177b4d532ce97ab396490f2a71a113142950146e3d4ec0b7a12663
+    short_anchor: time spent in center
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type littermates
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.8061
+  notes: The plot and text indicate duration. The figure legend describes a bout count, leaving the exact metric uncertain.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC8240967.c10
+  statements:
+  - sentence_sha256: 28a8471a29177b4d532ce97ab396490f2a71a113142950146e3d4ec0b7a12663
+    short_anchor: time spent in center
+    locator:
+      section: Results
+  - sentence_sha256: 93fc6e10d8caefe4b0072306b9d64d595b4a572635562a908b3371fa7af61082
+    short_anchor: number of grooming bouts
+    locator:
+      section: Figure legend
+      figure_or_table: Figure 2K

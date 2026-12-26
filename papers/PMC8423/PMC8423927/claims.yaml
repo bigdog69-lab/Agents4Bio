@@ -1,0 +1,457 @@
+schema_version: '0.4'
+paper_id: PMC8423927
+claims:
+- claim_id: PMC8423927.c01
+  subject:
+    kind: measured_outcome
+    label: follow-up time
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: mean modified Kurlan parkinsonism score
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: e68b30a501f0a202ff95b5fff28290277106265905b9032b963d1f3d2a47b36d
+    short_anchor: progressively increased over time
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0046
+  notes: Group averages over follow-up. Reported regression R squared was 0.83.
+- claim_id: PMC8423927.c02
+  subject:
+    kind: measured_outcome
+    label: tremor score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: final parkinsonism assessment
+  direction: increase
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2C
+    sentence_sha256: 4f5418a980356abf14dff28e3f35b9d763f0459f556ad1dda7a282f6e87d0dd9
+    short_anchor: all increase from a baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same cohort
+  significance: not_reported
+  reported_stats:
+    read_from_figure: true
+  notes: Unadjusted numerical direction. No p value displayed.
+- claim_id: PMC8423927.c03
+  subject:
+    kind: measured_outcome
+    label: bradykinesia score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: final parkinsonism assessment
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2D
+    sentence_sha256: 4f5418a980356abf14dff28e3f35b9d763f0459f556ad1dda7a282f6e87d0dd9
+    short_anchor: all increase from a baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.013
+- claim_id: PMC8423927.c04
+  subject:
+    kind: measured_outcome
+    label: gait impairment score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: final parkinsonism assessment
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2E
+    sentence_sha256: 4f5418a980356abf14dff28e3f35b9d763f0459f556ad1dda7a282f6e87d0dd9
+    short_anchor: all increase from a baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.047
+- claim_id: PMC8423927.c05
+  subject:
+    kind: measured_outcome
+    label: gross motor impairment score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: final parkinsonism assessment
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2F
+    sentence_sha256: 4f5418a980356abf14dff28e3f35b9d763f0459f556ad1dda7a282f6e87d0dd9
+    short_anchor: all increase from a baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.04
+- claim_id: PMC8423927.c06
+  subject:
+    kind: measured_outcome
+    label: postural abnormality score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: final parkinsonism assessment
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2G
+    sentence_sha256: 9d9569435e0c45e06e163fdff182fa045144f8e74ae233b50b2cbd4ae24ab85d
+    short_anchor: increase significantly compared with baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.011
+- claim_id: PMC8423927.c07
+  subject:
+    kind: measured_outcome
+    label: abnormal defensive response score
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: final parkinsonism assessment
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2H
+    sentence_sha256: 9d9569435e0c45e06e163fdff182fa045144f8e74ae233b50b2cbd4ae24ab85d
+    short_anchor: increase significantly compared with baseline
+  comparison:
+    type: two_group
+    comparator:
+      label: baseline in the same cohort
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.03
+- claim_id: PMC8423927.c08
+  subject:
+    kind: measured_outcome
+    label: absence of balance impairment
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: macaques at baseline and final assessment
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 2I
+    sentence_sha256: ec966579b446788e2e429d0337d2ed12a9977459a69991bc2889b55b941b2cf4
+    short_anchor: does not appear
+  significance: not_tested
+  notes: Scores remained zero across the cohort.
+- claim_id: PMC8423927.c09
+  subject:
+    kind: measured_outcome
+    label: frequency of spontaneous rotations
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: rotations toward the affected side
+  direction: increase
+  context_id: adult
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: 349257bb97db1a8b972e39eae37d052a77c69fe846c64afe8fedf9d1ceea8afc
+    short_anchor: rotate to the lesioned side
+  comparison:
+    type: two_group
+    comparator:
+      label: rotations toward the unaffected side
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0092
+- claim_id: PMC8423927.c10
+  subject:
+    kind: measured_outcome
+    label: switch in preferred grasping hand
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: macaques with parkinsonism
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    sentence_sha256: b4bd8004727ad918e6161a1e212f01937f8e7c8865d89d23f28e871d4a89b2c9
+    short_anchor: switched their preferred hand
+  significance: not_tested
+  notes: Three of four animals changed preference.
+- claim_id: PMC8423927.c11
+  subject:
+    kind: measured_outcome
+    label: increased latency to grasp food
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: macaques with parkinsonism
+  direction: present
+  context_id: adult
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f3ebacc328a00df7c21d6eb7504887f3e90c61d9859c5e1c466b8c605c2ca0f2
+    short_anchor: latencies for three
+  significance: not_tested
+  notes: Reported for three animals. No group significance inferred.
+- claim_id: PMC8423927.c12
+  subject:
+    kind: measured_outcome
+    label: nigral dopaminergic neuron density
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: affected nigral hemisphere in parkinsonism
+  direction: decrease
+  context_id: nigra
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4G
+    sentence_sha256: e1027f637f758df0700a929d43800dc23ad4ab6e0ce057cf00856815613d9d27
+    short_anchor: average of the two monkeys
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral control hemisphere
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value:
+      value: 0.001
+      relation: below
+  notes: Reported mean loss exceeded 61 percent. The plot summarizes sections.
+- claim_id: PMC8423927.c13
+  subject:
+    kind: measured_outcome
+    label: dopaminergic neuron morphology
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control hemispheres in the parkinsonism cohort
+  direction: 'null'
+  context_id: nigra
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1cb44d717bcbb69c8f5604186e356586db0e6c1170fa0e651b2e732697cf106c
+    short_anchor: either in morphology or cell number
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched historical controls
+  significance: not_significant
+- claim_id: PMC8423927.c14
+  subject:
+    kind: measured_outcome
+    label: dopaminergic neuron number
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: control hemispheres in the parkinsonism cohort
+  direction: 'null'
+  context_id: nigra
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: 1cb44d717bcbb69c8f5604186e356586db0e6c1170fa0e651b2e732697cf106c
+    short_anchor: either in morphology or cell number
+  comparison:
+    type: two_group
+    comparator:
+      label: age-matched historical controls
+  significance: not_significant
+- claim_id: PMC8423927.c15
+  subject:
+    kind: measured_outcome
+    label: absence of classical Lewy bodies
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: examined nigral tissue
+  direction: present
+  context_id: nigra
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: f0bead160c0207e696e8649eb63adb9c49110e73bf90fd8626075796d0cd4d5c
+    short_anchor: classical Lewy bodies
+  significance: not_tested
+- claim_id: PMC8423927.c16
+  subject:
+    kind: measured_outcome
+    label: cytoplasmic aggregates of Ser129-phosphorylated alpha-synuclein
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: affected nigral hemisphere in parkinsonism
+  direction: present
+  context_id: nigra
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4H-I
+    sentence_sha256: 58137210fa00ce9531802f4803be92e9e37ee1fce7af7675844ba8f9ee5380e1
+    short_anchor: cytoplasm of the nigral neurons
+  significance: not_tested
+- claim_id: PMC8423927.c17
+  subject:
+    kind: measured_outcome
+    label: density of Ser129-phosphorylated alpha-synuclein aggregates
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: affected nigral hemisphere in parkinsonism
+  direction: increase
+  context_id: nigra
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4M
+    sentence_sha256: 445759d3011e57fa6be46d43f6f0f1789dd663b5423423086927159912cd26ee
+    short_anchor: more than double
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral control hemisphere
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0004
+  notes: More than twofold difference. Representative fields do not establish absence in the entire control hemisphere.

@@ -1,0 +1,111 @@
+schema_version: '0.4'
+paper_id: PMC8982555
+models: []
+contexts:
+- context_id: course
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: juvenile course
+- context_id: motor
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: approximately postnatal day 25
+- context_id: bs
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brainstem
+    id: UBERON:0002298
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: neuropathology assessment
+- context_id: sp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: lumbar spinal cord
+    id: UBERON:0002792
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: neuropathology assessment
+experiments:
+- experiment_id: e01
+  locator: Figure 2A
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 5 wild type, 5 untreated and 6 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2B
+  assay: UNRESOLVED:rotarod test
+  design: controlled_laboratory_experiment
+  context_id: motor
+  reported_n: 5 wild type, 5 untreated and 3 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2C
+  assay: OBI:0000699
+  design: controlled_laboratory_experiment
+  context_id: course
+  reported_n: 31 wild type and 18 mutants across two groups
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 4A-B
+  assay: OBI:0002564
+  design: cross_sectional
+  context_id: bs
+  reported_n: 4 wild type, 3 untreated and 4 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: sp
+  reported_n: 4 wild type, 3 untreated and 4 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 4E
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: sp
+  reported_n: 4 wild type, 3 untreated and 4 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4F
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: sp
+  reported_n: 4 wild type, 3 untreated and 4 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 4G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: sp
+  reported_n: 4 wild type, 3 untreated and 4 treated mutants
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,89 @@
+schema_version: '0.4'
+paper_id: PMC7896132
+models:
+- model_id: rp
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: human RHO transgene
+    detail: p.Pro347Ser
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: retinitis pigmentosa
+      id: MONDO:0019200
+    sentence_sha256: 4d62b766b6266891d0c292285c7073917eff7f256aa8a9782c78598597134745
+    short_anchor: mouse model of adRP
+contexts:
+- context_id: early
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: postnatal day 40
+  model_id: rp
+- context_id: late
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: retina
+    id: UBERON:0000966
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: postnatal day 50
+  model_id: rp
+experiments:
+- experiment_id: e01
+  locator: Figure 4E
+  assay: CHMO:0000287
+  design: controlled_laboratory_experiment
+  context_id: late
+  reported_n: not reported for this comparison
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 5A
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 6 controls and 4 treated eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5B
+  assay: UNRESOLVED:pupillary light reflex
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 7 eyes in each group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 5A
+  assay: UNRESOLVED:electroretinography
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 4 controls and 6 treated eyes
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 5B
+  assay: UNRESOLVED:pupillary light reflex
+  design: controlled_laboratory_experiment
+  context_id: early
+  reported_n: 7 eyes in each group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited

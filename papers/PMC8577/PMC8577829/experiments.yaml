@@ -1,0 +1,62 @@
+schema_version: '0.4'
+paper_id: PMC8577829
+models: []
+contexts:
+- context_id: cortex
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: neocortex
+    id: UBERON:0001950
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: embryonic cortical neurogenesis
+- context_id: layers
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: neocortex
+    id: UBERON:0001950
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: embryonic day 19.5
+- context_id: adult
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: dentate gyrus of hippocampal formation
+    id: UBERON:0001885
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult neurogenesis
+experiments:
+- experiment_id: e01
+  locator: Figure 4B-C
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: cortex
+  reported_n: at least 21 cells from at least 3 embryos in panel B
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 4E-G
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: layers
+  reported_n: at least 40 cells from at least 3 embryos in panel E
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 5D-F
+  assay: CHMO:0000287
+  design: cross_sectional
+  context_id: adult
+  reported_n: at least 10 cells from at least 3 mice in panel E
+  reported_unit: cell
+  data_availability:
+    kind: not_deposited

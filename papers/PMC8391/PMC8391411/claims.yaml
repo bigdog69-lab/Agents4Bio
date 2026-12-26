@@ -1,0 +1,779 @@
+schema_version: '0.4'
+paper_id: PMC8391411
+claims:
+- claim_id: PMC8391411.c01
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: not_associated_with
+  object:
+    kind: anatomy
+    label: white matter
+    id: UBERON:0002316
+  direction: 'null'
+  context_id: naive
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2A
+    sentence_sha256: 50c92c1e6399b2e9afa39bef8fd52c47d20dd6680e141de2b8f74b6d8b833658
+    short_anchor: activity did not differ
+  comparison:
+    type: two_group
+    comparator:
+      label: somatosensory cortex
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: No regional difference in uninjured neonates.
+- claim_id: PMC8391411.c02
+  subject:
+    kind: measured_outcome
+    label: 20S proteasome alpha 3 abundance
+  predicate: not_associated_with
+  object:
+    kind: anatomy
+    label: white matter
+    id: UBERON:0002316
+  direction: 'null'
+  context_id: naive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2C
+    sentence_sha256: f97c0684c7757420d6517728c98897aa9445fee5226db0988e5da12d068ce906
+    short_anchor: higher in white matter
+  comparison:
+    type: two_group
+    comparator:
+      label: somatosensory cortex
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.094
+- claim_id: PMC8391411.c03
+  subject:
+    kind: measured_outcome
+    label: 20S proteasome beta 5 abundance
+  predicate: differs_between
+  object:
+    kind: anatomy
+    label: white matter
+    id: UBERON:0002316
+  direction: increase
+  context_id: naive
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2D
+    sentence_sha256: f97c0684c7757420d6517728c98897aa9445fee5226db0988e5da12d068ce906
+    short_anchor: higher in white matter
+  comparison:
+    type: two_group
+    comparator:
+      label: somatosensory cortex
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.015
+- claim_id: PMC8391411.c04
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: differs_between
+  object:
+    kind: anatomy
+    label: somatosensory cortex
+    id: UBERON:0008930
+  direction: increase
+  context_id: sham
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: f7ccf2ea6918f0b257ab3876578747cdfda3cc674fbfadce41f6207e6b30602a
+    short_anchor: highest in the cortex
+  comparison:
+    type: two_group
+    comparator:
+      label: subcortical white matter
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive order in the separate sham cohort.
+- claim_id: PMC8391411.c05
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: differs_between
+  object:
+    kind: anatomy
+    label: liver
+    id: UBERON:0002107
+  direction: decrease
+  context_id: sham
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: ff210ec7429ce2a57c8595316658bd243cecfc53f3809582363267396a0664d4
+    short_anchor: lower activities
+  comparison:
+    type: two_group
+    comparator:
+      label: somatosensory cortex and subcortical white matter
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8391411.c06
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: differs_between
+  object:
+    kind: anatomy
+    label: kidney
+    id: UBERON:0002113
+  direction: decrease
+  context_id: sham
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    sentence_sha256: ff210ec7429ce2a57c8595316658bd243cecfc53f3809582363267396a0664d4
+    short_anchor: lower activities
+  comparison:
+    type: two_group
+    comparator:
+      label: somatosensory cortex and subcortical white matter
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+- claim_id: PMC8391411.c07
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: juvenile pigs
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Figure legend
+    figure_or_table: Figure 3A
+    sentence_sha256: 77ed3b4b917a22a3346f7b12b8c09e4f93686d5fbb1dce2051540d241772bf7a
+    short_anchor: greater mean proteasome activity
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal piglets
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive age contrast. Neonatal brain observations also appear in Figure 2A.
+- claim_id: PMC8391411.c08
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: juvenile pigs
+  direction: decrease
+  context_id: white
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    sentence_sha256: ddd6311eb15a624cf44adbc0f6deb91a8778a9b0aed8da4e4be263684492c88a
+    short_anchor: lower in juvenile pigs
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal piglets
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive age contrast. Neonatal brain observations also appear in Figure 2A.
+- claim_id: PMC8391411.c09
+  subject:
+    kind: measured_outcome
+    label: proteasome activity
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: juvenile pigs
+  direction: 'null'
+  context_id: liver
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    sentence_sha256: 7f977b7f273964c9e2eae038ffe5e1ba1447a66685c891e9cb0fc19cc66aabf9
+    short_anchor: similar activities
+  comparison:
+    type: two_group
+    comparator:
+      label: neonatal piglets
+  significance: not_tested
+  reported_stats:
+    read_from_figure: true
+  notes: Descriptive age contrast. Neonatal brain observations also appear in Figure 2A.
+- claim_id: PMC8391411.c10
+  subject:
+    kind: measured_outcome
+    label: early arterial pH
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: later proteasome activity
+  direction: decrease
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    sentence_sha256: 9b92b10fa110e76072f06b2dcb01013f06534ead393884f0eb09b62f29e46942
+    short_anchor: Lower pH
+  comparison:
+    type: continuous
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.007
+  notes: Pooled injury and sham observations, r = -0.538.
+- claim_id: PMC8391411.c11
+  subject:
+    kind: measured_outcome
+    label: early mean arterial pressure
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: later proteasome activity
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    sentence_sha256: c9ebc37ea7207dc32e6ee60d1d61fc4126e41e70568d70e0f968e78d8c6eeb38
+    short_anchor: Early MAP
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.638
+  notes: Pooled injury and sham observations, r = -0.101.
+- claim_id: PMC8391411.c12
+  subject:
+    kind: measured_outcome
+    label: 20S proteasome alpha 3 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    sentence_sha256: 88fff265f97292729d4367c46fb168f0b4b26013837ba53dfdc8e650de89d5f7
+    short_anchor: did not affect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.806
+  notes: Overall comparison including uninjured controls.
+- claim_id: PMC8391411.c13
+  subject:
+    kind: measured_outcome
+    label: 20S proteasome beta 5 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6E
+    sentence_sha256: 88fff265f97292729d4367c46fb168f0b4b26013837ba53dfdc8e650de89d5f7
+    short_anchor: did not affect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.986
+  notes: Overall comparison including uninjured controls.
+- claim_id: PMC8391411.c14
+  subject:
+    kind: measured_outcome
+    label: superoxide dismutase 2 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 13B
+    sentence_sha256: 8791d15c6fd03a9d9a38f79d16ba662e8323d9e8d7a6b106d492b4628512fc8d
+    short_anchor: did not affect SOD2 levels
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.125
+  notes: No group difference reported.
+- claim_id: PMC8391411.c15
+  subject:
+    kind: measured_outcome
+    label: early arterial pH
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: later proteasome activity
+  direction: 'null'
+  context_id: wm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    sentence_sha256: 83b37e51af9787287854b87274002d29961609e68a0b384f4ecb8bb6759514ad
+    short_anchor: was not related
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.668
+  notes: Pooled injury and sham observations, r = -0.092.
+- claim_id: PMC8391411.c16
+  subject:
+    kind: measured_outcome
+    label: early mean arterial pressure
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: later proteasome activity
+  direction: 'null'
+  context_id: wm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    sentence_sha256: c9ebc37ea7207dc32e6ee60d1d61fc4126e41e70568d70e0f968e78d8c6eeb38
+    short_anchor: Early MAP
+  comparison:
+    type: continuous
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.38
+  notes: Pooled injury and sham observations, r = -0.188.
+- claim_id: PMC8391411.c17
+  subject:
+    kind: measured_outcome
+    label: 20S proteasome alpha 3 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: wm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6C
+    sentence_sha256: 88fff265f97292729d4367c46fb168f0b4b26013837ba53dfdc8e650de89d5f7
+    short_anchor: did not affect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.594
+  notes: Overall comparison including uninjured controls.
+- claim_id: PMC8391411.c18
+  subject:
+    kind: measured_outcome
+    label: 20S proteasome beta 5 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: wm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6F
+    sentence_sha256: 88fff265f97292729d4367c46fb168f0b4b26013837ba53dfdc8e650de89d5f7
+    short_anchor: did not affect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.564
+  notes: Overall comparison including uninjured controls.
+- claim_id: PMC8391411.c19
+  subject:
+    kind: measured_outcome
+    label: superoxide dismutase 2 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: wm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 13C
+    sentence_sha256: 8791d15c6fd03a9d9a38f79d16ba662e8323d9e8d7a6b106d492b4628512fc8d
+    short_anchor: did not affect SOD2 levels
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.609
+  notes: No group difference reported.
+- claim_id: PMC8391411.c20
+  subject:
+    kind: measured_outcome
+    label: ubiquitinated protein, 10–75 kDa
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12B
+    sentence_sha256: ccbf94f3506b72305849882fb8d00fe6351e6077d5af4a153eefda5ef74d8afa
+    short_anchor: Ubiquitinated protein levels
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.775
+  notes: Authors describe no group difference.
+- claim_id: PMC8391411.c21
+  subject:
+    kind: measured_outcome
+    label: ubiquitinated protein, 75–250 kDa
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12C
+    sentence_sha256: ccbf94f3506b72305849882fb8d00fe6351e6077d5af4a153eefda5ef74d8afa
+    short_anchor: Ubiquitinated protein levels
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.485
+  notes: Authors describe no group difference.
+- claim_id: PMC8391411.c22
+  subject:
+    kind: measured_outcome
+    label: ubiquitinated protein, 10–250 kDa
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 12D
+    sentence_sha256: ccbf94f3506b72305849882fb8d00fe6351e6077d5af4a153eefda5ef74d8afa
+    short_anchor: Ubiquitinated protein levels
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.653
+  notes: Authors describe no group difference.
+- claim_id: PMC8391411.c23
+  subject:
+    kind: measured_outcome
+    label: cleaved caspase 7 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 14B
+    sentence_sha256: 2d668a4faff9076c9bc08288ba13f0d890c9add4ae17f50cb26788bcc495cbdc
+    short_anchor: without a significant effect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Both passages describe a null result, but the prose gives p = 0.0466 and the legend gives p = 0.466. No single p value is assigned.
+- claim_id: PMC8391411.c24
+  subject:
+    kind: measured_outcome
+    label: procaspase 7 abundance
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 14C
+    sentence_sha256: 2d668a4faff9076c9bc08288ba13f0d890c9add4ae17f50cb26788bcc495cbdc
+    short_anchor: without a significant effect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.082
+  notes: Authors describe no group difference.
+- claim_id: PMC8391411.c25
+  subject:
+    kind: measured_outcome
+    label: cleaved to precursor caspase 7 ratio
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: study group
+  direction: 'null'
+  context_id: sc
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 14D
+    sentence_sha256: 2d668a4faff9076c9bc08288ba13f0d890c9add4ae17f50cb26788bcc495cbdc
+    short_anchor: without a significant effect
+  comparison:
+    type: multi_level
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0631
+  notes: Authors describe no group difference.
+- claim_id: PMC8391411.c26
+  subject:
+    kind: measured_outcome
+    label: carbonylated PCM1 and triosephosphate isomerase
+  predicate: occurs_in
+  object:
+    kind: anatomy
+    label: white matter
+    id: UBERON:0002316
+  direction: present
+  context_id: wm
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: cb0b104abdb6939625ef2602b2cf31b42f15c8c9f938a3192594138f60cd5f04
+    short_anchor: consistently carbonylated
+  significance: not_tested
+  notes: Observed following hypoxic-ischemic injury and hypothermia.
+- claim_id: PMC8391411.c27
+  subject:
+    kind: measured_outcome
+    label: relative PCM1 carbonylation
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: hypothermia after injury
+  direction: 'null'
+  context_id: wm
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: text
+  locator:
+    section: Results
+    sentence_sha256: e1f110b4e227c32d153f4690e582cdb81a06e42c46466d51c456269ee58d2030
+    short_anchor: no apparent differences
+  comparison:
+    type: two_group
+    comparator:
+      label: normothermia after injury
+  significance: not_tested
+  notes: Descriptive observation in the supplementary results.
+discrepancies:
+- discrepancy_id: d1
+  kind: within_paper
+  claim_ids:
+  - PMC8391411.c23
+  statements:
+  - sentence_sha256: 2d668a4faff9076c9bc08288ba13f0d890c9add4ae17f50cb26788bcc495cbdc
+    short_anchor: without a significant effect
+    locator:
+      section: Results
+  - sentence_sha256: b8b0470a35d8be19104850c734bbe4dc9e6243073aabd5eacc0458de4be40e9f
+    short_anchor: did not show differences between groups
+    locator:
+      section: Results
+      figure_or_table: Figure 14B

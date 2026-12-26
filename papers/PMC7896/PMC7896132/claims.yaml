@@ -1,0 +1,221 @@
+schema_version: '0.4'
+paper_id: PMC7896132
+claims:
+- claim_id: PMC7896132.c01
+  subject:
+    kind: measured_outcome
+    label: total rhodopsin accumulation in the outer nuclear layer
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: control retinas
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: d9d11f3a5aaba34834dc840266551e70453634aaa03b9f8f45a64070925c0043
+    short_anchor: predominant localization
+  significance: not_tested
+  notes: Both mouse and human rhodopsin contributed to the signal.
+- claim_id: PMC7896132.c02
+  subject:
+    kind: measured_outcome
+    label: greater prominence of total rhodopsin in rod segments
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: reduced mutant rhodopsin
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 5823c7dcd85b6a5317ec1b8ec2c87713ec21b761f624564b6d2735b0320d42e5
+    short_anchor: more evident in the IS
+  significance: not_tested
+  notes: Signal evident in inner and outer segments.
+- claim_id: PMC7896132.c03
+  subject:
+    kind: measured_outcome
+    label: native rhodopsin in rod cell bodies and segments
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: control retinas
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: d01ae21169683c7deed5cde69396a453b2c0630984af42bcaa56c5ecbcece8f7
+    short_anchor: predominant localization of murine RHO
+  significance: not_tested
+- claim_id: PMC7896132.c04
+  subject:
+    kind: measured_outcome
+    label: predominantly outer segment localization of native rhodopsin
+  predicate: occurs_in
+  object:
+    kind: exposure
+    label: reduced mutant rhodopsin
+  direction: present
+  context_id: late
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    sentence_sha256: 6cf61f3ad0e2155a7d4d53bd28026b2dbfc5728ed31e529424f7b0c26f07c649
+    short_anchor: primarily to the OS
+  significance: not_tested
+- claim_id: PMC7896132.c05
+  subject:
+    kind: measured_outcome
+    label: electroretinographic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced mutant rhodopsin
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: f85576048ec6d46fdd15b67a630cd031091a5cc31b351c371bda672cc75fb423
+    short_anchor: significant improvement of the b-wave amplitudes
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Within the left pair of bars only. Points represent eyes.
+- claim_id: PMC7896132.c06
+  subject:
+    kind: measured_outcome
+    label: post-stimulus pupil diameter
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced mutant rhodopsin
+  direction: decrease
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: ef301dd3eb0e93f71413d857fd164e45d3eee85f948301745c962645adabf6a5
+    short_anchor: significantly greater pupillary constriction
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 2
+    p_value:
+      value: 0.01
+      relation: below
+  notes: Within the left pair of bars only. Smaller diameter indicates greater constriction.
+- claim_id: PMC7896132.c07
+  subject:
+    kind: measured_outcome
+    label: electroretinographic b-wave amplitude
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: reduced mutant rhodopsin
+  direction: increase
+  context_id: early
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5A
+    sentence_sha256: f85576048ec6d46fdd15b67a630cd031091a5cc31b351c371bda672cc75fb423
+    short_anchor: significant improvement of the b-wave amplitudes
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: significant
+  reported_stats:
+    read_from_figure: true
+    stars: 1
+    p_value:
+      value: 0.05
+      relation: below
+  notes: Within the right pair of bars only. Points represent eyes.
+- claim_id: PMC7896132.c08
+  subject:
+    kind: measured_outcome
+    label: post-stimulus pupil diameter
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: reduced mutant rhodopsin
+  direction: 'null'
+  context_id: early
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5B
+    sentence_sha256: 5799a7342731af2ce2d26649cd5fe15ac6b39957720ebc1c2ccc7dad5bc49794
+    short_anchor: not statistically significantly different
+  comparison:
+    type: two_group
+    comparator:
+      label: matched disease controls
+  significance: not_significant
+  reported_stats:
+    read_from_figure: true
+  notes: Within the right pair of bars only. Smaller diameter indicates greater constriction.

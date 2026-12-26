@@ -1,0 +1,85 @@
+schema_version: '0.4'
+paper_id: PMC8423927
+models: []
+contexts:
+- context_id: adult
+  taxon: NCBITaxon:9541
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: adult rhesus macaques
+- context_id: nigra
+  taxon: NCBITaxon:9541
+  anatomy:
+  - kind: anatomy
+    label: substantia nigra
+    id: UBERON:0002038
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: adult rhesus macaques at endpoint
+experiments:
+- experiment_id: e01
+  locator: Figure 2A
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: adult
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2C-I
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: adult
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 3A
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: adult
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 3C-D
+  assay: OBI:0003712
+  design: controlled_laboratory_experiment
+  context_id: adult
+  reported_n: 4
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 4G
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nigra
+  reported_n: 20 sections summarized from two animals
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Supplementary Figure S4
+  assay: OBI:0001986
+  design: controlled_laboratory_experiment
+  context_id: nigra
+  reported_n: 2 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 4H-M
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: nigra
+  reported_n: 20 sections summarized from two animals
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
