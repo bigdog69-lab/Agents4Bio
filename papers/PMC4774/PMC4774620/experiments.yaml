@@ -1,0 +1,88 @@
+schema_version: '0.4'
+paper_id: PMC4774620
+models: []
+contexts:
+- context_id: ts
+  taxon: NCBITaxon:10090
+  age_or_stage: five months at assessment
+  sex: not_reported
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  strain_or_population: Tay-Sachs model mice
+  model_system: animal_in_vivo
+- context_id: sd
+  taxon: NCBITaxon:10090
+  age_or_stage: neonatal at baseline
+  sex: not_reported
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  strain_or_population: Sandhoff model mice with heterozygote reference cohort
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: storage
+  locator: Figure 5e-h
+  assay: OBI:0001986
+  context_id: ts
+  design: cross_sectional
+  reported_n: total unspecified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: con
+  locator: Figure 5e
+  assay: OBI:0001986
+  context_id: ts
+  design: controlled_laboratory_experiment
+  reported_n: two mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: ipsilateral hemisphere (control)
+    delivery:
+      mode: not_stated
+- experiment_id: treated
+  locator: Figure 5f-h
+  assay: OBI:0001986
+  context_id: ts
+  design: controlled_laboratory_experiment
+  reported_n: two mice reported for mixed treatment, allocation unclear
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: ipsilateral hemisphere (treated)
+    delivery:
+      mode: not_stated
+- experiment_id: lipids
+  locator: Figure 6
+  assay: UNRESOLVED:high performance thin layer chromatography
+  context_id: sd
+  design: controlled_laboratory_experiment
+  reported_n: n = 6 in caption, allocation not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: HexM study group in Sandhoff mice
+    delivery:
+      mode: not_stated

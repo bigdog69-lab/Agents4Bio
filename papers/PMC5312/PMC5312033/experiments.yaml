@@ -1,0 +1,135 @@
+schema_version: '0.4'
+paper_id: PMC5312033
+models: []
+contexts:
+- context_id: olig
+  taxon: NCBITaxon:10090
+  age_or_stage: cultured neural stem cells
+  sex: not_reported
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: neural stem cell
+    id: CL:0000047
+  strain_or_population: Olig2 locus mouse neural clones
+  model_system: animal_cell_line
+- context_id: sox
+  taxon: NCBITaxon:10090
+  age_or_stage: cultured neural stem cells
+  sex: not_reported
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: neural stem cell
+    id: CL:0000047
+  strain_or_population: homozygous Sox2 reporter mouse neural clone
+  model_system: animal_cell_line
+- context_id: pg
+  taxon: NCBITaxon:10090
+  age_or_stage: cultured neural stem cells
+  sex: not_reported
+  anatomy: []
+  cell_type:
+  - kind: cell_type
+    label: neural stem cell
+    id: CL:0000047
+  strain_or_population: Olig2-negative PG1-1 mouse neural colonies
+  model_system: animal_cell_line
+experiments:
+- experiment_id: oligcyto
+  locator: Figure S5B
+  assay: UNRESOLVED:karyotype evaluation
+  context_id: olig
+  design: cross_sectional
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: oligshape
+  locator: Figure S5B
+  assay: UNRESOLVED:cell morphology assessment
+  context_id: olig
+  design: cross_sectional
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: olignes
+  locator: Figure S5B
+  assay: UNRESOLVED:nestin expression assessment
+  context_id: olig
+  design: cross_sectional
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: oliggrowth
+  locator: Figure S5B
+  assay: UNRESOLVED:proliferation assessment
+  context_id: olig
+  design: controlled_laboratory_experiment
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: Olig2 locus mouse neural clones
+    delivery:
+      mode: in_culture
+- experiment_id: soxcyto
+  locator: Figure S10C-D
+  assay: UNRESOLVED:karyotype evaluation
+  context_id: sox
+  design: cross_sectional
+  reported_n: one clone
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: soxshape
+  locator: Figure S10C-D
+  assay: UNRESOLVED:cell morphology assessment
+  context_id: sox
+  design: cross_sectional
+  reported_n: one clone
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: soxnes
+  locator: Figure S10C-D
+  assay: UNRESOLVED:nestin expression assessment
+  context_id: sox
+  design: cross_sectional
+  reported_n: one clone
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: soxgrowth
+  locator: Figure S10C-D
+  assay: UNRESOLVED:proliferation assessment
+  context_id: sox
+  design: cross_sectional
+  reported_n: one clone
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+- experiment_id: diff
+  locator: Figure S7
+  assay: UNRESOLVED:oligodendrocyte lineage marker assessment
+  context_id: pg
+  design: cross_sectional
+  reported_n: not specified
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null

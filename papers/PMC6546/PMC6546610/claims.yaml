@@ -1,0 +1,651 @@
+schema_version: '0.4'
+paper_id: PMC6546610
+claims:
+- claim_id: PMC6546610.c01
+  subject:
+    kind: measured_outcome
+    label: abnormal nuclear morphology frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria fibroblasts
+  direction: decrease
+  context_id: mef
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1c
+    short_anchor: Accordingly, we found a 65%
+    sentence_sha256: 51146a10726e27759817597bf69e790042e83cf1ec18643f46da6c389cb79de7
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control progeria fibroblasts
+  reported_stats:
+    relative_reduction_percent: 65
+    read_from_figure: true
+    p_value: 0.0018
+- claim_id: PMC6546610.c02
+  subject:
+    kind: measured_outcome
+    label: abnormal nuclear morphology frequency
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria fibroblasts
+  direction: decrease
+  context_id: patients
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1e
+    short_anchor: 1d), an 83% decrease in
+    sentence_sha256: 2402f4bfe7c1da1225586370209aaef65c4be8082815b4b3296a57fab8e0adf9
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: control progeria fibroblasts
+  reported_stats:
+    relative_reduction_percent: 39
+    read_from_figure: true
+    p_value: 0.007
+- claim_id: PMC6546610.c03
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Importantly, progerin reduction in AAV9-sgRNA-LCS2-transduced
+    sentence_sha256: a81ddd02938c962041362af1c7c34df5151ae49d19d806985f9ab7a4fd3d6a2e
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    median_days: 160.5
+    reference_median_days: 127
+    median_difference_days: 33.5
+    relative_gain_percent: 26.4
+    read_from_figure: true
+    p_value: 0.0026
+  notes: Log-rank test of survival curves.
+- claim_id: PMC6546610.c04
+  subject:
+    kind: measured_outcome
+    label: mean lifespan
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Mean survival was extended from
+    sentence_sha256: e138511c4ddb423a139079255fc78ce13aa28f6800c3e84247ecbcc05cd0dec0
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    mean_days: 167.4
+    sd_days: 30.41
+    reference_mean_days: 128.1
+    reference_sd_days: 15.73
+- claim_id: PMC6546610.c05
+  subject:
+    kind: measured_outcome
+    label: maximum lifespan
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2e
+    short_anchor: Likewise, maximum survival was extended
+    sentence_sha256: f63bf4d3b93dab2136486b8ea009edae10e4ca8bee831f6473bb01868eb85d5b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    max_days: 212
+    reference_max_days: 151
+    p_value: 0.0163
+  notes: One-tailed Fisher test.
+- claim_id: PMC6546610.c06
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 6
+    short_anchor: Kaplan-Meier survival plot of LmnaG609G/G609G
+    sentence_sha256: 8f5e0dcb258171f60125387415b04a0d69a23f1b3e166bb8ba43d652de48d0fa
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  notes: Descriptive sex-specific curve.
+- claim_id: PMC6546610.c07
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: (h) Glycemia in wild-type (males
+    sentence_sha256: b66fbf122004272c346640c25fe342e39b7f0dd86e61c2325c46e1f6717055a3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0433
+- claim_id: PMC6546610.c08
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: Phenotypically, sgRNA-LCS2-transduced LmnaG609G/G609G mice presented
+    sentence_sha256: 4276e946aa54a8fb9865c403eb248dd476c76c52b1f287334d637cf12217e60b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0005
+- claim_id: PMC6546610.c09
+  subject:
+    kind: measured_outcome
+    label: body mass relative to week nine
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 7
+    short_anchor: are shown (for males, initial
+    sentence_sha256: 984960ae0bb268dd8d970903c5c768b1425444b5adb29075cf9984c4579e1f1c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+    time:
+      label: week 12
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0207
+- claim_id: PMC6546610.c10
+  subject:
+    kind: measured_outcome
+    label: body mass relative to week nine
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: male
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 7
+    short_anchor: are shown (for males, initial
+    sentence_sha256: 984960ae0bb268dd8d970903c5c768b1425444b5adb29075cf9984c4579e1f1c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+    time:
+      label: week 13
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0204
+- claim_id: PMC6546610.c11
+  subject:
+    kind: measured_outcome
+    label: survival
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 6
+    short_anchor: Kaplan-Meier survival plot of LmnaG609G/G609G
+    sentence_sha256: 8f5e0dcb258171f60125387415b04a0d69a23f1b3e166bb8ba43d652de48d0fa
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  notes: Descriptive sex-specific curve.
+- claim_id: PMC6546610.c12
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: progeria controls
+  direction: decrease
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: (h) Glycemia in wild-type (males
+    sentence_sha256: b66fbf122004272c346640c25fe342e39b7f0dd86e61c2325c46e1f6717055a3
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild-type mice
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0134
+- claim_id: PMC6546610.c13
+  subject:
+    kind: measured_outcome
+    label: blood glucose level
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2h
+    short_anchor: Phenotypically, sgRNA-LCS2-transduced LmnaG609G/G609G mice presented
+    sentence_sha256: 4276e946aa54a8fb9865c403eb248dd476c76c52b1f287334d637cf12217e60b
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0206
+- claim_id: PMC6546610.c14
+  subject:
+    kind: measured_outcome
+    label: body mass relative to week nine
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: female
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 7
+    short_anchor: are shown (for males, initial
+    sentence_sha256: 984960ae0bb268dd8d970903c5c768b1425444b5adb29075cf9984c4579e1f1c
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+    time:
+      label: week 14
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0154
+- claim_id: PMC6546610.c15
+  subject:
+    kind: measured_outcome
+    label: body mass relative to week nine
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: Phenotypically, sgRNA-LCS2-transduced LmnaG609G/G609G mice presented
+    sentence_sha256: 4276e946aa54a8fb9865c403eb248dd476c76c52b1f287334d637cf12217e60b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+    time:
+      label: week 12
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC6546610.c16
+  subject:
+    kind: measured_outcome
+    label: body mass relative to week nine
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2f
+    short_anchor: Phenotypically, sgRNA-LCS2-transduced LmnaG609G/G609G mice presented
+    sentence_sha256: 4276e946aa54a8fb9865c403eb248dd476c76c52b1f287334d637cf12217e60b
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+    time:
+      label: week 13
+  reported_stats:
+    stars: 2
+    read_from_figure: true
+- claim_id: PMC6546610.c17
+  subject:
+    kind: measured_outcome
+    label: grooming loss
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: decrease
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2g
+    short_anchor: Phenotypically, sgRNA-LCS2-transduced LmnaG609G/G609G mice presented
+    sentence_sha256: 4276e946aa54a8fb9865c403eb248dd476c76c52b1f287334d637cf12217e60b
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+    time:
+      label: 3.5 months
+- claim_id: PMC6546610.c18
+  subject:
+    kind: measured_outcome
+    label: mobility
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: increase
+  context_id: mixed
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Supplementary Video
+    short_anchor: We also observed a slight
+    sentence_sha256: faf158df31b82dfb468bb10b3743c85afc312e84e0c16c952bcc3ddf363980b0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+- claim_id: PMC6546610.c19
+  subject:
+    kind: measured_outcome
+    label: renal apoptotic cell fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: decrease
+  context_id: kid
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2i
+    short_anchor: Likewise, TUNEL analysis revealed that
+    sentence_sha256: 9f660e4946a26f34f3a272e1610c6abd8cf6de023ae024b4c025561d7f815324
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0008
+- claim_id: PMC6546610.c20
+  subject:
+    kind: measured_outcome
+    label: myocardial fibrotic area fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: decrease
+  context_id: heart
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2j
+    short_anchor: We also observed a slight
+    sentence_sha256: faf158df31b82dfb468bb10b3743c85afc312e84e0c16c952bcc3ddf363980b0
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0177
+- claim_id: PMC6546610.c21
+  subject:
+    kind: measured_outcome
+    label: quadriceps fibrotic area fraction
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: decrease
+  context_id: quad
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2j
+    short_anchor: We also observed a slight
+    sentence_sha256: faf158df31b82dfb468bb10b3743c85afc312e84e0c16c952bcc3ddf363980b0
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls
+  reported_stats:
+    read_from_figure: true
+    p_value: 0.0361
+- claim_id: PMC6546610.c22
+  subject:
+    kind: measured_outcome
+    label: gastric mucosal atrophy score
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated progeria mice
+  direction: decrease
+  context_id: stom
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 9
+    short_anchor: We also observed a slight
+    sentence_sha256: faf158df31b82dfb468bb10b3743c85afc312e84e0c16c952bcc3ddf363980b0
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: progeria controls

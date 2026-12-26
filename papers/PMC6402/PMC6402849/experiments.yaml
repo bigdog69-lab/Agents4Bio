@@ -1,0 +1,325 @@
+schema_version: '0.4'
+paper_id: PMC6402849
+models:
+- model_id: dmd
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Dmd
+      id: ENSMUSG00000045103
+    detail: exon 44 deletion
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Duchenne muscular dystrophy
+      id: MONDO:0010679
+    short_anchor: Fibrosis, inflammatory infiltration, and regenerative
+    sentence_sha256: e0fdfd6b7c5e813b5e8de759e4a1c9b04c5936bb1a5e15dfd4fc641e24570563
+contexts:
+- context_id: ta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: dia
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: diaphragm
+    id: UBERON:0001103
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: heart
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: gp
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: gastrocnemius and plantaris
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: ck
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: juvenile
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: grip
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 8 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: sk
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: skeletal muscle tissue
+    id: UBERON:0001134
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: edl
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: extensor digitorum longus
+    id: UBERON:0001386
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 4 weeks
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: ta2
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: tibialis anterior
+    id: UBERON:0001385
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: male
+  age_or_stage: approximately one month
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+- context_id: tri
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: triceps brachii
+    id: UBERON:0001509
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: approximately one month
+  model_id: dmd
+  strain_or_population: C57BL/6 background
+experiments:
+- experiment_id: e01
+  locator: Figure 2D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: dia
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Figure 2D
+  assay: OBI:0001986
+  design: cross_sectional
+  context_id: heart
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Figure 2E
+  assay: OBI:0000854
+  design: cross_sectional
+  context_id: gp
+  reported_n: 3 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2F
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2F
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2F
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: sk
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2G
+  assay: UNRESOLVED:serum creatine kinase assay
+  design: cross_sectional
+  context_id: ck
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2H
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: edl
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Figure 2I
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: edl
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Figure 2J
+  assay: UNRESOLVED:forelimb grip strength test
+  design: cross_sectional
+  context_id: grip
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Figure 3G
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta2
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 3G
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta2
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 3G
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta2
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Supplementary Figures S7 and S8A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Supplementary Figures S7 and S8A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: dia
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Supplementary Figures S7 and S8A
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: tri
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Supplementary Figure S8B
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: ta
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 4C
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: edl
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 4D
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: edl
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Figure 4D
+  assay: UNRESOLVED:ex vivo muscle force assay
+  design: cross_sectional
+  context_id: edl
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

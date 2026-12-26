@@ -1,0 +1,398 @@
+schema_version: '0.4'
+paper_id: PMC6541418
+models:
+- model_id: hg
+  taxon: NCBITaxon:10090
+  perturbations:
+  - action: mutation
+    entity:
+      kind: gene
+      label: Lmna
+      id: ENSMUSG00000028063
+    detail: homozygous G609G
+  delivery:
+    mode: germline
+  models_disease:
+  - disease:
+      kind: disease
+      label: Hutchinson-Gilford progeria syndrome
+      id: MONDO:0008310
+    short_anchor: The HGPS (Progeria) mouse model,
+    sentence_sha256: a936fd11a705c123fd7cb405807aa0b9623d5bd59bc435f079f551d2ad0aeb81
+contexts:
+- context_id: body
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: from week 9
+  model_id: hg
+- context_id: skin
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: zone of skin
+    id: UBERON:0000014
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 19 weeks
+  model_id: hg
+- context_id: stom
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: stomach
+    id: UBERON:0000945
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 19 weeks
+  model_id: hg
+- context_id: male
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: male
+  age_or_stage: 16 to 18 weeks
+  model_id: hg
+- context_id: female
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: female
+  age_or_stage: 16 to 18 weeks
+  model_id: hg
+- context_id: wheel
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: 10 to 18 weeks
+  model_id: hg
+- context_id: aorta
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: arch of aorta
+    id: UBERON:0001508
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: 19 weeks
+  model_id: hg
+- context_id: ecg
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: heart
+    id: UBERON:0000948
+  cell_type: []
+  model_system: animal_in_vivo
+  sex: not_reported
+  age_or_stage: adult
+  model_id: hg
+- context_id: gut
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: large intestine
+    id: UBERON:0000059
+  cell_type: []
+  model_system: animal_primary_ex_vivo
+  sex: not_reported
+  age_or_stage: late follow-up
+  model_id: hg
+experiments:
+- experiment_id: e01
+  locator: Figure 2a
+  assay: UNRESOLVED:body weight monitoring
+  design: prospective_cohort
+  context_id: body
+  reported_n: 45 treated and 25 controls at entry
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e02
+  locator: Figure 2b
+  assay: UNRESOLVED:Kaplan-Meier analysis
+  design: prospective_cohort
+  context_id: body
+  reported_n: 39 treated and 32 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e03
+  locator: Videos 1 and 2
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: body
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e04
+  locator: Videos 1 and 2
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: body
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e05
+  locator: Figure 2c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: stom
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e06
+  locator: Figure 2c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: stom
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e07
+  locator: Figure 2d
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: 15 sections from 3 independent samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e08
+  locator: Figure 2d
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: 15 sections from 3 independent samples per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e09
+  locator: Figure 2c
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: skin
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e10
+  locator: Extended Data Figure 4a
+  assay: OBI:0600020
+  design: cross_sectional
+  context_id: aorta
+  reported_n: 21 measurements per group
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: e11
+  locator: Extended Data Figure 4b
+  assay: OBI:0003899
+  design: cross_sectional
+  context_id: ecg
+  reported_n: 9 treated, 8 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e12
+  locator: Extended Data Figure 4c
+  assay: UNRESOLVED:body weight monitoring
+  design: cross_sectional
+  context_id: male
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e13
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: male
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e14
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: male
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e15
+  locator: Extended Data Figure 4c
+  assay: UNRESOLVED:body weight monitoring
+  design: cross_sectional
+  context_id: male
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e16
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: male
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e17
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: male
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e18
+  locator: Extended Data Figure 4c
+  assay: UNRESOLVED:body weight monitoring
+  design: cross_sectional
+  context_id: female
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e19
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: female
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e20
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: female
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e21
+  locator: Extended Data Figure 4c
+  assay: UNRESOLVED:body weight monitoring
+  design: cross_sectional
+  context_id: female
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e22
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: female
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e23
+  locator: Figure 2e
+  assay: UNRESOLVED:grip strength test
+  design: cross_sectional
+  context_id: female
+  reported_n: 5 animals per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e24
+  locator: Figure 2g
+  assay: UNRESOLVED:voluntary running wheel
+  design: cross_sectional
+  context_id: wheel
+  reported_n: 6 treated and 5 comparator mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e25
+  locator: Figure 2g
+  assay: UNRESOLVED:voluntary running wheel
+  design: cross_sectional
+  context_id: wheel
+  reported_n: 6 treated and 5 comparator mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e26
+  locator: Figure 2g
+  assay: UNRESOLVED:voluntary running wheel
+  design: cross_sectional
+  context_id: wheel
+  reported_n: 6 treated and 5 comparator mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e27
+  locator: Figure 2g
+  assay: UNRESOLVED:voluntary running wheel
+  design: cross_sectional
+  context_id: wheel
+  reported_n: 6 treated and 5 comparator mice
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e28
+  locator: Extended Data Figure 5a
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: gut
+  reported_n: 39 treated versus 32 controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e29
+  locator: Extended Data Figure 5b
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: gut
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e30
+  locator: Extended Data Figure 5a
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: gut
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e31
+  locator: Extended Data Figure 5a
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: gut
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: e32
+  locator: Extended Data Figure 5c
+  assay: UNRESOLVED:clinical observation
+  design: cross_sectional
+  context_id: gut
+  reported_n: not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

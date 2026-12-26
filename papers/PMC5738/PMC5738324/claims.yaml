@@ -1,0 +1,307 @@
+schema_version: '0.4'
+paper_id: PMC5738324
+claims:
+- claim_id: PMC5738324.c01
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: post-transplant peak
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: peripheral F-cell fraction
+  direction: increase
+  context_id: group
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - peakflow
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B-C
+    short_anchor: After BMT, we observed a
+    sentence_sha256: d915176ae466e86d9c624ed8589b18fe29c27dc2ed56ed1574b25f3732ca68dc
+  significance: asserted_without_test
+  reported_stats:
+    baseline_percent: 0.45
+    peak_percent: 25.5
+    peak_min_percent: 11
+    peak_max_percent: 42
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-transplant samples
+  notes: Peaks occurred between days 29 and 45. These are unpaired summary means. The error bars and the narrative spreads appear to differ,
+    so only the means and range are reported.
+- claim_id: PMC5738324.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: days 150 to 200
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: peripheral F-cell fraction
+  direction: decrease
+  context_id: group
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - postflow
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1B-C
+    short_anchor: HbF production subsequently declined in
+    sentence_sha256: 3b2905e8365c6875015ebeb875234885be60b8f3ead5d965a58dfdd60bb5f6fb
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: post-transplant peak
+  notes: F-cell frequencies returned near baseline. The later course of the single study recipient is reported separately.
+- claim_id: PMC5738324.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: post-transplant peak
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: gamma fraction of beta-like globin transcripts
+  direction: increase
+  context_id: group
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - peakrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+    short_anchor: The fraction of γ-globin among
+    sentence_sha256: c6bf220eb8db6d42c18b3aae27deb722366e4536540bae4e2aa6db7712fed79d
+  significance: asserted_without_test
+  reported_stats:
+    baseline_percent: 0.007
+    peak_percent: 23.4
+    peak_min_percent: 6.5
+    peak_max_percent: 39.9
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-transplant samples
+  notes: The percentage refers to the gamma share of gamma plus beta transcripts. Baseline and peak measurements have different denominators.
+- claim_id: PMC5738324.c04
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: around day 200
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: gamma fraction of beta-like globin transcripts
+  direction: decrease
+  context_id: group
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - postrna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1D-E
+    short_anchor: This surge in γ-globin was
+    sentence_sha256: e34418a9098ea89dcd2a8a5e29ed655b502b47a40e74f16b680322d0ceef04f6
+  significance: asserted_without_test
+  reported_stats:
+    late_mean_percent: 0.016
+  comparison:
+    type: two_group
+    comparator:
+      label: post-transplant peak
+  notes: The late mean in the narrative describes the control trajectories.
+- claim_id: PMC5738324.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: early post-transplant phase
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: alpha-globin expression
+  direction: decrease
+  context_id: group
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - alphaloss
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Transplantation and myeloablative conditioning by
+    sentence_sha256: 79b7aac26ad0bdbbdca1ccbae5b17e82a6a962278c9dba8466918b330aa65ad8
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-transplant values
+  notes: The initial decline was transient. The authors describe it jointly with conditioning.
+- claim_id: PMC5738324.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hematologic recovery
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: alpha-globin expression
+  direction: 'null'
+  context_id: group
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - alphareturn
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Transplantation and myeloablative conditioning by
+    sentence_sha256: 79b7aac26ad0bdbbdca1ccbae5b17e82a6a962278c9dba8466918b330aa65ad8
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-transplant values
+  notes: Reported return to baseline without a formal equivalence test.
+- claim_id: PMC5738324.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: early post-transplant phase
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: beta-globin expression
+  direction: decrease
+  context_id: group
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - betaloss
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Transplantation and myeloablative conditioning by
+    sentence_sha256: 79b7aac26ad0bdbbdca1ccbae5b17e82a6a962278c9dba8466918b330aa65ad8
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-transplant values
+  notes: The initial decline was transient. The authors describe it jointly with conditioning.
+- claim_id: PMC5738324.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: hematologic recovery
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: beta-globin expression
+  direction: 'null'
+  context_id: group
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - betareturn
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure S3
+    short_anchor: Transplantation and myeloablative conditioning by
+    sentence_sha256: 79b7aac26ad0bdbbdca1ccbae5b17e82a6a962278c9dba8466918b330aa65ad8
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: pre-transplant values
+  notes: Reported return to baseline without a formal equivalence test.
+- claim_id: PMC5738324.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: BCL11A study recipient
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: peripheral F-cell fraction
+  direction: increase
+  context_id: follow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lateflow
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    short_anchor: Long-term HbF levels were slightly
+    sentence_sha256: 657ad042d706cd208ed74530d770674481dd6aa676c2aeffc59b18b9d5e23247
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: transplanted controls at about 200 days
+  notes: Approximately one percent in the study animal from 200 to 600 days, below half a percent in the controls at 200 days. No matched
+    controls across the whole later interval.
+- claim_id: PMC5738324.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: BCL11A study recipient
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: gamma fraction of beta-like globin transcripts
+  direction: increase
+  context_id: follow
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - laterna
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 1E
+    short_anchor: qPCR hemoglobin analysis in this
+    sentence_sha256: 479b9595dd407e94fab8446c67a46553e238ec2b7303f87b1a945290024230c3
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: transplanted controls over shared follow-up
+  notes: The study animal retained elevated expression through approximately 360 days. The gray control records end earlier.

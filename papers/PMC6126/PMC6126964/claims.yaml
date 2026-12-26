@@ -1,0 +1,367 @@
+schema_version: '0.4'
+paper_id: PMC6126964
+claims:
+- claim_id: PMC6126964.c01
+  subject:
+    kind: measured_outcome
+    label: weight loss exceeding 20 percent within one month
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: tyrosinemia control group
+  direction: present
+  context_id: ht
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - ctrl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    short_anchor: All control mice lost >20%
+    sentence_sha256: 11dc7695ce50e83f6fbc4cba1662a87d4b5146193801ed1ec0ee6ea8735baad9
+  significance: not_tested
+  notes: Weight normalized to the initial observation. The authors report euthanasia at the endpoint. This was not a spontaneous death count.
+- claim_id: PMC6126964.c02
+  subject:
+    kind: measured_outcome
+    label: initial weight decline followed by recovery
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: treated tyrosinemia group in the main figure
+  direction: present
+  context_id: ht
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - htgroup
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2a
+    short_anchor: In contrast, the sgFah-treated mice
+    sentence_sha256: ac996cb207b5155df76da48c449ba1b4ba153f68cd4fdd9d72f43bb44b0f6f36
+  significance: not_tested
+  notes: Weight normalized to the initial observation. All plotted trajectories rise after their trough. Three additional animals with delayed
+    recovery appear separately.
+- claim_id: PMC6126964.c03
+  subject:
+    kind: measured_outcome
+    label: delayed weight recovery
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: additional tyrosinemia cohort
+  direction: present
+  context_id: ht
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - delayed
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S3a
+    short_anchor: Three additional sgFah-treated mice were
+    sentence_sha256: 3cba2d409864d9af4020e5c6d0da5e938765efbb77a5af27d201e568f9a34838
+  significance: not_tested
+  notes: These three animals did not recover initially. Their course included additional supportive care.
+- claim_id: PMC6126964.c04
+  subject:
+    kind: measured_outcome
+    label: normal hepatocyte appearance in FAH-positive tissue
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: treated tyrosinemia liver
+  direction: present
+  context_id: ht
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - liver
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2c
+    short_anchor: The FAH-positive hepatocytes were morphologically
+    sentence_sha256: fa2fe720a3aaf0c87b70f40a4202475b2002a6d8fb9146e4074152db3cde3201
+  significance: not_tested
+  notes: Local morphology in the illustrated region does not establish normal histology of the entire liver.
+- claim_id: PMC6126964.c05
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: tyrosinemia controls
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: serum AST activity
+  direction: increase
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - serumctrl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: Whereas the control mice showed
+    sentence_sha256: a074044da76f39df1c6d7b997ba024cb3e5eb79336b123e9352d7b7d2694e7c3
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: Adjusted P value from the panel bracket.
+- claim_id: PMC6126964.c06
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: tyrosinemia controls
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: serum ALT activity
+  direction: increase
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - serumctrl
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: Whereas the control mice showed
+    sentence_sha256: a074044da76f39df1c6d7b997ba024cb3e5eb79336b123e9352d7b7d2694e7c3
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0006
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: Adjusted P value from the panel bracket.
+- claim_id: PMC6126964.c07
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: primary recovery cohort
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: serum AST activity
+  direction: decrease
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - serumfirst
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: Whereas the control mice showed
+    sentence_sha256: a074044da76f39df1c6d7b997ba024cb3e5eb79336b123e9352d7b7d2694e7c3
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: tyrosinemia controls
+  notes: Adjusted P value from the panel bracket.
+- claim_id: PMC6126964.c08
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: primary recovery cohort
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: serum ALT activity
+  direction: decrease
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - serumfirst
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: Whereas the control mice showed
+    sentence_sha256: a074044da76f39df1c6d7b997ba024cb3e5eb79336b123e9352d7b7d2694e7c3
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: tyrosinemia controls
+  notes: Adjusted P value from the panel bracket.
+- claim_id: PMC6126964.c09
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: delayed recovery cohort
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: serum AST activity
+  direction: decrease
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - serumlate
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+    short_anchor: Whereas the control mice showed
+    sentence_sha256: a074044da76f39df1c6d7b997ba024cb3e5eb79336b123e9352d7b7d2694e7c3
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.006
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: tyrosinemia controls
+  notes: Adjusted P value from the panel bracket.
+- claim_id: PMC6126964.c10
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: delayed recovery cohort
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: serum ALT activity
+  direction: 'null'
+  context_id: ht
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - serumlate
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2d
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.8
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: tyrosinemia controls
+  notes: Adjusted P value from the panel bracket. In the small delayed recovery cohort, ALT was numerically lower but the specific comparison
+    was nonsignificant despite the broad statement about transaminases.
+- claim_id: PMC6126964.c11
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated mucopolysaccharidosis group
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: cardiac iduronidase specific activity
+  direction: increase
+  context_id: mps
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - hearte
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7e
+    short_anchor: In the compound heterozygous MPS-I
+    sentence_sha256: 22e126115d55423053c907fd29cdd70be6c77b7aa408df77ba0c6e9aa7e03498
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated affected mice
+  notes: Two-sided comparison against untreated animals. Activity reached roughly half a percent of the wild-type level.
+- claim_id: PMC6126964.c12
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: treated mucopolysaccharidosis group
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: cardiac glycosaminoglycan content
+  direction: decrease
+  context_id: mps
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - heartf
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure S7f
+    short_anchor: In the compound heterozygous MPS-I
+    sentence_sha256: 22e126115d55423053c907fd29cdd70be6c77b7aa408df77ba0c6e9aa7e03498
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.04
+      relation: equal
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated affected mice
+  notes: Two-sided comparison against untreated animals. The treated mean remained above the wild-type reference line.

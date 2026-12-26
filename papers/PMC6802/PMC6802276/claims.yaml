@@ -1,0 +1,974 @@
+schema_version: '0.4'
+paper_id: PMC6802276
+claims:
+- claim_id: PMC6802276.c01
+  subject:
+    kind: measured_outcome
+    label: peak mechanotransduction current amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven-null cells
+  direction: decrease
+  context_id: ih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e01
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: '(IHCs: 124 ± 118 pA,'
+    sentence_sha256: bbd662c66e0d1f99e409a242a7900fe49ad09fc18ff142088f09594bddfc4884
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven-null cells
+  reported_stats:
+    mean_pA: 124
+    sd_pA: 118
+    p_value: 3.4e-06
+- claim_id: PMC6802276.c02
+  subject:
+    kind: measured_outcome
+    label: peak mechanotransduction current amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wih
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e02
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5b
+    short_anchor: Both inner (IHCs) and outer
+    sentence_sha256: 37c98fb7d627b1516fe8ba4f7bbfa874e19e68a2ece127500f8606dc4706d511
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: historical wild type
+  notes: In the Tmc2-null background. Reference values are from prior studies.
+- claim_id: PMC6802276.c03
+  subject:
+    kind: measured_outcome
+    label: peak mechanotransduction current amplitude
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven-null cells
+  direction: decrease
+  context_id: oh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e03
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3b
+    short_anchor: '(IHCs: 124 ± 118 pA,'
+    sentence_sha256: bbd662c66e0d1f99e409a242a7900fe49ad09fc18ff142088f09594bddfc4884
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven-null cells
+  reported_stats:
+    mean_pA: 71
+    sd_pA: 41
+    p_value: 8.1e-07
+- claim_id: PMC6802276.c04
+  subject:
+    kind: measured_outcome
+    label: peak mechanotransduction current amplitude
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: woh
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e04
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5b
+    short_anchor: Both inner (IHCs) and outer
+    sentence_sha256: 37c98fb7d627b1516fe8ba4f7bbfa874e19e68a2ece127500f8606dc4706d511
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: historical wild type
+  notes: In the Tmc2-null background. Reference values are from prior studies.
+- claim_id: PMC6802276.c05
+  subject:
+    kind: measured_outcome
+    label: high-frequency hearing threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: increase
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e05
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: At 4 weeks of age,
+    sentence_sha256: 3e07c1f5aaaeb396bb36038a9d571e21032d33a572e9cd6824c7e0971b9d573f
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+    time:
+      label: 4 weeks
+- claim_id: PMC6802276.c06
+  subject:
+    kind: measured_outcome
+    label: hearing threshold over time
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: older Beethoven mice
+  direction: increase
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e06
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: At later time points, ABR
+    sentence_sha256: efcc69748f008f1a295c7d4e8247f41ea015dc0c2ce703e91919389e682900f8
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: four-week Beethoven mice
+    time:
+      label: 4 to 12 weeks
+- claim_id: PMC6802276.c07
+  subject:
+    kind: measured_outcome
+    label: auditory threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e07
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3d
+    short_anchor: In Tmc1Bth/WT animals injected with
+    sentence_sha256: e4deadad2d82e38d754e0eb4e631e8106a04cd3c4017f52510a9d200f8741909
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 8 weeks
+  reported_stats:
+    median_db: 45
+  notes: The caption and longitudinal summary give different group counts.
+- claim_id: PMC6802276.c08
+  subject:
+    kind: measured_outcome
+    label: auditory threshold at 8 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e08
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5e
+    short_anchor: '8-kHz thresholds for injected: 38'
+    sentence_sha256: f7dba311f5a59c0692618b4b1ccbb39f254e5d7e679e92c8d27c9b94f3e11606
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+  reported_stats:
+    mean_db: 38
+    sd_db: 11
+    reference_mean_db: 64
+    reference_sd_db: 19
+    p_value: 0.004
+  notes: Values repeated in Results. The surrounding 24-week plot has different counts and thresholds, so age is unassigned.
+- claim_id: PMC6802276.c09
+  subject:
+    kind: measured_outcome
+    label: auditory threshold at 22 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e09
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5e
+    short_anchor: ABR thresholds at higher frequencies
+    sentence_sha256: 51d967a2c2ade637145b02f99b1a0582f15e024d326efe100666a44f7bc6e738
+  significance: significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+  reported_stats:
+    mean_db: 84
+    sd_db: 15
+    reference_mean_db: 103
+    reference_sd_db: 5
+    p_value: 0.004
+  notes: Values repeated in Results. The surrounding 24-week plot has different counts and thresholds, so age is unassigned.
+- claim_id: PMC6802276.c10
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold at 8 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: later treated animals
+  direction: 'null'
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e10
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: In contrast to uninjected Bth
+    sentence_sha256: 8a2b5b6db002e1a1a7a9a3e0221b73d6259b0e0f015938e2f31d5bf892e97439
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier treated animals
+  reported_stats:
+    week8_mean_db: 45
+    week8_sd_db: 15
+    week12_mean_db: 48
+    week12_sd_db: 17
+    week24_mean_db: 40
+    week24_sd_db: 7
+  notes: Counts are from Results rather than the longitudinal subset.
+- claim_id: PMC6802276.c11
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold at 8 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: later treated animals
+  direction: 'null'
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e11
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: ABR thresholds at 8 kHz
+    sentence_sha256: d36b7522317a57fa524623fcfc5cfd0804d80d928cbf143527fc6bafc03dcdf6
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier treated animals
+    time:
+      label: 4 to 40 weeks
+  reported_stats:
+    p_value: 0.32
+  notes: Longitudinal summary. The text describes exclusion of two animals in the extended follow-up cohort.
+- claim_id: PMC6802276.c12
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold at 8 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated survivors at one year
+  direction: 'null'
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e12
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Figure 3f
+    short_anchor: Two mice that survived to
+    sentence_sha256: b356dae6bc5c4e3297e2432940943a4c8935d010f24e0d4404d7407be4aa8518
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: earlier treated survivors
+  reported_stats:
+    lower_db: 35
+    upper_db: 40
+  notes: Observation beyond the plotted time range.
+- claim_id: PMC6802276.c13
+  subject:
+    kind: measured_outcome
+    label: profound hearing loss
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: untreated Beethoven mice at 24 weeks
+  direction: present
+  context_id: b
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e13
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5e
+    short_anchor: At later time points, ABR
+    sentence_sha256: efcc69748f008f1a295c7d4e8247f41ea015dc0c2ce703e91919389e682900f8
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: No measurable threshold across the tested frequency range.
+- claim_id: PMC6802276.c14
+  subject:
+    kind: measured_outcome
+    label: low frequency auditory threshold
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e14
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5e
+    short_anchor: At 24 weeks, injected mice
+    sentence_sha256: 16529635ad7ad100dc4feff25e51b6f3dfa0ff4d793acdcc2bbe9e2963dc61bd
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 24 weeks
+- claim_id: PMC6802276.c15
+  subject:
+    kind: measured_outcome
+    label: first peak amplitude at 8 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e15
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 6a
+    short_anchor: ABR peak 1 (P1) amplitudes
+    sentence_sha256: 40a7106ad4cadb7ca8564716aedddaec98150e211b351ce9ba1c9b5b7fbda0c7
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 8 weeks
+  notes: Pattern across sound levels.
+- claim_id: PMC6802276.c16
+  subject:
+    kind: measured_outcome
+    label: first peak latency at 8 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e16
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 6b
+    short_anchor: Latencies of P1 waves of
+    sentence_sha256: 1e465ee90c552cb31715b617f0d86802eebe4dde6acf7012c6c138bf3381fbd5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 8 weeks
+  notes: Pattern across sound levels.
+- claim_id: PMC6802276.c17
+  subject:
+    kind: measured_outcome
+    label: distortion product emission threshold at 5 to 11 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: b
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e17
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3e
+    short_anchor: Like the ABRs, DPOAE thresholds
+    sentence_sha256: 5a334214ecf802881a5387ca696c7663ef8ce3b169e76d39022f06d4c3b91d0f
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+    time:
+      label: 12 weeks
+- claim_id: PMC6802276.c18
+  subject:
+    kind: measured_outcome
+    label: hearing threshold across frequencies
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e18
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5d
+    short_anchor: ABR thresholds plotted as a
+    sentence_sha256: a81344257aaa29358d44a64c962c57cfbea42e4d1ac8f41a1e9541959f2b08b6
+  significance: not_significant
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    p_value: 0.9
+- claim_id: PMC6802276.c19
+  subject:
+    kind: measured_outcome
+    label: auditory brainstem response threshold at 8 kHz
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e19
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5d
+    short_anchor: '5d, 8kHz, injected: 38 ±'
+    sentence_sha256: d98dc6f5765e2477a0e8600a4df3569da2e881c235c093731f2b0582c97414ad
+  significance: not_reported
+  claim_type: quantitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  reported_stats:
+    mean_db: 38
+    reference_mean_db: 38
+    sd_db: 8
+    reference_sd_db: 6
+- claim_id: PMC6802276.c20
+  subject:
+    kind: measured_outcome
+    label: distortion product emission threshold
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wt
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e20
+  rests_on: text
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5d
+    short_anchor: We performed ABRs and observed
+    sentence_sha256: 19cca23ea20cf0fcd16ddca7325bbce8c9559572afb47929dea8846ce1081576
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: The text also reports no shift in emissions. Panel d displays only the brainstem response.
+- claim_id: PMC6802276.c21
+  subject:
+    kind: measured_outcome
+    label: inner hair cell survival
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wthist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e21
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5g
+    short_anchor: IHCs and OHCs were present
+    sentence_sha256: 3972ca8215ddf42a80e18026c6e7aead32df50a70094daf97bcfa0cb42407f4c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: Similar counts across all three regions. No formal test shown.
+- claim_id: PMC6802276.c22
+  subject:
+    kind: measured_outcome
+    label: inner hair cell survival at 8 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e22
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In contrast, injected Tmc1Bth/WT animals
+    sentence_sha256: 5d5276b23f0026a9d964aa4809cf8cb6fcc4e27f54bcb0704937491b49a3481a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+- claim_id: PMC6802276.c23
+  subject:
+    kind: measured_outcome
+    label: inner hair cell survival at 16 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e23
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In contrast, injected Tmc1Bth/WT animals
+    sentence_sha256: 5d5276b23f0026a9d964aa4809cf8cb6fcc4e27f54bcb0704937491b49a3481a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+- claim_id: PMC6802276.c24
+  subject:
+    kind: measured_outcome
+    label: inner hair cell survival at 32 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e24
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In the basal region (32
+    sentence_sha256: 8ecfcbfbf8722bb5970f2667f84da682b141e45870651efb9735f3cc24f5b3b5
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+- claim_id: PMC6802276.c25
+  subject:
+    kind: measured_outcome
+    label: inner hair bundle disorganization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e25
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    short_anchor: Hair cells from SaCas9-KKH-injected mice,
+    sentence_sha256: fa1e1b8158414db87239778bb420828345a48534bb72c5c166e45bebbfcf445c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+  notes: Representative apical micrographs.
+- claim_id: PMC6802276.c26
+  subject:
+    kind: measured_outcome
+    label: inner hair cell survival across regions
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e26
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In contrast, uninjected Tmc1Bth/WT animals
+    sentence_sha256: 99ea408d53794d286c5d9ae540e2a0dcde47db69deb8ef393290bd555b14b9c5
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: WT reference in Extended Data 5g.
+- claim_id: PMC6802276.c27
+  subject:
+    kind: measured_outcome
+    label: outer hair cell survival
+  predicate: not_associated_with
+  object:
+    kind: phenotype
+    label: treated wild type
+  direction: 'null'
+  context_id: wthist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e27
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 5g
+    short_anchor: IHCs and OHCs were present
+    sentence_sha256: 3972ca8215ddf42a80e18026c6e7aead32df50a70094daf97bcfa0cb42407f4c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: Similar counts across all three regions. No formal test shown.
+- claim_id: PMC6802276.c28
+  subject:
+    kind: measured_outcome
+    label: outer hair cell survival at 8 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e28
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In contrast, injected Tmc1Bth/WT animals
+    sentence_sha256: 5d5276b23f0026a9d964aa4809cf8cb6fcc4e27f54bcb0704937491b49a3481a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+- claim_id: PMC6802276.c29
+  subject:
+    kind: measured_outcome
+    label: outer hair cell survival at 16 kHz
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e29
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In contrast, injected Tmc1Bth/WT animals
+    sentence_sha256: 5d5276b23f0026a9d964aa4809cf8cb6fcc4e27f54bcb0704937491b49a3481a
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+- claim_id: PMC6802276.c30
+  subject:
+    kind: measured_outcome
+    label: outer hair bundle disorganization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: treated Beethoven heterozygotes
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e30
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    short_anchor: Hair cells from SaCas9-KKH-injected mice,
+    sentence_sha256: fa1e1b8158414db87239778bb420828345a48534bb72c5c166e45bebbfcf445c
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated Beethoven heterozygotes
+  notes: Representative apical micrographs.
+- claim_id: PMC6802276.c31
+  subject:
+    kind: measured_outcome
+    label: outer hair cell survival across regions
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e31
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In contrast, uninjected Tmc1Bth/WT animals
+    sentence_sha256: 99ea408d53794d286c5d9ae540e2a0dcde47db69deb8ef393290bd555b14b9c5
+  significance: significant
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: WT reference in Extended Data 5g.
+- claim_id: PMC6802276.c32
+  subject:
+    kind: measured_outcome
+    label: bundle disorganization
+  predicate: differs_between
+  object:
+    kind: phenotype
+    label: untreated Beethoven heterozygotes
+  direction: increase
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e32
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3i
+    short_anchor: In contrast, surviving hair cells
+    sentence_sha256: b7a2bc1cc74683884e710503b2bcd002111029f66abd27f72b9fcca154fb6caf
+  significance: not_reported
+  claim_type: qualitative_result
+  comparison:
+    type: two_group
+    comparator:
+      label: wild type
+  notes: Apical micrographs.
+- claim_id: PMC6802276.c33
+  subject:
+    kind: measured_outcome
+    label: outer hair cell loss
+  predicate: occurs_in
+  object:
+    kind: phenotype
+    label: basal cochlea of treated Beethoven mice
+  direction: present
+  context_id: hist
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - e33
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 3h
+    short_anchor: In the basal region (32
+    sentence_sha256: 8ecfcbfbf8722bb5970f2667f84da682b141e45870651efb9735f3cc24f5b3b5
+  significance: not_tested
+  claim_type: qualitative_result
+  notes: The prose describes lack of survival, but the plot includes residual cells in the basal region.
+- claim_id: PMC6802276.c34
+  subject:
+    kind: measured_outcome
+    label: mean auditory threshold
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: hair cell survival percentage
+  direction: decrease
+  context_id: hist
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - e34
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Extended Data Figure 6c
+    short_anchor: The data were fit with
+    sentence_sha256: c39ef3a87a8bfab3162d6bf59c2dd28bf3a799df28aebb7e346983f66f44809b
+  significance: not_reported
+  claim_type: quantitative_result
+  reported_stats:
+    pearson_r: -0.82
+    slope_db_per_percent: -2.1
+  notes: Average of 8 and 16 kHz regions.
+  comparison:
+    type: continuous
+discrepancies:
+- discrepancy_id: d01
+  kind: within_paper
+  claim_ids:
+  - PMC6802276.c33
+  statements:
+  - locator:
+      section: Results
+      figure_or_table: Figure 3h
+    short_anchor: In the basal region (32
+    sentence_sha256: 8ecfcbfbf8722bb5970f2667f84da682b141e45870651efb9735f3cc24f5b3b5
+  - locator:
+      section: Results
+      figure_or_table: Figure 3h
+    read_from_figure: true
+    quote: At 32 kHz the treated series includes some nonzero outer hair cell counts despite pronounced loss.

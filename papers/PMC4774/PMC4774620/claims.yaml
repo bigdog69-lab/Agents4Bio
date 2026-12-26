@@ -1,0 +1,196 @@
+schema_version: '0.4'
+paper_id: PMC4774620
+claims:
+- claim_id: PMC4774620.c01
+  subject:
+    kind: measured_outcome
+    label: GM2 storage
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: brain of five-month-old Tay-Sachs model mice
+  direction: present
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - storage
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e-h
+    short_anchor: GM2 accumulation is clearly visible
+    sentence_sha256: 20fc7ad8e11a90e28e7b456fba276bd528e16b0964fb0e9554b2b6ef8faed09a
+  significance: not_tested
+  notes: The sections show accumulated ganglioside. The authors do not quantify the area of storage.
+- claim_id: PMC4774620.c02
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: ipsilateral hemisphere (control)
+  predicate: no_effect_on
+  object:
+    kind: measured_outcome
+    label: GM2 immunoreactivity
+  direction: 'null'
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - con
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5e
+    short_anchor: As expected, in the case
+    sentence_sha256: ff9c632eda7631389b3f2ecf6f769b9f6bf9707992bc7e23ce58da45d1214c62
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral hemisphere in the same animals
+  notes: Qualitative hemispheric comparison of staining. No numerical difference between treatments is inferred.
+- claim_id: PMC4774620.c03
+  subject:
+    action: other
+    entity:
+      kind: exposure
+      label: ipsilateral hemisphere (treated)
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: GM2 immunoreactivity
+  direction: decrease
+  context_id: ts
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - treated
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 5f-h
+    short_anchor: In the case of brain
+    sentence_sha256: 7b54874ca62943c9e77ab48dd5dc93ed8fbee9f8bc5b9f1d1f3388b7adc5c667
+  significance: asserted_without_test
+  comparison:
+    type: two_group
+    comparator:
+      label: contralateral hemisphere in the same animals
+  notes: Qualitative hemispheric comparison of staining. No numerical difference between treatments is inferred.
+- claim_id: PMC4774620.c04
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: HexM study group in Sandhoff mice
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: midbrain GM2 to GD1a ratio
+  direction: decrease
+  context_id: sd
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - lipids
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: Although the Hex activity in
+    sentence_sha256: 9b7e24f48b2951a2891b033f6fbaa918eefe1f0c3012e5538965d6354ef8fc06
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: vehicle group
+    time:
+      value: 8
+      unit: weeks
+  notes: Each bracket has three stars. The residual ratio exceeds the heterozygote reference despite reductions relative to both disease
+    controls.
+- claim_id: PMC4774620.c05
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: HexM study group in Sandhoff mice
+  predicate: increases
+  object:
+    kind: measured_outcome
+    label: midbrain GM2 to GD1a ratio
+  direction: increase
+  context_id: sd
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lipids
+  rests_on: both
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+    short_anchor: However, the GM2 levels in
+    sentence_sha256: a7a4f1fe78782a92b9cd9dc080acf849e9a92d93d62aaec0f9bcf275adcb8e85
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: untreated heterozygous mice
+    time:
+      value: 8
+      unit: weeks
+  notes: Each bracket has three stars. The residual ratio exceeds the heterozygote reference despite reductions relative to both disease
+    controls.
+- claim_id: PMC4774620.c06
+  subject:
+    action: treatment
+    entity:
+      kind: exposure
+      label: HexM study group in Sandhoff mice
+  predicate: decreases
+  object:
+    kind: measured_outcome
+    label: midbrain GM2 to GD1a ratio
+  direction: decrease
+  context_id: sd
+  claim_type: quantitative_result
+  asserted_strength: causal
+  author_certainty: demonstrated
+  backed_by:
+  - lipids
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 6
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.001
+      relation: below
+    read_from_figure: true
+  comparison:
+    type: two_group
+    comparator:
+      label: GFP control group
+    time:
+      value: 8
+      unit: weeks
+  notes: Each bracket has three stars. The residual ratio exceeds the heterozygote reference despite reductions relative to both disease
+    controls.

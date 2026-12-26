@@ -1,0 +1,197 @@
+schema_version: '0.4'
+paper_id: PMC5738324
+models: []
+contexts:
+- context_id: group
+  taxon: NCBITaxon:9545
+  age_or_stage: postnatal
+  sex: not_reported
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  strain_or_population: pigtailed macaque study cohort
+  model_system: animal_in_vivo
+- context_id: follow
+  taxon: NCBITaxon:9545
+  age_or_stage: postnatal
+  sex: not_reported
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  strain_or_population: single BCL11A study recipient and control transplants
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: peakflow
+  locator: Figure 1B-C
+  assay: OBI:0000916
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: 7 baseline, 4 peak
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: post-transplant peak
+    delivery:
+      mode: not_stated
+- experiment_id: postflow
+  locator: Figure 1B-C
+  assay: OBI:0000916
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: three late observations in B
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: days 150 to 200
+    delivery:
+      mode: not_stated
+- experiment_id: peakrna
+  locator: Figure 1D-E
+  assay: OBI:0001177
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: 5 baseline, 4 peak
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: post-transplant peak
+    delivery:
+      mode: not_stated
+- experiment_id: postrna
+  locator: Figure 1D-E
+  assay: OBI:0001177
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: three controls at follow-up
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: around day 200
+    delivery:
+      mode: not_stated
+- experiment_id: alphaloss
+  locator: Figure S3
+  assay: OBI:0001177
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: early post-transplant phase
+    delivery:
+      mode: not_stated
+- experiment_id: alphareturn
+  locator: Figure S3
+  assay: OBI:0001177
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: hematologic recovery
+    delivery:
+      mode: not_stated
+- experiment_id: betaloss
+  locator: Figure S3
+  assay: OBI:0001177
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: early post-transplant phase
+    delivery:
+      mode: not_stated
+- experiment_id: betareturn
+  locator: Figure S3
+  assay: OBI:0001177
+  context_id: group
+  design: controlled_laboratory_experiment
+  reported_n: not stated
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: hematologic recovery
+    delivery:
+      mode: not_stated
+- experiment_id: lateflow
+  locator: Figure 1C
+  assay: OBI:0000916
+  context_id: follow
+  design: controlled_laboratory_experiment
+  reported_n: one study recipient and three transplanted controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: BCL11A study recipient
+    delivery:
+      mode: not_stated
+- experiment_id: laterna
+  locator: Figure 1E
+  assay: OBI:0001177
+  context_id: follow
+  design: controlled_laboratory_experiment
+  reported_n: one study recipient and three transplanted controls
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+    accession_or_file: null
+  variable:
+    action: other
+    entity:
+      kind: exposure
+      label: BCL11A study recipient
+    delivery:
+      mode: not_stated
