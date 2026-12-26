@@ -1,0 +1,189 @@
+schema_version: '0.4'
+paper_id: PMC12508997
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Symptomatic infants at treatment initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: French National SMA Registry, 12 matched pairs. First-line treatments were nusinersen and onasemnogene
+    abeparvovec. Matching used age, motor score and respiratory and nutritional status.
+- context_id: alive
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Symptomatic infants at treatment initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: French National SMA Registry, survivors in the matched sample. First-line treatments were nusinersen
+    and onasemnogene abeparvovec. Matching used age, motor score and respiratory and nutritional status.
+- context_id: unsupported
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Symptomatic infants at treatment initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: French National SMA Registry, children not receiving nutritional support at treatment initiation.
+    First-line treatments were nusinersen and onasemnogene abeparvovec. Matching used age, motor score and respiratory
+    and nutritional status.
+- context_id: n
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Symptomatic infants at treatment initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: French National SMA Registry, survivors initially receiving nusinersen. First-line treatments
+    were nusinersen and onasemnogene abeparvovec. Matching used age, motor score and respiratory and nutritional status.
+- context_id: o
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Symptomatic infants at treatment initiation
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+  strain_or_population: French National SMA Registry, survivors initially receiving onasemnogene abeparvovec. First-line
+    treatments were nusinersen and onasemnogene abeparvovec. Matching used age, motor score and respiratory and nutritional
+    status.
+experiments:
+- experiment_id: follow
+  locator: Follow-Up and Table
+  assay: UNRESOLVED:registry follow-up
+  design: retrospective_cohort
+  context_id: study
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: tx
+  locator: Follow-Up
+  assay: UNRESOLVED:changes of disease-modifying treatment
+  design: retrospective_cohort
+  context_id: alive
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: resp
+  locator: Respiratory Function and Nutritional Support, Figure 1A
+  assay: UNRESOLVED:time to ventilatory support
+  design: retrospective_cohort
+  context_id: study
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: night
+  locator: Respiratory Function and Nutritional Support
+  assay: UNRESOLVED:ventilatory support among survivors
+  design: retrospective_cohort
+  context_id: alive
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: nut
+  locator: Figure 1B
+  assay: UNRESOLVED:time to nutritional support
+  design: retrospective_cohort
+  context_id: unsupported
+  reported_n: 22
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: feeding
+  locator: Respiratory Function and Nutritional Support
+  assay: UNRESOLVED:nutrition assessment among survivors
+  design: retrospective_cohort
+  context_id: alive
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: bulbar
+  locator: Respiratory Function and Nutritional Support
+  assay: OBI:0003528
+  design: retrospective_cohort
+  context_id: n
+  reported_n: 10
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: motor
+  locator: Motor Outcomes, Figure 2
+  assay: UNRESOLVED:CHOP INTEND mixed effects models
+  design: retrospective_cohort
+  context_id: study
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: change
+  locator: Motor Outcomes, Figure 2
+  assay: UNRESOLVED:clinical motor outcome assessment
+  design: retrospective_cohort
+  context_id: alive
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: km
+  locator: Motor Outcomes, Figure 3
+  assay: UNRESOLVED:time to motor milestones
+  design: retrospective_cohort
+  context_id: study
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: sit
+  locator: Motor Outcomes, Figure 3
+  assay: UNRESOLVED:motor milestones in survivors
+  design: retrospective_cohort
+  context_id: alive
+  reported_n: 21
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: ucr
+  locator: Unsatisfactory Clinical Response
+  assay: UNRESOLVED:matched composite response analysis
+  design: retrospective_cohort
+  context_id: study
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: exact
+  locator: Unsatisfactory Clinical Response
+  assay: UNRESOLVED:exact McNemar sensitivity analysis
+  design: retrospective_cohort
+  context_id: study
+  reported_n: 24
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

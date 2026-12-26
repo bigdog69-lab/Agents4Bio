@@ -1,0 +1,179 @@
+schema_version: '0.4'
+paper_id: PMC12836099
+models: []
+contexts:
+- context_id: all
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Paediatric at treatment initiation
+  model_system: human_in_vivo
+  strain_or_population: Single-centre 5q SMA cohort, all receiving nusinersen and some also receiving other treatments
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+- context_id: type1
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Paediatric at treatment initiation
+  model_system: human_in_vivo
+  strain_or_population: Guangzhou 5q SMA cohort, subtype 1 receiving nusinersen with or without additional therapies
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type 1
+    id: MONDO:0009669
+- context_id: type2
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Paediatric at treatment initiation
+  model_system: human_in_vivo
+  strain_or_population: Guangzhou 5q SMA cohort, subtype 2 receiving nusinersen with or without additional therapies
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type II
+    id: MONDO:0009673
+- context_id: type3
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Paediatric at treatment initiation
+  model_system: human_in_vivo
+  strain_or_population: Guangzhou 5q SMA cohort, subtype 3 receiving nusinersen with or without additional therapies
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy, type III
+    id: MONDO:0009672
+experiments:
+- experiment_id: cohort
+  context_id: all
+  locator: Figure 1 and Treatment and follow-up
+  assay: UNRESOLVED:Longitudinal therapy records
+  reported_unit: patient
+  reported_n: 102
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: events
+  context_id: all
+  locator: Survival and complication
+  assay: UNRESOLVED:Survival status and clinical complications
+  reported_unit: patient
+  reported_n: 102
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type1motor
+  context_id: type1
+  locator: Motor function changes and Table 2
+  assay: UNRESOLVED:CHOP INTEND and motor milestones
+  reported_unit: patient
+  reported_n: 24
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type1growth
+  context_id: type1
+  locator: Body metrics and IGF-1 changes and Table 2
+  assay: UNRESOLVED:Anthropometry and serum IGF-1
+  reported_unit: patient
+  reported_n: 24
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type1timing
+  context_id: type1
+  locator: Table 3
+  assay: UNRESOLVED:CHOP INTEND by interval from symptom onset to treatment
+  reported_unit: patient
+  reported_n: 24
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type1complications
+  context_id: type1
+  locator: Survival and complication and Table 3
+  assay: UNRESOLVED:Complications during follow-up
+  reported_unit: patient
+  reported_n: 24
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type2motor
+  context_id: type2
+  locator: Motor function changes and Table 2
+  assay: UNRESOLVED:HFMSE and motor milestones
+  reported_unit: patient
+  reported_n: 56
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type2growth
+  context_id: type2
+  locator: Body metrics and IGF-1 changes and Table 2
+  assay: UNRESOLVED:Anthropometry and serum IGF-1
+  reported_unit: patient
+  reported_n: 56
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type2timing
+  context_id: type2
+  locator: Table 3
+  assay: UNRESOLVED:HFMSE by interval from symptom onset to treatment
+  reported_unit: patient
+  reported_n: 56
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type2complications
+  context_id: type2
+  locator: Survival and complication and Table 3
+  assay: UNRESOLVED:Complications during follow-up
+  reported_unit: patient
+  reported_n: 56
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type3motor
+  context_id: type3
+  locator: Motor function changes and Table 2
+  assay: UNRESOLVED:HFMSE and motor milestones
+  reported_unit: patient
+  reported_n: 22
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type3growth
+  context_id: type3
+  locator: Body metrics and IGF-1 changes and Table 2
+  assay: UNRESOLVED:Anthropometry and serum IGF-1
+  reported_unit: patient
+  reported_n: 22
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type3timing
+  context_id: type3
+  locator: Table 3
+  assay: UNRESOLVED:HFMSE by interval from symptom onset to treatment
+  reported_unit: patient
+  reported_n: 22
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited
+- experiment_id: type3complications
+  context_id: type3
+  locator: Survival and complication and Table 3
+  assay: UNRESOLVED:Complications during follow-up
+  reported_unit: patient
+  reported_n: 22
+  design: retrospective_cohort
+  data_availability:
+    kind: not_deposited

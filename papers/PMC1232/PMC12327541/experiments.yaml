@@ -1,0 +1,73 @@
+schema_version: '0.4'
+paper_id: PMC12327541
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Children
+  disease_state:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  strain_or_population: Four children with mild autosomal recessive RPE65-associated retinal dystrophy treated with voretigene
+    neparvovec at two European centers
+- context_id: subset
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Children
+  disease_state:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  strain_or_population: Two children with mild autosomal recessive RPE65-associated retinal dystrophy from the German
+    center
+experiments:
+- experiment_id: course
+  locator: Discussion
+  assay: UNRESOLVED:longitudinal review before treatment
+  design: case_series
+  context_id: subset
+  reported_n: 2
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: visual
+  locator: Abstract and Table 2
+  assay: UNRESOLVED:visual acuity and dark-adapted sensitivity
+  design: case_series
+  context_id: study
+  reported_n: 4
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: safety
+  locator: Discussion
+  assay: UNRESOLVED:clinical safety assessment
+  design: case_series
+  context_id: study
+  reported_n: 4
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: retina
+  locator: Abstract and Discussion
+  assay: UNRESOLVED:clinical retinal imaging follow-up
+  design: case_series
+  context_id: study
+  reported_n: 4
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
