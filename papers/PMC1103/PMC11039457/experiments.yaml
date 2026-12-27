@@ -1,0 +1,93 @@
+schema_version: '0.4'
+paper_id: PMC11039457
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 27–50 years
+  disease_state:
+    kind: disease
+    label: Bietti crystalline corneoretinal dystrophy
+    id: MONDO:0008865
+  strain_or_population: Open-label exploratory ZVS101e trial for Bietti crystalline corneoretinal dystrophy. One treated
+    eye per participant. The contralateral eye was untreated.
+experiments:
+- experiment_id: safe
+  locator: Product safety and Table 2
+  assay: UNRESOLVED:treatment-emergent event review
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: vision
+  locator: Visual acuity, Figure 2l
+  assay: UNRESOLVED:ETDRS best-corrected visual acuity
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: erg
+  locator: Electroretinogram
+  assay: UNRESOLVED:full-field electroretinography
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: multi
+  locator: Figure 3j
+  assay: UNRESOLVED:multifocal electroretinography
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 9 participants overall, 8 on day 180 and 4 on day 365
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: qol
+  locator: Figure 3k
+  assay: UNRESOLVED:National Eye Institute Visual Function Questionnaire 25
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 5
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: vf
+  locator: Humphrey visual field and microperimetry
+  assay: UNRESOLVED:Humphrey visual field testing
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: micro
+  locator: Humphrey visual field and microperimetry
+  assay: UNRESOLVED:microperimetry
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 9 participants on day 180
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: contrast
+  locator: Fundus autofluorescence and contrast sensitivity test
+  assay: UNRESOLVED:contrast sensitivity test
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: not reported
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited

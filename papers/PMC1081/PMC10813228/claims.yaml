@@ -1,0 +1,2272 @@
+schema_version: '0.4'
+paper_id: PMC10813228
+claims:
+- claim_id: PMC10813228.c001
+  subject:
+    kind: measured_outcome
+    label: Follow-up duration in years
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - study
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The mean (SD) duration of the follow up was 0.8 (0.64) years (maximum: 2.3 years).'
+  reported_stats:
+    mean: 0.8
+    sd: 0.64
+    maximum: 2.3
+  notes: Follow-up varied across patients. Eye counts at different time points do not represent a fixed sample.
+- claim_id: PMC10813228.c002
+  subject:
+    kind: measured_outcome
+    label: Follow-up longer than two years
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - study
+  rests_on: text
+  locator:
+    section: Results
+    quote: The majority of the patients had less than a year of follow-up session (n = 79; 76.7%); 24 patients (23.3%)
+      had >1 year of follow up and 7 patients (6.8%) had >2 years of follow up.
+  reported_stats:
+    numerator: 7
+    denominator: 103
+    percent: 6.8
+- claim_id: PMC10813228.c003
+  subject:
+    kind: measured_outcome
+    label: Baseline white-light threshold in dB
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: text
+  locator:
+    section: Results
+    quote: The mean (SD) FST was −4.56 (10.88) dB (127 eyes) at BL.
+  reported_stats:
+    mean: -4.56
+    sd: 10.88
+    eyes: 127
+- claim_id: PMC10813228.c004
+  subject:
+    kind: measured_outcome
+    label: Baseline logMAR acuity
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: text
+  locator:
+    section: Results
+    quote: The mean BL VA (LogMAR) was 1.14 (0.57; 148 eyes).
+  reported_stats:
+    mean: 1.14
+    sd: 0.57
+    eyes: 148
+- claim_id: PMC10813228.c005
+  subject:
+    kind: measured_outcome
+    label: Baseline foveal thickness in micrometres
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: text
+  locator:
+    section: Results
+    quote: The mean (SD) foveal thickness on the OCT at BL was 209.2 (45.82) µm (117 eyes).
+  reported_stats:
+    mean: 209.2
+    sd: 45.82
+    eyes: 117
+- claim_id: PMC10813228.c006
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at month 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: The mean (SD) changes from baseline in full-field light-sensitivity threshold testing (white light) at month
+      1, month 6, year 1, and year 2 were −16.59 (13.48) dB (51 eyes), −18.24 (14.62) dB (42 eyes), −15.84 (14.10) dB
+      (10 eyes), and −13.67 (22.62) dB (13 eyes), respectively.
+    figure_or_table: Figure 1
+  reported_stats:
+    mean: -16.59
+    sd: 13.48
+    eyes: 51
+  notes: A lower threshold represents greater light sensitivity.
+- claim_id: PMC10813228.c007
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at month 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Results
+    quote: A numerically higher improvement in light sensitivity was observed in patients aged <18 years compared to
+      those aged ≥18 years at all time points with a mean (SD) change from BLs of −29.80 (1.27) dB (2 eyes) dB vs. −12.35
+      (13.64) dB (8 eyes) and −17.12 (18.44) dB (3 eyes) vs. −12.63 (24.52); dB (10 eyes) at years 1 and 2, respectively
+      (Figure 1).
+    figure_or_table: Figure 1
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -20.87
+    pediatric_eyes: 16
+    adult_mean: -14.63
+    adult_eyes: 35
+  notes: Numerically greater sensitivity gain in younger eyes. The age strata were small, particularly after month 6.
+- claim_id: PMC10813228.c008
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at month 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    mean: -0.08
+    eyes: 89
+  notes: No clinically meaningful overall change was reported. This was a descriptive analysis.
+- claim_id: PMC10813228.c009
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at month 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: both
+  locator:
+    section: Results
+    quote: 'Patients aged <18 years had some improvement (mean [SD] change in BL of 0.15 [0.27] at month 1 (45 eyes),
+      −0.20 [0.30] at month 6 (29 eyes), and −0.16 [0.13] at year 1 (7 eyes) in VA post-VN administration when compared
+      to adult patients (mean (SD) change in BL of −0.01 [0.29] at month 1 (44 eyes), 0.02 (0.30) at month 6 (30 eyes),
+      and −0.02 [0.18] at year 1 (12 eyes)) at all timepoints except year 2 (<18-years-old group: −0.02 [0.69], 12 eyes;
+      ≥18-years-old group: −0.04 [0.40], 12 eyes) (Figure 2).'
+    figure_or_table: Figure 2
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: 0.15
+    pediatric_eyes: 45
+    adult_mean: -0.01
+    adult_eyes: 44
+    pediatric_sd: 0.27
+    adult_sd: 0.29
+  notes: The text gives a positive pediatric value while the plotted label is negative. The direction follows the numeric
+    comparison in the text.
+- claim_id: PMC10813228.c010
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at month 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  reported_stats:
+    mean: -15.4
+    eyes: 48
+- claim_id: PMC10813228.c011
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at month 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -15
+    pediatric_eyes: 26
+    adult_mean: -15.8
+    adult_eyes: 22
+  notes: No consistent age pattern was reported across visits.
+- claim_id: PMC10813228.c012
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at month 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cfst
+  rests_on: both
+  locator:
+    section: Results
+    quote: In patients with CRAs, the mean (SD) change in BL was −9.90 (6.28) dB at month 1 (8 eyes), −13.32 (9.16) dB
+      at month 6 (11 eyes), −9.45 (8.07) dB at year 1 (5 eyes)
+    figure_or_table: Figure 4
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: -9.9
+    with_atrophy_eyes: 8
+    without_atrophy_mean: -17.83
+    without_atrophy_eyes: 43
+    with_atrophy_sd: 6.28
+    without_atrophy_sd: 14.13
+  notes: Threshold decreased in both groups. The reduction was smaller with atrophy.
+- claim_id: PMC10813228.c013
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at month 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cva
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: -0.01
+    with_atrophy_eyes: 15
+    without_atrophy_mean: -0.09
+    without_atrophy_eyes: 74
+  notes: Changes were judged clinically unimportant overall. Eye counts varied by visit.
+- claim_id: PMC10813228.c014
+  subject:
+    kind: measured_outcome
+    label: Visual field area change in percent at month 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - vf
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median (range) percentage changes in BL in the VF (square degrees) at month 1, month 6, year 1, and year
+      2 were 7.01 (−86.8 to 727.1; 44 eyes), 24.25 (−84.0 to 284.4; 23 eyes), −3.5 (-63.4 to 155.7; 8 eyes), and 24.66
+      (−49.1 to 351.4; 11 eyes), respectively (Supplementary Figure S2).
+  reported_stats:
+    median: 7.01
+    minimum: -86.8
+    maximum: 727.1
+    eyes: 44
+  notes: Data availability was inconsistent across visits.
+- claim_id: PMC10813228.c015
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at month 6
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: The mean (SD) changes from baseline in full-field light-sensitivity threshold testing (white light) at month
+      1, month 6, year 1, and year 2 were −16.59 (13.48) dB (51 eyes), −18.24 (14.62) dB (42 eyes), −15.84 (14.10) dB
+      (10 eyes), and −13.67 (22.62) dB (13 eyes), respectively.
+    figure_or_table: Figure 1
+  reported_stats:
+    mean: -18.24
+    sd: 14.62
+    eyes: 42
+  notes: A lower threshold represents greater light sensitivity.
+- claim_id: PMC10813228.c016
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at month 6
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Results
+    quote: A numerically higher improvement in light sensitivity was observed in patients aged <18 years compared to
+      those aged ≥18 years at all time points with a mean (SD) change from BLs of −29.80 (1.27) dB (2 eyes) dB vs. −12.35
+      (13.64) dB (8 eyes) and −17.12 (18.44) dB (3 eyes) vs. −12.63 (24.52); dB (10 eyes) at years 1 and 2, respectively
+      (Figure 1).
+    figure_or_table: Figure 1
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -19.08
+    pediatric_eyes: 15
+    adult_mean: -17.76
+    adult_eyes: 27
+  notes: Numerically greater sensitivity gain in younger eyes. The age strata were small, particularly after month 6.
+- claim_id: PMC10813228.c017
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at month 6
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    mean: -0.09
+    eyes: 59
+  notes: No clinically meaningful overall change was reported. This was a descriptive analysis.
+- claim_id: PMC10813228.c018
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at month 6
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: both
+  locator:
+    section: Results
+    quote: 'Patients aged <18 years had some improvement (mean [SD] change in BL of 0.15 [0.27] at month 1 (45 eyes),
+      −0.20 [0.30] at month 6 (29 eyes), and −0.16 [0.13] at year 1 (7 eyes) in VA post-VN administration when compared
+      to adult patients (mean (SD) change in BL of −0.01 [0.29] at month 1 (44 eyes), 0.02 (0.30) at month 6 (30 eyes),
+      and −0.02 [0.18] at year 1 (12 eyes)) at all timepoints except year 2 (<18-years-old group: −0.02 [0.69], 12 eyes;
+      ≥18-years-old group: −0.04 [0.40], 12 eyes) (Figure 2).'
+    figure_or_table: Figure 2
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -0.2
+    pediatric_eyes: 29
+    adult_mean: 0.02
+    adult_eyes: 30
+    pediatric_sd: 0.3
+    adult_sd: 0.3
+- claim_id: PMC10813228.c019
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at month 6
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  reported_stats:
+    mean: -11.4
+    eyes: 42
+- claim_id: PMC10813228.c020
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at month 6
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -10.1
+    pediatric_eyes: 21
+    adult_mean: -12.7
+    adult_eyes: 21
+  notes: No consistent age pattern was reported across visits.
+- claim_id: PMC10813228.c021
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at month 6
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cfst
+  rests_on: both
+  locator:
+    section: Results
+    quote: In patients with CRAs, the mean (SD) change in BL was −9.90 (6.28) dB at month 1 (8 eyes), −13.32 (9.16) dB
+      at month 6 (11 eyes), −9.45 (8.07) dB at year 1 (5 eyes)
+    figure_or_table: Figure 4
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: -13.32
+    with_atrophy_eyes: 11
+    without_atrophy_mean: -19.98
+    without_atrophy_eyes: 31
+    with_atrophy_sd: 9.16
+    without_atrophy_sd: 15.87
+  notes: Threshold decreased in both groups. The reduction was smaller with atrophy.
+- claim_id: PMC10813228.c022
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at month 6
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cva
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: -0.07
+    with_atrophy_eyes: 17
+    without_atrophy_mean: -0.1
+    without_atrophy_eyes: 42
+  notes: Changes were judged clinically unimportant overall. Eye counts varied by visit.
+- claim_id: PMC10813228.c023
+  subject:
+    kind: measured_outcome
+    label: Visual field area change in percent at month 6
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - vf
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median (range) percentage changes in BL in the VF (square degrees) at month 1, month 6, year 1, and year
+      2 were 7.01 (−86.8 to 727.1; 44 eyes), 24.25 (−84.0 to 284.4; 23 eyes), −3.5 (-63.4 to 155.7; 8 eyes), and 24.66
+      (−49.1 to 351.4; 11 eyes), respectively (Supplementary Figure S2).
+  reported_stats:
+    median: 24.25
+    minimum: -84
+    maximum: 284.4
+    eyes: 23
+  notes: Data availability was inconsistent across visits.
+- claim_id: PMC10813228.c024
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at year 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: The mean (SD) changes from baseline in full-field light-sensitivity threshold testing (white light) at month
+      1, month 6, year 1, and year 2 were −16.59 (13.48) dB (51 eyes), −18.24 (14.62) dB (42 eyes), −15.84 (14.10) dB
+      (10 eyes), and −13.67 (22.62) dB (13 eyes), respectively.
+    figure_or_table: Figure 1
+  reported_stats:
+    mean: -15.84
+    sd: 14.1
+    eyes: 10
+  notes: A lower threshold represents greater light sensitivity.
+- claim_id: PMC10813228.c025
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at year 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Results
+    quote: A numerically higher improvement in light sensitivity was observed in patients aged <18 years compared to
+      those aged ≥18 years at all time points with a mean (SD) change from BLs of −29.80 (1.27) dB (2 eyes) dB vs. −12.35
+      (13.64) dB (8 eyes) and −17.12 (18.44) dB (3 eyes) vs. −12.63 (24.52); dB (10 eyes) at years 1 and 2, respectively
+      (Figure 1).
+    figure_or_table: Figure 1
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -29.8
+    pediatric_eyes: 2
+    adult_mean: -12.35
+    adult_eyes: 8
+    pediatric_sd: 1.27
+    adult_sd: 13.64
+  notes: Numerically greater sensitivity gain in younger eyes. The age strata were small, particularly after month 6.
+- claim_id: PMC10813228.c026
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at year 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 2
+  reported_stats:
+    mean: -0.07
+    eyes: 19
+  notes: No clinically meaningful overall change was reported. This was a descriptive analysis.
+- claim_id: PMC10813228.c027
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at year 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: both
+  locator:
+    section: Results
+    quote: 'Patients aged <18 years had some improvement (mean [SD] change in BL of 0.15 [0.27] at month 1 (45 eyes),
+      −0.20 [0.30] at month 6 (29 eyes), and −0.16 [0.13] at year 1 (7 eyes) in VA post-VN administration when compared
+      to adult patients (mean (SD) change in BL of −0.01 [0.29] at month 1 (44 eyes), 0.02 (0.30) at month 6 (30 eyes),
+      and −0.02 [0.18] at year 1 (12 eyes)) at all timepoints except year 2 (<18-years-old group: −0.02 [0.69], 12 eyes;
+      ≥18-years-old group: −0.04 [0.40], 12 eyes) (Figure 2).'
+    figure_or_table: Figure 2
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -0.16
+    pediatric_eyes: 7
+    adult_mean: -0.02
+    adult_eyes: 12
+    pediatric_sd: 0.13
+    adult_sd: 0.18
+- claim_id: PMC10813228.c028
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at year 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  reported_stats:
+    mean: -6.8
+    eyes: 15
+- claim_id: PMC10813228.c029
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at year 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -15.7
+    pediatric_eyes: 6
+    adult_mean: -0.8
+    adult_eyes: 9
+  notes: No consistent age pattern was reported across visits.
+- claim_id: PMC10813228.c030
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at year 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cfst
+  rests_on: both
+  locator:
+    section: Results
+    quote: In patients with CRAs, the mean (SD) change in BL was −9.90 (6.28) dB at month 1 (8 eyes), −13.32 (9.16) dB
+      at month 6 (11 eyes), −9.45 (8.07) dB at year 1 (5 eyes)
+    figure_or_table: Figure 4
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: -9.45
+    with_atrophy_eyes: 5
+    without_atrophy_mean: -22.23
+    without_atrophy_eyes: 5
+    with_atrophy_sd: 8.07
+    without_atrophy_sd: 16.74
+  notes: Threshold decreased in both groups. The reduction was smaller with atrophy.
+- claim_id: PMC10813228.c031
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at year 1
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cva
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: -0.05
+    with_atrophy_eyes: 10
+    without_atrophy_mean: -0.09
+    without_atrophy_eyes: 9
+  notes: Changes were judged clinically unimportant overall. Eye counts varied by visit.
+- claim_id: PMC10813228.c032
+  subject:
+    kind: measured_outcome
+    label: Visual field area change in percent at year 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - vf
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median (range) percentage changes in BL in the VF (square degrees) at month 1, month 6, year 1, and year
+      2 were 7.01 (−86.8 to 727.1; 44 eyes), 24.25 (−84.0 to 284.4; 23 eyes), −3.5 (-63.4 to 155.7; 8 eyes), and 24.66
+      (−49.1 to 351.4; 11 eyes), respectively (Supplementary Figure S2).
+  reported_stats:
+    median: -3.5
+    minimum: -63.4
+    maximum: 155.7
+    eyes: 8
+  notes: Data availability was inconsistent across visits.
+- claim_id: PMC10813228.c033
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at year 2
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: The mean (SD) changes from baseline in full-field light-sensitivity threshold testing (white light) at month
+      1, month 6, year 1, and year 2 were −16.59 (13.48) dB (51 eyes), −18.24 (14.62) dB (42 eyes), −15.84 (14.10) dB
+      (10 eyes), and −13.67 (22.62) dB (13 eyes), respectively.
+    figure_or_table: Figure 1
+  reported_stats:
+    mean: -13.67
+    sd: 22.62
+    eyes: 13
+  notes: A lower threshold represents greater light sensitivity.
+- claim_id: PMC10813228.c034
+  subject:
+    kind: measured_outcome
+    label: White-light threshold change in dB at year 2
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - fst
+  rests_on: both
+  locator:
+    section: Results
+    quote: A numerically higher improvement in light sensitivity was observed in patients aged <18 years compared to
+      those aged ≥18 years at all time points with a mean (SD) change from BLs of −29.80 (1.27) dB (2 eyes) dB vs. −12.35
+      (13.64) dB (8 eyes) and −17.12 (18.44) dB (3 eyes) vs. −12.63 (24.52); dB (10 eyes) at years 1 and 2, respectively
+      (Figure 1).
+    figure_or_table: Figure 1
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -17.12
+    pediatric_eyes: 3
+    adult_mean: -12.63
+    adult_eyes: 10
+    pediatric_sd: 18.44
+    adult_sd: 24.52
+  notes: Numerically greater sensitivity gain in younger eyes. The age strata were small, particularly after month 6.
+- claim_id: PMC10813228.c035
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at year 2
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: both
+  locator:
+    section: Results
+    quote: 'No clinically meaningful change in the mean VA was observed from BL up to year 2 with data from fewer patients
+      available post-VN treatment (mean [SD] change from BL: −0.03 [0.55; 24 eyes]; Figure 2).'
+    figure_or_table: Figure 2
+  reported_stats:
+    mean: -0.03
+    eyes: 24
+    sd: 0.55
+  notes: No clinically meaningful overall change was reported. This was a descriptive analysis.
+- claim_id: PMC10813228.c036
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at year 2
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - va
+  rests_on: both
+  locator:
+    section: Results
+    quote: 'Patients aged <18 years had some improvement (mean [SD] change in BL of 0.15 [0.27] at month 1 (45 eyes),
+      −0.20 [0.30] at month 6 (29 eyes), and −0.16 [0.13] at year 1 (7 eyes) in VA post-VN administration when compared
+      to adult patients (mean (SD) change in BL of −0.01 [0.29] at month 1 (44 eyes), 0.02 (0.30) at month 6 (30 eyes),
+      and −0.02 [0.18] at year 1 (12 eyes)) at all timepoints except year 2 (<18-years-old group: −0.02 [0.69], 12 eyes;
+      ≥18-years-old group: −0.04 [0.40], 12 eyes) (Figure 2).'
+    figure_or_table: Figure 2
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -0.02
+    pediatric_eyes: 12
+    adult_mean: -0.04
+    adult_eyes: 12
+    pediatric_sd: 0.69
+    adult_sd: 0.4
+- claim_id: PMC10813228.c037
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at year 2
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: both
+  locator:
+    section: Results
+    quote: No clinically significant change in BL was observed in the mean (SD) foveal thickness up to year 2 (−22.20
+      [41.92] µm; 19 eyes; Figure 3) with an inconsistency of the data availability at all time points (Figure 3).
+    figure_or_table: Figure 3
+  reported_stats:
+    mean: -22.2
+    eyes: 19
+    sd: 41.92
+  notes: The authors judged the overall change through two years to be clinically insignificant.
+- claim_id: PMC10813228.c038
+  subject:
+    kind: measured_outcome
+    label: Foveal thickness change in micrometres at year 2
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes of patients younger than 18 years
+    description: Pediatric subgroup at treatment
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - thick
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 3
+  comparison:
+    type: two_group
+    comparator:
+      label: eyes of patients aged at least 18 years
+  reported_stats:
+    pediatric_mean: -5.9
+    pediatric_eyes: 7
+    adult_mean: -31.8
+    adult_eyes: 12
+  notes: No consistent age pattern was reported across visits.
+- claim_id: PMC10813228.c039
+  subject:
+    kind: measured_outcome
+    label: Mean logMAR acuity change at year 2
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: increase
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cva
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Figure 5
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: 0.17
+    with_atrophy_eyes: 7
+    without_atrophy_mean: -0.11
+    without_atrophy_eyes: 17
+  notes: Changes were judged clinically unimportant overall. Eye counts varied by visit.
+- claim_id: PMC10813228.c040
+  subject:
+    kind: measured_outcome
+    label: Visual field area change in percent at year 2
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - vf
+  rests_on: text
+  locator:
+    section: Results
+    quote: The median (range) percentage changes in BL in the VF (square degrees) at month 1, month 6, year 1, and year
+      2 were 7.01 (−86.8 to 727.1; 44 eyes), 24.25 (−84.0 to 284.4; 23 eyes), −3.5 (-63.4 to 155.7; 8 eyes), and 24.66
+      (−49.1 to 351.4; 11 eyes), respectively (Supplementary Figure S2).
+  reported_stats:
+    median: 24.66
+    minimum: -49.1
+    maximum: 351.4
+    eyes: 11
+  notes: Data availability was inconsistent across visits.
+- claim_id: PMC10813228.c041
+  subject:
+    kind: measured_outcome
+    label: Baseline logMAR visual acuity
+  predicate: differs_between
+  object:
+    kind: other
+    label: eyes with chorioretinal atrophy
+    description: Treated eyes with a reported atrophy event
+  direction: decrease
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cva
+  rests_on: text
+  locator:
+    section: Results
+    quote: The mean VA at BL was 0.89 (0.50) LogMAR in 19 eyes with CRAs compared to 1.18 (0.57) LogMAR in 129 eyes without
+      CRAs.
+  comparison:
+    type: two_group
+    comparator:
+      label: treated eyes without chorioretinal atrophy
+  reported_stats:
+    with_atrophy_mean: 0.89
+    with_atrophy_eyes: 19
+    without_atrophy_mean: 1.18
+    without_atrophy_eyes: 129
+    with_atrophy_sd: 0.5
+    without_atrophy_sd: 0.57
+- claim_id: PMC10813228.c042
+  subject:
+    kind: measured_outcome
+    label: Outer nuclear layer visible at baseline
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: The outer nuclear layer was present in 80.7% (109 of 135) of the eyes at BL, 79.7% (59 of 74) at month 1,
+      81.8% (45 of 55) at month 6, 57.9% (11 of 19) at year 1, and 73.7% (14 of 19) at year 2.
+  reported_stats:
+    numerator: 109
+    denominator: 135
+    percent: 80.7
+  notes: Number of eyes with available scans.
+- claim_id: PMC10813228.c043
+  subject:
+    kind: measured_outcome
+    label: Outer nuclear layer visible at month 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: The outer nuclear layer was present in 80.7% (109 of 135) of the eyes at BL, 79.7% (59 of 74) at month 1,
+      81.8% (45 of 55) at month 6, 57.9% (11 of 19) at year 1, and 73.7% (14 of 19) at year 2.
+  reported_stats:
+    numerator: 59
+    denominator: 74
+    percent: 79.7
+  notes: Number of eyes with available scans.
+- claim_id: PMC10813228.c044
+  subject:
+    kind: measured_outcome
+    label: Outer nuclear layer visible at month 6
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: The outer nuclear layer was present in 80.7% (109 of 135) of the eyes at BL, 79.7% (59 of 74) at month 1,
+      81.8% (45 of 55) at month 6, 57.9% (11 of 19) at year 1, and 73.7% (14 of 19) at year 2.
+  reported_stats:
+    numerator: 45
+    denominator: 55
+    percent: 81.8
+  notes: Number of eyes with available scans.
+- claim_id: PMC10813228.c045
+  subject:
+    kind: measured_outcome
+    label: Outer nuclear layer visible at year 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: The outer nuclear layer was present in 80.7% (109 of 135) of the eyes at BL, 79.7% (59 of 74) at month 1,
+      81.8% (45 of 55) at month 6, 57.9% (11 of 19) at year 1, and 73.7% (14 of 19) at year 2.
+  reported_stats:
+    numerator: 11
+    denominator: 19
+    percent: 57.9
+  notes: Number of eyes with available scans.
+- claim_id: PMC10813228.c046
+  subject:
+    kind: measured_outcome
+    label: Outer nuclear layer visible at year 2
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: The outer nuclear layer was present in 80.7% (109 of 135) of the eyes at BL, 79.7% (59 of 74) at month 1,
+      81.8% (45 of 55) at month 6, 57.9% (11 of 19) at year 1, and 73.7% (14 of 19) at year 2.
+  reported_stats:
+    numerator: 14
+    denominator: 19
+    percent: 73.7
+  notes: Number of eyes with available scans.
+- claim_id: PMC10813228.c047
+  subject:
+    kind: measured_outcome
+    label: Eyes free of subretinal fluid at baseline
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: About 98.6% (136 of 138) and 97.2% (70 of 72) of the eyes showed no subretinal fluid (SRF) on the OCT at BL
+      and at month 1, respectively.
+  reported_stats:
+    numerator: 136
+    denominator: 138
+- claim_id: PMC10813228.c048
+  subject:
+    kind: measured_outcome
+    label: Eyes free of subretinal fluid at month 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: About 98.6% (136 of 138) and 97.2% (70 of 72) of the eyes showed no subretinal fluid (SRF) on the OCT at BL
+      and at month 1, respectively.
+  reported_stats:
+    numerator: 70
+    denominator: 72
+- claim_id: PMC10813228.c049
+  subject:
+    kind: measured_outcome
+    label: Eyes free of subretinal fluid at month 6
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: SRF was absent from all eyes at all later time points (month 6 [58 eyes], year 1 [20 eyes], and year 2 [19
+      eyes]).
+  reported_stats:
+    numerator: 58
+    denominator: 58
+- claim_id: PMC10813228.c050
+  subject:
+    kind: measured_outcome
+    label: Eyes free of subretinal fluid at year 1
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: SRF was absent from all eyes at all later time points (month 6 [58 eyes], year 1 [20 eyes], and year 2 [19
+      eyes]).
+  reported_stats:
+    numerator: 20
+    denominator: 20
+- claim_id: PMC10813228.c051
+  subject:
+    kind: measured_outcome
+    label: Eyes free of subretinal fluid at year 2
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: SRF was absent from all eyes at all later time points (month 6 [58 eyes], year 1 [20 eyes], and year 2 [19
+      eyes]).
+  reported_stats:
+    numerator: 19
+    denominator: 19
+- claim_id: PMC10813228.c052
+  subject:
+    kind: measured_outcome
+    label: Intraretinal fluid during follow-up
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - oct
+  rests_on: text
+  locator:
+    section: Results
+    quote: Intraretinal fluid was absent during all timepoints, except in 1 eye at year 2.
+  reported_stats:
+    eyes_at_year_2: 1
+  notes: Only reported at the year 2 assessment.
+- claim_id: PMC10813228.c053
+  subject:
+    kind: measured_outcome
+    label: Any ocular treatment-emergent adverse event
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: Thirty-five patients (34%; 50 eyes) experienced ocular TEAEs (Table 2).
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 35
+    denominator: 103
+    percent: 34
+    affected_eyes: 50
+    treated_eyes: 183
+    events: 75
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c054
+  subject:
+    kind: measured_outcome
+    label: Metamorphopsia
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 5
+    denominator: 103
+    percent: 4.9
+    affected_eyes: 5
+    treated_eyes: 183
+    events: 5
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c055
+  subject:
+    kind: phenotype
+    label: retinal degeneration
+    id: MP:0001326
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: Twelve patients (18 eyes) developed atrophy at the injection site, whereas five patients (8 eyes) had retinal
+      degeneration reported as "progressive atrophic changes in the retina" (four of five patients also had injection-site
+      atrophy).
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 5
+    denominator: 103
+    percent: 4.9
+    affected_eyes: 8
+    treated_eyes: 183
+    events: 8
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c056
+  subject:
+    kind: measured_outcome
+    label: Foveal degeneration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 4
+    denominator: 103
+    percent: 3.9
+    affected_eyes: 5
+    treated_eyes: 183
+    events: 5
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c057
+  subject:
+    kind: measured_outcome
+    label: Vitritis
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 4
+    denominator: 103
+    percent: 3.9
+    affected_eyes: 6
+    treated_eyes: 183
+    events: 6
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c058
+  subject:
+    kind: phenotype
+    label: eye inflammation
+    id: MP:0001851
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 3
+    denominator: 103
+    percent: 2.9
+    affected_eyes: 4
+    treated_eyes: 183
+    events: 4
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c059
+  subject:
+    kind: measured_outcome
+    label: Vitreous hemorrhage
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 2
+    denominator: 103
+    percent: 1.9
+    affected_eyes: 2
+    treated_eyes: 183
+    events: 2
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c060
+  subject:
+    kind: measured_outcome
+    label: Injection-site atrophy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: Twelve patients (18 eyes) developed atrophy at the injection site, whereas five patients (8 eyes) had retinal
+      degeneration reported as "progressive atrophic changes in the retina" (four of five patients also had injection-site
+      atrophy).
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 12
+    denominator: 103
+    percent: 11.7
+    affected_eyes: 18
+    treated_eyes: 183
+    events: 18
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c061
+  subject:
+    kind: measured_outcome
+    label: Ocular events of special interest
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: both
+  locator:
+    section: Results
+    quote: Eighteen patients (17.5%) experienced ocular TEAESIs (24 eyes).
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 18
+    denominator: 103
+    percent: 17.5
+    affected_eyes: 24
+    treated_eyes: 183
+    events: 29
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c062
+  subject:
+    kind: measured_outcome
+    label: Intraocular inflammation or infection attributed to the procedure
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: both
+  locator:
+    section: Results
+    quote: The most frequently reported terms of interest were "intraocular inflammation and/or infection related to
+      procedure" (n = 7 [6.8%]; 10 eyes [5.5%]), followed by "increased intraocular pressure" (IOP; n = 5 [4.9%]; 7 eyes
+      [3.8%]) and "foveal thinning" (n = 4 (3.9%); 5 eyes (2.7%)) (Table 3).
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 7
+    denominator: 103
+    percent: 6.8
+    affected_eyes: 10
+    treated_eyes: 183
+    events: 10
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c063
+  subject:
+    kind: measured_outcome
+    label: Increased intraocular pressure
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: both
+  locator:
+    section: Results
+    quote: The most frequently reported terms of interest were "intraocular inflammation and/or infection related to
+      procedure" (n = 7 [6.8%]; 10 eyes [5.5%]), followed by "increased intraocular pressure" (IOP; n = 5 [4.9%]; 7 eyes
+      [3.8%]) and "foveal thinning" (n = 4 (3.9%); 5 eyes (2.7%)) (Table 3).
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 5
+    denominator: 103
+    percent: 4.9
+    affected_eyes: 7
+    treated_eyes: 183
+    events: 7
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c064
+  subject:
+    kind: measured_outcome
+    label: Foveal thinning
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: both
+  locator:
+    section: Results
+    quote: The most frequently reported terms of interest were "intraocular inflammation and/or infection related to
+      procedure" (n = 7 [6.8%]; 10 eyes [5.5%]), followed by "increased intraocular pressure" (IOP; n = 5 [4.9%]; 7 eyes
+      [3.8%]) and "foveal thinning" (n = 4 (3.9%); 5 eyes (2.7%)) (Table 3).
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 4
+    denominator: 103
+    percent: 3.9
+    affected_eyes: 5
+    treated_eyes: 183
+    events: 6
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c065
+  subject:
+    kind: measured_outcome
+    label: Retinal tear
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: both
+  locator:
+    section: Results
+    quote: A TEAESI "retinal tear" was reported in two patients (two eyes), and these events were successfully managed
+      with cryotherapy.
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 2
+    denominator: 103
+    percent: 1.9
+    affected_eyes: 2
+    treated_eyes: 183
+    events: 2
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c066
+  subject:
+    kind: measured_outcome
+    label: Maculopathy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 2
+    denominator: 103
+    percent: 1.9
+    affected_eyes: 2
+    treated_eyes: 183
+    events: 2
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c067
+  subject:
+    kind: disease
+    label: macular hole
+    id: MONDO:0006843
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 103
+    percent: 1
+    affected_eyes: 1
+    treated_eyes: 183
+    events: 1
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c068
+  subject:
+    kind: disease
+    label: cataract
+    id: MONDO:0005129
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 103
+    percent: 1
+    affected_eyes: 1
+    treated_eyes: 183
+    events: 1
+  notes: Event categories can overlap. The percentage refers to patients.
+- claim_id: PMC10813228.c069
+  subject:
+    kind: measured_outcome
+    label: Chorioretinal atrophy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: The most common ocular TEAEs were related to CRA (at the injection site and/or elsewhere) reported in 13 patients
+      (12.6%; 19 eyes [10.4%]) post-treatment.
+  reported_stats:
+    numerator: 13
+    denominator: 103
+    percent: 12.6
+    affected_eyes: 19
+    treated_eyes: 183
+    percent_of_eyes: 10.4
+- claim_id: PMC10813228.c070
+  subject:
+    kind: measured_outcome
+    label: Mild severity of all reported atrophy events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: cra
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cra
+  rests_on: text
+  locator:
+    section: Results
+    quote: All CRA events reported were of mild severity.
+- claim_id: PMC10813228.c071
+  subject:
+    kind: measured_outcome
+    label: Bilateral atrophy among bilaterally treated patients with atrophy
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: cra
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cra
+  rests_on: text
+  locator:
+    section: Results
+    quote: Nine patients with CRAs received VN bilaterally and six of them had CRAs in both eyes.
+  reported_stats:
+    numerator: 6
+    denominator: 9
+- claim_id: PMC10813228.c072
+  subject:
+    kind: measured_outcome
+    label: Time to onset of injection-site atrophy in days
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: cra
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cra
+  rests_on: text
+  locator:
+    section: Results
+    quote: Time to onset (mean [range]) for injection-site atrophy was 27.5 (1-695) days, whereas that for progressive
+      atrophic changes (retinal degeneration) was 101.5 (34-212) days.
+  reported_stats:
+    mean: 27.5
+    minimum: 1
+    maximum: 695
+- claim_id: PMC10813228.c073
+  subject:
+    kind: measured_outcome
+    label: Time to onset of progressive retinal degeneration in days
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: cra
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - cra
+  rests_on: text
+  locator:
+    section: Results
+    quote: Time to onset (mean [range]) for injection-site atrophy was 27.5 (1-695) days, whereas that for progressive
+      atrophic changes (retinal degeneration) was 101.5 (34-212) days.
+  reported_stats:
+    mean: 101.5
+    minimum: 34
+    maximum: 212
+- claim_id: PMC10813228.c074
+  subject:
+    kind: measured_outcome
+    label: Increased intraocular pressure associated with corticosteroids
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - special
+  rests_on: text
+  locator:
+    section: Results
+    quote: Of note, n = 4 patients (6 eyes) had increased IOPs related to corticosteroids.
+  reported_stats:
+    patients: 4
+    eyes: 6
+- claim_id: PMC10813228.c075
+  subject:
+    kind: measured_outcome
+    label: Serious ocular adverse events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Results
+    quote: Two patients experienced ocular serious TEAEs (three events)
+  reported_stats:
+    numerator: 2
+    denominator: 103
+    events: 3
+- claim_id: PMC10813228.c076
+  subject:
+    kind: measured_outcome
+    label: Nonocular adverse events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - other
+  rests_on: text
+  locator:
+    section: Results
+    quote: Eight patients experienced non-ocular TEAEs (14 events); the most frequent was a headache (n = 4; 6 events).
+  reported_stats:
+    numerator: 8
+    denominator: 103
+    events: 14
+- claim_id: PMC10813228.c077
+  subject:
+    kind: measured_outcome
+    label: Headache
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: inherited retinal dystrophy
+    id: MONDO:0019118
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - other
+  rests_on: text
+  locator:
+    section: Results
+    quote: Eight patients experienced non-ocular TEAEs (14 events); the most frequent was a headache (n = 4; 6 events).
+  reported_stats:
+    numerator: 4
+    denominator: 103
+    events: 6
+discrepancies:
+- discrepancy_id: PMC10813228.d01
+  kind: within_paper
+  statements:
+  - quote: 'Patients aged <18 years had some improvement (mean [SD] change in BL of 0.15 [0.27] at month 1 (45 eyes),
+      −0.20 [0.30] at month 6 (29 eyes), and −0.16 [0.13] at year 1 (7 eyes) in VA post-VN administration when compared
+      to adult patients (mean (SD) change in BL of −0.01 [0.29] at month 1 (44 eyes), 0.02 (0.30) at month 6 (30 eyes),
+      and −0.02 [0.18] at year 1 (12 eyes)) at all timepoints except year 2 (<18-years-old group: −0.02 [0.69], 12 eyes;
+      ≥18-years-old group: −0.04 [0.40], 12 eyes) (Figure 2).'
+    locator:
+      section: Results
+  - quote: The mean logMAR change for children at month 1 is labelled −0.15 above the bar.
+    locator:
+      section: Results
+      figure_or_table: Figure 2
+    read_from_figure: true
+  claim_ids:
+  - PMC10813228.c009
+- discrepancy_id: PMC10813228.d02
+  kind: within_paper
+  statements:
+  - quote: Overall, the change in BL in the VF remained positive up to year 2 (Supplementary Figure S2).
+    locator:
+      section: Results
+  - quote: The median (range) percentage changes in BL in the VF (square degrees) at month 1, month 6, year 1, and year
+      2 were 7.01 (−86.8 to 727.1; 44 eyes), 24.25 (−84.0 to 284.4; 23 eyes), −3.5 (-63.4 to 155.7; 8 eyes), and 24.66
+      (−49.1 to 351.4; 11 eyes), respectively (Supplementary Figure S2).
+    locator:
+      section: Results
+  claim_ids:
+  - PMC10813228.c032

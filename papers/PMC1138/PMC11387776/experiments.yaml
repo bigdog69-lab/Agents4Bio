@@ -1,0 +1,216 @@
+schema_version: '0.4'
+paper_id: PMC11387776
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: 31–66 years
+  disease_state:
+    kind: disease
+    label: RLBP1-related retinopathy
+    id: MONDO:0100444
+  strain_or_population: Open-label phase 1/2 trial, interim analysis of 12 adults. Each person contributed a treated
+    and an untreated fellow eye.
+- context_id: cohort1
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: Adults
+  disease_state:
+    kind: disease
+    label: RLBP1-related retinopathy
+    id: MONDO:0100444
+  strain_or_population: Trial cohort C1, three adults with paired eyes. Cohort-specific sex distribution was not reported.
+- context_id: cohort2
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: Adults
+  disease_state:
+    kind: disease
+    label: RLBP1-related retinopathy
+    id: MONDO:0100444
+  strain_or_population: Trial cohort C2, three adults with paired eyes. Cohort-specific sex distribution was not reported.
+- context_id: cohort3
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: Adults
+  disease_state:
+    kind: disease
+    label: RLBP1-related retinopathy
+    id: MONDO:0100444
+  strain_or_population: Trial cohort C3, three adults with paired eyes. Cohort-specific sex distribution was not reported.
+- context_id: cohort4
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: eye
+    id: UBERON:0000970
+  cell_type: []
+  model_system: human_in_vivo
+  sex: not_reported
+  age_or_stage: Adults
+  disease_state:
+    kind: disease
+    label: RLBP1-related retinopathy
+    id: MONDO:0100444
+  strain_or_population: Trial cohort C4, three adults with paired eyes. Cohort-specific sex distribution was not reported.
+experiments:
+- experiment_id: safety
+  locator: Figure 1, Safety and Supplementary Table 1
+  assay: UNRESOLVED:clinical adverse event assessment
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+- experiment_id: exam
+  locator: Table 3 and Figure 2
+  assay: UNRESOLVED:clinical examination and retinal imaging
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: retina
+  locator: Supplementary Figure 6
+  assay: UNRESOLVED:spectral domain optical coherence tomography
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: letters
+  locator: Supplementary Figure 3
+  assay: UNRESOLVED:best corrected and low luminance visual acuity
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: adapt
+  locator: Figure 3 and Supplementary Figure 7
+  assay: UNRESOLVED:dark adaptation
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+- experiment_id: dominance
+  locator: Supplementary Figure 8
+  assay: UNRESOLVED:ocular dominance assessment
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: activities
+  locator: Supplementary Table 2
+  assay: UNRESOLVED:subjective daily function
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: supplementary_table
+- experiment_id: survey
+  locator: Supplementary Figure 9
+  assay: UNRESOLVED:vision and low luminance questionnaires
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: micro
+  locator: Supplementary Figure 10
+  assay: UNRESOLVED:microperimetry
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: fields
+  locator: Supplementary Figure 10
+  assay: UNRESOLVED:Humphrey visual field test
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 12
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: puncta
+  locator: Figure 4B and Supplementary Figure 11C
+  assay: UNRESOLVED:fundus image assessment of punctata albescens
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+- experiment_id: adapt1
+  locator: Figure 3, cohort C1
+  assay: UNRESOLVED:dark adaptation
+  design: non_randomised_intervention
+  context_id: cohort1
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+- experiment_id: adapt2
+  locator: Figure 3, cohort C2
+  assay: UNRESOLVED:dark adaptation
+  design: non_randomised_intervention
+  context_id: cohort2
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+- experiment_id: adapt3
+  locator: Figure 3, cohort C3
+  assay: UNRESOLVED:dark adaptation
+  design: non_randomised_intervention
+  context_id: cohort3
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file
+- experiment_id: adapt4
+  locator: Figure 3, cohort C4
+  assay: UNRESOLVED:dark adaptation
+  design: non_randomised_intervention
+  context_id: cohort4
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: source_data_file

@@ -1,0 +1,710 @@
+schema_version: '0.4'
+paper_id: PMC11271389
+claims:
+- claim_id: PMC11271389.c001
+  subject:
+    kind: measured_outcome
+    label: Completion of primary endpoint assessment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: 1Patient enrollment.Five patients were enrolled to receive binaural gene therapy and were evaluated for the
+      primary endpoint.
+    figure_or_table: Figure 1
+  reported_stats:
+    numerator: 5
+    denominator: 5
+- claim_id: PMC11271389.c002
+  subject:
+    kind: measured_outcome
+    label: Follow-up free of dose-limiting toxicity or serious adverse events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: text
+  locator:
+    section: Abstract
+    quote: No dose-limiting toxicity or serious adverse event occurred.
+  reported_stats:
+    limiting_toxicities: 0
+    serious_events: 0
+- claim_id: PMC11271389.c003
+  subject:
+    kind: measured_outcome
+    label: Occurrence of adverse events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: A total of 36 adverse events occurred.
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 5
+    denominator: 5
+    events: 36
+- claim_id: PMC11271389.c004
+  subject:
+    kind: measured_outcome
+    label: Grade 1 or 2 events
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: All 36 AEs were grade 1 or 2.
+    figure_or_table: Table 3
+  reported_stats:
+    events: 36
+    total_events: 36
+- claim_id: PMC11271389.c005
+  subject:
+    kind: phenotype
+    label: increased lymphocyte cell number
+    id: MP:0005013
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: The most common AEs were increased lymphocyte counts (6 out of 36) and increased cholesterol levels (6 out
+      of 36), followed by increased lactate dehydrogenase levels (5 out of 36).
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 4
+    denominator: 5
+    events: 6
+    event_grade: 2
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c006
+  subject:
+    kind: phenotype
+    label: decreased lymphocyte cell number
+    id: MP:0005016
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 1
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c007
+  subject:
+    kind: phenotype
+    label: decreased neutrophil cell number
+    id: MP:0000222
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 1
+    event_grade: 2
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c008
+  subject:
+    kind: measured_outcome
+    label: Decreased hemoglobin
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 2
+    denominator: 5
+    events: 2
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c009
+  subject:
+    kind: phenotype
+    label: increased lactate dehydrogenase level
+    id: MP:0002944
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: The most common AEs were increased lymphocyte counts (6 out of 36) and increased cholesterol levels (6 out
+      of 36), followed by increased lactate dehydrogenase levels (5 out of 36).
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 4
+    denominator: 5
+    events: 5
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c010
+  subject:
+    kind: phenotype
+    label: increased circulating triglyceride level
+    id: MP:0001552
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 2
+    event_grade: 2
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c011
+  subject:
+    kind: phenotype
+    label: decreased circulating fibrinogen level
+    id: MP:0012330
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 1
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c012
+  subject:
+    kind: phenotype
+    label: increased circulating creatine kinase level
+    id: MP:0010090
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 1
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c013
+  subject:
+    kind: phenotype
+    label: decreased haptoglobin level
+    id: MP:0012663
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 2
+    denominator: 5
+    events: 2
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c014
+  subject:
+    kind: phenotype
+    label: proteinuria
+    id: MP:0002962
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 2
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c015
+  subject:
+    kind: phenotype
+    label: hematuria
+    id: MP:0005161
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 2
+    denominator: 5
+    events: 3
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c016
+  subject:
+    kind: measured_outcome
+    label: Fever
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 2
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c017
+  subject:
+    kind: phenotype
+    label: vomiting
+    id: MP:0003260
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 1
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c018
+  subject:
+    kind: phenotype
+    label: hyperglycemia
+    id: MP:0001559
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 3
+  reported_stats:
+    numerator: 1
+    denominator: 5
+    events: 1
+    event_grade: 1
+  notes: Numerator and denominator refer to children. Event counts can include recurrences.
+- claim_id: PMC11271389.c019
+  subject:
+    kind: phenotype
+    label: increased circulating cholesterol level
+    id: MP:0005178
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - safety
+  rests_on: both
+  locator:
+    section: Results
+    quote: The most common AEs were increased lymphocyte counts (6 out of 36) and increased cholesterol levels (6 out
+      of 36), followed by increased lactate dehydrogenase levels (5 out of 36).
+    figure_or_table: Table 3
+  reported_stats:
+    events: 6
+    grade_1_events: 5
+    grade_1_children: 4
+    grade_2_events: 1
+    grade_2_children: 1
+  notes: The table separates grades. The counts of children were kept separate because they may overlap.
+- claim_id: PMC11271389.c020
+  subject:
+    kind: measured_outcome
+    label: Normal ear structure on imaging after treatment
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - structure
+  rests_on: text
+  locator:
+    section: Results
+    quote: In addition, the structure of the ears was observed by computed tomography and magnetic resonance imaging,
+      showing the normality of the ear structure after injection (Extended Data Figs. 3 and 4).
+- claim_id: PMC11271389.c021
+  subject:
+    kind: measured_outcome
+    label: Baseline bilateral auditory brainstem response thresholds above 95 dB
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - hearing
+  rests_on: both
+  locator:
+    section: Results
+    quote: At baseline, the average ABR threshold in the right (left) ear was >95 dB (>95 dB) in all five patients.
+    figure_or_table: Table 1
+  reported_stats:
+    numerator: 5
+    denominator: 5
+- claim_id: PMC11271389.c022
+  subject:
+    kind: measured_outcome
+    label: Bilateral hearing restoration
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - hearing
+  rests_on: both
+  locator:
+    section: Abstract
+    quote: All patients had bilateral hearing restoration.
+    figure_or_table: Figure 2
+  reported_stats:
+    numerator: 5
+    denominator: 5
+  notes: The authors defined restoration by an average auditory brainstem response threshold reduction of 10 dB. This
+    does not establish normal hearing.
+- claim_id: PMC11271389.c023
+  subject:
+    kind: measured_outcome
+    label: Mean auditory brainstem response threshold at 13 weeks in dB
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - hearing
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: The arithmetic mean for the average ABR thresholds of the 10 ears in 5 patients with binaural treatment was
+      69 dB at 13 weeks
+  reported_stats:
+    ears: 10
+    participants: 5
+    mean_db: 69
+- claim_id: PMC11271389.c024
+  subject:
+    kind: measured_outcome
+    label: Mean auditory steady-state response threshold at 13 weeks in dB
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - hearing
+  rests_on: text
+  locator:
+    section: Discussion
+    quote: The arithmetic mean for the average ASSR thresholds at 13 weeks was 60 dB for the patients receiving bilateral
+      gene therapy
+  reported_stats:
+    mean_db: 60
+- claim_id: PMC11271389.c025
+  subject:
+    kind: measured_outcome
+    label: Improved auditory and speech questionnaire scores
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - speech
+  rests_on: both
+  locator:
+    section: Discussion
+    quote: To evaluate the patient's ability of auditory and speech perception, we used appropriate questionnaires and
+      observed that the MAIS or IT-MAIS, CAP or MUSS scores were improved in five patients (Table 2), suggesting the
+      amelioration of auditory function and speech perception.
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 5
+    denominator: 5
+  notes: Age-appropriate assessments differed between children.
+- claim_id: PMC11271389.c026
+  subject:
+    kind: measured_outcome
+    label: Restoration of sound source localization
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: autosomal recessive nonsyndromic hearing loss 9
+    id: MONDO:0010986
+  direction: present
+  context_id: study
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - spatial
+  rests_on: both
+  locator:
+    section: Discussion
+    quote: Patients had congenital hearing loss without the capability of sound source localization before treatment.
+      After gene therapy, the ability of sound source localization was restored in all patients, indicated by the SSQ-P
+      questionnaires, videos and tests (Table 2, Supplementary Videos 1 and 2, and Extended Data Table 2).
+    figure_or_table: Table 2
+  reported_stats:
+    numerator: 5
+    denominator: 5
+  notes: The authors combined questionnaire, observational and formal test evidence. Formal performance testing was limited
+    by age.
