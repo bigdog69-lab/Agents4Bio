@@ -1,0 +1,1998 @@
+schema_version: '0.4'
+paper_id: PMC11594856
+claims:
+- claim_id: PMC11594856.c001
+  subject:
+    kind: measured_outcome
+    label: Age above 54 years
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Melanoma cases
+  direction: increase
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 1
+  reported_stats:
+    cases: 221
+    controls: 80
+    p_value: 0.0001
+    read_from_figure: true
+  notes: Baseline imbalance among 432 cases and 504 controls.
+  comparison:
+    type: two_group
+    comparator:
+      label: Blood donor controls
+- claim_id: PMC11594856.c002
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 TT
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.91
+    odds_ratio: 1.02
+    ci:
+      low: 0.64
+      high: 1.47
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: CC or CT
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c003
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 T allele
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.92
+    odds_ratio: 1.01
+    ci:
+      low: 0.81
+      high: 1.24
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: C allele
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c004
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1661 AA or AG
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.24
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets. The printed
+    odds ratio is outside its interval. Only the p value is retained.
+  comparison:
+    type: two_group
+    comparator:
+      label: GG
+- claim_id: PMC11594856.c005
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1661 G allele
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.36
+    odds_ratio: 1.11
+    ci:
+      low: 0.7
+      high: 1.13
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: A allele
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c006
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: differs_between
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: increase
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - risk
+  rests_on: both
+  locator:
+    section: Results
+    quote: The CTLA-4 c.-1577 AA genotype was more common in patients than in controls; individuals with this genotype were at a 1.60 times greater risk of presenting CM than individuals with
+      the GG or GA genotypes.
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.007
+    odds_ratio: 1.6
+    ci:
+      low: 1.13
+      high: 2.26
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: GG or GA
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c007
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 A allele
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.1
+    odds_ratio: 1.18
+    ci:
+      low: 0.96
+      high: 1.46
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: G allele
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c008
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1478 AA
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.96
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets. The table
+    provides no estimated odds ratio for this contrast.
+  comparison:
+    type: two_group
+    comparator:
+      label: GG or GA
+- claim_id: PMC11594856.c009
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1478 A allele
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.44
+    odds_ratio: 1.09
+    ci:
+      low: 0.72
+      high: 1.52
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: G allele
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c010
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 CC or CT and −1577 GG or GA
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.92
+    odds_ratio: 0.95
+    ci:
+      low: 0.44
+      high: 2.1
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: TT and AA
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c011
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: differs_between
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA and −1478 AA
+  direction: increase
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - risk
+  rests_on: both
+  locator:
+    section: Results
+    quote: An excess of the combined genotype was seen in patients than in controls; individuals with the combined genotype had a 3.12 times greater risk of presenting CM than those with the remaining
+      genotypes, as shown in Table 2.
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.04
+    odds_ratio: 3.12
+    ci:
+      low: 1.03
+      high: 9.74
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: GG or GA at both loci
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c012
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA and −1661 GG
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.36
+    odds_ratio: 1.65
+    ci:
+      low: 0.18
+      high: 1.72
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: GG or GA and AA or AG
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c013
+  subject:
+    kind: measured_outcome
+    label: Cutaneous melanoma case status
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 CC or CT and −1661 AA or AG
+  direction: 'null'
+  context_id: both
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - risk
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 2
+  reported_stats:
+    p_value: 0.91
+    odds_ratio: 1.02
+    ci:
+      low: 0.67
+      high: 1.42
+      level: 95
+    read_from_figure: true
+  notes: Table 2 contrasts use the stated reference. The footnote lists four adjustment factors. The narrative also mentions phototype. Combined contrasts use selected genotype subsets.
+  comparison:
+    type: two_group
+    comparator:
+      label: TT and GG
+    adjusted_for:
+    - label: Age
+    - label: Sun exposure
+    - label: Skin colour
+    - label: Eye colour
+- claim_id: PMC11594856.c014
+  subject:
+    kind: measured_outcome
+    label: Frequency of CTLA4 −1765 CC or CT
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: At most 54 years
+  direction: increase
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - strata
+  rests_on: both
+  locator:
+    section: Results
+    quote: The CTLA-4 c.-1765 CC or CT genotype was more common in patients aged less than or equal to 54 years than in older patients, and an excess of the c.-1661 AA genotype was seen in males
+      compared to females, as shown in Table 3.
+    figure_or_table: Table 3
+  reported_stats:
+    younger_percent: 89.1
+    older_percent: 79.2
+    p_value: 0.007
+    read_from_figure: true
+  notes: Only the authors’ highlighted age contrast is encoded here.
+  comparison:
+    type: two_group
+    comparator:
+      label: Over 54 years
+- claim_id: PMC11594856.c015
+  subject:
+    kind: measured_outcome
+    label: Frequency of CTLA4 −1661 AA
+  predicate: differs_between
+  object:
+    kind: exposure
+    label: Male cases
+  direction: increase
+  context_id: cm
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - strata
+  rests_on: both
+  locator:
+    section: Results
+    quote: The CTLA-4 c.-1765 CC or CT genotype was more common in patients aged less than or equal to 54 years than in older patients, and an excess of the c.-1661 AA genotype was seen in males
+      compared to females, as shown in Table 3.
+    figure_or_table: Table 3
+  reported_stats:
+    male_percent: 66.8
+    female_percent: 53.2
+    p_value: 0.005
+    read_from_figure: true
+  notes: Within the patient cohort.
+  comparison:
+    type: two_group
+    comparator:
+      label: Female cases
+- claim_id: PMC11594856.c016
+  subject:
+    kind: measured_outcome
+    label: CTLA4 expression in peripheral blood leukocytes
+  predicate: differs_between
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: increase
+  context_id: blood
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - expr
+  rests_on: both
+  locator:
+    section: Results
+    quote: CTLA-4 gene expression was higher in patients with the AA genotype of the CTLA-4 c.-1577G>A than in patients with the other genotypes (8.31 arbitrary units (AU) ± 6.93 vs.
+    figure_or_table: Figure 2A
+  reported_stats:
+    aa_mean: 8.31
+    other_mean: 3.79
+    p_value: 0.01
+    read_from_figure: true
+  notes: Arbitrary units. Values are as reported in the text. The plot shows the other genotypes separately.
+  comparison:
+    type: two_group
+    comparator:
+      label: Other genotypes
+- claim_id: PMC11594856.c017
+  subject:
+    kind: measured_outcome
+    label: Follow-up in months
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+  direction: present
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - course
+  rests_on: text
+  locator:
+    section: Results
+    quote: 'The median follow-up time assessed was 60 months (range: 5-423 months).'
+  reported_stats:
+    median: 60
+    minimum: 5
+    maximum: 423
+- claim_id: PMC11594856.c018
+  subject:
+    kind: measured_outcome
+    label: All-cause mortality
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+  direction: present
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - course
+  rests_on: text
+  locator:
+    section: Results
+    quote: As to the last survival analysis (14 May 2024), 130 patients had died (50 from the disease effects and 80 from other causes), and 281 patients were alive (16 with the disease and 265
+      without the disease).
+  reported_stats:
+    numerator: 130
+    denominator: 411
+  notes: Survival data were available for 411 of 432 cases. The prose and Table 4 differ on cause-specific event totals.
+- claim_id: PMC11594856.c019
+  subject:
+    kind: measured_outcome
+    label: Deaths ascribed to melanoma in narrative
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+  direction: present
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - course
+  rests_on: text
+  locator:
+    section: Results
+    quote: As to the last survival analysis (14 May 2024), 130 patients had died (50 from the disease effects and 80 from other causes), and 281 patients were alive (16 with the disease and 265
+      without the disease).
+  reported_stats:
+    numerator: 50
+    denominator: 411
+  notes: Survival data were available for 411 of 432 cases. The prose and Table 4 differ on cause-specific event totals.
+- claim_id: PMC11594856.c020
+  subject:
+    kind: measured_outcome
+    label: Survival at last contact
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+  direction: present
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - course
+  rests_on: text
+  locator:
+    section: Results
+    quote: As to the last survival analysis (14 May 2024), 130 patients had died (50 from the disease effects and 80 from other causes), and 281 patients were alive (16 with the disease and 265
+      without the disease).
+  reported_stats:
+    numerator: 281
+    denominator: 411
+  notes: Survival data were available for 411 of 432 cases. The prose and Table 4 differ on cause-specific event totals.
+- claim_id: PMC11594856.c021
+  subject:
+    kind: measured_outcome
+    label: Tumour relapse
+  predicate: occurs_in
+  object:
+    kind: disease
+    label: cutaneous melanoma
+    id: MONDO:0005012
+  direction: present
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  significance: not_tested
+  backed_by:
+  - course
+  rests_on: text
+  locator:
+    section: Results
+    quote: Eighty-eight patients experienced a tumor relapse.
+  reported_stats:
+    numerator: 88
+    denominator: 411
+  notes: Survival data were available for 411 of 432 cases. The prose and Table 4 differ on cause-specific event totals.
+- claim_id: PMC11594856.c022
+  subject:
+    kind: measured_outcome
+    label: Event-free survival at 60 months
+  predicate: negatively_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - km
+  rests_on: text
+  locator:
+    section: Results
+    quote: in patients with CTLA-4 c.-1577AA genotype (52.2% vs. 71.1%, p = 0.02) than in the other patients (Kaplan-Meier estimates) (Supplementary Figure S2).
+  reported_stats:
+    aa_percent: 52.2
+    other_percent: 71.1
+    p_value: 0.02
+  notes: Kaplan–Meier comparison from Results. This is distinct from Cox hazard estimates.
+  comparison:
+    type: survival
+    comparator:
+      label: GG or GA
+- claim_id: PMC11594856.c023
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival at 60 months
+  predicate: negatively_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - km
+  rests_on: text
+  locator:
+    section: Results
+    quote: AA genotype of the SNV c.-1577G>A (33.9% vs. 66.5%, p = 0.04) than in other patients (Kaplan-Meier estimates), as shown in Supplementary Figure S3.
+  reported_stats:
+    aa_percent: 33.9
+    other_percent: 66.5
+    p_value: 0.04
+  notes: Kaplan–Meier comparison from Results. This is distinct from Cox hazard estimates.
+  comparison:
+    type: survival
+    comparator:
+      label: GG or GA
+- claim_id: PMC11594856.c024
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Age over 54
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.8
+    ci:
+      low: 1.21
+      high: 2.65
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: At most 54
+- claim_id: PMC11594856.c025
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Age over 54
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 2.33
+    ci:
+      low: 1.46
+      high: 3.71
+      level: 95
+    p_value: 0.0003
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: At most 54
+- claim_id: PMC11594856.c026
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Age over 54
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.75
+    ci:
+      low: 1.11
+      high: 2.75
+      level: 95
+    p_value: 0.01
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Multivariable estimate using the Table 4 selection rule. The precise model specification
+    is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: At most 54
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c027
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Age over 54
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 2.44
+    ci:
+      low: 1.42
+      high: 4.18
+      level: 95
+    p_value: 0.001
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Multivariable
+    estimate using the Table 4 selection rule. The precise model specification is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: At most 54
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c028
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Male sex
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.09
+    ci:
+      low: 0.75
+      high: 1.6
+      level: 95
+    p_value: 0.62
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: Female sex
+- claim_id: PMC11594856.c029
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: exposure
+    label: Male sex
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.43
+    ci:
+      low: 0.91
+      high: 2.24
+      level: 95
+    p_value: 0.11
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: Female sex
+- claim_id: PMC11594856.c030
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Stage III or IV
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 3.43
+    ci:
+      low: 2.88
+      high: 5.16
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: Stage 0 to II
+- claim_id: PMC11594856.c031
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Stage III or IV
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 3.78
+    ci:
+      low: 2.39
+      high: 5.96
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: Stage 0 to II
+- claim_id: PMC11594856.c032
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Stage III or IV
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 2.39
+    ci:
+      low: 1.47
+      high: 3.9
+      level: 95
+    p_value: 0.0004
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Multivariable estimate using the Table 4 selection rule. The precise model specification
+    is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Stage 0 to II
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c033
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Stage III or IV
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 3.06
+    ci:
+      low: 1.78
+      high: 5.25
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Multivariable
+    estimate using the Table 4 selection rule. The precise model specification is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Stage 0 to II
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c034
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Non-superficial histology
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 4.87
+    ci:
+      low: 3.14
+      high: 7.54
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: Superficial spreading
+- claim_id: PMC11594856.c035
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Non-superficial histology
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 5.56
+    ci:
+      low: 3.3
+      high: 9.36
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: Superficial spreading
+- claim_id: PMC11594856.c036
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Non-superficial histology
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 3.46
+    ci:
+      low: 2.2
+      high: 5.45
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Multivariable estimate using the Table 4 selection rule. The precise model specification
+    is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Superficial spreading
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c037
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Non-superficial histology
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 3.84
+    ci:
+      low: 2.26
+      high: 6.51
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Multivariable
+    estimate using the Table 4 selection rule. The precise model specification is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Superficial spreading
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c038
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Clark III to V
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 4.37
+    ci:
+      low: 2.2
+      high: 8.68
+      level: 95
+    p_value:
+      value: 0.0001
+      relation: below
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: Clark I or II
+- claim_id: PMC11594856.c039
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Clark III to V
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 5.94
+    ci:
+      low: 2.39
+      high: 14.74
+      level: 95
+    p_value: 0.0001
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: Clark I or II
+- claim_id: PMC11594856.c040
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Clark III to V
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 3.0
+    ci:
+      low: 1.42
+      high: 6.32
+      level: 95
+    p_value: 0.003
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Multivariable estimate using the Table 4 selection rule. The precise model specification
+    is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Clark I or II
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c041
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: exposure
+    label: Clark III to V
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 4.19
+    ci:
+      low: 1.49
+      high: 11.75
+      level: 95
+    p_value: 0.006
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Multivariable
+    estimate using the Table 4 selection rule. The precise model specification is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: Clark I or II
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c042
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 CT or TT
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.83
+    ci:
+      low: 0.57
+      high: 1.22
+      level: 95
+    p_value: 0.36
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: CC
+- claim_id: PMC11594856.c043
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 CT or TT
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.78
+    ci:
+      low: 0.5
+      high: 1.22
+      level: 95
+    p_value: 0.28
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: CC
+- claim_id: PMC11594856.c044
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 TT
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.86
+    ci:
+      low: 0.49
+      high: 1.48
+      level: 95
+    p_value: 0.59
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: CC or CT
+- claim_id: PMC11594856.c045
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1765 TT
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.76
+    ci:
+      low: 0.39
+      high: 1.47
+      level: 95
+    p_value: 0.41
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: CC or CT
+- claim_id: PMC11594856.c046
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1661 AG or GG
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.89
+    ci:
+      low: 0.6
+      high: 1.32
+      level: 95
+    p_value: 0.57
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: AA
+- claim_id: PMC11594856.c047
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1661 AG or GG
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.87
+    ci:
+      low: 0.55
+      high: 1.38
+      level: 95
+    p_value: 0.58
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: AA
+- claim_id: PMC11594856.c048
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1661 GG
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.59
+    ci:
+      low: 0.21
+      high: 1.61
+      level: 95
+    p_value: 0.3
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: AA or AG
+- claim_id: PMC11594856.c049
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1661 GG
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.62
+    ci:
+      low: 0.19
+      high: 1.98
+      level: 95
+    p_value: 0.42
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: AA or AG
+- claim_id: PMC11594856.c050
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 GA or AA
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.04
+    ci:
+      low: 0.68
+      high: 1.57
+      level: 95
+    p_value: 0.84
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: GG
+- claim_id: PMC11594856.c051
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 GA or AA
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.95
+    ci:
+      low: 0.59
+      high: 1.53
+      level: 95
+    p_value: 0.85
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: GG
+- claim_id: PMC11594856.c052
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.6
+    ci:
+      low: 1.06
+      high: 2.32
+      level: 95
+    p_value: 0.02
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: GG or GA
+- claim_id: PMC11594856.c053
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: negatively_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.6
+    ci:
+      low: 1
+      high: 2.5
+      level: 95
+    p_value: 0.04
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: GG or GA
+- claim_id: PMC11594856.c054
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: negatively_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: decrease
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.75
+    ci:
+      low: 1.1
+      high: 2.78
+      level: 95
+    p_value: 0.01
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Multivariable estimate using the Table 4 selection rule. The precise model specification
+    is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: GG or GA
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c055
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1577 AA
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 1.67
+    ci:
+      low: 0.98
+      high: 2.84
+      level: 95
+    p_value: 0.06
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Multivariable
+    estimate using the Table 4 selection rule. The precise model specification is not separately reported.
+  comparison:
+    type: survival
+    comparator:
+      label: GG or GA
+    adjusted_for:
+    - label: Table 4 multivariable model, univariate p at most 0.10
+- claim_id: PMC11594856.c056
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1478 GA or AA
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.75
+    ci:
+      low: 0.47
+      high: 1.19
+      level: 95
+    p_value: 0.22
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: GG
+- claim_id: PMC11594856.c057
+  subject:
+    kind: measured_outcome
+    label: Event-free survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1478 GG or GA
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.8
+    ci:
+      low: 0.39
+      high: 1.65
+      level: 95
+    p_value: 0.55
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. Univariable model.
+  comparison:
+    type: survival
+    comparator:
+      label: AA
+- claim_id: PMC11594856.c058
+  subject:
+    kind: measured_outcome
+    label: Melanoma-specific survival
+  predicate: not_associated_with
+  object:
+    kind: variant
+    label: CTLA4 −1478 GG or GA
+  direction: 'null'
+  context_id: follow
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  significance: not_significant
+  backed_by:
+  - cox
+  rests_on: figure
+  locator:
+    section: Results
+    figure_or_table: Table 4
+  reported_stats:
+    hazard_ratio: 0.69
+    ci:
+      low: 0.28
+      high: 1.72
+      level: 95
+    p_value: 0.43
+    read_from_figure: true
+  notes: Cox event hazard. A larger hazard indicates shorter survival. Numbers available vary across predictors. The table and prose disagree on the total number of disease deaths. Univariable
+    model.
+  comparison:
+    type: survival
+    comparator:
+      label: AA
+discrepancies:
+- discrepancy_id: PMC11594856.d01
+  kind: within_paper
+  statements:
+  - quote: As to the last survival analysis (14 May 2024), 130 patients had died (50 from the disease effects and 80 from other causes), and 281 patients were alive (16 with the disease and 265
+      without the disease).
+    locator:
+      section: Results
+  - quote: The melanoma-specific event column lists 27 and 53 events by age. These sum to 80, whereas the narrative assigns 50 deaths to the disease.
+    locator:
+      section: Results
+      figure_or_table: Table 4
+    read_from_figure: true
+  claim_ids:
+  - PMC11594856.c019
+- discrepancy_id: PMC11594856.d02
+  kind: within_paper
+  statements:
+  - quote: Patients were older, were more exposed to the sun, and had white skin, phototype I-III, and blue or green eyes more frequently than the controls; thus, all analyses involving patients
+      and controls were adjusted for differences in age, skin color, phototype, eye color, and sun exposure found in patients and controls.
+    locator:
+      section: Results
+  - quote: 'n: number of cases; %: percentage; CI: confidence interval; * OR: odds ratio adjusted for age, sun exposure, skin color, and eye color; NE: not evaluated.'
+    locator:
+      section: Results
+  claim_ids:
+  - PMC11594856.c006
+  - PMC11594856.c011

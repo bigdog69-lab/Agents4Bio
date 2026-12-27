@@ -1,0 +1,129 @@
+schema_version: '0.4'
+paper_id: PMC11747325
+models: []
+contexts:
+- context_id: reports
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: All ages including records with missing age
+  model_system: human_in_vivo
+  strain_or_population: FAERS reports listing onasemnogene abeparvovec from 2019 Q2 through 2024 Q1
+  disease_state:
+    kind: disease
+    label: spinal muscular atrophy
+    id: MONDO:0001516
+experiments:
+- experiment_id: main
+  context_id: reports
+  locator: Table 1
+  assay: UNRESOLVED:Event report characteristics
+  reported_unit: event
+  reported_n: 1951
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: ime
+  context_id: reports
+  locator: Table 1
+  assay: UNRESOLVED:Important medical event descriptions
+  reported_unit: event
+  reported_n: 778
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: soc
+  context_id: reports
+  locator: Table 2
+  assay: UNRESOLVED:Reporting odds by system organ class
+  reported_unit: event
+  reported_n: 1951
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: terms
+  context_id: reports
+  locator: Table 3
+  assay: UNRESOLVED:Disproportionality by preferred term
+  reported_unit: event
+  reported_n: 1951
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: time
+  context_id: reports
+  locator: Figure 1
+  assay: UNRESOLVED:Time to reported onset
+  reported_unit: event
+  reported_n: 5597
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: sex
+  context_id: reports
+  locator: Figure 2
+  assay: UNRESOLVED:Sex-stratified reporting
+  reported_unit: event
+  reported_n: 1951
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: comb
+  context_id: reports
+  locator: Figure 3
+  assay: UNRESOLVED:Concomitant medication reports
+  reported_unit: event
+  reported_n: 3951
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false
+- experiment_id: sub
+  context_id: reports
+  locator: Figure 4
+  assay: UNRESOLVED:Age and weight subgroup reporting odds
+  reported_unit: event
+  reported_n: 1951
+  design: in_silico_reanalysis
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: web_tool
+    described_as: FDA Adverse Event Reporting System
+    locatable: false

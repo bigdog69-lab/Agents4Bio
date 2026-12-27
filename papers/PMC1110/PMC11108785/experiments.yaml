@@ -1,0 +1,74 @@
+schema_version: '0.4'
+paper_id: PMC11108785
+models: []
+contexts:
+- context_id: trial
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Adults
+  model_system: human_in_vivo
+  strain_or_population: GRN-associated frontotemporal dementia in the open-label PR006 interim analysis
+  disease_state:
+    kind: disease
+    label: frontotemporal dementia
+    id: MONDO:0017276
+experiments:
+- experiment_id: phen
+  context_id: trial
+  locator: Figure 2 and Table 1
+  assay: UNRESOLVED:Baseline clinical presentation in treated participants
+  reported_unit: patient
+  reported_n: 13
+  design: cross_sectional
+  data_availability:
+    kind: not_deposited
+- experiment_id: safety
+  context_id: trial
+  locator: Table 2 and Primary endpoint safety
+  assay: UNRESOLVED:Treatment-emergent event review
+  reported_unit: patient
+  reported_n: 13
+  design: non_randomised_intervention
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: PR006
+    delivery:
+      mode: not_stated
+- experiment_id: serious
+  context_id: trial
+  locator: Primary endpoint safety, Table 2 and Extended Data Table 1
+  assay: UNRESOLVED:Serious adverse event reporting and attribution
+  reported_unit: patient
+  reported_n: 13
+  design: non_randomised_intervention
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: PR006
+    delivery:
+      mode: not_stated
+- experiment_id: neuro
+  context_id: trial
+  locator: Secondary endpoints
+  assay: UNRESOLVED:Clinical neurological outcomes
+  reported_unit: patient
+  reported_n: 13
+  design: non_randomised_intervention
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: PR006
+    delivery:
+      mode: not_stated
