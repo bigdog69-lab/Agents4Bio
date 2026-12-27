@@ -1,0 +1,162 @@
+schema_version: '0.4'
+paper_id: PMC13547740
+models: []
+contexts:
+- context_id: all
+  taxon: NCBITaxon:9539
+  anatomy: []
+  cell_type: []
+  sex: mixed
+  age_or_stage: Adolescence and young adulthood
+  strain_or_population: Pooled rhesus and cynomolgus macaques
+  model_system: animal_in_vivo
+- context_id: mri
+  taxon: NCBITaxon:9539
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  sex: mixed
+  age_or_stage: Adolescence and young adulthood
+  strain_or_population: Pooled rhesus and cynomolgus macaques
+  model_system: animal_in_vivo
+- context_id: blood
+  taxon: NCBITaxon:9539
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  sex: mixed
+  age_or_stage: Adolescence and young adulthood
+  strain_or_population: Pooled rhesus and cynomolgus macaques
+  model_system: animal_in_vivo
+- context_id: csf
+  taxon: NCBITaxon:9539
+  anatomy:
+  - kind: anatomy
+    label: cerebrospinal fluid
+    id: UBERON:0001359
+  cell_type: []
+  sex: mixed
+  age_or_stage: Adolescence and young adulthood
+  strain_or_population: Pooled rhesus and cynomolgus macaques
+  model_system: animal_in_vivo
+- context_id: rhesus
+  taxon: NCBITaxon:9544
+  anatomy: []
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Adolescence and young adulthood
+  strain_or_population: Rhesus macaques
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: activity
+  locator: Figure 1
+  assay: UNRESOLVED:Spontaneous activity
+  design: prospective_cohort
+  context_id: rhesus
+  reported_n: 2 deficient and 5 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: general
+  locator: Results opening paragraph and physical development
+  assay: UNRESOLVED:General neurological function
+  design: prospective_cohort
+  context_id: all
+  reported_n: 4 deficient, number of controls varies by test
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: cognition
+  locator: Figure 2B–I
+  assay: UNRESOLVED:Cognitive task accuracy
+  design: prospective_cohort
+  context_id: all
+  reported_n: 4 deficient and 9 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: operant
+  locator: Figure 2J
+  assay: UNRESOLVED:Operant learning
+  design: prospective_cohort
+  context_id: all
+  reported_n: 4 deficient, controls reported as 11 in text and 13 in caption
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: emotion
+  locator: Figure 3A–C
+  assay: UNRESOLVED:Emotional responses
+  design: prospective_cohort
+  context_id: all
+  reported_n: 4 deficient and 11 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: social
+  locator: Figure 3D–F
+  assay: UNRESOLVED:Colony social behavior
+  design: prospective_cohort
+  context_id: all
+  reported_n: 3 deficient and 10 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: affiliation
+  locator: Figure 3H–J
+  assay: UNRESOLVED:Social affiliation and memory
+  design: prospective_cohort
+  context_id: rhesus
+  reported_n: 2 deficient and 10 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: brain
+  locator: Figure 4
+  assay: UNRESOLVED:Structural and functional MRI
+  design: prospective_cohort
+  context_id: mri
+  reported_n: 4 deficient and 11 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: chem
+  locator: Figure 5A
+  assay: UNRESOLVED:Blood biochemistry
+  design: prospective_cohort
+  context_id: blood
+  reported_n: 4 deficient and 78 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: cells
+  locator: Figure 5B–C
+  assay: UNRESOLVED:Hematology and hormone levels
+  design: prospective_cohort
+  context_id: blood
+  reported_n: 4 deficient and 11 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: lipids
+  locator: Figure 5D–K
+  assay: UNRESOLVED:Cerebrospinal fluid lipids
+  design: prospective_cohort
+  context_id: csf
+  reported_n: 4 deficient and 17 wild type
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: overlap
+  locator: Figure 6D
+  assay: UNRESOLVED:Blood transcriptome overlap
+  design: prospective_cohort
+  context_id: blood
+  reported_n: 2 deficient and 5 wild type per species
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

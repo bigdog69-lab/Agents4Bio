@@ -1,0 +1,231 @@
+schema_version: '0.4'
+paper_id: PMC13723744
+models: []
+contexts:
+- context_id: pediatric
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  sex: mixed
+  age_or_stage: Children aged 5 to 10 years
+  strain_or_population: Pediatric pilot cohort in Wuxi, China
+  model_system: human_in_vivo
+- context_id: symptoms
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  sex: mixed
+  age_or_stage: Children aged 5 to 10 years
+  strain_or_population: Pediatric ADHD severity subgroups
+  model_system: human_in_vivo
+  disease_state:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+- context_id: mouse
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  sex: male
+  age_or_stage: Early postnatal development and juvenile follow-up
+  strain_or_population: Mouse offspring with and without ADHD-like features
+  model_system: animal_in_vivo
+- context_id: hip
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampus
+    id: UBERON:0002421
+  cell_type: []
+  sex: male
+  age_or_stage: Early postnatal development and juvenile follow-up
+  strain_or_population: Mouse offspring with and without ADHD-like features
+  model_system: animal_in_vivo
+- context_id: cortex
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: prefrontal cortex
+    id: UBERON:0000451
+  cell_type: []
+  sex: male
+  age_or_stage: Early postnatal development and juvenile follow-up
+  strain_or_population: Mouse offspring with and without ADHD-like features
+  model_system: animal_in_vivo
+- context_id: serum
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: blood
+    id: UBERON:0000178
+  cell_type: []
+  sex: male
+  age_or_stage: Early postnatal development and juvenile follow-up
+  strain_or_population: Mouse offspring with and without ADHD-like features
+  model_system: animal_in_vivo
+- context_id: risk
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Not reported
+  strain_or_population: Human summary datasets for the reported ADHD susceptibility analysis
+  model_system: in_silico
+experiments:
+- experiment_id: susceptibility
+  locator: Figure 5E
+  assay: UNRESOLVED:Genetic association with ADHD risk
+  design: mendelian_randomisation
+  context_id: risk
+  reported_n: 14 candidate associations, participant count not stated
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: polymer
+  locator: Figures 1 and 2
+  assay: UNRESOLVED:Circulating microplastics
+  design: cross_sectional
+  context_id: pediatric
+  reported_n: 45 cases and 45 controls
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: redox
+  locator: Figure 3A–F
+  assay: UNRESOLVED:Blood inflammatory and oxidative markers
+  design: cross_sectional
+  context_id: pediatric
+  reported_n: 45 per group enrolled
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: severity
+  locator: Figures 3G–L and 4A–F, J–M
+  assay: UNRESOLVED:Symptoms and circulating markers
+  design: cross_sectional
+  context_id: symptoms
+  reported_n: 15 children per severity stratum enrolled, analytic subsets vary
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: metabolome
+  locator: Figure 4G–I
+  assay: UNRESOLVED:Serum metabolite profiles
+  design: cross_sectional
+  context_id: pediatric
+  reported_n: Severe ADHD and matched controls, subset of pediatric cohort
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: OMIX013618
+  datasets:
+  - use: deposited
+    source_kind: repository
+    repository: Genome Sequence Archive
+    dataset_id: OMIX013618
+    locatable: true
+    described_as: human serum metabolomics
+- experiment_id: expression
+  locator: Figure 6A–B
+  assay: UNRESOLVED:Whole blood expression profile
+  design: cross_sectional
+  context_id: pediatric
+  reported_n: Severe ADHD and matched controls, subset of pediatric cohort
+  reported_unit: patient
+  data_availability:
+    kind: deposited_accession
+    accession_or_file: HRA015358
+  datasets:
+  - use: deposited
+    source_kind: repository
+    repository: Genome Sequence Archive
+    dataset_id: HRA015358
+    locatable: true
+    described_as: human blood RNA-seq
+- experiment_id: negative
+  locator: Early-Life PE Exposure, negative controls
+  assay: UNRESOLVED:Behavior without the ADHD-like background
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 6 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: growth
+  locator: Figure 9C–D
+  assay: UNRESOLVED:Offspring growth
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: Not specified separately for growth
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: social
+  locator: Figure 9F–P
+  assay: UNRESOLVED:Social and attentional outcomes
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: memory
+  locator: Figure 10
+  assay: UNRESOLVED:Exploration and memory
+  design: controlled_laboratory_experiment
+  context_id: mouse
+  reported_n: 8 per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: transcripts
+  locator: Figure 11A–B
+  assay: UNRESOLVED:Cortical transcriptome profile
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: Subset of the offspring cohort
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: neurons
+  locator: Figure 12A–E
+  assay: UNRESOLVED:Hippocampal integrity
+  design: controlled_laboratory_experiment
+  context_id: hip
+  reported_n: Subset of the offspring cohort
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: lipid
+  locator: Figure 12F–I
+  assay: UNRESOLVED:Circulating lipids
+  design: controlled_laboratory_experiment
+  context_id: serum
+  reported_n: Subset of the offspring cohort
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: stress
+  locator: Figure 12J–M
+  assay: UNRESOLVED:Cortical oxidative and inflammatory markers
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: Subset of the offspring cohort
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: catechol
+  locator: Figure 13A–D
+  assay: UNRESOLVED:Cortical catecholamine measures
+  design: controlled_laboratory_experiment
+  context_id: cortex
+  reported_n: Subset of the offspring cohort
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited

@@ -1,0 +1,2299 @@
+schema_version: '0.4'
+paper_id: PMC13723744
+claims:
+- claim_id: PMC13723744.c001
+  subject:
+    kind: measured_outcome
+    label: Polyethylene, polypropylene and polystyrene detected in blood
+  predicate: occurs_in
+  object:
+    kind: other
+    label: Children in the pilot cohort
+    description: Study population or comparison category reported by the authors.
+  direction: present
+  context_id: pediatric
+  claim_type: qualitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  backed_by:
+  - polymer
+  locator:
+    section: Results
+    figure_or_table: Figure 1C
+    quote: Raman spectra confirmed the presence of polyethylene (PE), polypropylene (PP), and polystyrene (PS) particles in blood samples (Figure 1C), and additional polymer types, including polyethylene terephthalate (PET), polyvinyl chloride (PVC), polymethyl methacrylate (PMMA), polyurethane (PU), and polybutylene adipate terephthalate (PBAT), were detected in both groups (Figure 2A and Figure S1).
+  rests_on: both
+  significance: not_tested
+- claim_id: PMC13723744.c002
+  subject:
+    kind: measured_outcome
+    label: Detection rates of major polymer types
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: increase
+  context_id: pediatric
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - polymer
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: Detection rates of all major polymer types were numerically higher in children with ADHD than in controls (Figure 2B).
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Numerical pattern across polymers. Statistical differences were not reported.
+- claim_id: PMC13723744.c003
+  subject:
+    kind: measured_outcome
+    label: Polyethylene terephthalate detection rate
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - polymer
+  locator:
+    section: Results
+    figure_or_table: Figure 2B
+    quote: PET showed the highest detection rate in peripheral blood (82.2% in controls and 95.6% in the ADHD group); however, analysis of relative polymer composition revealed that PE was the most abundant polymer in children with ADHD, accounting for 36.7% of total microplastic abundance vs.
+  rests_on: both
+  significance: not_reported
+  reported_stats:
+    case_percent: 95.6
+    control_percent: 82.2
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c004
+  subject:
+    kind: measured_outcome
+    label: Relative polyethylene abundance
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - polymer
+  locator:
+    section: Results
+    figure_or_table: Figure 2C–D
+    quote: PET showed the highest detection rate in peripheral blood (82.2% in controls and 95.6% in the ADHD group); however, analysis of relative polymer composition revealed that PE was the most abundant polymer in children with ADHD, accounting for 36.7% of total microplastic abundance vs. 27.2% in controls (Figure 2C). Both the relative abundance of PE (Figure 2D) and blood PE concentrations (Figure 2E) were significantly higher in the ADHD group than in controls (p < 0.05), whereas mean PE particle size did not differ between groups (1.72 µm vs.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    case_percent: 36.7
+    control_percent: 27.2
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Proportion of total polymer abundance. The text gives the threshold for the group comparison.
+- claim_id: PMC13723744.c005
+  subject:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - polymer
+  locator:
+    section: Results
+    figure_or_table: Figure 2E
+    quote: Both the relative abundance of PE (Figure 2D) and blood PE concentrations (Figure 2E) were significantly higher in the ADHD group than in controls (p < 0.05), whereas mean PE particle size did not differ between groups (1.72 µm vs.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c006
+  subject:
+    kind: measured_outcome
+    label: Mean polyethylene particle size
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: 'null'
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - polymer
+  locator:
+    section: Results
+    figure_or_table: Figure 2F
+    quote: Both the relative abundance of PE (Figure 2D) and blood PE concentrations (Figure 2E) were significantly higher in the ADHD group than in controls (p < 0.05), whereas mean PE particle size did not differ between groups (1.72 µm vs. 1.96 µm; maximal values nearly 5 µm; Figure 2F).
+  rests_on: both
+  significance: not_significant
+  reported_stats:
+    control_mean_um: 1.72
+    case_mean_um: 1.96
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Panel labels assign the two means to their groups.
+- claim_id: PMC13723744.c007
+  subject:
+    kind: measured_outcome
+    label: Interleukin-6 concentration
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - redox
+  locator:
+    section: Results
+    figure_or_table: Figure 3A
+    quote: Blood IL‐6 levels were significantly elevated in children with ADHD (p < 0.01; Figure 3A), whereas IL‐1β and TNF‐α levels did not differ between groups (Figure 3B,C).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c008
+  subject:
+    kind: measured_outcome
+    label: Interleukin-1 beta concentration
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: 'null'
+  context_id: pediatric
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - redox
+  locator:
+    section: Results
+    figure_or_table: Figure 3B
+    quote: Blood IL‐6 levels were significantly elevated in children with ADHD (p < 0.01; Figure 3A), whereas IL‐1β and TNF‐α levels did not differ between groups (Figure 3B,C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c009
+  subject:
+    kind: measured_outcome
+    label: Tumor necrosis factor alpha concentration
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: 'null'
+  context_id: pediatric
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - redox
+  locator:
+    section: Results
+    figure_or_table: Figure 3C
+    quote: Blood IL‐6 levels were significantly elevated in children with ADHD (p < 0.01; Figure 3A), whereas IL‐1β and TNF‐α levels did not differ between groups (Figure 3B,C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c010
+  subject:
+    kind: measured_outcome
+    label: Malondialdehyde level
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - redox
+  locator:
+    section: Results
+    figure_or_table: Figure 3D
+    quote: Children with ADHD also exhibited increased malondialdehyde (MDA) and decreased glutathione (GSH) levels (p < 0.05; Figure 3D,E), while superoxide dismutase (SOD) activity was numerically lower but not statistically significant (Figure 3F).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c011
+  subject:
+    kind: measured_outcome
+    label: Glutathione level
+  predicate: differs_between
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: decrease
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - redox
+  locator:
+    section: Results
+    figure_or_table: Figure 3E
+    quote: Children with ADHD also exhibited increased malondialdehyde (MDA) and decreased glutathione (GSH) levels (p < 0.05; Figure 3D,E), while superoxide dismutase (SOD) activity was numerically lower but not statistically significant (Figure 3F).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c012
+  subject:
+    kind: measured_outcome
+    label: Superoxide dismutase activity
+    id: GO:0004784
+  predicate: not_associated_with
+  object:
+    kind: disease
+    label: Attention deficit hyperactivity disorder
+    id: MONDO:0007743
+  direction: 'null'
+  context_id: pediatric
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - redox
+  locator:
+    section: Results
+    figure_or_table: Figure 3F
+    quote: Children with ADHD also exhibited increased malondialdehyde (MDA) and decreased glutathione (GSH) levels (p < 0.05; Figure 3D,E), while superoxide dismutase (SOD) activity was numerically lower but not statistically significant (Figure 3F).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+- claim_id: PMC13723744.c013
+  subject:
+    kind: measured_outcome
+    label: SNAP-IV average score
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3G
+    quote: Both questionnaire measures showed progressively greater symptom burden across increasing clinical severity.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: Both measures increased across all three severity groups.
+- claim_id: PMC13723744.c014
+  subject:
+    kind: measured_outcome
+    label: Conners T-score
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3H
+    quote: Both questionnaire measures showed progressively greater symptom burden across increasing clinical severity.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: Both measures increased across all three severity groups.
+- claim_id: PMC13723744.c015
+  subject:
+    kind: measured_outcome
+    label: Fraction of detected polymers attributable to polyethylene
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3I
+    quote: The relative contribution of PE to the total circulating microplastic burden increased with symptom severity, accounting for approximately 28.2%, 36.0%, and 44.6% of detected polymers in the mild, moderate, and severe subgroups, respectively (Figure 3I).
+  rests_on: both
+  significance: not_reported
+  reported_stats:
+    mild_percent: 28.2
+    moderate_percent: 36.0
+    severe_percent: 44.6
+    approximate: true
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c016
+  subject:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  predicate: differs_between
+  object:
+    kind: other
+    label: Moderate ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    quote: Consistently, blood PE concentrations were significantly higher in the moderate than in the mild subgroup and were highest in children with severe ADHD (p < 0.01; Figure 3J).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c017
+  subject:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3J
+    quote: Consistently, blood PE concentrations were significantly higher in the moderate than in the mild subgroup and were highest in children with severe ADHD (p < 0.01; Figure 3J).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Moderate ADHD
+- claim_id: PMC13723744.c018
+  subject:
+    kind: measured_outcome
+    label: SNAP-IV average score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3K
+    quote: Spearman correlation analysis demonstrated positive associations between blood PE concentration and both SNAP‐IV scores (R = 0.58, p < 0.001; Figure 3K) and Conners T‐scores (R = 0.56, p < 0.001; Figure 3L), indicating that greater PE burden was associated with more severe ADHD symptoms.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    spearman_r: 0.58
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Cross-sectional association among children with ADHD. Diet, household exposures and socioeconomic status were not quantified.
+- claim_id: PMC13723744.c019
+  subject:
+    kind: measured_outcome
+    label: Conners T-score
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 3L
+    quote: Spearman correlation analysis demonstrated positive associations between blood PE concentration and both SNAP‐IV scores (R = 0.58, p < 0.001; Figure 3K) and Conners T‐scores (R = 0.56, p < 0.001; Figure 3L), indicating that greater PE burden was associated with more severe ADHD symptoms.
+  rests_on: both
+  significance: significant
+  reported_stats:
+    spearman_r: 0.56
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Cross-sectional association among children with ADHD. Diet, household exposures and socioeconomic status were not quantified.
+- claim_id: PMC13723744.c020
+  subject:
+    kind: measured_outcome
+    label: Interleukin-6 concentration
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4D
+    quote: Blood PE concentration was positively correlated with IL‐6 levels (R = 0.61, p < 0.001; Figure 4D) and negatively correlated with GSH levels (R = −0.67, p < 0.001; Figure 4F), whereas its association with MDA did not reach statistical significance (R = 0.3, p = 0.085; Figure 4E).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    spearman_r: 0.61
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Cross-sectional association among children with ADHD. Diet, household exposures and socioeconomic status were not quantified.
+- claim_id: PMC13723744.c021
+  subject:
+    kind: measured_outcome
+    label: Malondialdehyde level
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  direction: 'null'
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4E
+    quote: Blood PE concentration was positively correlated with IL‐6 levels (R = 0.61, p < 0.001; Figure 4D) and negatively correlated with GSH levels (R = −0.67, p < 0.001; Figure 4F), whereas its association with MDA did not reach statistical significance (R = 0.3, p = 0.085; Figure 4E).
+  rests_on: both
+  significance: not_significant
+  reported_stats:
+    spearman_r: 0.3
+    p_value: 0.085
+  comparison:
+    type: continuous
+  notes: Cross-sectional association among children with ADHD. Diet, household exposures and socioeconomic status were not quantified.
+- claim_id: PMC13723744.c022
+  subject:
+    kind: measured_outcome
+    label: Glutathione level
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Blood polyethylene concentration
+  direction: decrease
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4F
+    quote: Blood PE concentration was positively correlated with IL‐6 levels (R = 0.61, p < 0.001; Figure 4D) and negatively correlated with GSH levels (R = −0.67, p < 0.001; Figure 4F), whereas its association with MDA did not reach statistical significance (R = 0.3, p = 0.085; Figure 4E).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    spearman_r: -0.67
+    p_value:
+      value: 0.001
+      relation: below
+  comparison:
+    type: continuous
+  notes: Cross-sectional association among children with ADHD. Diet, household exposures and socioeconomic status were not quantified.
+- claim_id: PMC13723744.c023
+  subject:
+    kind: measured_outcome
+    label: Interleukin-6 concentration
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: Subgroup analyses further showed that circulating IL‐6 levels were markedly elevated in children with severe ADHD compared with the mild subgroup, but did not differ significantly from the moderate subgroup (p < 0.01; Figure 4A).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c024
+  subject:
+    kind: measured_outcome
+    label: Interleukin-6 concentration
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4A
+    quote: Subgroup analyses further showed that circulating IL‐6 levels were markedly elevated in children with severe ADHD compared with the mild subgroup, but did not differ significantly from the moderate subgroup (p < 0.01; Figure 4A).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Moderate ADHD
+  notes: Direction and significance follow the text. The panel assigns significance symbols differently.
+- claim_id: PMC13723744.c025
+  subject:
+    kind: measured_outcome
+    label: Malondialdehyde level
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher ADHD severity
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4B
+    quote: MDA levels showed a modest increasing trend without reaching significance among severity subgroups (Figure 4B), whereas GSH levels declined progressively and were significantly lower in the moderate and severe subgroups than in the mild subgroup (p < 0.01; Figure 4C).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: The numerical increase across strata did not reach significance.
+- claim_id: PMC13723744.c026
+  subject:
+    kind: measured_outcome
+    label: Glutathione level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Moderate ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: MDA levels showed a modest increasing trend without reaching significance among severity subgroups (Figure 4B), whereas GSH levels declined progressively and were significantly lower in the moderate and severe subgroups than in the mild subgroup (p < 0.01; Figure 4C).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c027
+  subject:
+    kind: measured_outcome
+    label: Glutathione level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: symptoms
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4C
+    quote: MDA levels showed a modest increasing trend without reaching significance among severity subgroups (Figure 4B), whereas GSH levels declined progressively and were significantly lower in the moderate and severe subgroups than in the mild subgroup (p < 0.01; Figure 4C).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.01
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c028
+  subject:
+    kind: measured_outcome
+    label: Interleukin-1 beta concentration
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher ADHD severity
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    quote: IL‐1β, TNF‐α, and SOD did not differ significantly among the ADHD severity subgroups (Figure S2A-C).
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: Grouped null covering all three severity strata.
+- claim_id: PMC13723744.c029
+  subject:
+    kind: measured_outcome
+    label: Tumor necrosis factor alpha concentration
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher ADHD severity
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    quote: IL‐1β, TNF‐α, and SOD did not differ significantly among the ADHD severity subgroups (Figure S2A-C).
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: Grouped null covering all three severity strata.
+- claim_id: PMC13723744.c030
+  subject:
+    kind: measured_outcome
+    label: Superoxide dismutase activity
+    id: GO:0004784
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Higher ADHD severity
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    quote: IL‐1β, TNF‐α, and SOD did not differ significantly among the ADHD severity subgroups (Figure S2A-C).
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: Grouped null covering all three severity strata.
+- claim_id: PMC13723744.c031
+  subject:
+    kind: measured_outcome
+    label: Differentially abundant metabolites
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - metabolome
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    quote: Orthogonal partial least squares discriminant analysis revealed clear separation between the two groups (Figure 4G), and differential analysis identified 126 increased and 115 decreased metabolites in children with severe ADHD (Figure 4H).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    metabolite_count: 126
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Count of metabolites meeting the reported screening criteria.
+- claim_id: PMC13723744.c032
+  subject:
+    kind: measured_outcome
+    label: Differentially abundant metabolites
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - metabolome
+  locator:
+    section: Results
+    figure_or_table: Figure 4H
+    quote: Orthogonal partial least squares discriminant analysis revealed clear separation between the two groups (Figure 4G), and differential analysis identified 126 increased and 115 decreased metabolites in children with severe ADHD (Figure 4H).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    metabolite_count: 115
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Count of metabolites meeting the reported screening criteria.
+- claim_id: PMC13723744.c033
+  subject:
+    kind: measured_outcome
+    label: Docosahexaenoic acid level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4J
+    quote: Docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) levels progressively decreased with increasing severity, whereas arachidonic acid (AA) remained largely unchanged; consequently, both the AA/DHA and AA/EPA ratios increased progressively from mild to severe ADHD (Figure 4J,K and Figure S2D-F).
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: The stated direction in Results conflicts with the bar heights.
+- claim_id: PMC13723744.c034
+  subject:
+    kind: measured_outcome
+    label: Eicosapentaenoic acid level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4K
+    quote: Docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) levels progressively decreased with increasing severity, whereas arachidonic acid (AA) remained largely unchanged; consequently, both the AA/DHA and AA/EPA ratios increased progressively from mild to severe ADHD (Figure 4J,K and Figure S2D-F).
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: The stated direction in Results conflicts with the bar heights.
+- claim_id: PMC13723744.c035
+  subject:
+    kind: measured_outcome
+    label: Arachidonic acid level
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    quote: Docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) levels progressively decreased with increasing severity, whereas arachidonic acid (AA) remained largely unchanged; consequently, both the AA/DHA and AA/EPA ratios increased progressively from mild to severe ADHD (Figure 4J,K and Figure S2D-F).
+  rests_on: text
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+  notes: Described as largely unchanged.
+- claim_id: PMC13723744.c036
+  subject:
+    kind: measured_outcome
+    label: Arachidonic acid to DHA ratio
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    quote: Docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) levels progressively decreased with increasing severity, whereas arachidonic acid (AA) remained largely unchanged; consequently, both the AA/DHA and AA/EPA ratios increased progressively from mild to severe ADHD (Figure 4J,K and Figure S2D-F).
+  rests_on: text
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c037
+  subject:
+    kind: measured_outcome
+    label: Arachidonic acid to EPA ratio
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    quote: Docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) levels progressively decreased with increasing severity, whereas arachidonic acid (AA) remained largely unchanged; consequently, both the AA/DHA and AA/EPA ratios increased progressively from mild to severe ADHD (Figure 4J,K and Figure S2D-F).
+  rests_on: text
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c038
+  subject:
+    kind: measured_outcome
+    label: Phosphatidylcholine hydroperoxide level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4L
+    quote: In parallel, circulating phosphatidylcholine hydroperoxide and 8‐isoprostaglandin F2α levels increased with symptom severity, peaking in children with severe ADHD (Figure 4L,M).
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c039
+  subject:
+    kind: measured_outcome
+    label: 8-isoprostaglandin F2 alpha level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: symptoms
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - severity
+  locator:
+    section: Results
+    figure_or_table: Figure 4M
+    quote: In parallel, circulating phosphatidylcholine hydroperoxide and 8‐isoprostaglandin F2α levels increased with symptom severity, peaking in children with severe ADHD (Figure 4L,M).
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Mild ADHD
+- claim_id: PMC13723744.c040
+  subject:
+    kind: measured_outcome
+    label: Differentially expressed blood transcripts
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    quote: After correction for multiple testing using the Benjamini-Hochberg procedure, 339 genes met the predefined differential‐expression criteria of BH‐adjusted p < 0.05 and |log2FC| ≥ 0.58, including 201 upregulated and 138 downregulated genes in children with severe ADHD (Figure 6B).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    gene_count: 201
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Counts at the primary corrected threshold in Figure 6. The paper also reports a separate sensitivity analysis.
+- claim_id: PMC13723744.c041
+  subject:
+    kind: measured_outcome
+    label: Differentially expressed blood transcripts
+  predicate: differs_between
+  object:
+    kind: other
+    label: Severe ADHD
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: pediatric
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - expression
+  locator:
+    section: Results
+    figure_or_table: Figure 6B
+    quote: After correction for multiple testing using the Benjamini-Hochberg procedure, 339 genes met the predefined differential‐expression criteria of BH‐adjusted p < 0.05 and |log2FC| ≥ 0.58, including 201 upregulated and 138 downregulated genes in children with severe ADHD (Figure 6B).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    gene_count: 138
+  comparison:
+    type: two_group
+    comparator:
+      label: Age- and sex-matched healthy children
+  notes: Counts at the primary corrected threshold in Figure 6. The paper also reports a separate sensitivity analysis.
+- claim_id: PMC13723744.c042
+  subject:
+    kind: measured_outcome
+    label: Sociability and social novelty preference
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Polyethylene exposure alone
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - negative
+  locator:
+    section: Results
+    quote: These negative‐control findings indicate that, under the present exposure conditions, early‐life PE exposure alone was insufficient to produce overt abnormalities in social behavior, attentional performance, or impulse control, supporting a "second‐hit" model in which PE exposure aggravates a pre‐existing neurodevelopmental vulnerability rather than independently producing an ADHD‐like phenotype.
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+  notes: Negative-control cohort without the ADHD-like background.
+- claim_id: PMC13723744.c043
+  subject:
+    kind: measured_outcome
+    label: Response accuracy and omissions
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Polyethylene exposure alone
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - negative
+  locator:
+    section: Results
+    quote: Response accuracy and omission rates remained comparable among the three groups across progressively shorter stimulus durations, and no significant differences were observed in premature or perseverative responding across prolonged inter‐trial intervals (Figure S5D-G).
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+  notes: Negative-control cohort without the ADHD-like background.
+- claim_id: PMC13723744.c044
+  subject:
+    kind: measured_outcome
+    label: Premature and perseverative responses
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: Polyethylene exposure alone
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - negative
+  locator:
+    section: Results
+    quote: Response accuracy and omission rates remained comparable among the three groups across progressively shorter stimulus durations, and no significant differences were observed in premature or perseverative responding across prolonged inter‐trial intervals (Figure S5D-G).
+  rests_on: text
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+  notes: Negative-control cohort without the ADHD-like background.
+- claim_id: PMC13723744.c045
+  subject:
+    kind: measured_outcome
+    label: Birth weight
+    id: EFO:0004344
+  predicate: differs_between
+  object:
+    kind: other
+    label: ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  locator:
+    section: Results
+    figure_or_table: Figure 9C
+    quote: Nicotine‐exposed offspring showed significantly lower birth weights than controls (Figure 9C).
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c046
+  subject:
+    kind: measured_outcome
+    label: Body weight after initial catch-up growth
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - growth
+  locator:
+    section: Results
+    figure_or_table: Figure 9D
+    quote: 'Growth Curve from PND 0 to PND 21 revealed altered growth trajectories among the groups: nicotine‐exposed offspring initially displayed catch‐up growth and gradually recovered toward normal body weight, whereas PE‐exposed offspring subsequently exhibited significantly higher body weight than controls'
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c047
+  subject:
+    kind: measured_outcome
+    label: Distance traveled
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: ADHD-like groups with and without co-exposure
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9F–G
+    quote: In the three‐chamber test, no significant differences were observed in total distance traveled or the number of chamber transitions during stage 0, indicating comparable locomotor activity and spontaneous exploration among groups (Figure 9E-G, p > 0.05).
+  rests_on: both
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c048
+  subject:
+    kind: measured_outcome
+    label: Number of chamber transitions
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: ADHD-like groups with and without co-exposure
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9F–G
+    quote: In the three‐chamber test, no significant differences were observed in total distance traveled or the number of chamber transitions during stage 0, indicating comparable locomotor activity and spontaneous exploration among groups (Figure 9E-G, p > 0.05).
+  rests_on: both
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c049
+  subject:
+    kind: measured_outcome
+    label: Sociability preference index
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9I
+    quote: Consistently, the sociability preference index progressively decreased
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Reported ordering across exposure groups. The text does not give a single pooled contrast.
+- claim_id: PMC13723744.c050
+  subject:
+    kind: measured_outcome
+    label: Social novelty preference index
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9K
+    quote: The social novelty preference index showed a corresponding graded decrease following PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Reported ordering across exposure groups. The text does not give a single pooled contrast.
+- claim_id: PMC13723744.c051
+  subject:
+    kind: measured_outcome
+    label: Attention task accuracy
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9M
+    quote: (M,N) Attentional performance across progressively shorter stimulus durations; PE co‐exposure reduced accuracy and increased omission rates
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Reported ordering across exposure groups. The text does not give a single pooled contrast.
+- claim_id: PMC13723744.c052
+  subject:
+    kind: measured_outcome
+    label: Attention task omissions
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9N
+    quote: (M,N) Attentional performance across progressively shorter stimulus durations; PE co‐exposure reduced accuracy and increased omission rates
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Reported ordering across exposure groups. The text does not give a single pooled contrast.
+- claim_id: PMC13723744.c053
+  subject:
+    kind: measured_outcome
+    label: Premature responding
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9O
+    quote: ADHD‐like mice exhibited increased premature responding compared with controls, and PE co‐exposure further increased premature responses, particularly at longer inter‐trial intervals
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Reported ordering across exposure groups. The text does not give a single pooled contrast.
+- claim_id: PMC13723744.c054
+  subject:
+    kind: measured_outcome
+    label: Perseverative responding
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - social
+  locator:
+    section: Results
+    figure_or_table: Figure 9P
+    quote: Perseverative responding, reflecting impaired response control and repetitive responding, showed a similar exposure‐dependent increase
+  rests_on: both
+  significance: not_reported
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Reported ordering across exposure groups. The text does not give a single pooled contrast.
+- claim_id: PMC13723744.c055
+  subject:
+    kind: measured_outcome
+    label: Open-field velocity
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: ADHD-like groups with and without co-exposure
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10B
+    quote: In the open‐field test, representative heatmaps showed progressively reduced exploration of the central area in ADHD‐like and PE‐exposed mice (Figure 10A), whereas mean locomotor velocity did not differ among groups, ruling out motor function bias (Figure 10B).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c056
+  subject:
+    kind: measured_outcome
+    label: Running speed during object recognition
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: ADHD-like groups with and without co-exposure
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10G
+    quote: In the NOR test, running speed was comparable among groups (Figure 10G, P > 0.05).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c057
+  subject:
+    kind: measured_outcome
+    label: Swimming speed
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: ADHD-like groups with and without co-exposure
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10J
+    quote: In the Morris water maze, swimming speed did not differ among groups, ruling out motor function bias (Figure 10J).
+  rests_on: both
+  significance: not_significant
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c058
+  subject:
+    kind: measured_outcome
+    label: Central zone entries
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10C
+    quote: The number of central‐zone entries and the time spent in the center were reduced in ADHD‐like mice, further decreased by PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c059
+  subject:
+    kind: measured_outcome
+    label: Time in central zone
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10D
+    quote: The number of central‐zone entries and the time spent in the center were reduced in ADHD‐like mice, further decreased by PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c060
+  subject:
+    kind: measured_outcome
+    label: Marble burying
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10F
+    quote: Similarly, in the marble‐burying test, ADHD‐like mice buried more marbles than controls; PE exposure further increased marble burying
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c061
+  subject:
+    kind: measured_outcome
+    label: Novel object discrimination index
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10I
+    quote: The discrimination index decreased progressively after nicotine and PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c062
+  subject:
+    kind: measured_outcome
+    label: Escape latency
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: mouse
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10K
+    quote: During the five‐day acquisition phase, all groups showed reduced escape latency over time; however, ADHD‐like mice learned more slowly than controls, and PE exposure further prolonged escape latency, particularly from the third training day onward (Figure 10K, P < 0.05).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c063
+  subject:
+    kind: measured_outcome
+    label: Platform crossings
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10L
+    quote: In the probe trial, ADHD‐like mice exhibited fewer platform crossings and less time in the target quadrant; these impairments were aggravated by PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c064
+  subject:
+    kind: measured_outcome
+    label: Time in target quadrant
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: mouse
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - memory
+  locator:
+    section: Results
+    figure_or_table: Figure 10M
+    quote: In the probe trial, ADHD‐like mice exhibited fewer platform crossings and less time in the target quadrant; these impairments were aggravated by PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Behavioral pattern in the susceptible mouse cohort. The direction describes the exposure gradient.
+- claim_id: PMC13723744.c065
+  subject:
+    kind: measured_outcome
+    label: Cortical transcripts differing with polyethylene exposure
+  predicate: differs_between
+  object:
+    kind: other
+    label: Lower polyethylene co-exposure group with ADHD-like behavior
+    description: Study population or comparison category reported by the authors.
+  direction: not_stated
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - transcripts
+  locator:
+    section: Results
+    figure_or_table: Figure 11B
+    quote: Differential expression analysis identified 321 differentially expressed genes, including both upregulated and downregulated transcripts (Figure 11B).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    gene_count: 321
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+  notes: Count includes both directions of difference.
+- claim_id: PMC13723744.c066
+  subject:
+    kind: measured_outcome
+    label: Relative neuron number in CA3
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: hip
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - neurons
+  locator:
+    section: Results
+    figure_or_table: Figure 12B
+    quote: Quantification confirmed significant neuronal loss in ADHD‐like mice, with greater reductions in the PE‐exposed groups
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c067
+  subject:
+    kind: measured_outcome
+    label: Relative neuron number in CA1
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: hip
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - neurons
+  locator:
+    section: Results
+    figure_or_table: Figure 12C
+    quote: Quantification confirmed significant neuronal loss in ADHD‐like mice, with greater reductions in the PE‐exposed groups
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c068
+  subject:
+    kind: measured_outcome
+    label: Hippocampal BDNF abundance
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: hip
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - neurons
+  locator:
+    section: Results
+    figure_or_table: Figure 12D–E
+    quote: Hippocampal BDNF protein expression was reduced in ADHD‐like mice, further decreased by PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c069
+  subject:
+    kind: measured_outcome
+    label: Eicosapentaenoic acid level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lipid
+  locator:
+    section: Results
+    figure_or_table: Figure 12F
+    quote: Serum EPA and DHA levels were reduced by nicotine exposure and declined further after PE administration (Figure 12F,G, P < 0.05), whereas circulating AA, the AA/EPA and AA/DHA ratios (Figure S7A-C, P < 0.05), and phosphatidylcholine hydroperoxide (PCOOH) and 8‐iso‐PGF2α levels increased progressively following nicotine and PE exposure (Figure 12H,I, P < 0.05).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c070
+  subject:
+    kind: measured_outcome
+    label: Docosahexaenoic acid level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lipid
+  locator:
+    section: Results
+    figure_or_table: Figure 12G
+    quote: Serum EPA and DHA levels were reduced by nicotine exposure and declined further after PE administration (Figure 12F,G, P < 0.05), whereas circulating AA, the AA/EPA and AA/DHA ratios (Figure S7A-C, P < 0.05), and phosphatidylcholine hydroperoxide (PCOOH) and 8‐iso‐PGF2α levels increased progressively following nicotine and PE exposure (Figure 12H,I, P < 0.05).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c071
+  subject:
+    kind: measured_outcome
+    label: Phosphatidylcholine hydroperoxide level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lipid
+  locator:
+    section: Results
+    figure_or_table: Figure 12H
+    quote: Serum EPA and DHA levels were reduced by nicotine exposure and declined further after PE administration (Figure 12F,G, P < 0.05), whereas circulating AA, the AA/EPA and AA/DHA ratios (Figure S7A-C, P < 0.05), and phosphatidylcholine hydroperoxide (PCOOH) and 8‐iso‐PGF2α levels increased progressively following nicotine and PE exposure (Figure 12H,I, P < 0.05).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c072
+  subject:
+    kind: measured_outcome
+    label: 8-isoprostaglandin F2 alpha level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: serum
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - lipid
+  locator:
+    section: Results
+    figure_or_table: Figure 12I
+    quote: Serum EPA and DHA levels were reduced by nicotine exposure and declined further after PE administration (Figure 12F,G, P < 0.05), whereas circulating AA, the AA/EPA and AA/DHA ratios (Figure S7A-C, P < 0.05), and phosphatidylcholine hydroperoxide (PCOOH) and 8‐iso‐PGF2α levels increased progressively following nicotine and PE exposure (Figure 12H,I, P < 0.05).
+  rests_on: both
+  significance: significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: below
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c073
+  subject:
+    kind: measured_outcome
+    label: Interleukin-6 concentration
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stress
+  locator:
+    section: Results
+    figure_or_table: Figure 12J
+    quote: In the PFC, IL‐1β and TNF‐α (Figure S7D,E) and IL‐6 and MDA levels (Figure 12J,K, P < 0.05) were elevated in ADHD‐like mice and increased further following PE exposure, whereas SOD and GSH levels showed the opposite pattern, with progressive reductions in the PE‐treated groups.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c074
+  subject:
+    kind: measured_outcome
+    label: Malondialdehyde level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stress
+  locator:
+    section: Results
+    figure_or_table: Figure 12K
+    quote: In the PFC, IL‐1β and TNF‐α (Figure S7D,E) and IL‐6 and MDA levels (Figure 12J,K, P < 0.05) were elevated in ADHD‐like mice and increased further following PE exposure, whereas SOD and GSH levels showed the opposite pattern, with progressive reductions in the PE‐treated groups.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c075
+  subject:
+    kind: measured_outcome
+    label: Superoxide dismutase level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stress
+  locator:
+    section: Results
+    figure_or_table: Figure 12L
+    quote: In the PFC, IL‐1β and TNF‐α (Figure S7D,E) and IL‐6 and MDA levels (Figure 12J,K, P < 0.05) were elevated in ADHD‐like mice and increased further following PE exposure, whereas SOD and GSH levels showed the opposite pattern, with progressive reductions in the PE‐treated groups.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c076
+  subject:
+    kind: measured_outcome
+    label: Glutathione level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - stress
+  locator:
+    section: Results
+    figure_or_table: Figure 12M
+    quote: In the PFC, IL‐1β and TNF‐α (Figure S7D,E) and IL‐6 and MDA levels (Figure 12J,K, P < 0.05) were elevated in ADHD‐like mice and increased further following PE exposure, whereas SOD and GSH levels showed the opposite pattern, with progressive reductions in the PE‐treated groups.
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c077
+  subject:
+    kind: measured_outcome
+    label: Dopamine level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - catechol
+  locator:
+    section: Results
+    figure_or_table: Figure 13A
+    quote: Dopamine and norepinephrine levels were significantly reduced in ADHD‐like mice and declined further following PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c078
+  subject:
+    kind: measured_outcome
+    label: Norepinephrine level
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: decrease
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - catechol
+  locator:
+    section: Results
+    figure_or_table: Figure 13B
+    quote: Dopamine and norepinephrine levels were significantly reduced in ADHD‐like mice and declined further following PE exposure
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c079
+  subject:
+    kind: measured_outcome
+    label: DOPAC level
+  predicate: not_associated_with
+  object:
+    kind: other
+    label: ADHD-like groups with and without co-exposure
+    description: Study population or comparison category reported by the authors.
+  direction: 'null'
+  context_id: cortex
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - catechol
+  locator:
+    section: Results
+    figure_or_table: Figure 13C
+    quote: In contrast, DOPAC levels remained largely unchanged among groups (Figure 13C, p > 0.05).
+  rests_on: both
+  significance: not_significant
+  reported_stats:
+    p_value:
+      value: 0.05
+      relation: above
+  comparison:
+    type: two_group
+    comparator:
+      label: Unaffected controls
+- claim_id: PMC13723744.c080
+  subject:
+    kind: measured_outcome
+    label: DOPAC to dopamine ratio
+  predicate: differs_between
+  object:
+    kind: other
+    label: Polyethylene co-exposure in ADHD-like mice
+    description: Study population or comparison category reported by the authors.
+  direction: increase
+  context_id: cortex
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - catechol
+  locator:
+    section: Results
+    figure_or_table: Figure 13D
+    quote: Consequently, the DOPAC/DA ratio increased following nicotine exposure and rose further after PE administration
+  rests_on: both
+  significance: significant
+  comparison:
+    type: two_group
+    comparator:
+      label: ADHD-like mice without polyethylene co-exposure
+- claim_id: PMC13723744.c081
+  subject:
+    kind: measured_outcome
+    label: ADHD risk
+  predicate: negatively_associated_with
+  object:
+    kind: measured_outcome
+    label: Genetically predicted AKT1 expression
+  direction: decrease
+  context_id: risk
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - susceptibility
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+    quote: Among the evaluated genes, genetically predicted AKT1 expression showed the strongest nominal inverse association with ADHD risk (P < 0.05); however, this association did not remain statistically significant after correction for multiple testing (FDR >0.05; Figure 5E and Method S2 and Table S6).
+  rests_on: both
+  significance: nominal
+  reported_stats:
+    odds_ratio: 0.89
+    p_adjust: 0.0897
+    ci:
+      low: 0.83
+      high: 0.96
+      level: 95
+    read_from_figure: true
+    p_value: 0.0025
+  comparison:
+    type: continuous
+  notes: The nominal inverse association did not survive multiple testing. This is separate from the observational blood cohort.
+- claim_id: PMC13723744.c082
+  subject:
+    kind: measured_outcome
+    label: ADHD risk
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    label: Other 13 genetically predicted expression traits
+  direction: 'null'
+  context_id: risk
+  claim_type: qualitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  backed_by:
+  - susceptibility
+  locator:
+    section: Results
+    figure_or_table: Figure 5E
+  rests_on: figure
+  significance: not_significant
+  comparison:
+    type: continuous
+  notes: All other reported intervals in panel E include one. The study shows no adjusted signal for the panel.
+discrepancies:
+- discrepancy_id: PMC13723744.d01
+  kind: within_paper
+  statements:
+  - quote: Subgroup analyses further showed that circulating IL‐6 levels were markedly elevated in children with severe ADHD compared with the mild subgroup, but did not differ significantly from the moderate subgroup (p < 0.01; Figure 4A).
+    locator:
+      section: Results
+  - quote: The moderate-to-severe comparison has two stars. The mild-to-moderate comparison is labeled NS.
+    locator:
+      section: Results
+      figure_or_table: Figure 4A
+    read_from_figure: true
+  claim_ids:
+  - PMC13723744.c024
+- discrepancy_id: PMC13723744.d02
+  kind: within_paper
+  statements:
+  - quote: Docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) levels progressively decreased with increasing severity, whereas arachidonic acid (AA) remained largely unchanged; consequently, both the AA/DHA and AA/EPA ratios increased progressively from mild to severe ADHD (Figure 4J,K and Figure S2D-F).
+    locator:
+      section: Results
+  - quote: Both DHA and EPA bars rise from mild through moderate to severe ADHD.
+    locator:
+      section: Results
+      figure_or_table: Figure 4J–K
+    read_from_figure: true
+  claim_ids:
+  - PMC13723744.c033
+  - PMC13723744.c034

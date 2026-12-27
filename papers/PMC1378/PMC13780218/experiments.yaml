@@ -1,0 +1,398 @@
+schema_version: '0.4'
+paper_id: PMC13780218
+models: []
+contexts:
+- context_id: human
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type:
+  - kind: cell_type
+    id: CL:0000540
+    label: neuron
+  sex: not_reported
+  age_or_stage: Not reported
+  strain_or_population: Human brain donor datasets
+  model_system: human_primary_ex_vivo
+- context_id: cortex
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: Brodmann area 9
+    id: UBERON:0013540
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Not reported
+  strain_or_population: GTEx BA9 cortex
+  model_system: human_primary_ex_vivo
+- context_id: hip
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: hippocampus
+    id: UBERON:0002421
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Not reported
+  strain_or_population: GTEx hippocampus
+  model_system: human_primary_ex_vivo
+- context_id: bulk
+  taxon: NCBITaxon:9606
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Not reported
+  strain_or_population: Human Alzheimer disease dataset GSE159699
+  model_system: human_primary_ex_vivo
+  disease_state:
+    kind: disease
+    label: Alzheimer disease
+    id: MONDO:0004975
+- context_id: sc
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Not reported
+  strain_or_population: 3×Tg-AD and wild-type mice in GSE261596
+  model_system: animal_primary_ex_vivo
+- context_id: cohort
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  sex: male
+  age_or_stage: Ages 3, 6 and 9 months
+  strain_or_population: 3×Tg mice and age-matched wild-type controls
+  model_system: animal_in_vivo
+- context_id: local
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampus
+    id: UBERON:0002421
+  cell_type: []
+  sex: male
+  age_or_stage: Age 6 months
+  strain_or_population: 3×Tg, 5×FAD and wild-type mice
+  model_system: animal_in_vivo
+- context_id: primary
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type:
+  - kind: cell_type
+    id: CL:0000540
+    label: neuron
+  sex: not_reported
+  age_or_stage: Fetal
+  strain_or_population: Mouse primary neurons
+  model_system: animal_primary_ex_vivo
+- context_id: line
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  sex: not_reported
+  age_or_stage: Cell line
+  strain_or_population: Mouse HT22 neuronal cells
+  model_system: animal_cell_line
+  cell_line:
+    kind: cell_line
+    label: HT22
+    id: CVCL_0321
+- context_id: adhist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampus
+    id: UBERON:0002421
+  cell_type: []
+  sex: male
+  age_or_stage: Adult follow-up
+  strain_or_population: 3×Tg-AD mice
+  model_system: animal_in_vivo
+- context_id: adbrain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  sex: male
+  age_or_stage: Adult follow-up
+  strain_or_population: 3×Tg-AD mice
+  model_system: animal_in_vivo
+- context_id: admemory
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  sex: male
+  age_or_stage: Adult follow-up
+  strain_or_population: 3×Tg-AD mice
+  model_system: animal_in_vivo
+- context_id: wthist
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: hippocampus
+    id: UBERON:0002421
+  cell_type: []
+  sex: male
+  age_or_stage: Adult follow-up
+  strain_or_population: Wild-type mice
+  model_system: animal_in_vivo
+- context_id: wtbrain
+  taxon: NCBITaxon:10090
+  anatomy:
+  - kind: anatomy
+    label: brain
+    id: UBERON:0000955
+  cell_type: []
+  sex: male
+  age_or_stage: Adult follow-up
+  strain_or_population: Wild-type mice
+  model_system: animal_in_vivo
+- context_id: wtmemory
+  taxon: NCBITaxon:10090
+  anatomy: []
+  cell_type: []
+  sex: male
+  age_or_stage: Adult follow-up
+  strain_or_population: Wild-type mice
+  model_system: animal_in_vivo
+experiments:
+- experiment_id: GSE222007
+  locator: Figure 1a–b
+  assay: UNRESOLVED:Neuronal RNA abundance
+  design: in_silico_reanalysis
+  context_id: human
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE222007
+    locatable: true
+    described_as: GSE222007 public brain expression dataset
+- experiment_id: GSE188545
+  locator: Figure 1a–b
+  assay: UNRESOLVED:Neuronal RNA abundance
+  design: in_silico_reanalysis
+  context_id: human
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE188545
+    locatable: true
+    described_as: GSE188545 public brain expression dataset
+- experiment_id: GSE157827
+  locator: Figure 1a–b
+  assay: UNRESOLVED:Neuronal RNA abundance
+  design: in_silico_reanalysis
+  context_id: human
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE157827
+    locatable: true
+    described_as: GSE157827 public brain expression dataset
+- experiment_id: cells_human
+  locator: Figure 1c
+  assay: UNRESOLVED:Cell-type expression distribution
+  design: in_silico_reanalysis
+  context_id: human
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE222007
+    locatable: true
+    described_as: GSE222007 public brain expression dataset
+- experiment_id: cells_mouse
+  locator: Figure 1d
+  assay: UNRESOLVED:Cell-type expression distribution
+  design: in_silico_reanalysis
+  context_id: sc
+  reported_n: Sample size not stated in the main figure
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE261596
+    locatable: true
+    described_as: GSE261596 public brain expression dataset
+- experiment_id: cortex
+  locator: Figure 2a
+  assay: UNRESOLVED:Cortical marker correlations
+  design: in_silico_reanalysis
+  context_id: cortex
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - source_kind: atlas
+    described_as: Genotype-Tissue Expression Project
+    locatable: false
+    use: reused
+- experiment_id: hip
+  locator: Figure 2b
+  assay: UNRESOLVED:Hippocampal marker correlations
+  design: in_silico_reanalysis
+  context_id: hip
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - source_kind: atlas
+    described_as: Genotype-Tissue Expression Project
+    locatable: false
+    use: reused
+- experiment_id: bulk
+  locator: Figure 3e–f
+  assay: UNRESOLVED:Brain expression correlations
+  design: in_silico_reanalysis
+  context_id: bulk
+  reported_n: Sample size not stated in the main figure
+  reported_unit: donor
+  data_availability:
+    kind: not_deposited
+  datasets:
+  - use: reused
+    source_kind: repository
+    repository: GEO
+    dataset_id: GSE159699
+    locatable: true
+    described_as: GSE159699 public brain expression dataset
+- experiment_id: local
+  locator: Figure 1e
+  assay: UNRESOLVED:Hippocampal marker localization
+  design: prospective_cohort
+  context_id: local
+  reported_n: Not specified
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: ages
+  locator: Figure 1j–m
+  assay: UNRESOLVED:Cortical and hippocampal protein abundance
+  design: cross_sectional
+  context_id: cohort
+  reported_n: Three points per age and group in the figure
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: primary
+  locator: Figures 1h–i and 2e–h
+  assay: UNRESOLVED:Neuronal markers and dendrites
+  design: controlled_laboratory_experiment
+  context_id: primary
+  reported_n: Not stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: line
+  locator: Figures 1f–g and 2c–d, i–j
+  assay: UNRESOLVED:Neuronal protein and cell cycle outcomes
+  design: controlled_laboratory_experiment
+  context_id: line
+  reported_n: Not stated in the legend
+  reported_unit: not_reported
+  data_availability:
+    kind: not_deposited
+- experiment_id: viability
+  locator: Figure 4
+  assay: UNRESOLVED:Cell cycle and apoptosis
+  design: controlled_laboratory_experiment
+  context_id: line
+  reported_n: 3
+  reported_unit: independent_culture
+  data_availability:
+    kind: not_deposited
+- experiment_id: adhist
+  locator: Figures 5–6
+  assay: UNRESOLVED:Hippocampal oxidative injury and neuronal morphology
+  design: controlled_laboratory_experiment
+  context_id: adhist
+  reported_n: Not stated in the legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: adbrain
+  locator: Figure 6g–h
+  assay: UNRESOLVED:Soluble amyloid burden
+  design: controlled_laboratory_experiment
+  context_id: adbrain
+  reported_n: Not stated in the legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: admemory
+  locator: Figure 7
+  assay: UNRESOLVED:Spatial learning and recognition
+  design: controlled_laboratory_experiment
+  context_id: admemory
+  reported_n: 8 to 10 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: wthist
+  locator: Figures 5–6
+  assay: UNRESOLVED:Hippocampal oxidative injury and neuronal morphology
+  design: controlled_laboratory_experiment
+  context_id: wthist
+  reported_n: Not stated in the legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: wtbrain
+  locator: Figure 6g–h
+  assay: UNRESOLVED:Soluble amyloid burden
+  design: controlled_laboratory_experiment
+  context_id: wtbrain
+  reported_n: Not stated in the legend
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
+- experiment_id: wtmemory
+  locator: Figure 7
+  assay: UNRESOLVED:Spatial learning and recognition
+  design: controlled_laboratory_experiment
+  context_id: wtmemory
+  reported_n: 8 to 10 mice per group
+  reported_unit: animal
+  data_availability:
+    kind: not_deposited
