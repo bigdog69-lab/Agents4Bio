@@ -1,0 +1,208 @@
+schema_version: '0.4'
+paper_id: PMC10803256
+models: []
+contexts:
+- context_id: study
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Pediatric cohort
+  disease_state:
+    kind: disease
+    label: limb-girdle muscular dystrophy type 2E
+    id: MONDO:0011423
+  strain_or_population: Six treated children in the open-label phase 1/2 study
+- context_id: one
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Pediatric cohort
+  disease_state:
+    kind: disease
+    label: limb-girdle muscular dystrophy type 2E
+    id: MONDO:0011423
+  strain_or_population: Cohort 1 of the open-label clinical study. Three participants through year 2
+- context_id: two
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Pediatric cohort
+  disease_state:
+    kind: disease
+    label: limb-girdle muscular dystrophy type 2E
+    id: MONDO:0011423
+  strain_or_population: Cohort 2 of the open-label clinical study. Three participants initially and two after month 6
+- context_id: external
+  taxon: NCBITaxon:9606
+  anatomy: []
+  cell_type: []
+  model_system: human_in_vivo
+  sex: mixed
+  age_or_stage: Pediatric cohort
+  disease_state:
+    kind: disease
+    label: limb-girdle muscular dystrophy type 2E
+    id: MONDO:0011423
+  strain_or_population: Pooled treated children and the untreated Nationwide Children’s Hospital natural history cohort
+experiments:
+- experiment_id: safety
+  locator: Safety and immunogenicity, Table 2
+  assay: UNRESOLVED:clinical safety monitoring
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 6
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: all_ae
+  locator: Extended Data Table 1
+  assay: UNRESOLVED:treatment-emergent adverse event surveillance
+  design: non_randomised_intervention
+  context_id: study
+  reported_n: 6
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: ckone
+  locator: Extended Data Table 2
+  assay: OBI:2100025
+  design: non_randomised_intervention
+  context_id: one
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: motorone
+  locator: Table 4 and Extended Data Figures 3 and 4
+  assay: UNRESOLVED:NSAD and timed functional tests
+  design: non_randomised_intervention
+  context_id: one
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: strengthone
+  locator: Extended Data Table 3
+  assay: UNRESOLVED:hand-held dynamometry
+  design: non_randomised_intervention
+  context_id: one
+  reported_n: 3
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: cktwo
+  locator: Extended Data Table 2
+  assay: OBI:2100025
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 3 through month 6, 2 at years 1 and 2
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: motortwo
+  locator: Table 4 and Extended Data Figures 3 and 4
+  assay: UNRESOLVED:NSAD and timed functional tests
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 3 through month 6, 2 at years 1 and 2
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: strengthtwo
+  locator: Extended Data Table 3
+  assay: UNRESOLVED:hand-held dynamometry
+  design: non_randomised_intervention
+  context_id: two
+  reported_n: 3 through month 6, 2 at years 1 and 2
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+  variable:
+    action: treatment
+    entity:
+      kind: exposure
+      label: bidridistrogene xeboparvovec
+    delivery:
+      mode: systemic
+- experiment_id: base
+  locator: Extended Data Table 4
+  assay: UNRESOLVED:baseline comparison with natural history cohort
+  design: retrospective_cohort
+  context_id: external
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: model
+  locator: Post hoc comparison with natural history cohort, Extended Data Figure 4c
+  assay: UNRESOLVED:repeated measures model of change in motor function
+  design: retrospective_cohort
+  context_id: external
+  reported_n: 11
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
+- experiment_id: raw
+  locator: Extended Data Table 6
+  assay: UNRESOLVED:unadjusted comparison with natural history cohort
+  design: retrospective_cohort
+  context_id: external
+  reported_n: 5 treated children and 2 or 3 untreated children with available observations
+  reported_unit: patient
+  data_availability:
+    kind: not_deposited
